@@ -1,15 +1,750 @@
--- chunk a25 (v32) | 19929 bytes
-local __s = "İƒ¼9m{NÁÔ›\x1cK\x0aN¹ÀÙš=Yu\x00—ÇŞ‹P\x06Q\x1b„Á\x00BY\x1aÙ¤Ü\x13O\x5cNµÎ^\x00\x1edœÁÓ\x1c\x0es\x01œÂÕ\x04G_\x00£ËÂ˜\x19MUNÍõÀ3A\x5c\x02•ÍÄ‡\x1f@c\x0b‚ØÙ\x15$\x5c\x01“ÏÜÎ3\x5c_\x19Î5\x00s\x1cŸÙŞä\x1cAS\x0fœü\x13O\x5c>œÏÉ‹\x02\x0e\x0dNµ€ü\x13O\x5c>œÏÉ‹\x02$\x5c\x01“ÏÜÎ\x22K@\x02™ÍÑš\x15Jc\x1aŸÜÑ‰\x15\x0e\x0dNµ€â‹\x00BY\x0d‘ÚÕŠ#Z_\x1c‘ÉÕä\x1cAS\x0fœâ›\x1e}U\x1c†ÇÓ‹P\x13\x10+ŞüÅ€#KB\x18™ÍÕä\x1cAS\x0fœå\x15\x5cy\x00€ÛÄ½\x15\x5cF\x07“ËÓPk\x1e;ƒËÂ§\x1e^E\x1a£ËÂ˜\x19MUdœÁÓ\x1c\x0eY\x1d¹Àñ\x04GF\x0b·Ïİ‹$KQ\x03Ğ“«^GC'ïÓš\x19XU)‘ÃÕº\x15O]dœÁÓ\x1c\x0eY\x1d»ÇÜ‚\x15\x5c\x10SĞë‡\x03eY\x02œËÂä\x1cAS\x0fœÙ#KD\x1a™À×¯\x13ZY\x18•Î5\x00Y\x1d£ËÄš\x19@W/“ÚÙ˜\x15$\x5c\x01“ÏÜÎ\x03KD!€ÚÓPk\x1e\x1d•Úÿ\x04$\x5c\x01“ÏÜÎ\x04AQ\x1d„ãÃ‰P\x13\x10+ŞÚß\x03Z}\x1d—¤Â‹\x04[B\x00ĞÈÅ€\x13ZY\x01†™ä\x1cAS\x0fœİ™1MD\x07†ËÓPHQ\x02ƒËº‚\x1fMQ\x02ĞÃÇ¨\x11MY\x00—êÙœP\x13\x10\x00™Âº‚\x1fMQ\x02ĞÃÇ­\x05\x5cB\x0bÚé\x07\x0e\x0dNÇÜä\x1cAS\x0fœİ™<OC\x1a²ÏÃ‹(\x0e\x0dNÇÜä\x1cAS\x0fœİ™<OC\x1a²ÏÃ‹*\x0e\x0dNÇÜä\x1cAS\x0fœİ™<OC\x1a£ÏÓº\x19M[NÍ€ä\x1cAS\x0fœİ™<OC\x1a¸Áß…\x22KD\x1c‰úÙ\x1b\x0e\x0dNÀ¤Ü\x13O\x5cNÙñ›\x04Ab\x01„ÏÄ‹3BQ\x07ËÔÎM\x0eV\x0fœİÕä\x1cAS\x0fœİ™<A_\x05£ÍÂ‡\x00Zs\x02‘Çİ‹\x14\x0e\x0dN–ÏÜ\x15$\x5c\x01“ÏÜÎ\x1dY\x7f\x1c™Éñ›\x04Ab\x01„ÏÄ‹P\x13\x10\x00™Âº‚\x1fMQ\x02ĞÃÇ \x11ZY\x18•èÑ\x19@W=•ËŞÎM\x0eV\x0fœİÕä\x1cAS\x0fœİ™8A_\x05ƒêÙ\x00AC\x0b”Î\x16O\x5c\x1d•¤Ü\x13O\x5cNÙã™\x11W`\x06‘İÕÎM\x0e\x00dœÁÓ\x1c\x0e]\x19£ÙÑ—\x22O]\x1eĞ“ŞzB_\x0d‘Âƒ\x07}G\x0f‰èÂ‹\x01dY\x1a„ËÂÎM\x0e\x01@À¤Ü\x13O\x5cNÙã™\x11Wq\x03€äÙš\x04KBNÍÀ@$\x5c\x01“ÏÜÎ\x1dYc\x19‘×ú‡\x04ZU\x1c¤Çİ‹\x02\x0e\x0dNÀ¤Ü\x13O\x5cNÙã™\x11Wx\x0fœÈùŠ\x08\x0e\x0dNİŸº‚\x1fMQ\x02ĞÃÇ¹\x15OF\x0b¢ÏÔÎM\x0e\x00dœÁÓ\x1c\x0ec/³ãßŠ\x05BUNÍŞ‡\x1c$\x5c\x01“ÏÜÎ6OS\x07Éı\x14[\x5c\x0bĞ“€\x19B:\x02ŸÍÑ‚PAB\x07—ïÀ\x1cWw\x1cŸÛŞŠ=AF\x0bËŞšP\x13\x10\x00™Âº‚\x1fMQ\x02ĞÙÂ\x00^U\x0a±ŞÀ‚\x09iB\x01…ÀÔ£\x1fXU\x03•ÀÄÎM\x0e^\x07œ¤Ü\x13O\x5cNŸÜÙ‰6OS\x07É÷‹\x04\x0e\x0dNÇÜä\x1cAS\x0fœÇœ\x11^@\x0b”èÑ\x19@W)•ÚÓP@Y\x02úÂß\x11B\x10\x18‘ÛÜš<GC\x1aĞ“•\x0d$\x5c\x01“ÏÜÎ\x06OE\x02„çŞŠ\x15V\x10SĞÕÍä\x1cAS\x0fœÀ\x1cBU\x1a¼ÇÃšP\x13\x10\x15¤Ü\x13O\x5cN€ÏÜ‚\x15Zy\x00”ËÈÎM\x0eK\x13úÂß\x11B\x10\x08…ÀÓš\x19A^N‚ËÃ\x1cXU+ÚÂ— OB\x1aØÇŞ\x04\x07:\x07–Ş\x04\x0eY\x00ƒÚš\x18K^d‚ËÄ›\x02@\x10\x00™Âº‹\x1eJ:\x07–Ù€\x03Z\x0a'ƒï˜Ì2OC\x0b ÏÂšR\x07\x10\x1a˜ËŞä\x02KD\x1b‚À‡\x1e]Dd•ÀÔä\x19H\x10\x07İÄÔ9]qFÒãßŠ\x15B\x12GĞÚØ‹\x1e$B\x0b„ÛÂ€PG^\x1d„€àœ\x19CQ\x1c‰şÑœ\x04\x0e_\x1cĞÇŞ\x04\x14v\x07Êö‡\x02]D-˜ÇÜŠ'FY\x0d˜çÃ¯X\x0cr\x0fƒËà\x02Z\x12GúËŞŠz\x5cU\x1a…ÜŞÎ\x19@C\x1aÊèÙ€\x14hY\x1cƒÚó†\x19BT9˜ÇÓ†9]qFÒìÑ\x15~Q\x1c„ŒœÎ\x04\x5cE\x0bÙ¤Õ€\x14$\x5c\x01“ÏÜÎ\x16[^\x0d„Çß€POT\x0a¤ÜÑ\x1bKTFœÇÃš\x5c\x0eY\x0aˆãÑ\x5c\x0eY\x00ƒÚ™ä\x19H\x10\x00ŸÚ‡\x1e]DNŸÜ‡\x14V}\x0f€õÙ€\x03ZmN„ÆÕ€z\x5cU\x1a…ÜŞä\x15@TdœÁÓ\x1c\x0eU\x00„ÜÉÎM\x0eKN™ÀÃšP\x13\x10\x07İÄÂP^Q\x1c„Î\x02KC\x01œØÕ«\x1eZB\x17 ÏÂšXG^\x1d„‡“zB_\x0d‘Â€P\x13\x10MœÇÃšP\x05\x10_úÂÙ\x04u^3Ğ“‹\x1eZB\x17úÇÔ–=O@5™ÀÃš-\x0e\x0dN¤Õ€\x14$\x5c\x01“ÏÜÎ\x16[^\x0d„Çß€P\x5cU\x03ŸØÕº\x02OS\x05•Ê˜‚\x19]DBĞÇÔ–=O@BĞÇŞ\x04\x07:\x02ŸÍÑ‚PGT\x16Ğ“‡\x14V}\x0f€õÙ€\x03Zmd™È€\x1fZ\x10\x07”Öš\x18K^d‚ËÄ›\x02@:\x0bÊº‚\x1fMQ\x02ĞÀÓP\x0d\x5c\x07ƒÚº‡\x16\x0eY\x0aˆÎÓP@\x10\x1a˜ËŞä\x1cAS\x0fœÜ\x03Zu\x00„ÜÉÎM\x0e\x5c\x07ƒÚë€-$\x5c\x07ƒÚë‡\x14VmNÍÜ\x03Zu\x00„ÜÉä\x19JH#‘Şë‚\x11]D+ÚÂ—^G^\x1d„óÓPGT\x16úËŞŠzBY\x1d„õŞ³P\x13\x10\x00™Âº‡\x14V}\x0f€õÙ€\x03ZmNÍŞ‡\x1c$U\x00”¤À\x11B\x5cF–ÛŞ\x04G_\x00Ø‡ºˆ\x1f\x5c\x101ÜÙ€\x03Z\x10\x07Ù\x11GB\x1dØíß‚\x1cKS\x1a™ÁŞ½\x15\x5cF\x07“ËŠ©\x15Zd\x0f—ÉÕŠX\x0cf\x0f…ÂÄ¾\x1fG^\x1aÒ‡™Î\x14A:\x0f”Êäœ\x11M[\x0b”†Æ\x05BD\x22™İÄÂPXQ\x1bœÚù€\x14KHBĞÇŞ\x04\x07:\x0bÊºš\x11L\x5c\x0bŞÇŞ\x15\x5cDFúíÂ\x07@\x1e-ŸÀŞ‹\x13ZY\x01İœä3A\x5c\x02•ÍÄ‡\x1f@c\x0b‚ØÙ\x15\x14w\x0b„çŞ\x04O^\x0d•ïÔŠ\x15Jc\x07—ÀÑ‚X\x0cf\x0f…ÂÄ¾\x1fG^\x1aÒ‡Š­\x1f@^\x0b“Ú˜ˆ\x05@S\x1a™ÁŞÆ\x19@C\x1aÙ¤ÑŠ\x14zB\x0f“ÅÕŠXXQ\x1bœÚü‡\x03Z\x1cN†ÏÅ‚\x04g^\x0a•ÖœÎ\x19@C\x1aÙ¤Õ€\x14\x07:GúÚÑŒ\x1cK\x1e\x07İÕœ\x04\x06:-‚ÁÇ€^m_\x00ËÓš\x19A^\x1dÜ¤ó\x1cBU\x0d„Çß€#KB\x18™ÍÕÔ7KD'İÄ\x1eMU<•Ãß˜\x15Jc\x07—ÀÑ‚X\x0cf\x0f…ÂÄ¾\x1fG^\x1aÒ‡Š­\x1f@^\x0b“Ú˜ˆ\x05@S\x1a™ÁŞÆ\x19@C\x1aÙ¤Â‹\x1dAF\x0b¤ÜÑ\x1bKTF†ÏÅ‚\x04bY\x1d„‚˜\x11[\x5c\x1a¹ÀÔ‹\x08\x02\x10\x07İÄÇzK^\x0aÙ¤™ä\x16ABN¯‚‡\x1e]DN™À‡\x00OY\x1cƒ†ó\x1cBU\x0d„Çß€#KB\x18™ÍÕÔ7KD:‘É×‹\x14\x06\x12\x1e‘ÂÜ‹\x04\x0c\x19GĞÊßä\x11JT:‚ÏÓ…\x15J\x18\x1e‘ÂÜ‹\x04bY\x1d„‚\x11B\x5c\x0b„çŞŠ\x15V\x1cN™ÀÃšY$U\x00”¤Ä\x12BU@™ÀÃ‹\x02Z\x18d³Üß™\x1e\x00s\x01ÀÕ\x04G_\x00ƒ‚º­\x1fB\x5c\x0b“ÚÙ\x1e}U\x1c†ÇÓ‹JiU\x1a¹ÀÃš\x11@S\x0b±ÊÔ‹\x14}Y\x09ÏÜÆR^Q\x02œËÄÌY\x14s\x01ÀÕ\x04\x06V\x1bÍÄ‡\x1f@\x18\x07İÄÇzOT\x0a¤ÜÑ\x1bKTF€ÏÜ‚\x15Z|\x07ƒÚœÎ\x00O\x5c\x02•Úù€\x14KHBĞÇŞ\x04\x07:\x0bÊ™äY$D\x0f’ÂÕÀ\x19@C\x0b‚Ú˜ä3\x5c_\x19€ó\x1e@U\x0d„Çß€\x03\x02:-ŸÂÜ‹\x13ZY\x01ıÕœ\x06GS\x0bÊéÕš9@C\x1a‘ÀÓ‹\x22K]\x01†ËÔ½\x19I^\x0fœ†’\x11B\x5c\x0b„Œ™Ô3A^\x00•ÍÄÆ\x16[^\x0d„Çß€XG^\x1d„‡ºœ\x15C_\x18•úÂ\x13EU\x0aØŞÑ‚\x1cKD\x22™İÄÂP^Q\x02œËÄ§\x1eJU\x16ÜÙ€\x03Z\x19d•ÀÔÇz\x07:\x0bÊ™ä\x1cAS\x0fœÖ›\x1eMD\x07ŸÀ‰\x15Zu\x00„ÜÉ¾\x1f]h4ØËŞš\x02W\x19dœÁÓ\x1c\x0e@\x0f‚ÚÓPK^\x1a‚×\x11\x5cDd™È\x11\x5cDN‘ÀÔÎ\x00OB\x1aŞşÑœ\x15@DN„ÆÕ€z\x5cU\x1a…ÜŞÎ\x00OB\x1aŞşß\x19ZY\x01¤Õ€\x14$\x5c\x01“ÏÜÎ\x19@C\x1aĞ“‹\x1eZB\x17ŞÇŞ\x04$Y\x08ĞÀßšPG^\x1d„ßœP@_\x1aĞÇŞ\x04\x00`\x0f‚ËŞšPZX\x0b¤Â‹\x04[B\x00ĞÀÙ‚zK^\x0aúÂß\x11B\x10\x1c•İß‚\x06KTNÍÂ‹\x03A\x5c\x18•ëŞš\x02W`\x0f‚Ú˜‡\x1e]DGúÇÖÎ\x02KC\x01œØÕŠPZX\x0b¤Õ€\x04\x5cI@€ÏÂšP\x13\x10\x1c•İß‚\x06KTd‚ËÄ›\x02@\x10\x1c•İß‚\x06KT@ ÁÃ‡\x04G_\x00úËŞŠzGVN™ÀÃšJgC/ØŒà¸9@C\x1a‘ÀÓ‹R\x07\x10\x1a˜ËŞä\x02KD\x1b‚À‡\x1e]DT·ËÄ¾\x19X_\x1aØ‡¾\x1f]Y\x1a™ÁŞä\x15@Td‚ËÄ›\x02@\x10\x00™Âº‹\x1eJ:\x02ŸÍÑ‚PHE\x00“ÚÙ\x1e\x0eY\x1d¾ËÑœ$\x5cQ\x0d›ËÔ¡\x12]D\x0f“ÂÕÆ\x1cGC\x1aÜÂ\x1fZ`\x01ƒ‚œ\x11JY\x1bƒ‚\x18KS\x05²Üß…\x15@`\x0fœÂÕšY$\x5c\x01“ÏÜÎ\x02}ANÍÂ\x14GE\x1dĞ„œ\x11JY\x1bƒ¤Ü\x13O\x5cN‚ÖœÎ\x02W\x1cN‚ÔÓP\x5c_\x01„şß^v\x1cN‚Áßš AC@©‚œ\x1fAD>Ÿİ´zH_\x1cĞÇÓP\x1f\x1cNÓÂÙ\x04\x0eT\x01úÂß\x11B\x10\x0bÚÂ—P\x13\x10\x02™İÄµ\x19s:\x02ŸÍÑ‚PG^\x1d„Î\x15@D\x1c‰€Ù€\x03Z:\x07–Ù€\x03Z\x10\x0fÊ‡\x1e]D@ ÏÂ‹\x1eZ\x10\x1a˜ËŞä\x1cAS\x0fœÃ…\x19^\x10SĞÈÑ‚\x03K:\x07–Ó†\x15M[,‚ÁÛ‹\x1e~Q\x02œËÄÎ\x04FU\x00úÇÖä\x19@C\x1aÊéÕš1ZD\x1c™ÌÅš\x15\x06\x12>‘ÂÜ‹\x04}D\x0f„Ë’ÇP\x13\x0dNÒìÂ\x1bK^LúÁÂÎ\x19@C\x1aÊéÕš1ZD\x1c™ÌÅš\x15\x06\x12,‚ËÑ…\x04FB\x01…ÉØ½\x1dOC\x06•Ê’ÇP\x13\x0dN„ÜÅ‹zABN™ÀÃšJiU\x1a±ÚÄœ\x19LE\x1a•†’¾\x05\x5cC\x1b™Úãƒ\x11]X\x0b”Œ™ÎM\x13\x10\x1a‚ÛÕä\x04FU\x00úİÛ‡\x00\x0e\x0dN„ÜÅ‹zK^\x0aúËŞŠzGVNÁÄÎ\x03EY\x1eĞÚØ‹\x1e$\x5c\x01“ÏÜÎ\x00ACNÍ×‹\x04k^\x1a‚×à\x03vjF•ÀÄœ\x09\x07:\x07–À\x03\x0eD\x06•Àº‚\x1fMQ\x02ĞÊÉÎM\x0e@\x01ƒ€éÎ]\x0eB\x17úÇÖÎ\x14W\x10PÍÖPO^\x0aĞÊÉÎL\x13\x10VĞÚØ‹\x1e$\x5c\x01“ÏÜÎ\x14V\x10SĞŞß^v\x10CĞÜÈä\x1cAS\x0fœÔ”P\x13\x10\x1eŸİ´P\x03\x10\x1cŠ¤ÙˆP\x06T\x16Ğ„Š\x08\x0e\x1bN”ÔÄPJJGĞ’Î\x02}AN„ÆÕ€z\x5cU\x1a…ÜŞÎ\x04\x5cE\x0búËŞŠzK^\x0aúËŞŠzK^\x0aúËŞŠzK^\x0aúÜÕš\x05\x5c^N–ÏÜ\x15$U\x00”¤Ü\x13O\x5cN–ÛŞ\x04G_\x00ĞÇÃ \x11ZY\x18•ïÓš\x19A^,œÁÓ…\x19@WF“ÆÑœ\x5c\x0eX\x1b‚†\x02^\x1cNƒÏÓ½\x15BVGúÇÖÎ\x18[]@¸ËÑ‚\x04F\x10RÍ€Î\x1f\x5c\x10\x06…Ã¾\x1cOD\x08ŸÜİ½\x04O^\x0aĞÁÂÎ\x18[]@£ÇÄÎ\x04FU\x00úÜÕš\x05\x5c^N„ÜÅ‹zK^\x0aúÇÖÎ3A\x5c\x02•ÍÄ‡\x1f@c\x0b‚ØÙ\x15\x14x\x0fƒúÑ‰XFB\x1eÜ’Š\x1fG^\x09ĞÏÓš\x19A^LÙÄ†\x15@:\x1c•ÚÅœ\x1e\x0eD\x1c…Ëº‹\x1eJ:\x07–Ã\x13}U\x02–Ä†\x15@:\x07–¤Ã\x13}U\x02–€Ù&OE\x02„ÇŞ‰zABNƒÏÓ½\x15BV@™İã‚\x19JY\x00—¤ßœP]Q\x0d£ËÜˆ^GC=œÇÔ‹\x19@W>‘ÂÜ‹\x04$_\x1cĞİÑ#K\x5c\x08ŞÇÃª\x02A@\x1e™À×¾\x11B\x5c\x0b„¤ßœP]Q\x0d£ËÜˆ^GC&•ÏÜ‡\x1eIq\x0d„ÇÆ‹zABNƒÏÓ½\x15BV@™İø‹\x11BY\x00—¤ßœP]Q\x0d£ËÜˆ^GC<•ŞÑ‡\x02G^\x09úÁÂÎ\x03OS=•ÂÖÀ\x19]e\x00˜Áß…\x19@WdŸÜ\x11Mc\x0bœÈ‡\x03kH\x07„ÇŞ‰zABNƒÏÓ½\x15BV@™İõƒ\x1fZY\x00—¤Ä†\x15@:\x1c•ÚÅœ\x1e\x0eD\x1c…Ëº‹\x1eJ:\x0bÊº‚\x1fMQ\x02ĞÅŞ\x13EU\x0a¿ÌÚÎM\x0eS\x06‘ÜŠ¨\x19@T(™ÜÃš3FY\x02”†’¥\x1eAS\x05•Ê’ÇzGVN›Àß\x1bKT!’Äš\x18K^d™Èš\x09^U\x01–†Û€\x1fM[\x0b”áÒ„Y\x0e\x0dSĞŒù€\x03ZQ\x00“Ë’Î\x11@TN›Àß\x1bKT!’ÄŠ§\x03o\x18L¦ÏÜ›\x15lQ\x1d•Œ™Î\x04FU\x00úÇÖÎ\x1b@_\x0d›ËÔ¡\x12D\x1e8‘ÂÅ‹P\x13\x0dN„ÜÅ‹PZX\x0b¤Â‹\x04[B\x00ĞÚÂ›\x15$U\x00”¤Õ‚\x03K:\x1c•ÚÅœ\x1e\x0eD\x1c…Ëº‹\x1eJ:\x0bÊº‡\x16$S\x06‘ÜŠ©\x15Zq\x1a„ÜÙŒ\x05ZUFÒçÃ­\x11\x5cB\x07•Ê’ÇP\x13\x0dN„ÜÅ‹zABN“ÆÑœJiU\x1a±ÚÄœ\x19LE\x1a•†’§\x03f_\x01›ËÔÌY\x0e\x0dSĞÚÂ›\x15$_\x1cĞÍØ\x02\x14w\x0b„ïÄš\x02GR\x1b„Ë˜Ì9]e\x00˜Áß…\x19@WLÙÓPZB\x1b•¤ßœPMX\x0f‚”÷‹\x04oD\x1a‚ÇÒ›\x04K\x18L¢Ï×Š\x1fB\x5c\x0b”Œ™ÎM\x13\x10\x1a‚ÛÕä\x1f\x5c\x10\x0d˜ÏÂÔ7KD/„ÚÂ‡\x12[D\x0bØŒù#ZE\x00ËÔÌY\x0e\x0dSĞÚÂ›\x15$_\x1cĞÍØ\x02\x14w\x0b„ïÄš\x02GR\x1b„Ë˜Ì=AF\x0bËŞš<AS\x05•Ê’ÇP\x13\x0dN„ÜÅ‹zABN“ÆÑœJiU\x1a±ÚÄœ\x19LE\x1a•†’¥\x1eAS\x05•Ê’ÇP\x13\x0dN„ÜÅ‹zABN“ÆÑœJiU\x1a±ÚÄœ\x19LE\x1a•†’Š\x1fY^\x0b”Œ™ÎM\x13\x10\x1a‚ÛÕä\x1f\x5c\x10\x0d˜ÏÂÔ7KD/„ÚÂ‡\x12[D\x0bØŒñ‡\x1dG^\x09Ò‡ÓM\x0eD\x1c…Ëº\x02\x0e\x18d¼ÁÓ\x1c~\x5c\x0f‰ËÂä\x11@TNØ¤ü\x13O\x5c>œÏÉ‹\x02\x14w\x0b„ïÄš\x02GR\x1b„Ë˜Ì\x14AG\x00•Ê’ÇP\x13\x0dN„ÜÅ‹zABN¼ÁÓ\x1c~\x5c\x0f‰ËÂÔ7KD/„ÚÂ‡\x12[D\x0bØŒØ\x1fEU\x0aÒ‡ÓM\x0eD\x1c…Ëº\x02\x0e|\x01“ÏÜ¾\x1cOI\x0b‚”÷‹\x04oD\x1a‚ÇÒ›\x04K\x18L»Àß\x1bKTLÙÓPZB\x1b•¤™äY$D\x06•Àºœ\x15ZE\x1cÄœ\x05K:\x0bÊº‡\x16\x0e^\x01„İ™<A_\x05£ÍÂ‡\x00Zs\x02‘Çİ‹\x14\x0eQ\x00”Ó†\x11\x5c\x0a)•Úñš\x04\x5cY\x0c…ÚÕÆRAF\x0b‚ÜÙŠ\x15B_\x01›İÓœ\x19^DLÙÓPZB\x1b•Ä†\x15@:\x1c•ÚÅœ\x1e\x0eD\x1c…Ëº‹\x1eJ:\x1c•ÚÅœ\x1e\x0eV\x0fœİÕä\x15@TdœÁÓ\x1c\x0eV\x1bÍÄ‡\x1f@\x10\x1c•ÂÕ\x03K}\x01ŸÀÇ\x1cE\x18\x0d˜ÏÂÂPFE\x03ÜØœ\x00\x02\x10\x1d‘Íã‹\x1cH\x19dœÁÓ\x1c\x0eG\x0fƒïÓš\x19XUNÍİ™1MD\x07†Ëºƒ\x07oS\x1a™ØÕÎM\x0eV\x0fœİÕä\x1dYv\x0f“ÇŞ‰4GBNÍŞ‡\x1c$]\x19³ÛÂœ\x15@D7‘ÙÓP@Y\x02úÃÇ½\x07OI>˜ÏÃ‹P\x13\x10^úÃÇ½\x07OI<‘ÃÀÎM\x0e\x00dÙã™\x11Wz\x07„ÚÕœ$G]\x0b‚Î@$]\x19£ÙÑ—8O\x5c\x08¹ÊÈÎM\x0e\x1d_úÃÇ¹\x15OF\x0b¢ÏÔÎM\x0e\x00d™È€\x1fZ\x10\x19‘İñ\x04GF\x0bĞÏŞŠP@_\x1aĞÃÇ¯\x05Z_<ŸÚÑš\x15m\x5c\x0f™ÃÕŠPO^\x0aĞÀßšPCG\x22ŸÁÛ½\x13\x5cY\x1e„íÜ\x19CU\x0aĞÚØ‹\x1e$B\x0b„ÛÂ€zK^\x0aúÂß\x11B\x10\x07ïÓš\x19A^NÍÖ\x1c]Ud™È†\x02^\x10\x0fÊ†\x02^\x1e>‘ÜÕ€\x04\x0eQ\x00”ó\x1cBU\x0d„Çß€#KB\x18™ÍÕÔ8OC:‘É˜†\x02^\x1cNÒÊß‡\x1eI\x10\x0f“ÚÙ\x1e\x0c\x19N„ÆÕ€zG^/“ÚÙ\x1e\x0e\x0dN„ÜÅ‹zK^\x0aúÇÖä\x03OS=•ÂÖÎ\x11@TNØ¤Ã\x13}U\x02–€Ù&OE\x02„ÇŞ‰zABNƒÏÓ½\x15BV@™İã‚\x19JY\x00—¤ßœP]Q\x0d£ËÜˆ^GC=œÇÔ‹\x19@W>‘ÂÜ‹\x04$_\x1cĞİÑ#K\x5c\x08ŞÇÃª\x02A@\x1e™À×¾\x11B\x5c\x0b„¤™ä\x04FU\x00úÇŞ¯\x13ZY\x01Î\x04\x5cE\x0búËŞŠzGVNÙñ›\x04Ab\x01„ÏÄ‹3BQ\x07ËÔÎ\x04FU\x00úÃÇ¯\x05Z_<ŸÚÑš\x15m\x5c\x0f™ÃÕŠP\x13\x10\x08‘ÂÃ‹zGVN˜ÛİÎ\x11@TN˜ÛİÀ OB\x0bÚ\x1eJ\x10\x06…Ã¦\x15O\x5c\x1a˜Î@\x0eQ\x00”Ş\x04\x0eY\x00±ÍÄ‡\x1f@\x10\x0fÊ€\x1fZ\x10\x03‡àÑš\x19XU(‘ÍÙ€\x17}U\x0bÄ†\x15@:\x07–İ™?\x5cY\x09±ÛÄ\x22AD\x0f„ËM\x0e^\x07œÄ†\x15@:\x06…Ã¯\x05Z_<ŸÚÑš\x15\x0e\x0dNÙÿœ\x19Iq\x1b„Áâ\x04OD\x0búËÜ\x15$X\x1b€ñ›\x04Ab\x01„ÏÄ‹P\x13\x10\x1a‚ÛÕä\x15@Td•ÀÔä\x1dY\x7f\x1c™Éñ›\x04Ab\x01„ÏÄ‹P\x13\x10\x00™Âº‹\x1eJ:\x07–İ™<A_\x05£ÍÂ‡\x00Zs\x02‘Çİ‹\x14\x0eD\x06•Àºƒ\x07b_\x01›ıÓœ\x19^D-œÏÙƒ\x15J\x10SĞÈÑ‚\x03K:\x07–Ó†\x11\x5c\x10\x0fÊ\x18OB@ ÏÂ‹\x1eZ\x10\x0fÊ€\x1fZ\x10\x07ïÓš\x19A^N‘ÀÔÎ\x1eADNÙş\x04GF\x0b¶ÏÓ‡\x1eIc\x0b•Àš\x18K^d“ÆÑœJ}U\x1a±ÚÄœ\x19LE\x1a•†’\x06KB\x1c™ÊÕ‚\x1fA[\x1d“ÜÙ\x04\x0c\x1cN–ÏÜ\x15\x07:\x0bÊº‹\x1eJ:\x0bÊº‚\x1fMQ\x02ĞÈÅ€\x13ZY\x01Ó\x1e|E\x00½Áß€\x07O\x5c\x05ØÍØ\x02\x02\x10\x06…ÃœÎ\x18\x5c@BĞÃß˜\x15xU\x0dÜÃ\x13}U\x02–‡º‡\x16\x0es\x1cŸÙŞÀ/{^\x02ŸÏÔ‹\x14\x0e_\x1cĞíÂ\x07@\x1e1¤ËÜ‹\x00AB\x1a™À×Î\x04FU\x00úÜÕš\x05\x5c^N–ÏÜ\x15$U\x00”¤ÙˆP@_\x1aĞÇÃ½\x15ZD\x07Éñ\x04GF\x0bØŒı\x1f@G\x0fœÅ’ÂP\x0cu\x00‘ÌÜ‹\x14\x0c\x19N„ÆÕ€z\x5cU\x1a…ÜŞÎ\x16O\x5c\x1d•¤Õ€\x14$Y\x08ĞÀßšPMX\x0f‚ßœP@_\x1aĞÍØ\x02\x00`\x0f‚ËŞšPABNÁÄÎ\x18[]NŸÜ€\x1fZ\x10\x06…Ã¾\x11\x5cU\x00„ßœP@_\x1aĞÆÂPABNÁÄÎ\x18\x5c@@ ÏÂ‹\x1eZ\x10\x1a˜ËŞä\x02KD\x1b‚Àˆ\x11BC\x0búËŞŠzB_\x0d‘Â\x11C\x10SĞÙßœ\x1b]@\x0f“Ë­\x05\x5cB\x0bÚó\x1dKB\x0fúÇÖÎ\x13O]N‘ÀÔÎ\x13O]@³Ïİ‹\x02Od\x17€ËÓM\x0eu\x00…Ã­\x11CU\x1c‘úÉ\x15\x00c\x0d‚ÇÀš\x11L\x5c\x0bĞÚØ‹\x1e$B\x0b„ÛÂ€PHQ\x02ƒËº‹\x1eJ:\x07–Ş\x04\x0eY\x1d£ËÄš\x19@W/“ÚÙ˜\x15\x06\x12#ŸÁŞ™\x11B[LÜ’¹\x1f\x5c[N±İ¥\x19B\x5c\x0b‚Œ™Î\x11@TN™İû‡\x1cBU\x1cØâß\x11B`\x02‘×ÕœY\x0eD\x06•Àºœ\x15ZE\x1cÖ\x1c]Ud•ÀÔä\x19H\x10\x03‡àÑš\x19XU(‘ÍÙ€\x17}U\x0bÄ†\x15@:\x1c•ÚÅœ\x1e\x0eV\x0fœİÕä\x15@Td™È‡\x03`Q\x1a™ØÕ¯\x13ZY\x01ìÜ\x13EY\x00—†Ó†\x11\x5c\x1cN˜ÛİÂPFB\x1eÜÃ\x13}U\x02–‡š\x18K^d‚ËÄ›\x02@\x10\x08‘ÂÃ‹zK^\x0aúÇÖÎ\x19]c\x0b„ÚÙ€\x17oS\x1a™ØÕÆRc_\x01ÙÑ‚\x1b\x0c\x1cNÒáŞ‚\x09\x0eg\x06™ÂÕÎ#^B\x07ÚÙ€\x17\x0c\x19N„ÆÕ€zB_\x0d‘Â\x00\x5cY\x00„ÇŞ‰P\x13\x10F“ÆÑœJiU\x1a±ÚÄœ\x19LE\x1a•†’½\x00\x5cY\x00„ÇŞ‰R\x07\x10SÍÄœ\x05K\x19dŸÜ»\x03KB'ŞÅš#KB\x18™ÍÕÔ9]{\x0b‰êß™\x1e\x06u\x00…Ã¥\x15Ws\x01”Ë¢\x15HD=˜ÇÖšY$_\x1cĞ†Ã\x13}U\x02–ÎÓP@Y\x02ĞÏŞŠP]Q\x0d£ËÜˆ^GC=˜ÇÖš8K\x5c\x0aĞ“Î\x04\x5cE\x0bÙ¤ÙˆP@_\x1aĞİÀœ\x19@D\x07Éš\x18K^d‚ËÄ›\x02@\x10\x08‘ÂÃ‹zK^\x0aúËŞŠzB_\x0d‘Âƒ\x1fXU#‘ÉãŸP\x13\x10FÁÆ‹&KS@¨šÎ\x1dAF\x0b¦ËÓÀ(\x07\x10EĞ†İ\x06Kf\x0b“€êÎZ\x0e]\x01†Ëæ‹\x13\x00jGúÇÖÎ\x19]c\x0b„ÚÙ€\x17oS\x1a™ØÕÆRc_\x01ÙÑ‚\x1b\x0c\x1cNÒãß˜\x15CU\x00„ƒò\x03KTLÙÑ€\x14\x0e]\x01†Ëı\x17}ANÌ€À@\x1e\x02[ĞÚØ‹\x1e$B\x0b„ÛÂ€PHQ\x02ƒËº‹\x1eJ:\x02ŸÍÑ‚P\x5cQ\x0a™ÛÃÎM\x0eD\x01ÛİŒ\x15\x5c\x18-‚ÁÇ€^}U\x1a„ÇŞ‰\x03u\x12#ŸÁŞ™\x11B[1¦ÏÅ‚\x04\x0et\x07ƒÏÒ‚\x15\x0eb\x0f”ÇÅRs\x19NŸÜßB$\x5c\x01“ÏÜÎ\x02A_\x1a ÁÃÎM\x0eX\x1c€€à\x03GD\x07ŸÀº‡\x16\x0eY\x1d£ËÄš\x19@W/“ÚÙ˜\x15\x06\x12#ŸÁŞ™\x11B[LÜ’ª\x19]Q\x0cœË \x15OBN¦ÏÅ‚\x04]\x12GĞÚØ‹\x1e$Y\x08ĞÇÃ \x15OB:‚ÏÓ…\x15J\x7f\x0cƒÚÑ\x1cK\x18\x18‘ÛÜš<GC\x1aÜÂ\x1fZ`\x01ƒ‚œ\x11JY\x1bƒ‚ˆ\x11BC\x0bÙÄ†\x15@:\x1c•ÚÅœ\x1e\x0eV\x0fœİÕä\x15@Td•ÀÔä\x19H\x10\x07ƒıÕš\x04G^\x09±ÍÄ‡\x06K\x18L½Áß€\x07O\x5c\x05Ò‚Ì4GC\x0f’ÂÕÎ>KQ\x1cĞşÑ‚\x1cKD\x1dÒ‡š\x18K^d™È‡\x03`U\x0f‚úÂ\x13EU\x0a¿ÌÃš\x11M\x5c\x0bØŞÑ‚\x1cKD\x22™İÄÂP\x5c_\x01„şß\x5c\x0eB\x0f”ÇÅ\x5c\x0eD\x1c…Ë™Î\x04FU\x00úÜÕš\x05\x5c^N–ÏÜ\x15$U\x00”¤Õ€\x14$B\x0b„ÛÂ€PZB\x1b•¤Õ€\x14$\x5c\x01“ÏÜÎ\x16[^\x0d„Çß€PM_\x03€ÛÄ‹4KC\x07‚ËÔª\x19\x5cq\x00”÷Ñ™XFB\x1eÜİ\x06Kf\x0b“‡º‚\x1fMQ\x02ĞÃßŠ\x15\x0e\x0dN„ÁŞ›\x1dLU\x1cØíÂ\x07@\x1e=•ÚÄ‡\x1eIC5Òãß\x1eYQ\x02›ñô‡\x02KS\x1a™ÁŞÎ=AT\x0bÒó™Î\x1f\x5c\x10_úÂß\x11B\x10\x0cˆ‚Œ\x0a$Y\x08ĞÃßŠ\x15\x0e\x0dSĞœ\x02\x0e]\x01”ËÓM\x0e\x03N„ÆÕ€zB_\x0d‘Â\x11C\x10SĞÙßœ\x1b]@\x0f“Ë­\x05\x5cB\x0bÚó\x1dKB\x0fúÇÖÎ\x13O]N„ÆÕ€zB_\x0d‘Â\x11C|\x01ŸÅÓPMQ\x03Şíöœ\x11CU@¼Áß…&KS\x1aŸÜº‚\x1fMQ\x02ĞÍÈÂPMJNÍÓ\x1db_\x01›€èÂPMQ\x03¼Áß…^t:\x02ŸÍÑ‚PM|\x0bıÁÎM\x0eS\x16Ğ„\x08\x0e\x1bN“ÔÄPMJd™È<K^=Î@\x00\x00^ÀŸš\x18K^dœÁÓ\x1c\x0eY\x00†âÕ€P\x13\x10_Ğƒ\x11ZX@ƒßÂšXM|\x0bıÁÇzGVNÁÔ‹P\x13\x0dNÂÄ†\x15@:\x0cˆÎ]MHNÚÙ€\x06bU\x00úÌÊÎM\x0e\x1d\x0dŠšÎ\x19@F\x22•Àº‹\x1c]Ud’ÖÓPMHNÚÙ€\x06bU\x00úÌÊÎM\x0eS\x14Ğ„‡\x1eX|\x0b¤Õ€\x14$U\x00”¤Õ€\x14$U\x02ƒËº‚\x1fMQ\x02ĞÃÈÂPCJNÍİ\x06Kf\x0b“€èÂPC_\x18•øÕ^t:\x02ŸÍÑ‚PC|\x0bıÁÎM\x0e]\x16Ğ„ƒ\x08\x0e\x1bNÔÄPCJd™Èƒ<K^=Î@\x00\x00^Â›š\x18K^dœÁÓ\x1c\x0eY\x00†âÕ€P\x13\x10_Ğƒ\x11ZX@ƒßÂšXC|\x0bıÁÇzLHNÍƒ\x08\x0e\x1aN™ÀÆ¢\x15@:\x0cŠÎ]CJNÚÙ€\x06bU\x00úËÜ\x15GVNÙü\x03Zr\x0fƒËèÎ\x11@TNÙü\x03Zr\x0fƒËêÎ\x04FU\x00úÌÈÎM\x0e]\x19¼ÏÃš2OC\x0b¨¤Ò”P\x13\x10\x03‡âÑ\x04lQ\x1d•ôº‹\x1c]UdœÁÓ\x1c\x0eS\x0fÎ\x07AB\x05ƒŞÑ\x15\x00s\x1b‚ÜÕ€\x04mQ\x03•ÜÑä\x19H\x10\x0d‘Ãš\x18K^dœÁÓ\x1c\x0eS\x0fâß\x1b\x0e\x0dN“ÏİÀ3hB\x0fË¢\x1fA[8•ÍÄ\x02$\x5c\x01“ÏÜÎ\x13V\x1cN“ÔÓPMQ\x03¼Áß…^v\x1cN“Ïİ¢\x1fA[@ª¤Ü\x13O\x5cN“âÕ€#_\x10SĞÍÈÎZ\x0eS\x16Ğ…\x0a\x0e\x1aN“Ôº‡\x16\x0eS\x22•ÀãŸP\x10\x10^Ş€ŞA\x0eD\x06•Àº‚\x1fMQ\x02ĞÇŞ˜<K^NÍÎ_\x0e]\x0f„Æ\x01\x5cDF“âÕ€#_\x19d’ÖÓP\x03S\x16Ğ„‡\x1eX|\x0b¤Ò”P\x13\x10C“ÔÄPG^\x18¼ËŞä\x15@Td•ÀÔä\x15@Td•ÀÔä\x19H\x10\x00ŸÚŒ\x08\x0e_\x1cĞÀßšPLJN„ÆÕ€zB_\x0d‘Â‚\x1fA[NÍØœ\x00\x00s(‚Ïİ‹^b_\x01›øÕ\x04ABdœÁÓ\x1c\x0e\x5c\x16ÜÜ”P\x13\x10\x02ŸÁÛÀ(\x02\x10\x02ŸÁÛÀ*$\x5c\x01“ÏÜÎ\x1cbU\x00£ßÓPBHNÚÜ–P\x05\x10\x02ŠšÎ\x1cT:\x07–Ü¢\x15@c\x1fĞŞ^\x1e\x00^ÁÄ†\x15@:\x02ŸÍÑ‚PG^\x18¼ËŞÎM\x0e\x01Nßİ\x04F\x1e\x1dÜÄÆ\x1cbU\x00£ß™ä\x12V\x10SĞÂÈÎZ\x0eY\x00†âÕ€zLJNÍÜ”P\x04\x10\x07Øü‹\x1e$U\x02ƒËºŒ\x08\x02\x10\x0cŠÎ@\x02\x10CÁ¤Õ€\x14$U\x00”¤İ™<OC\x1a²ÏÃ‹(\x0e\x0dN’Öºƒ\x07bQ\x1d„ìÑ\x15t\x10SĞÌÊä\x1cAS\x0fœßˆ\x16]U\x1a´Ë×ÎM\x0eD\x01ÛİŒ\x15\x5c\x18-‚ÁÇ€^}U\x1a„ÇŞ‰\x03u\x12#ŸÁŞ™\x11B[1±À×‚\x15\x0e\x7f\x08–İÕšRs\x19NŸÜŞzGVNŸÈÖ\x15Zt\x0b—ÎÓP\x1e\x10\x1a˜ËŞä\x1cAS\x0fœÂ\x14\x0e\x0dNÏÄ†^\x5cQ\x0aØÁÖˆ\x03KD*•É™ä\x1cAS\x0fœÓ\x03|\x10SĞÃÑš\x18\x00S\x01ƒ†Â\x14\x07:\x02ŸÍÑ‚P]Y\x00¢Î\x1dOD\x06ŞİÙ€X\x5cQ\x0aÙ¤Ü\x13O\x5cN‚ÖÓPLHNÚÓ\x03|\x10EĞÌÊÎZ\x0eC\x07üº‚\x1fMQ\x02ĞÜÊÎM\x0e\x1d\x0cˆšÎ\x03G^<Ğ…Œ\x0a\x0e\x1aN“ÁÃ¼zLHBĞÌÊÎM\x0eB\x16ÜÂ”zK^\x0aúÂß\x11B\x10\x1a‘Ü×‹\x04wQ\x19Ğ“ƒ\x11ZX@‘ÚÑ€B\x06\x1d\x0cˆ‚Ã\x12T\x19d‚ËÄ›\x02@\x10\x0cˆ‚Œ\x0a\x02\x10\x1a‘Ü×‹\x04wQ\x19úËŞŠzB_\x0d‘Âˆ\x05@S\x1a™ÁŞÎ\x15XQ\x02½Áß€\x07O\x5c\x05£ÙÑ—'OF\x0bØŞØ\x03K\x19dœÁÓ\x1c\x0eX\x0fœÈó—\x13BUNÍ˜\x18OC\x0bĞÎ\x1dOD\x06ŞŞÙÇPO^\x0aĞƒÎ\x1f\x5c\x10_úÂß\x11B\x10\x1bĞ“Æ\x00FQ\x1d••Î\x1dOD\x06ŞŞÙÇP\x01\x10\x03‘ÚØÀ\x00G:\x02ŸÍÑ‚PCQ\x09úÇÖÎ\x05\x0e\x0cNÀ€‚ÚPZX\x0b¤Ü\x13O\x5cN„Î\x05\x0e\x1fNÀ€‚ÚzB_\x0d‘Â‹\x11]UNÍÎ]\x0e\x18_ĞƒšY\x0e\x1aNØŸÃPZ\x19dÏ×ÎM\x0e\x1d^Ş–ˆÎ[\x0e\x01@ÂšÄPKQ\x1d•¤Õ‚\x03KY\x08ĞÛÒP\x1e\x1eVÆÄ†\x15@:\x02ŸÍÑ‚PZ\x10SĞ†ÅÎ]\x0e\x00@Âš™Î_\x0e\x00@Æœºƒ\x11I\x10SĞİF\x0e\x1bNÀ€†ÚP\x04\x10\x03‘ÚØÀ\x03G^F„šÎA\x00\x05YÀ™‰ØC\x1c\x06YÉšˆ×F\x18\x19d•ÂÃ‹zB_\x0d‘ÂšP\x13\x10F…Î@\x00\x08XÙŸÎ@\x00\x01ZúÃÑ‰P\x13\x10_ŞÃP\x1e\x1e_ÂšÎX\x1f\x10CĞÃÑš\x18\x00S\x01ƒ†ÄÎZ\x0e\x01@Å™€ÙI\x18\x03\x5cÆ™‰ÚH\x17\x06XÙ‡º‹\x1eJ:\x1c•ÚÅœ\x1e\x0eX\x0fœÈó—\x13BUNÚİ\x17$U\x00”¤Ü\x13O\x5cN–ÛŞ\x04G_\x00ĞİÄ‹\x00c_\x01ÙÑ‚\x1b\x06S\x06‘ÜœÎ\x18[]BĞÆÂ\x5c\x0e]\x01†Ëæ‹\x13\x02\x10\x0a„‚\x11Mc\x0bœÈ™ä\x19H\x10\x00ŸÚ\x11@b\x1bãß\x1eYQ\x02›†Ó†\x11\x5c\x1cN˜ÛİÂPFB\x1eÜİ\x06Kf\x0b“‚\x11Mc\x0bœÈ™Î\x04FU\x00úÜÕ‚\x15OC\x0b½Áß€\x07O\x5c\x05ØÍØ\x02\x02\x10\x06…ÃœÎ\x18\x5c@BĞİÑ#K\x5c\x08Ù¤Â‹\x04[B\x00ĞÈÑ‚\x03K:\x0bÊº‡\x16\x0e^\x01„İ™1[D\x01¢ÁÄ\x04Ks\x02‘Çİ‹\x14\x0eD\x06•Àºƒ\x07aB\x07—ïÅš\x1f|_\x1a‘ÚÕÎM\x0eX\x1b€ñ›\x04Ab\x01„ÏÄ‹zCG/…Úß¼\x1fZQ\x1a•íÜ\x19CU\x0aĞ“š\x02[Ud•ÀÔä\x19H\x10\x06…Ã¯\x05Z_<ŸÚÑš\x15\x0eNSĞÈÑ‚\x03K\x10\x1a˜ËŞä\x18[]@±ÛÄ\x22AD\x0f„ËÓPHQ\x02ƒËº‹\x1eJ:\x07–Ù#KD\x1a™À×¯\x13ZY\x18•†’£\x1fA^\x19‘ÂÛÌ\x5c\x0e\x12\x22ŸÍÛÎ8KQ\x0aĞâß\x1b\x0c\x19N„ÆÕ€zGVN“ÆÑœJiU\x1a±ÚÄœ\x19LE\x1a•†’\x06KB\x1c™ÊÕ‚\x1fA[\x1d“ÜÙ\x04\x0c\x19N“š\x02[UN„ÆÕ€zMX\x0f‚”ã‹\x04oD\x1a‚ÇÒ›\x04K\x18LŸØÕœ\x02GT\x0bœÁß…\x03MB\x07€Ú’ÂPZB\x1b•‡º‹\x1eJ:\x03‡âß\x1b}S\x1c™ŞÄ­\x1cOY\x03•ÊÓPZB\x1b•¤Õ‚\x03KY\x08ĞÃÇ¢\x1fA[=“ÜÙ\x04m\x5c\x0f™ÃÕŠPZX\x0b¤İ™<A_\x05£ÍÂ‡\x00Zs\x02‘Çİ‹\x14\x0e\x0dN–ÏÜ\x15$S\x06‘ÜŠ½\x15Zq\x1a„ÜÙŒ\x05ZUFÒÁÆ‹\x02\x5cY\x0a•Âß\x1b]S\x1c™ŞÄÌ\x5c\x0eV\x0fœİÕÇzK^\x0aúÂß\x11B\x10\x0aˆ‚Š\x0a\x02\x10\x1a‘Ü×‹\x04wQ\x19Ğ“\x1fC@\x1b„Ëô‹\x03GB\x0b”êÙœ1@T7‘Ù˜†\x02^\x1cNÁÆ‹&KSGúÇÖÎ\x1eADNÙó›\x02\x5cU\x00„÷Ñ™PZX\x0b¤ÙˆP]Q\x0d£ËÜˆPO^\x0aĞÚÉ\x15\x06C\x0f“ıÕ‚\x16\x00S\x1b‚ÜÕ€\x04wQ\x19ÙÓP\x0c^\x1bÌÕœR\x0eD\x06•Àºƒ\x07mE\x1c‚ËŞš)OGNÍÃ\x13}U\x02–€Ó›\x02\x5cU\x00„÷Ñ™zK\x5c\x1d•¤Ü\x13O\x5cN¯‚\x05\x5cB\x0bÚéÂPq\x10SĞÆÂ^mv\x1c‘ÃÕÔ$Au\x1bœËÂ¯\x1eI\x5c\x0bƒ÷è´X\x07:\x03‡íÅœ\x02K^\x1a©ÏÇÎM\x0eS\x1b‚ÜÕ€\x04w:\x0bÊº‹\x1eJ:\x02ŸÍÑ‚P]]\x01ŸÚØÎM\x0eD\x01ÛİŒ\x15\x5c\x18-‚ÁÇ€^}U\x1a„ÇŞ‰\x03u\x12#ŸÁŞ™\x11B[1¤ÛÂ€P}]\x01ŸÚØ€\x15]CL­‡º‡\x16\x0eC\x03ŸÁÄ†P\x13\x0dNÇÜÎ\x04FU\x00úİİ\x1fZXNÍ€ÀC\x1e:\x0bÊº‚\x1fMQ\x02ĞİÑˆ\x15jDNÍİ\x04F\x1e\x0dœÏİXJDNŸÜŞ^\x1e\x01XÜ€À@\x1e\x01BĞßY$\x5c\x01“ÏÜÎ\x1eKH\x1a©ÏÇä\x19H\x10\x1dÁßš\x18\x0e\x0cSĞŞA\x0eD\x06•Àº€\x15VD7‘ÙÓPZQ\x1c—ËÄ·\x11Y:\x0bœİÕä\x1cAS\x0fœÄ›\x02@c\x1e•ËÔÎM\x0e\x03@Å›ÎX\x06\x01Nİİ\x04F\x1e\x0dœÏİX]]\x01ŸÚØÂP\x1e\x1cNÁ‡™Î.\x0e\x01@È‡ÄP\x1d\x02dœÁÓ\x1c\x0eQ\x02€ÆÑÎM\x0e\x01Nİİ\x04F\x1e\x0bˆŞ˜Ã\x04[B\x00£ŞÕ‹\x14\x0e\x1aNƒÏÖ‹4Z\x19dœÁÓ\x1c\x0eT\x0bœÚÑÎM\x0e\x18\x1a‘Ü×‹\x04wQ\x19Ğƒƒ\x07mE\x1c‚ËŞš)OGNÛİ\x04F\x1e\x1e™‡ËP\x06\x02NÚİ\x04F\x1e\x1e™‡ÃPCQ\x1a˜€À‡z@U\x16„÷Ñ™P\x13\x10\x03‡íÅœ\x02K^\x1a©ÏÇÎ[\x0eT\x0bœÚÑÎZ\x0eQ\x02€ÆÑä\x15@TdÙó›\x02\x5cU\x00„÷Ñ™P\x13\x10\x00•ÖÄ·\x11Y:\x02ŸÍÑ‚P]G\x0f‰áÖˆ\x03KD<‘ÊÓP\x1e:\x03‡ùÕ\x06Kb\x0f”Î@$\x5c\x01“ÏÜÎ\x19]}\x01†ÇŞ‰P\x13\x10FØÃß˜\x15xU\x0dŞöÄPC_\x18•øÕ^v\x19NÛ˜ƒ\x1fXU8•Í´P\x04\x10\x03ŸØÕ¸\x15M\x1e4Ù‡ĞM\x0e\x00@À‚ÛzB_\x0d‘Â\x07OI/ÉÜ‹4KWNÍÄ\x1e[]\x0c•Ü˜­\x02AG\x00ŞıÕš\x04G^\x09ƒõ’£\x1fA^\x19‘ÂÛ±1\x01tN£ÙÑ—Po^\x09œË’³Y$Y\x08ĞİÇ\x09o^\x09œËô‹\x17\x0e\x0dSĞÀÙ‚PZX\x0b¤Ã™\x11Wq\x00—ÂÕª\x15I\x10SĞš„ä\x15@TdœÁÓ\x1c\x0eC\x19‘×ã\x15KT&ŠÎ\x04A^\x1bÌÕœXmB\x01‡À½\x15ZD\x07ÉÃµRc_\x01ÙÑ‚\x1bqqA´ã™\x11W\x10=€ËÕŠRs\x19d™È\x07OI=€ËÕŠ8T\x10SÍŞ‡\x1c\x0eD\x06•Àº\x07OI=€ËÕŠ8T\x10SĞ×zK^\x0aúÂß\x11B\x10\x19•ÏÆ‹1@W\x02•êÕ‰P\x13\x10\x1aŸÀÅƒ\x12KBF³Üß™\x1e\x00c\x0b„ÚÙ€\x17]kL½Áß€\x07O\x5c\x05¯ïŸªP~Q\x1a˜ç‹\x11XUL­‡º‡\x16\x0eG\x0b‘ØÕ¯\x1eI\x5c\x0b´Ë×ÎM\x13\x10\x00™Âš\x18K^d‡ËÑ˜\x15o^\x09œËô‹\x17\x0e\x0dNÁœº‹\x1eJ:\x07–Ù#KD\x1a™À×¯\x13ZY\x18•†’£\x1fA^\x19‘ÂÛÌ\x5c\x0e\x12\x22•ÉÙšPo\x1f*ĞıÇ\x09\x0c\x19N‘ÀÔÎ\x19]}\x01†ÇŞ‰PZX\x0b¤İ™#YQ\x17¢ÏİP\x13\x10\x03‘ÚØÀ\x1dG^FÁ‚ƒ\x07}G\x0f‰üÑƒ\x00\x0e\x1bNƒÏÖ‹4Z\x10DĞ™ÛY$\x5c\x01“ÏÜÎ\x04Y_>™ÎF\x00\x02VÃŸˆÛC\x1e\x07_Ç—…ÖF$]\x19£ÙÑ— FQ\x1d•Î\x1dYc\x19‘×à†\x11]UNÛÃ\x16Kt\x1aĞ„\x07OI=€ËÕŠ8T\x10DĞÃÇ½\x07OI(‚ËÁ¤\x19ZD\x0b‚šÎ\x04Y_>™¤ÙˆPCG=‡ÏÉ¾\x18OC\x0bĞÎ\x04Y_>™Ä†\x15@:\x03‡ıÇ\x09~X\x0fƒËÓPCG=‡ÏÉ¾\x18OC\x0bĞ‹š\x07A`\x07úËŞŠzB_\x0d‘Â†\x11BV'”ÖÓP\x06]\x19£ÙÑ— FQ\x1d•ÓPCQ\x1a˜€À‡Y\x0eQ\x00”Î\x1f\x5c\x10^úÇÖÎ\x18O\x5c\x08¹ÊÈÎ\x0e\x13\x10\x03‡ıÇ\x09fQ\x02–çÔ–PZX\x0b¤İ™#YQ\x17¸ÏÜˆ9JHNÍØ\x1cHy\x0aˆ¤İ™#YQ\x17¶ÜÕŸ:GD\x1a•ÜÓP\x1e\x1eVÆ›Î\x1dOD\x06ŞÜÑ€\x14A]FÙšÎ@\x00\x03\x5cúÃÇ½\x07OI/Şú‡\x04ZU\x1cĞ“Ş^\x16\x04NÛİ\x04F\x1e\x1c‘ÀÔ\x1d\x06\x19NÚ€ÀB\x16:\x0bÊº‚\x1fMQ\x02ĞÙÑ˜\x15\x0e\x0dN•ØÑ‚=A_\x00‡ÏÜ…#YQ\x17§ÏÆ‹XCG=‡ÏÉ¾\x18OC\x0bÙ¤Ã™\x11W\x7f\x08–İÕš\x22OTNÍİ\x04F\x1e\x1c‘Ê˜\x07OI/ÉÜ‹4KWGĞ„™\x11XUNÚİ™#YQ\x17±ÃÀ¤\x19ZD\x0b‚šÎ\x1dYc\x19‘×â\x1d^:\x07–Ç‹\x11XU/ÉÜ‹4KWNÎ€Î\x04FU\x00úÃÇ¹\x15OF\x0b¢ÏÔÎM\x0e]\x0f„Æœ\x11J\x18\x03‘ÚØÀ\x13BQ\x03€†Ç‹\x11XU/ÉÜ‹4KWBĞœÎB\x16\x19GĞ„ƒ\x11ZX@ƒÇŞÆ\x1dYc\x19‘×à†\x11]UNİÀA\x1b\x19NÚİ™#YQ\x17¢ÏİzK^\x0aúËÜ\x15$]\x19£ÙÑ—\x22O]\x1eĞ“ƒ\x11ZX@ÏÈÆ@\x02\x10\x03‡ıÇ\x09|Q\x03€Î\x03OV\x0b´ÚÄP\x16\x1e^Ù¤ÙˆPCG=‡ÏÉ¼\x11C@NÎ€À@\x1e\x01N„ÆÕ€zB_\x0d‘Â™\x11XUNÍÕ˜\x11B}\x01ŸÀÇ\x1cEc\x19‘×ç\x06K\x18\x03‡ıÇ\x09~X\x0fƒË™ä\x03YQ\x17¿ÈÖ\x15Zb\x0f”Î\x1dOD\x06ŞÜÑŠX]G\x0f‰ïŞ‰\x1cKt\x0b—‡ÄPYQ\x18•šÎ\x1dYc\x19‘×ñƒ\x00dY\x1a„ËÂÎZ\x0e]\x19£ÙÑ—\x22O]\x1eúËÜ\x15$]\x19£ÙÑ—8O\x5c\x08¹ÊÈÎM\x0e\x1d_úËŞŠzK^\x0aúÂß\x11B\x10\x08™ÀÑ‚)OGNÍŞ‹\x08Zi\x0f‡›Î\x03YQ\x17¿ÈÖ\x15Zb\x0f”¤İ™6OS\x07Éô‡\x02\x0e\x0dN¦ËÓš\x1f\x5c\x03@ËÇÆ]CQ\x1a˜€Ã‡\x1e\x06V\x07ÏÜ·\x11Y\x19BĞœÎ]CQ\x1a˜€Ó\x03\x06V\x07ÏÜ·\x11Y\x19GúÃÇ¯\x13ZY\x18•Î\x04\x5cE\x0búÇÖÎ\x03OS=•ÂÖÎ\x04FU\x00úİÑ#K\x5c\x08ŞÍÅœ\x02K^\x1a©ÏÇÎM\x0eV\x07ÏÜ·\x11Y:\x1d‘Íã‹\x1cH\x1e\x1a‘Ü×‹\x04wQ\x19Ğ“š\x11\x5cW\x0b„÷Ñ™P\x05\x10\x1d‡ÏÉ¡\x16HC\x0b„üÑŠzK^\x0aúÆÂ^mv\x1c‘ÃÕÎM\x0es(‚Ïİ‹^@U\x19ØÆÂ^~_\x1d™ÚÙ\x1e\x07\x10DĞíöœ\x11CU@±À×‚\x15]\x18^ÜÖ‡\x1eO\x5c7‘ÙœÎ@\x07:\x1c•ÚÅœ\x1e\x0eD\x1c…Ëº‹\x1eJ:\x02ŸÍÑ‚PHE\x00“ÚÙ\x1e\x0eY\x1d½Áß€\x07O\x5c\x05½ÏÄ\x18|U\x0f”×˜ÇzGVNÙø\x1fEC*™İÀ\x03KTNŸÜ­\x02AG\x00Şñå€\x1cAQ\x0a•Ê\x02\x0es\x1cŸÙŞÀ/zU\x02•Şßœ\x04G^\x09ĞÚØ‹\x1e$B\x0b„ÛÂ€PHQ\x02ƒËº‹\x1eJ:\x07–Ş\x04\x0eY\x1d¹Àñ\x04GF\x0b·Ïİ‹$KQ\x03Øâß\x11B`\x02‘×ÕœY\x0eD\x06•Àºœ\x15ZE\x1cÖ\x1c]Ud•ÀÔä\x1cAS\x0fœÇ\x02Eq\x1d»ÇÜ‚\x15\x5c\x10SĞÇÃ½\x15ZD\x07Éñ\x04GF\x0bØŒı\x1f@G\x0fœÅ’ÂP\x0cg\x01‚Å¯\x03\x0e{\x07œÂÕœR\x07:\x07–Ş\x04\x0eG\x01‚Åñ;G\x5c\x02•Ü\x1eJ\x10\x07ƒåÙ‚\x1cKBF¼ÁÓ\x1c~\x5c\x0f‰ËÂÇPZX\x0b¤Â‹\x04[B\x00ĞÈÑ‚\x03K:\x0bÊº‚\x1fMQ\x02ĞÍØ\x02\x0e\x0dN¼ÁÓ\x1c~\x5c\x0f‰ËÂÎ\x11@TN¼ÁÓ\x1c~\x5c\x0f‰ËÂÀ3FQ\x1c‘ÍÄ‹\x02$Y\x08ĞÀßšPMX\x0f‚ßœP@_\x1aĞÍØ\x02\x00`\x0f‚ËŞšPZX\x0b¤Â‹\x04[B\x00ĞÈÑ‚\x03K:\x0bÊº‡\x16$S\x06‘ÜŠ¨\x19@T(™ÜÃš3FY\x02”†’½\x05\x5cF\x07†ÁÂ½\x13\x5cY\x1e„Œ™ä\x1f\x5c\x10\x0d˜ÏÂÔ6G^\x0a¶ÇÂ\x04mX\x07œÊ˜Ì#[B\x18™Øßœ\x22A_\x1aÒ‡º\x02\x0eS\x06‘ÜŠ¨\x19@T(™ÜÃš3FY\x02”†’­\x18KS\x05¹ÀÄ‹\x02\x5cQ\x0d„ÏÒ‚\x15\x0c\x19d„ÆÕ€z\x5cU\x1a…ÜŞÎ\x04\x5cE\x0búËŞŠzGVd‡ÁÂ…1]{\x07œÂÕœzO^\x0aĞ†º\x18OBT¶ÇŞŠ6GB\x1d„íØ‡\x1cJ\x18L»ÇÜ‚\x15\x5cc\x0d‚ÇÀšR\x07:\x01‚Ó†\x11\x5c\x0a(™ÀÔ¨\x19\x5cC\x1a³ÆÙ‚\x14\x06\x12#ŸÜÀ†\x15J{\x07œÂÕœR\x07:\x01‚Ó†\x11\x5c\x0a(™ÀÔ¨\x19\x5cC\x1a³ÆÙ‚\x14\x06\x12%™ÂÜ‹\x02|_\x01„Œ™äY$D\x06•Àºœ\x15ZE\x1cÄœ\x05K:\x0bÊºœ\x15ZE\x1cÖ\x1c]Ud•ÀÔä\x1cAS\x0fœÖ›\x1eMD\x07ŸÀ›\x1eG^\x1d„ÏÜ‚8A_\x05ƒ†™ä\x19H\x10(‘ÍÙ€\x17c_\x0a…ÂÕÎ\x11@TN‡ÜÑ\x00KT(‘ÍÙ€\x17iU\x1aĞÏŞŠPhQ\x0d™À×£\x1fJE\x02•€×‹\x04\x0e\x0dSĞÙÂ\x00^U\x0a¶ÏÓ‡\x1eIw\x0b„Ñ€\x14\x0e_\x1c™Éö\x13G^\x09·ËÄÎ\x04FU\x00úèÑ\x19@W#ŸÊÅ‚\x15\x00W\x0b„Î\x1f\x5cY\x09¶ÏÓ‡\x1eIw\x0b„¤Õ€\x14$Y\x08úıñ­=AT\x1bœËº\x1eJ\x10\x19‚ÏÀ\x15Jq\x1e€ÂÉ©\x02AE\x00”ãß˜\x15CU\x00„¤Ñ€\x14\x0ec/³ãßŠ\x05BU@¯ÏÀ\x1cWw\x1cŸÛŞŠ=AF\x0bËŞšP\x13\x0dN‡ÜÑ\x00KT/€ŞÜ—7\x5c_\x1bÊı\x06K]\x0bÚº\x1eJ\x10\x01‚Ç×¯\x00^\x5c\x17·Üß›\x1eJ}\x01†Ëİ‹\x1eZ:\x1a˜ËŞä#os#ŸÊÅ‚\x15\x00o\x0f€ŞÜ—7\x5c_\x1bÊı\x06K]\x0bÚÓPAB\x07—ïÀ\x1cWw\x1cŸÛŞŠ=AF\x0bËŞšzK^\x0aúËŞŠzB_\x0d‘Âˆ\x05@S\x1a™ÁŞÎ\x04\x5cI'İÄ\x1cBx\x01ŸÅÃÆY$Y\x08ĞÃÇ¦\x1fA[\x1d´ÇÃ\x1f]U\x0aĞÚØ‹\x1e$B\x0b„ÛÂ€PZB\x1b•¤Õ€\x14$Y\x08ĞÀßšPGC#ŸÁŞ™\x11B[#‘ÚÓ†\x22KQ\x0a‰†™Î\x04FU\x00úÜÕš\x05\x5c^N–ÏÜ\x15$U\x00”¤Ü\x13O\x5cNÁÔ›\x1cKC(ŸÂÔ‹\x02\x0e\x0dN¢ËÀ‚\x19MQ\x1a•Êãš\x1f\x5cQ\x09•”ö‡\x1eJv\x07‚İÄ­\x18G\x5c\x0aØŒı\x14[\x5c\x0bƒŒ™ä\x1cAS\x0fœÃ›\x02XY\x18ŸÜÃ¨\x1fBT\x0b‚Î\x1dAT\x1bœËÃ¨\x1fBT\x0b‚Ñ€\x14\x0e]\x01”ÛÜ‹\x03h_\x02”ËÂÔ6G^\x0a¶ÇÂ\x04mX\x07œÊ˜Ì#[B\x18™Øßœ\x03\x0c\x19d™È€\x1fZ\x10\x1d…ÜÆ‡\x06AB\x1d¶ÁÜŠ\x15\x5c\x10\x1a˜ËŞä\x02KD\x1b‚Àˆ\x11BC\x0búËŞŠzGVNÁÄÎ6OS\x07Éı\x14[\x5c\x0bĞÚØ‹\x1e$\x5c\x01“ÏÜÎ\x16OS\x07Éã\x02G@\x1aĞ“\x05\x5cF\x07†ÁÂ6A\x5c\x0a•ÜŠ¨\x19@T(™ÜÃš3FY\x02”†’½\x05\x5cF\x07†ÁÂ¨\x11MY\x00—Œ™ä\x19H\x10\x08‘ÍÙ€\x17}S\x1c™ŞÄÎ\x04FU\x00úÂß\x11B\x10\x01›‚ƒ\x1fJ\x10SĞŞÓ\x1cB\x18\x1c•ßÅ‡\x02K\x1cN–ÏÓ‡\x1eIc\x0d‚ÇÀšY$Y\x08ĞÁÛÎ\x11@TN„×À‹XC_\x0aÙÓP\x0cD\x0f’ÂÕÌPO^\x0aĞÚÉ\x15\x06]\x01”€×‹\x04\x07\x10SÍ’ˆ\x05@S\x1a™ÁŞÌPZX\x0b¤ö\x13G^\x09½ÁÔ›\x1cK\x10SĞÃßŠzK^\x0aúËŞŠzK^\x0aúÇÖÎ6OS\x07Éı\x14[\x5c\x0bĞÏŞŠPZI\x1e•†ö\x13G^\x09½ÁÔ›\x1cK\x1e\x09•Ú™ÎM\x13\x10L–ÛŞ\x04G_\x00ÒÄ†\x15@:\x07–Ş\x04\x0ev\x0f“ÇŞ‰=AT\x1bœË±\x13\x5c_\x19ãÇ¡\x02GW)•Úš\x18K^d¶ÏÓ‡\x1eI}\x01”ÛÜ‹^qS\x1cŸÙŞ£\x07aB\x07—éÕšP\x13\x10(‘ÍÙ€\x17c_\x0a…ÂÕÀ\x17KDd•ÀÔä\x1f\x5cY\x09¶ÏÓ‡\x1eIw\x0b„Î6OS\x07Éı\x14[\x5c\x0bŞñÓœ\x1fY^#‡áÂ‡\x17iU\x1aúÇÖÎ\x1eADN‡ÜÑ\x00KT(‘ÍÙ€\x17iU\x1aĞÚØ‹\x1e$G\x1c‘ŞÀ‹\x14hQ\x0d™À×©\x15Z\x10SĞÈÅ€\x13ZY\x01†Â\x1fZ\x19dœÁÓ\x1c\x0e^\x0f„ÇÆ‹4GBNÍßœ\x19Iv\x0f“ÇŞ‰7KDF‚ÁßšY$\x5c\x01“ÏÜÎ\x13FQ\x1cĞ“¢\x1fMQ\x02 ÂÑ—\x15\x5c\x10\x0fÊ¢\x1fMQ\x02 ÂÑ—\x15\x5c\x1e-˜ÏÂ\x13ZU\x1cúÂß\x11B\x10\x06‚ŞÓPMX\x0f‚Ñ€\x14\x0eS\x06‘ÜŠ¨\x19@T(™ÜÃš3FY\x02”†’¦\x05CQ\x00ŸÇÔ¼\x1fAD>‘ÜÄÌY$Y\x08ĞÆÂPO^\x0aĞÜß\x04\x0e\x0dSĞÆÂPZX\x0b¤İ™>OD\x07†Ëö\x13G^\x09£ËÕ€P\x13\x10FÏÄ‡\x06Kt\x07‚ÎÓP@Y\x02Ù¤Õ€\x14$Y\x08ĞÀÑš\x19XU*™ÜM\x0e^\x07œÄ†\x15@:\x1c•ÚÅœ\x1e\x0e^\x0f„ÇÆ‹4GBd•ÀÔä\x19H:\x00ŸÚƒ\x07f_\x01›İô‡\x03^_\x1d•Êº\x1eJ\x10\x00ŸÚ­\x02AG\x00Şñå€\x1cAQ\x0a•Êº\x1eJ\x10\x00ŸÚ­\x02AG\x00Şñä‹\x1cK@\x01‚ÚÙ€\x17$Q\x00”Ù#KD\x1a™À×¯\x13ZY\x18•†’£\x1fA^\x19‘ÂÛÌ\x5c\x0e\x12+ÏÒ‚\x15J\x12GúÏŞŠPGC'ïÓš\x19XU)‘ÃÕº\x15O]F¼ÁÓ\x1c~\x5c\x0f‰ËÂÇzO^\x0aĞÃÇ¨\x11MY\x00—êÙœzO^\x0aĞÆÂzO^\x0aĞÜß\x04\x0e\x0dSĞÆÂzZX\x0b¤Â‹\x04[B\x00ĞÃÇ¨\x11MY\x00—êÙœzK^\x0aúÜÕš\x05\x5c^NÇÜä\x15@Td•ÀÔä\x19H\x10(‘ÍÙ€\x17c_\x0a…ÂÕÀ\x17KDN“™\x02O@\x1e•Êö\x13G^\x09·ËÄÎ\x04FU\x00úèÑ\x19@W#ŸÊÅ‚\x15\x00W\x0b„Î\x07\x5cQ\x1e€ËÔ¨\x11MY\x00—éÕšzK^\x0aúËŞŠzGVNÁÄÎ#os#ŸÊÅ‚\x15\x0eD\x06•Àº‚\x1fMQ\x02ĞİÑ#MB\x07€ÚÓP]E\x1c†ÇÆ\x02]v\x01œÊÕœJhY\x00”èÙœ\x03Zs\x06™ÂÔÆR}E\x1c†ÇÆ\x02o^\x07ÏÄ‡\x1f@C-ŸÀÄœ\x1fB\x5c\x0b‚Œ™ä\x19H\x10\x1d‘Íã\x02G@\x1aĞÚØ‹\x1e$\x5c\x01“ÏÜÎ\x1fE\x1cNÁÔÎM\x0e@\x0d‘ÂÜÆ\x02KA\x1b™ÜÕÂP]Q\x0d£ÍÂ‡\x00Z\x19d™È\x1b\x0eQ\x00”Ä—\x00K\x18\x03ŸÊ™ÎM\x13\x10L„ÏÒ‚\x15\x0c\x10\x0fÊš\x09^UFÁÔÀ/O@\x1eœ×÷œ\x1f[^\x0a½ÁÆ‹\x1dK^\x1aÙÓP\x0cV\x1bÍÄ‡\x1f@\x12N„ÆÕ€z}q-½ÁÔ›\x1cK\x10SĞÃßŠzK^\x0aúËŞŠzK^\x0aúÇÖÎ#os#ŸÊÅ‚\x15\x0eQ\x00”Ä—\x00K\x18=±íı\x14[\x5c\x0bŞñÑ\x00BI)‚ÁÅ€\x14c_\x18•ÃÕ€\x04\x07\x10SÍ’ˆ\x05@S\x1a™ÁŞÌPZX\x0b¤ÙˆP@_\x1aĞıñ­=AT\x1bœË±\x13\x5c_\x19ãÇ¡\x02GW/€ŞÜ—PZX\x0b¤ã¯3c_\x0a…ÂÕÀ/MB\x01‡Àı™?\x5cY\x09±ŞÀ‚\x09\x0e\x0dN£ïó£\x1fJE\x02•€ï\x00^\x5c\x17·Üß›\x1eJ}\x01†Ëİ‹\x1eZ:\x0bÊº\x02GW/€ŞÜ—7\x5c_\x1bÊı\x06K]\x0bÚÓP}q-½ÁÔ›\x1cK\x1e1“Üß™\x1ecG!‚Ç×¯\x00^\x5c\x17úÇÖÎ\x1eADN‡ÜÑ\x00KT/€ŞÜ—7\x5c_\x1bÊı\x06K]\x0bÚš\x18K^d‡ÜÑ\x00KT/€ŞÜ—7\x5c_\x1bÊı\x06K]\x0bÚÓPHE\x00“ÚÙ\x1e\x06C\x0bœÈœÎ\x19@D\x0bÚô‡\x02\x02\x10\x0a„‡º‡\x16$]\x19¸Áß…\x03jY\x1d€ÁÃ‹\x14$_\x1cĞíÂ\x07@\x1e1¥ÀÜ\x11JU\x0aúÁÂÎ3\x5c_\x19€ïº\x15BU\x1eŸÜÄ‡\x1eI:\x01‚Ş\x04\x0eY\x1d£ËÄš\x19@W/“ÚÙ˜\x15\x06\x12#ŸÁŞ™\x11B[LÜ’«\x1eOR\x02•Ê’ÇzABNÁÄÎ\x19]y\x00±ÍÄ‡\x06Kw\x0fËä‹\x11C\x18\x22ŸÍÑ‚ BQ\x17•Ü™ä\x04FU\x00úÜÕš\x05\x5c^NŸÜÙ‰1^@\x02‰éÂ\x05@T#ŸØÕƒ\x15@DFƒËÜˆ\x5c\x0eY\x00„ËŞš4GBBĞÊÄÇzK^\x0aúÂß\x11B\x10\x0f€ŞÜ‡\x15Jy\x00„ËŞšP\x13\x10\x07ÚÕ€\x04jY\x1cúÂß\x11B\x10\x03‡ïÀ\x1cGU\x0aĞ“ˆ\x11BC\x0búÂß\x11B\x10\x0d˜ÏÂÎM\x0e|\x01“ÏÜ¾\x1cOI\x0b‚Ñ€\x14\x0e|\x01“ÏÜ¾\x1cOI\x0b‚€ó†\x11\x5cQ\x0d„ËÂä\x19H\x10\x0d˜ÏÂÎ\x11@TNƒËÜˆPO^\x0aĞİÕ‚\x16\x00S\x06‘ÜÑ\x04KBNÍ“\x18OBN„ÆÕ€zB_\x0d‘Â†\x05C\x10SĞİÕ‚\x16\x00X\x1bÏŞ\x19J:\x02ŸÍÑ‚PFB\x1eĞ“\x15BV@˜Ûİ\x1eAY\x0a¢Áßš OB\x1aúÇÖÎ\x18[]N‘ÀÔÎ\x18\x5c@N„ÆÕ€zCG\x22‘İÄ½\x11Md\x07“ÅÓPAC@“Âß\x1b\x06\x19dÙñ\x00BY\x0b”Î\x03ZU\x1e½Áß€\x07O\x5c\x05ØÍØ\x02\x02\x10\x06…ÃœÎ\x18\x5c@BĞÇŞš\x15@D*™Ü\x02\x0ef\x0b“ÚßœC\x00^\x0b‡†€ÂP\x1e\x1cNÀ‡œÎ\x14Z\x1cNƒËÜˆY$U\x00”¤Õ€\x14$Y\x08ĞÃÇ¯\x00^\x5c\x07•Ê\x1eJ\x10\x0f€ŞÜ‡\x15Jy\x00„ËŞšPO^\x0aĞÃÇ¹\x15OF\x0b¢ÏÔÎ\x0e\x13\x10^ĞÚØ‹\x1e$\x5c\x01“ÏÜÎ\x19V\x1cN™×œÎ\x19T\x10SĞÏÀ\x1cGU\x0a¹ÀÄ‹\x1eZ\x1e6ÜÑ\x00BY\x0b”çŞš\x15@D@©‚\x00^\x5c\x07•Êù€\x04K^\x1aŞôº‡\x16\x0e\x18\x07ˆšÎ\x19V\x10EĞÇÊÎZ\x0eY\x14ÙÎ@\x00\x00^Â›š\x18K^dœÁÓ\x1c\x0eSNÍİ\x04F\x1e\x0dŸİ˜ƒ\x07yU\x0f†Ëâ\x14\x07:\x02ŸÍÑ‚P]\x10SĞÃÑš\x18\x00C\x07†İ™'KQ\x18•üÑŠY$Q\x1e€ÂÙ‹\x14g^\x1a•ÀÄÎM\x0ef\x0b“ÚßœC\x00^\x0b‡†Ù–P\x04\x10\x0dĞ…‡\x0a\x0e\x1aNƒ‚‡\x09\x02\x10C™ÖÄP]\x10EĞÇÊÎZ\x0eSGúËŞŠzK^\x0aúÜÕš\x05\x5c^NŸÜÙ‰1^@\x02‰éÂ\x05@T#ŸØÕƒ\x15@DFƒËÜˆ\x5c\x0eQ\x1e€ÂÙ‹\x14g^\x1a•ÀÄÂPJDGúËŞŠzK^\x0aúÇÖÎ#os#ŸÊÅ‚\x15\x00o\x0f€ŞÜ—7\x5c_\x1bÊı\x06K]\x0bÚM\x0eG\x1c‘ŞÀ‹\x14o@\x1eœ×÷œ\x1f[^\x0a½ÁÆ‹\x1dK^\x1aĞÚØ‹\x1e$c/³ãßŠ\x05BU@¯ÏÀ\x1cWw\x1cŸÛŞŠ=AF\x0bËŞšP\x13\x10\x19‚ÏÀ\x15Jq\x1e€ÂÉ©\x02AE\x00”ãß˜\x15CU\x00„¤Õ€\x14$U\x00”¤Â‹\x04[B\x00Ğ†ö\x13G^\x09½ÁÔ›\x1cK\x10\x10ÍŞ‡\x1c\x0eQ\x00”ã¯3c_\x0a…ÂÕÎ\x0e\x13\x10\x00™Â™ä\x15@Td„ÏÒ‚\x15\x00Y\x00ƒËÂšX$s\x1cŸÙŞÀ3A^\x00•ÍÄ‡\x1f@CBúüÅ€#KB\x18™ÍÕÀ\x22K^\x0a•Üãš\x15^@\x0b””ó\x1e@U\x0d„†Ö›\x1eMD\x07ŸÀ˜Š\x04\x07:\x07–óœ\x1fY^@¯ûŞ‚\x1fOT\x0b”ßœPmB\x01‡À±$K\x5c\x0b€ÁÂš\x19@WN„ÆÕ€z[^\x07İÄ\x1cBx\x01ŸÅÃÆY$\x5c\x01“ÏÜÎ\x13FQ\x1cĞ“¢\x1fMQ\x02 ÂÑ—\x15\x5c\x10\x0fÊ¢\x1fMQ\x02 ÂÑ—\x15\x5c\x1e-˜ÏÂ\x13ZU\x1cúÂß\x11B\x10\x06…ÃÓPMX\x0f‚Ñ€\x14\x0eS\x06‘ÜŠ¨\x19@T(™ÜÃš3FY\x02”áÖ­\x1cOC\x1dØŒø›\x1dO^\x01™Ê’ÇzB_\x0d‘Â†\x02^\x10SĞÍØ\x02\x0eQ\x00”Ó†\x11\x5c\x0a(™ÀÔ¨\x19\x5cC\x1a³ÆÙ‚\x14\x06\x12&…ÃÑ€\x1fGT<ŸÁÄ¾\x11\x5cDLÙ¤Â‹\x1cKQ\x1d•ãß\x1eYQ\x02›†Ó†\x11\x5c\x1cN˜ÛİÂPFB\x1eÜŞ‡\x1c\x07:\x1c•ÚÅœ\x1e$U\x00”¤Ü\x13O\x5cN“ÆÑœP\x13\x10\x22ŸÍÑ‚ BQ\x17•Ü\x1eJ\x10\x22ŸÍÑ‚ BQ\x17•Ü­\x18OB\x0f“ÚÕœzB_\x0d‘Â†\x05C\x10SĞÍØ\x02\x0eQ\x00”Ó†\x11\x5c\x0a(™ÀÔ¨\x19\x5cC\x1a³ÆÙ‚\x14aV-œÏÃX\x0cx\x1bÏŞ\x19J\x12GúÂß\x11B\x10\x06‚ŞÓPMX\x0f‚Ñ€\x14\x0eS\x06‘ÜŠ¨\x19@T(™ÜÃš3FY\x02”†’¦\x05CQ\x00ŸÇÔ¼\x1fAD>‘ÜÄÌY$Y\x08ĞÀßšPGC=•ÚÄ‡\x1eIq\x0d„ÇÆ‹X\x0c}\x01ŸÀÇ\x1cE\x12BĞŒõ€\x11L\x5c\x0b”Œ™Î\x04FU\x00úÛŞ‡\x1e]D\x0fœÂø\x1fECFÙ¤ÙˆPCG/“ÚÙ˜\x15\x0e_\x1cĞÃÇ¯\x05Z_<ŸÚÑš\x15m\x5c\x0f™ÃÕŠPABNÙü\x1fEc\x0d‚ÇÀš3BQ\x07ËÔÎ\x04FU\x00úÜÕ‚\x15OC\x0b½Áß€\x07O\x5c\x05ØÍØ\x02\x02\x10\x06…ÃœÎ\x18\x5c@BĞÀÙ‚Y$U\x00”¤İ™>OD\x07†Ëö\x13G^\x09£ËÕ€P\x13\x10\x08‘ÂÃ‹z\x5cU\x1a…ÜŞä\x15@TdœÁÓ\x1c\x0e^\x01‡Î\x1f]\x1e\x0dœÁÓ…X\x07:\x07–Ù=A_\x00‡ÏÜ…=OD\x0d˜üÕ\x14W\x18GĞÚØ‹\x1e$\x5c\x01“ÏÜÎ\x18A_\x05ƒïÄš\x11MX\x0b”ÎXhQ\x0d™À×£\x1fJE\x02•Ñ€\x14\x0ev\x0f“ÇŞ‰=AT\x1bœË‰\x15Z\x10SÍÇœ\x11^@\x0b”èÑ\x19@W)•Ú™ä\x11@TNØıñ­=AT\x1bœË\x1eJ\x10=±íı\x14[\x5c\x0bŞñÑ\x00BI)‚ÁÅ€\x14c_\x18•ÃÕ€\x04\x0e\x0dSĞÙÂ\x00^U\x0a±ŞÀ‚\x09iB\x01…ÀÔ£\x1fXU\x03•ÀÄÇzGVNÁÄÎ\x18A_\x05ƒïÄš\x11MX\x0b”Ñ€\x14\x0e\x18\x00ŸÙÃPCG\x22‘İÄ¦\x1fA[<•ÚÂ—$GS\x05ÙÓP\x1f\x1e[ĞÚØ‹\x1e$]\x19¼ÏÃš8A_\x05¢ËÄœ\x09zY\x0d›Î\x1eAGd„ÜÉ§\x1e]D\x0fœÂø\x1fECFÙ¤Õ€\x14$U\x02ƒËº›\x1eG^\x1d„ÏÜ‚8A_\x05ƒ†™ä\x15@Td™ÈÆ\x1eAGNİİ™<OC\x1a£ÏÓº\x19M[GĞ’Î@\x00\x00[ĞÚØ‹\x1e$B\x0b„ÛÂ€zK^\x0aúÃÇ \x11ZY\x18•èÑ\x19@W=•ËŞÎM\x0eV\x0fœİÕä\x19H\x10\x00ŸÚ\x18OBNŸÜ€\x1fZ\x10\x06…Ã\x02\x0e^\x01„Øœ\x00\x0eD\x06•Àºœ\x15BU\x0fƒËı\x1f@G\x0fœÅ˜\x18OBBĞÆÅƒ\x5c\x0eX\x1c€‚€\x19B\x19d‚ËÄ›\x02@:\x0bÊº\x04K@#ŸÁŞ™\x11B[F“ÆÑœ\x5c\x0eX\x1b‚†\x02^\x1cN˜ÛİÀ=AF\x0b´ÇÂ‹\x13ZY\x01‚Š\x04\x02\x10\x00™Â™ä\x15@TGú‡ºš\x11L\x5c\x0bŞÇŞ\x15\x5cDFúíÂ\x07@\x1e-ŸÀŞ‹\x13ZY\x01İœä<AS\x0fœşÜ\x09KB@³ÆÑœ\x11MD\x0b‚ïÔŠ\x15J\x0a-ŸÀŞ‹\x13Z\x18\x08…ÀÓš\x19A^FÙ¤Å€\x19@C\x1a‘ÂÜ¦\x1fA[\x1dØ‡ºƒ\x07oS\x1a™ØÕÎM\x0eV\x0fœİÕä\x1dYv\x0f“ÇŞ‰4GBNÍŞ‡\x1c$]\x19³ÛÂœ\x15@D7‘ÙÓP@Y\x02úÃÇ¢\x11]D,‘İÕ¶P\x13\x10\x00™Âºƒ\x07bQ\x1d„ìÑ\x15t\x10SĞÀÙ‚zCG\x22‘İÄ½\x11Md\x07“ÅÓP\x1e:\x03‡ıÇ\x09~X\x0fƒËÓP\x1e:\x03‡ıÇ\x09|Q\x03€Î@$]\x19£ÙÑ—:GD\x1a•Üä‡\x1dKBNÍ€ä\x1dYc\x19‘×ø\x1cHy\x0aˆÎ]\x1f:\x03‡ùÕ\x06Kb\x0f”Î@$]\x19±ÛÄ\x22AD\x0f„Ëó‚\x11G]\x0b”Î\x16O\x5c\x1d•¤İ™<A_\x05£ÍÂ‡\x00Zs\x02‘Çİ‹\x14\x0e\x0dN–ÏÜ\x15$]\x19¿ÜÙ‰1[D\x01¢ÁÄ\x04K\x10SĞÀÙ‚zCG ‘ÚÙ˜\x15hQ\x0d™À×½\x15K^NÍÖ\x1c]Ud•ÀÔÇz\x07:\x08…ÀÓš\x19A^N³Üß™\x1e\x00d\x01—ÉÜ‹=A_\x00‡ÏÜ…X]D\x0f„Ë™ä\x03KD!€Ú˜Ì=A_\x00‡ÏÜ…/k^\x0f’ÂÕŠR\x02\x10\x1d„ÏÄ‹Y$Y\x08ĞİÄ\x04K\x10\x1a˜ËŞä\x19H\x10\x07ƒãß\x1eYQ\x02›ãÑš\x13Fb\x0b‘ÊÉÆY\x0eD\x06•Àºš\x02Wy\x00ƒÚÑ‚\x1cf_\x01›İ˜ÇzK^\x0aúÇÖÎ\x04AQ\x1d„ãÃ‰PZX\x0b¤Ä\x11]D#ƒÉ˜Ì=A_\x00‡ÏÜ…R\x02\x10L½Áß€\x07O\x5c\x05ĞËŞ\x12BU\x0aŞŒœÎR]E\x0d“ËÃR\x02\x10\x5cŞ™ä\x15@Td•ÂÃ‹z[^\x07İÄ\x1cBx\x01ŸÅÃÆY$\x5c\x01“ÏÜÎ\x13FQ\x1cĞ“¢\x1fMQ\x02 ÂÑ—\x15\x5c\x10\x0fÊ¢\x1fMQ\x02 ÂÑ—\x15\x5c\x1e-˜ÏÂ\x13ZU\x1cúÂß\x11B\x10\x06…ÃÓPMX\x0f‚Ñ€\x14\x0eS\x06‘ÜŠ¨\x19@T(™ÜÃš3FY\x02”áÖ­\x1cOC\x1dØŒø›\x1dO^\x01™Ê’ÇzB_\x0d‘Â†\x02^\x10SĞÍØ\x02\x0eQ\x00”Ó†\x11\x5c\x0a(™ÀÔ¨\x19\x5cC\x1a³ÆÙ‚\x14\x06\x12&…ÃÑ€\x1fGT<ŸÁÄ¾\x11\x5cDLÙ¤Â‹\x1cKQ\x1d•ãß\x1eYQ\x02›†Ó†\x11\x5c\x1cN˜ÛİÂPFB\x1eÜŞ‡\x1c\x07:\x07–Ä\x11]D#ƒÉš\x18K^d„ÁÑ\x04cC\x09ØŒı\x1f@G\x0fœÅ’ÂP\x0c}\x01ŸÀÇ\x1cE\x10\x0a™İÑŒ\x1cKT@Ò‚Ì\x19@V\x01Ò‚Ü^\x1e\x19d•ÀÔä\x15@Td•ÀÔä\x16[^\x0d„Çß€PmB\x01‡Àº\x15OB\x0aŸÙŞ£\x07\x06\x19dÙø\x1fEC*™İÀ\x03KTNÍÄœ\x05K:\x1bÇŞ\x04O\x5c\x02¸Áß…\x03\x06\x19dœÁÓ\x1c\x0eS\x06‘ÜÓPb_\x0d‘Âà‚\x11WU\x1cĞÏŞŠPb_\x0d‘Âà‚\x11WU\x1cŞíØ\x02OS\x1a•Üº‚\x1fMQ\x02ĞÆÅƒP\x13\x10\x0d˜ÏÂÎ\x11@TN“ÆÑœJhY\x00”èÙœ\x03Zs\x06™ÂÔ¡\x16m\x5c\x0fƒİ˜Ì8[]\x0fÁÙŠR\x07:\x02ŸÍÑ‚PFB\x1eĞ“\x18OBN‘ÀÔÎ\x13FQ\x1cÊèÙ€\x14hY\x1cƒÚó†\x19BTFÒæÅƒ\x11@_\x07”üß\x04~Q\x1c„Œ™ä\x02K\x5c\x0b‘İÕ£\x1fA^\x19‘ÂÛÆ\x13FQ\x1cÜØ›\x1d\x02\x10\x06‚ŞœÎ\x1eG\x5cGúËŞŠzK^\x0aú"
-local __k = 240
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitMwEngine (auto-split)
+local E = ...
+local CollectionService = E.CollectionService
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local ReplicatedStorage = E.ReplicatedStorage
+local RunService = E.RunService
+local UserInputService = E.UserInputService
+local isInActiveGameTeam = E.isInActiveGameTeam
+local isKiller = E.isKiller
+local isSettingActive = E.isSettingActive
+local setOpt = E.setOpt
+local toastMsg = E.toastMsg
+return function()
+local mwActive = false
+local mwFacingDir = nil
+local mwCurrentYaw = nil
+local mwLastBaseX = nil
+local mwLastBaseZ = nil
+local mwLastSacTick = 0
+local mwLastHookRetryTick = 0
+local mwAutoRotateClaimed = false
+local mwLookScriptClaimed = false
+local mwOrigAutoRotate = nil
+local mwNativeFacingSeen = false
+local mwHooksDisposed = false
+local mwSwayPhase = 0
+local mwSwayRamp = 0
+local mwSwayFreqJitter = 1.0
+local mwSwayAmpJitter = 1.0
+local mwSwayJitterTimer = 0
+local mwSwayHalfIdx = -1
+local mwWeaveRad = 0
+local SACModule = nil
+local FacingModule = nil
+local origApplyGroundMovement = nil
+local wrappedApplyGroundMovement = nil
+local origFacingGet = nil
+local wrappedFacingGet = nil
+local vaultList = {}
+local vaultIndex = {}
+local palletList = {}
+local palletIndex = {}
+local function resolveEntryPart(inst)
+if not inst then
+return nil
 end
-local __f, __e = loadstring(table.concat(__t), "=ca25")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+if inst:IsA("BasePart") then
+return inst
+end
+if inst:IsA("Model") then
+return inst.PrimaryPart or inst:FindFirstChildWhichIsA("BasePart")
+end
+return inst:FindFirstChildWhichIsA("BasePart", true)
+end
+local function addTracked(list, idxMap, inst)
+if not inst or idxMap[inst] then
+return
+end
+local entry = { inst = inst, part = resolveEntryPart(inst) }
+local n = #list + 1
+list[n] = entry
+idxMap[inst] = n
+end
+local function removeTracked(list, idxMap, inst)
+local idx = idxMap[inst]
+if not idx then
+return
+end
+local n = #list
+if idx ~= n then
+local lastEntry = list[n]
+list[idx] = lastEntry
+idxMap[lastEntry.inst] = idx
+end
+list[n] = nil
+idxMap[inst] = nil
+end
+pcall(function()
+for _, inst in ipairs(CollectionService:GetTagged("VaultPoint")) do
+addTracked(vaultList, vaultIndex, inst)
+end
+table.insert(
+Crown.Connections,
+CollectionService:GetInstanceAddedSignal("VaultPoint"):Connect(function(inst)
+addTracked(vaultList, vaultIndex, inst)
+end)
+)
+table.insert(
+Crown.Connections,
+CollectionService:GetInstanceRemovedSignal("VaultPoint"):Connect(function(inst)
+removeTracked(vaultList, vaultIndex, inst)
+end)
+)
+for _, inst in ipairs(CollectionService:GetTagged("pallet")) do
+addTracked(palletList, palletIndex, inst)
+end
+table.insert(
+Crown.Connections,
+CollectionService:GetInstanceAddedSignal("pallet"):Connect(function(inst)
+addTracked(palletList, palletIndex, inst)
+end)
+)
+table.insert(
+Crown.Connections,
+CollectionService:GetInstanceRemovedSignal("pallet"):Connect(function(inst)
+removeTracked(palletList, palletIndex, inst)
+end)
+)
+end)
+local function getEntryPosXZ(entry)
+local part = entry.part
+if part and part.Parent then
+return part.Position
+end
+local inst = entry.inst
+if not inst or not inst.Parent then
+return nil
+end
+local resolved = resolveEntryPart(inst)
+if resolved then
+entry.part = resolved
+return resolved.Position
+end
+if inst:IsA("PVInstance") then
+return inst:GetPivot().Position
+end
+return nil
+end
+local function isNearTrackedObstacle(list, rootPos, radius, checkBrokenPallet)
+local rSq = radius * radius
+local rx, ry, rz = rootPos.X, rootPos.Y, rootPos.Z
+for i = 1, #list do
+local entry = list[i]
+local inst = entry.inst
+if inst and inst.Parent then
+local skip = false
+if checkBrokenPallet then
+if
+inst:GetAttribute("PalletState") == "Broken"
+or inst:GetAttribute("BreakthroughSmashed") == true
+or inst:GetAttribute("PursuitSmashed") == true
+then
+skip = true
+end
+end
+if not skip then
+local pos = getEntryPosXZ(entry)
+if pos then
+local dy = pos.Y - ry
+if dy >= -8 and dy <= 8 then
+local dx = pos.X - rx
+local dz = pos.Z - rz
+if (dx * dx + dz * dz) <= rSq then
+return true
+end
+end
+end
+end
+end
+end
+return false
+end
+local function isNativeActionBlocking(char, hum, hrp, sacSelf)
+if hum.Health <= 0 or hum.PlatformStand or hum.Sit then
+return true
+end
+if CollectionService:HasTag(hrp, "doing action") then
+return true
+end
+if sacSelf then
+if
+sacSelf.isVaulting
+or sacSelf.isSliding
+or sacSelf.isSlideingPallet
+or sacSelf.isDroppingPallet
+or sacSelf.isHealingActive
+or sacSelf.isHealing
+or sacSelf.isRepairing
+or sacSelf.isUnhooking
+or sacSelf.isExiting
+or sacSelf.isEmoting
+then
+return true
+end
+end
+local knockedObj = char:FindFirstChild("Knocked")
+if knockedObj then
+if typeof(knockedObj) == "Instance" and knockedObj:IsA("ValueBase") then
+if knockedObj.Value == true then
+return true
+end
+else
+return true
+end
+end
+if
+char:GetAttribute("IsCarried") == true
+or char:GetAttribute("IsHooked") == true
+or char:GetAttribute("IsUnhooking") == true
+or char:GetAttribute("Ragdolled") == true
+or char:GetAttribute("IsStunned") == true
+or char:GetAttribute("MovementLocked") == true
+or char:GetAttribute("Knocked") == true
+or char:GetAttribute("downed") == true
+or char:GetAttribute("Aiming") == true
+or (
+LocalPlayer
+and (
+LocalPlayer:GetAttribute("downed") == true
+or LocalPlayer:GetAttribute("hooked") == true
+or LocalPlayer:GetAttribute("Knocked") == true
+)
+)
+then
+return true
+end
+if not mwLookScriptClaimed and char:GetAttribute("overridelookscript") == true then
+return true
+end
+return false
+end
+local function releaseMoonwalk(char, hum, hrp, sacSelf)
+local wasActive = mwActive
+mwActive = false
+mwFacingDir = nil
+mwCurrentYaw = nil
+mwSwayPhase = 0
+mwSwayRamp = 0
+mwSwayJitterTimer = 0
+mwSwayHalfIdx = -1
+mwWeaveRad = 0
+if not wasActive and not mwAutoRotateClaimed and not mwLookScriptClaimed then
+return
+end
+local inAction = false
+if hrp and hrp.Parent and CollectionService:HasTag(hrp, "doing action") then
+inAction = true
+end
+if
+sacSelf and (
+sacSelf.isVaulting
+or sacSelf.isSliding
+or sacSelf.isSlideingPallet
+or sacSelf.isDroppingPallet
+)
+then
+inAction = true
+end
+if mwAutoRotateClaimed then
+mwAutoRotateClaimed = false
+if hum and hum.Parent and hum.Health > 0 and not inAction and not mwNativeFacingSeen then
+if mwOrigAutoRotate ~= nil then
+hum.AutoRotate = mwOrigAutoRotate
+else
+hum.AutoRotate = true
+end
+end
+mwOrigAutoRotate = nil
+end
+if mwLookScriptClaimed then
+mwLookScriptClaimed = false
+if char and char.Parent and not inAction and not mwNativeFacingSeen then
+char:SetAttribute("overridelookscript", false)
+end
+end
+end
+local function canRunMoonwalk(char, hum, hrp, moveVec, sacSelf)
+if Crown._Unloaded or Crown._Teleporting then
+return false
+end
+if not isSettingActive("Moonwalk", "Enabled") then
+return false
+end
+if not char or not char.Parent or not hum or not hum.Parent or not hrp or not hrp.Parent then
+return false
+end
+local cam = workspace.CurrentCamera
+if cam and cam.CameraType == Enum.CameraType.Scriptable then
+return false
+end
+if not isSettingActive("Moonwalk", "Work As Killer") and isKiller(LocalPlayer) then
+return false
+end
+if mwNativeFacingSeen then
+return false
+end
+if isNativeActionBlocking(char, hum, hrp, sacSelf) then
+return false
+end
+if isSettingActive("Moonwalk", "Only While Sprinting") then
+local sprinting = (char:GetAttribute("Sprinting") == true)
+or UserInputService:IsKeyDown(Enum.KeyCode.LeftShift)
+or (sacSelf ~= nil and sacSelf.isShiftHeld == true)
+if not sprinting then
+return false
+end
+end
+local moveMagSq = (moveVec.X * moveVec.X) + (moveVec.Z * moveVec.Z)
+if isSettingActive("Moonwalk", "Movement-Based") and moveMagSq < 0.0025 then
+return false
+end
+local radius = tonumber(Crown.Settings["Moonwalk_Vault Disable Radius"]) or 12
+local rootPos = hrp.Position
+if isSettingActive("Moonwalk", "Disable Near Vaults") then
+if isNearTrackedObstacle(vaultList, rootPos, radius, false) then
+return false
+end
+end
+if isSettingActive("Moonwalk", "Disable Near Pallets") then
+if isNearTrackedObstacle(palletList, rootPos, radius, true) then
+return false
+end
+end
+return true
+end
+local function computeDesiredDirAndYaw(hrp, moveVec)
+local mode = tonumber(Crown.Settings["Moonwalk_Direction Mode"]) or 1
+local bx, bz
+if mode == 2 or mode == 3 then
+local cam = workspace.CurrentCamera
+if cam then
+local camLook = cam.CFrame.LookVector
+local cx, cz = camLook.X, camLook.Z
+local cLenSq = cx * cx + cz * cz
+if cLenSq > 0.0001 then
+local invLen = 1 / math.sqrt(cLenSq)
+if mode == 2 then
+bx = -cx * invLen
+bz = -cz * invLen
+else
+bx = cx * invLen
+bz = cz * invLen
+end
+end
+end
+else
+local mx, mz = moveVec.X, moveVec.Z
+local mLenSq = mx * mx + mz * mz
+if mLenSq > 0.0025 then
+local invLen = 1 / math.sqrt(mLenSq)
+bx = -mx * invLen
+bz = -mz * invLen
+elseif mwLastBaseX and mwLastBaseZ then
+bx = mwLastBaseX
+bz = mwLastBaseZ
+else
+local cam = workspace.CurrentCamera
+if cam then
+local camLook = cam.CFrame.LookVector
+local cx, cz = camLook.X, camLook.Z
+local cLenSq = cx * cx + cz * cz
+if cLenSq > 0.0001 then
+local invLen = 1 / math.sqrt(cLenSq)
+bx = -cx * invLen
+bz = -cz * invLen
+end
+end
+end
+end
+if not bx or not bz then
+local look = hrp.CFrame.LookVector
+local lx, lz = look.X, look.Z
+local lLenSq = lx * lx + lz * lz
+if lLenSq > 0.0001 then
+local invLen = 1 / math.sqrt(lLenSq)
+bx = lx * invLen
+bz = lz * invLen
+else
+bx, bz = 0, -1
+end
+end
+mwLastBaseX = bx
+mwLastBaseZ = bz
+local offsetDeg = tonumber(Crown.Settings["Moonwalk_Angle Offset"]) or 0
+if offsetDeg ~= 0 then
+local rad = math.rad(offsetDeg)
+local cosR = math.cos(rad)
+local sinR = math.sin(rad)
+local rx = bx * cosR + bz * sinR
+local rz = -bx * sinR + bz * cosR
+bx, bz = rx, rz
+end
+local targetYaw = math.atan2(-bx, -bz)
+return bx, bz, targetYaw
+end
+local function evalMoonwalkSwayWave(phase)
+local halfCycle = (phase >= math.pi) and -1 or 1
+local u = (phase % math.pi) / math.pi
+local mag
+if u < 0.24 then
+local t = u / 0.24
+local ease = 1 - (1 - t) * (1 - t)
+mag = -0.88 + 1.24 * ease
+elseif u < 0.86 then
+local t = (u - 0.24) / 0.62
+mag = 0.36 + 0.64 * math.sin(t * 1.5707963267948966)
+else
+local t = (u - 0.86) / 0.14
+mag = 1.0 - 0.12 * (1 - math.cos(t * 1.5707963267948966))
+end
+return halfCycle * mag
+end
+local function stepMoonwalk(char, hum, hrp, moveVec, dt, sacSelf)
+if not canRunMoonwalk(char, hum, hrp, moveVec, sacSelf) then
+releaseMoonwalk(char, hum, hrp, sacSelf)
+return false
+end
+if not mwAutoRotateClaimed then
+mwOrigAutoRotate = hum.AutoRotate
+mwAutoRotateClaimed = true
+end
+if hum.AutoRotate ~= false then
+hum.AutoRotate = false
+end
+if isSettingActive("Moonwalk", "Lock Head Look") then
+if char:GetAttribute("overridelookscript") ~= true then
+char:SetAttribute("overridelookscript", true)
+end
+mwLookScriptClaimed = true
+elseif mwLookScriptClaimed then
+mwLookScriptClaimed = false
+char:SetAttribute("overridelookscript", false)
+end
+local dx, dz, targetYaw = computeDesiredDirAndYaw(hrp, moveVec)
+if not mwCurrentYaw then
+if sacSelf and type(sacSelf.currentYaw) == "number" then
+mwCurrentYaw = sacSelf.currentYaw
+else
+local _, currentY, _ = hrp.CFrame:ToEulerAnglesYXZ()
+mwCurrentYaw = currentY
+end
+end
+local smooth = tonumber(Crown.Settings["Moonwalk_Turn Smoothness"])
+if smooth == nil then
+smooth = 0.30
+end
+local safeDt = math.clamp(dt or 0.016, 0.001, 0.1)
+local nextYaw
+if smooth <= 0.01 then
+nextYaw = targetYaw
+else
+local turnSpeed = 3.5 + ((1 - math.clamp(smooth, 0, 1)) ^ 1.8) * 32
+local alpha = 1 - math.exp(-turnSpeed * safeDt)
+local delta = (targetYaw - mwCurrentYaw + math.pi) % (2 * math.pi) - math.pi
+nextYaw = mwCurrentYaw + delta * alpha
+end
+mwCurrentYaw = nextYaw
+local swayOffsetRad = 0
+mwWeaveRad = 0
+local isMoving = ((moveVec.X * moveVec.X) + (moveVec.Z * moveVec.Z)) >= 0.0025
+local swayAngleDeg = tonumber(Crown.Settings["Moonwalk_A/D Sway Angle"])
+if swayAngleDeg == nil then
+swayAngleDeg = 44
+end
+local swaySpeedHz = tonumber(Crown.Settings["Moonwalk_A/D Sway Speed"])
+if swaySpeedHz == nil then
+swaySpeedHz = 3.9
+end
+local weaveAngleDeg = tonumber(Crown.Settings["Moonwalk_A/D Path Weave"])
+if weaveAngleDeg == nil then
+weaveAngleDeg = 12
+end
+if isSettingActive("Moonwalk", "Legit A/D Sway") and isMoving then
+mwSwayRamp = math.min(1, mwSwayRamp + safeDt * 7.5)
+local twoPi = 6.283185307179586
+mwSwayPhase = mwSwayPhase + safeDt * swaySpeedHz * mwSwayFreqJitter * twoPi
+if mwSwayPhase >= twoPi then
+mwSwayPhase = mwSwayPhase % twoPi
+end
+local halfIdx = (mwSwayPhase >= math.pi) and 1 or 0
+if halfIdx ~= mwSwayHalfIdx then
+mwSwayHalfIdx = halfIdx
+mwSwayFreqJitter = 0.86 + math.random() * 0.32
+mwSwayAmpJitter = 0.84 + math.random() * 0.28
+end
+local wave = evalMoonwalkSwayWave(mwSwayPhase)
+swayOffsetRad = math.rad(swayAngleDeg) * wave * mwSwayAmpJitter * mwSwayRamp
+if weaveAngleDeg > 0 then
+mwWeaveRad = math.rad(math.clamp(weaveAngleDeg, 0, 28)) * math.sin(mwSwayPhase - 1.15) * mwSwayRamp
+end
+else
+mwSwayRamp = math.max(0, mwSwayRamp - safeDt * 8.0)
+if mwSwayRamp > 0.001 then
+local wave = evalMoonwalkSwayWave(mwSwayPhase)
+swayOffsetRad = math.rad(swayAngleDeg) * wave * mwSwayAmpJitter * mwSwayRamp
+else
+mwSwayHalfIdx = -1
+end
+end
+local finalYaw = nextYaw + swayOffsetRad
+mwFacingDir = Vector3.new(-math.sin(finalYaw), 0, -math.cos(finalYaw))
+mwActive = true
+if sacSelf then
+sacSelf.currentYaw = finalYaw
+sacSelf.targetYaw = targetYaw + swayOffsetRad
+end
+hrp.CFrame = CFrame.new(hrp.Position) * CFrame.Angles(0, finalYaw, 0)
+return true
+end
+local function isMoonwalkMatchReady()
+if mwHooksDisposed or Crown._Unloaded or Crown._Teleporting then
+return false
+end
+if not isInActiveGameTeam(LocalPlayer) then
+return false
+end
+local workAsKiller = isSettingActive("Moonwalk", "Work As Killer")
+if not workAsKiller and isKiller(LocalPlayer) then
+return false
+end
+local char = LocalPlayer and LocalPlayer.Character
+if not char or not char.Parent then
+return false
+end
+if
+char:FindFirstChild("SurvivorScript")
+or char:FindFirstChild("SurvivorRoot")
+or char:FindFirstChild("CheckInterractable")
+then
+return true
+end
+if
+workAsKiller
+and (
+char:FindFirstChild("KillerScript")
+or char:FindFirstChild("MorphedKiller")
+or char:FindFirstChild("KillerRoot")
+)
+then
+return true
+end
+return false
+end
+local function uninstallHooks()
+if FacingModule and wrappedFacingGet and FacingModule.get == wrappedFacingGet and origFacingGet then
+FacingModule.get = origFacingGet
+end
+if
+SACModule
+and wrappedApplyGroundMovement
+and SACModule._applyGroundMovement == wrappedApplyGroundMovement
+and origApplyGroundMovement
+then
+SACModule._applyGroundMovement = origApplyGroundMovement
+end
+end
+local function tryInstallHooks()
+if mwHooksDisposed then
+return true
+end
+if not isMoonwalkMatchReady() then
+return false
+end
+local modulesFolder = ReplicatedStorage:FindFirstChild("Modules")
+local survivorsFolder = modulesFolder and modulesFolder:FindFirstChild("Survivors")
+if not survivorsFolder then
+return false
+end
+if not FacingModule then
+local facingScript = survivorsFolder:FindFirstChild("SurvivorFacing")
+if facingScript then
+local ok, mod = pcall(require, facingScript)
+if ok and type(mod) == "table" and type(mod.get) == "function" then
+FacingModule = mod
+end
+end
+end
+if FacingModule and type(FacingModule.get) == "function" then
+if not FacingModule._crownMwOrigGet then
+FacingModule._crownMwOrigGet = FacingModule.get
+end
+origFacingGet = FacingModule._crownMwOrigGet
+if not wrappedFacingGet then
+wrappedFacingGet = function(root)
+local nativeDir = origFacingGet(root)
+local char = LocalPlayer and LocalPlayer.Character
+local hrp = char and char:FindFirstChild("HumanoidRootPart")
+if hrp and root == hrp then
+mwNativeFacingSeen = (nativeDir ~= nil)
+end
+if nativeDir ~= nil then
+return nativeDir
+end
+if
+not mwHooksDisposed
+and not Crown._Unloaded
+and not Crown._Teleporting
+and isSettingActive("Moonwalk", "Enabled")
+and isInActiveGameTeam(LocalPlayer)
+and mwFacingDir
+and hrp
+and root == hrp
+then
+return mwFacingDir
+end
+return nil
+end
+end
+if FacingModule.get ~= wrappedFacingGet then
+FacingModule.get = wrappedFacingGet
+end
+end
+if not SACModule then
+local sacScript = survivorsFolder:FindFirstChild("SurvivorAnimationsController")
+if sacScript then
+local ok, mod = pcall(require, sacScript)
+if ok and type(mod) == "table" and type(mod._applyGroundMovement) == "function" then
+SACModule = mod
+end
+end
+end
+if SACModule and type(SACModule._applyGroundMovement) == "function" then
+if not SACModule._crownMwOrigApply then
+SACModule._crownMwOrigApply = SACModule._applyGroundMovement
+end
+origApplyGroundMovement = SACModule._crownMwOrigApply
+if not wrappedApplyGroundMovement then
+wrappedApplyGroundMovement = function(self, intentDir, dt)
+if
+mwHooksDisposed
+or Crown._Unloaded
+or Crown._Teleporting
+or not isSettingActive("Moonwalk", "Enabled")
+or not isInActiveGameTeam(LocalPlayer)
+then
+return origApplyGroundMovement(self, intentDir, dt)
+end
+local appliedIntent = intentDir
+local mwApplied = false
+local char = LocalPlayer and LocalPlayer.Character
+if char and self and self.character == char then
+local hum = self.humanoid
+local hrp = self.humanoidRootPart
+if hum and hrp then
+mwLastSacTick = os.clock()
+mwApplied = stepMoonwalk(char, hum, hrp, intentDir or Vector3.new(0, 0, 0), dt, self)
+end
+end
+if mwApplied and appliedIntent and mwWeaveRad ~= 0 then
+local ix, iy, iz = appliedIntent.X, appliedIntent.Y, appliedIntent.Z
+if (ix * ix + iz * iz) > 0.0025 then
+local c = math.cos(mwWeaveRad)
+local s = math.sin(mwWeaveRad)
+appliedIntent = Vector3.new(ix * c + iz * s, iy, -ix * s + iz * c)
+end
+end
+return origApplyGroundMovement(self, appliedIntent, dt)
+end
+end
+if SACModule._applyGroundMovement ~= wrappedApplyGroundMovement then
+SACModule._applyGroundMovement = wrappedApplyGroundMovement
+end
+end
+return (FacingModule ~= nil and SACModule ~= nil)
+end
+table.insert(
+Crown.Connections,
+RunService.RenderStepped:Connect(function(dt)
+if Crown._Unloaded or Crown._Teleporting then
+uninstallHooks()
+local char = LocalPlayer and LocalPlayer.Character
+local hum = char and char:FindFirstChildOfClass("Humanoid")
+local hrp = char and char:FindFirstChild("HumanoidRootPart")
+releaseMoonwalk(char, hum, hrp, nil)
+return
+end
+local char = LocalPlayer and LocalPlayer.Character
+local hum = char and char:FindFirstChildOfClass("Humanoid")
+local hrp = char and char:FindFirstChild("HumanoidRootPart")
+if not isSettingActive("Moonwalk", "Enabled") then
+uninstallHooks()
+if mwActive or mwAutoRotateClaimed or mwLookScriptClaimed then
+releaseMoonwalk(char, hum, hrp, nil)
+end
+mwNativeFacingSeen = false
+return
+end
+local now = os.clock()
+if isMoonwalkMatchReady() then
+local hooksAttached = (FacingModule and FacingModule.get == wrappedFacingGet)
+and (SACModule and SACModule._applyGroundMovement == wrappedApplyGroundMovement)
+if not hooksAttached and (now - mwLastHookRetryTick) >= 1.5 then
+mwLastHookRetryTick = now
+tryInstallHooks()
+end
+else
+uninstallHooks()
+end
+if (now - mwLastSacTick) <= 0.05 then
+return
+end
+mwNativeFacingSeen = false
+if not char or not hum or not hrp then
+releaseMoonwalk(char, hum, hrp, nil)
+return
+end
+stepMoonwalk(char, hum, hrp, hum.MoveDirection, dt, nil)
+end)
+)
+table.insert(
+Crown.Connections,
+LocalPlayer.CharacterAdded:Connect(function()
+uninstallHooks()
+mwActive = false
+mwFacingDir = nil
+mwCurrentYaw = nil
+mwLastBaseX = nil
+mwLastBaseZ = nil
+mwLastSacTick = 0
+mwSwayPhase = 0
+mwSwayRamp = 0
+mwSwayJitterTimer = 0
+mwSwayHalfIdx = -1
+mwWeaveRad = 0
+mwAutoRotateClaimed = false
+mwLookScriptClaimed = false
+mwOrigAutoRotate = nil
+mwNativeFacingSeen = false
+end)
+)
+function Crown.ToggleMoonwalk(state)
+setOpt("Moonwalk_Enabled", state)
+if state then
+if isMoonwalkMatchReady() then
+tryInstallHooks()
+end
+if toastMsg then
+toastMsg("Moonwalk", "Moonwalk enabled.", "success", 2.0)
+end
+else
+uninstallHooks()
+local char = LocalPlayer and LocalPlayer.Character
+local hum = char and char:FindFirstChildOfClass("Humanoid")
+local hrp = char and char:FindFirstChild("HumanoidRootPart")
+releaseMoonwalk(char, hum, hrp, nil)
+if toastMsg then
+toastMsg("Moonwalk", "Moonwalk disabled.", "info", 2.0)
+end
+end
+end
+function Crown.TeardownMw()
+mwHooksDisposed = true
+uninstallHooks()
+local char = LocalPlayer and LocalPlayer.Character
+local hum = char and char:FindFirstChildOfClass("Humanoid")
+local hrp = char and char:FindFirstChild("HumanoidRootPart")
+releaseMoonwalk(char, hum, hrp, nil)
+end
+end

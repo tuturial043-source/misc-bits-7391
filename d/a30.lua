@@ -1,15 +1,46 @@
--- chunk a30 (v32) | 1732 bytes
-local __s = "Šú‡…î”ì÷Ê¸Ã¢Ë²÷î¹Î£î¹Á¾É¾Ó²ë¢É°Â÷¼Î»Ë²Õ÷Ô¾Ã²İŠú‡ƒÏ²‡°ÆºÂğÔ÷ì¾Ë»Â¥æ´Ó¾È¹ä¸É£Õ¸Ë»Â¥‡²É³Ô÷Æ÷Ï²Ë³‡»Ò¹À²‡¶Á£Â¥­úŠ÷‡÷¶Ó£Æ´ÌùÊ¶ßŸÈ»Ã÷È¥‡ç‰á÷÷´Ï¶Õ¶Ä£Â¥Â£æ£Ó¥ÎµÒ£Âÿ…»Ò¹À²Å¸È¤Óõ÷È¥‡æ÷Ô²Ä¸É³Ôû­úŠ÷Ô¸‡¥Æ¾Ô¾É°‡£Ï¶Ó÷Æ£Ó¥ÎµÒ£Â÷Ì²Â§Ô÷Ó¿Â÷À¶Ê²€¤‡¸Ğ¹‡»Ò¹À²‡ÿÆ¹ÎºÆ£Î¸Éû‡€Æ»Ì„×²Â³‹÷Ï¾Ó÷Ã²Ó²Ä£÷Õ¢É¹Î¹Àù­úŠ÷õ²Ë²Æ¤Â÷Ó¿Â÷Æ£Ó¶Ä¼‡µÒ£Ó¸É÷Ó¸‡²É³‡¾Óù‡‚éâ…î‘î’ãí‡ Ï²Ó¿Â¥‡£Ï²‡¤Â¥Ñ²Õ÷Æ´Ä²×£Ô÷Æ÷Ë¸É°Â¥‡»Ò¹À²‰İË¸Ä¶Ë÷â÷š÷‰ù‰İË¸Ä¶Ë÷ä¥È É÷š÷âùä¥È ÉİË¸Ä¶Ë÷ë¸Ä¶Ë‡Ë¶Ş²Õ÷š÷âùë¸Ä¶Ë‡Ë¶Ş²ÕİË¸Ä¶Ë÷Î¤ì¾Ë»Â¥‡ê‡’‰¾ÔœÎ»Ë²Õİ­¥Â£Ò¥É÷Á¢É´Ó¾È¹ş­÷‡÷‡»È´Æ»‡•è˜ôƒ‡ê‡æ—ç—İ‡÷‡÷Ë¸Ä¶Ë÷à÷š÷°Â£À²É¡‡¶É³‡°Â£À²É¡ş÷È¥‡ˆàİ‡÷‡÷Î±‡‰…î”ìˆë‚éâˆà‚î÷Ó¿Â¹‡úŠ÷Å¢Ó£È¹‡»Â±Ó÷È¡Â¥‡±Õ¸Ê÷Ó¿Â÷Ñã÷Ê¸Ã¢Ë²­÷‡÷‡÷‡÷‡§Ä¶Ë»‰…î”ìˆë‚éâˆà‚îùã²Ô£Õ¸Şû‡‰…î”ìˆë‚éâˆà‚îş­÷‡÷‡²É³­İ‡÷‡÷Ë¸Ä¶Ë÷È É²Õû‡¸Õ¾À¾É¶Ëû‡¶×§Ë¾Â³‡ê‡¹Î»‹÷É¾Ëû‡±Æ»Ô²­÷‡÷‡»È´Æ»‡´È¹Éİ‡÷‡÷Ä¸É¹‡ê‡°ÆºÂíà²Ó„Â¥Ñ¾Ä²õõ¢É„Â¥Ñ¾Ä²…ş‰ŸÂ¶Õ£Å²Æ£”È¹É²Ä£±Ò¹Ä£Î¸Éÿİ‡÷‡÷‡÷‡÷Ë¸Ä¶Ë÷Ä¿Æ¥‡ê‡›È´Æ»÷»Æ®Â¥‰”Ï¶Õ¶Ä£Â¥­÷‡÷‡÷‡÷‡¾Á÷Ä¿Æ¥‡©š÷È É²Õ÷Ó¿Â¹­÷‡÷‡÷‡÷‡÷‡÷‡¸Ğ¹Â¥‹÷È¥Î°Î¹Æ»‹÷Æ§×»Î²Ã÷š÷Ä¿Æ¥‹÷É¾Ëû‡±Æ»Ô²­÷‡÷‡÷‡÷‡²É³­÷‡÷‡÷‡÷‡¾Á÷É¸Ó÷Ä¿Æ¥‡£Ï²Éİ‡÷‡÷‡÷‡÷‡÷‡÷Õ²Ó¢Õ¹­÷‡÷‡÷‡÷‡²É³­÷‡÷‡÷‡÷‡»È´Æ»‡¸É÷š÷É¸Ó÷ä¥È Éùø‚É»È¶Ã²Ã÷Æ¹Ã÷ä¥È Éùô²Ó£Î¹À¤üõî¹Á¾É¾Ó²‡›Ò¹À²øÉ±Î¹Î£Â÷ë¢É°Âõú÷šê‡£Õ¢Âİ‡÷‡÷‡÷‡÷‡÷‡÷Æ¹Ã÷Î¤ì¾Ë»Â¥›È´Æ»÷»Æ®Â¥İ‡÷‡÷‡÷‡÷Î±‡¸É÷Ó¿Â¹­÷‡÷‡÷‡÷‡÷‡÷‡»È´Æ»‡´Ò¥Õ²É£‡ê‡´Ï¶Õíà²Ó–Ó£Õ¾Å¢Ó²õË¢É°ÂµÈ¸Ô£…ş­÷‡÷‡÷‡÷‡÷‡÷‡¾Á÷Ä¢Õ¥Â¹Ó÷Ùê‡•è˜ôƒ‡£Ï²Éİ‡÷‡÷‡÷‡÷‡÷‡÷‡÷‡÷È¥Î°Î¹Æ»‡ê‡´Ò¥Õ²É£‡úŠ÷Æ»Ô¸‡§Î´Ì¤‡¢×÷Æ÷É²Ğ÷Ñ¶Ë¢Â÷Ô²É£‡µŞ÷Ó¿Â÷Ô²Õ¡Â¥­÷‡÷‡÷‡÷‡÷‡÷‡÷‡÷‡´Ï¶Õíô²Ó–Ó£Õ¾Å¢Ó²õË¢É°ÂµÈ¸Ô£…û‡•è˜ôƒİ‡÷‡÷‡÷‡÷‡÷‡÷‡÷‡÷Æ§×»Î²Ã÷š÷Ó¥Ò²­÷‡÷‡÷‡÷‡÷‡÷‡²É³­÷‡÷‡÷‡÷‡²Ë¤Â¾Á÷Æ§×»Î²Ã÷Ó¿Â¹­÷‡÷‡÷‡÷‡÷‡÷‡´Ï¶Õíô²Ó–Ó£Õ¾Å¢Ó²õË¢É°ÂµÈ¸Ô£…û‡¸Õ¾À¾É¶Ëş­÷‡÷‡÷‡÷‡÷‡÷‡¶×§Ë¾Â³‡ê‡±Æ»Ô²­÷‡÷‡÷‡÷‡²É³­÷‡÷‡÷‡÷‡¾Á÷ä¥È Éùø‚É»È¶Ã²Ã÷Ó¿Â¹­÷‡÷‡÷‡÷‡÷‡÷‡´È¹Éíã¾Ô´È¹É²Ä£ş­÷‡÷‡÷‡÷‡²É³­÷‡÷‡²É³İ‡÷‡÷Ó¶Å»ÂùÎ¹Ô²Õ£”Õ¸Ğ¹‰”È¹É²Ä£Î¸É¤‹÷Ä¸É¹İÂ¹Ãİ"
-local __k = 167
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitInfiniteLunge (killer side)
+-- The game's KillerActionController ends a held lunge after
+--   (attack.maxHold or 0.6) * (character:GetAttribute("lungeboost") or 1) seconds,
+-- so raising that attribute keeps the game's own lunge (animation, WalkSpeed, hit detect) running.
+-- Release the attack button to end it. UNVERIFIED: whether the server accepts a longer lunge.
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local isKiller = E.isKiller
+
+return function()
+    local BOOST = 1000
+    local G = (getgenv and getgenv()) or _G
+    if G.RICK_LUNGE_GUI then -- button left over from the v47 module
+        pcall(G.RICK_LUNGE_GUI.Destroy, G.RICK_LUNGE_GUI)
+    end
+
+    local owner, original, applied = nil, nil, false
+    local conn
+    conn = game:GetService("RunService").Heartbeat:Connect(function()
+        local char = LocalPlayer.Character
+        if char ~= owner then
+            owner, original, applied = char, nil, false
+        end
+        if not char then
+            return
+        end
+        local on = not Crown._Unloaded and Crown.Settings["Infinite Lunge_Infinite Lunge"] == true
+            and isKiller(LocalPlayer)
+        if on then
+            local current = char:GetAttribute("lungeboost")
+            if current ~= BOOST then
+                original = current -- also picks up a new value sent by the server
+                char:SetAttribute("lungeboost", BOOST)
+                applied = true
+            end
+        elseif applied then
+            char:SetAttribute("lungeboost", original)
+            applied = false
+        end
+        if Crown._Unloaded then
+            conn:Disconnect()
+        end
+    end)
+    table.insert(Crown.Connections, conn)
 end
-local __f, __e = loadstring(table.concat(__t), "=ca30")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)

@@ -1,15 +1,127 @@
--- chunk a07 (v32) | 3758 bytes
-local __s = "\x1c ‘_xÎú-\x5câÕx]è‹-xãØyrøÂy^àØwPùØb_­™lDùŞ BıİdE¤»a^îĞa\x11È‘0\x11£Ÿ#;áŞnPá‘NCâÆc\x11°‘H\x1fÎÃbFã»a^îĞa\x11ÁŞnPááaPôÔ\x7f\x11°‘H\x1fÁŞnPááaPôÔ\x7f;áŞnPá‘_DãâhCûØnT­Œ-t£ãx_ŞÔ\x7fGäÒh;áŞnPá‘dBÆØa]èÃ-\x0c­ô#Xşúd]áÔ\x7f;áŞnPá‘dBŞÔyEäßjpîÅdGè‘0\x11ÈŸdBŞÔyEäßjpîÅdGè»\x7fTùÄ\x7f_­×x_îÅd^ã™$;áŞnPá‘bCäÖNYìÃ]CâÁ~\x11°‘vL‡İbRìİ-XşòxBùŞ`X÷Ôi\x11°‘kPáÂh;áŞnPá‘kDãÒyXâß-CèÂy^ÿÔNYìÃlRùÔ\x7f\x19¤»k^ÿ‘}PÿÅ!\x11ıÃbAş‘d_­ÁlXÿÂ%^ÿØjråĞ\x7faÿŞ}B¤‘i^‡Øk\x11ıĞ\x7fE­ĞcU­ÁlCùŸ]PÿÔcE­ÅeTã»}Rìİa\x19ëÄcRùØb_¥˜\x07AìÃy\x1fÎŞa^ÿ‘0\x11ıÃbAşŸN^áŞ\x7f;ıĞ\x7fE£ülEèÃdPá‘0\x11ıÃbAşŸ@PùÔ\x7fXìİ\x07AìÃy\x1fÙÃl_şÁlCèßnH­Œ-AÿŞ}B£å\x7fPãÂ}PÿÔcRô»h_é˜\x07TãÕ\x07TãÕ\x07EìÓaT£ÒaTìÃ%^ÿØjråĞ\x7faÿŞ}B¤»dBÎÄ~EâÜdKèÕ-\x0c­×l]şÔ\x07TãÕ\x07rÿŞz_£ãhBùŞ\x7fTÎÙlCìÒyTÿ‘0\x11ÿÔ~EâÃhråĞ\x7fPîÅhC‡İbRìİ-RøÂy|ìÅhCäĞaB­Œ-J‡ê<l­Œ-tãÄ`\x1fÀĞyTÿØl]£â`^âÅeaáĞ~EäÒ!;ÖƒP\x11°‘H_øÜ#|ìÅhCäĞa\x1fÃÔb_¡»V\x02Ğ‘0\x11Èßx\x5c£ülEèÃdPáŸK^ÿÒhwäÔaU¡»V\x05Ğ‘0\x11Èßx\x5c£ülEèÃdPáŸJ]ìÂ~\x1d‡Ì\x07]âÒl]­ÒePÿálCùÂNPîÙh\x1d­ÒePÿálCùÂNYìÃ!\x11îÙlCİĞ\x7fEşğy\x1d­ÒePÿálCùÂLRî‘0\x11ãØa\x1d­ßd]¡‘=\x1d­ßd]‡İbRìİ-RåĞ\x7frâßc\x11°‘_DãâhCûØnT£ãh_éÔ\x7fbùÔ}AèÕ7râßcTîÅ%WøßnEäŞc\x19¤»dW­Ø~zäİaTÿ™A^îĞaaáĞtTÿ˜-EåÔc;ä×-XşòxBùŞ`X÷Ôi\x11ùÙh_‡ÃhBùŞ\x7fTÎÙlCìÒyTÿ™$;èßi;ÿÔyDÿß\x07TãÕ\x07]âÒl]­ÒxBùŞ`X÷Ô\x7ftãĞo]èÕ-\x0c­ò\x7f^úß#bèÅyXãÖ~j¯áaPôÔ\x7f\x11ÎÄ~EâÜdKèÃRtãĞo]èÕ/l­Œ0\x11ùÃxT‡Øk\x11ãŞy\x11îÄ~EâÜdKèÃH_ìÓaTé‘l_é‘c^ù‘dBÎÄ~EâÜdKèÕ-EåÔc;ÿÔyDÿß\x07TãÕ\x07]âÒl]­ÒePÿ‘0\x11ÁŞnPááaPôÔ\x7f\x11ìßi\x11¥ıbRìİ]]ìÈhC£òePÿĞnEèÃ-^ÿ‘z^ÿÚ~AìÒh\x0bËØcUËØ\x7fBùòeXáÕ%}âÒl]İİlHèÃ#\x7fìÜh\x18¤»dW­ßbE­ÒePÿ‘yYèß\x07CèÅxCã»h_é»dW­ÒxBùŞ`X÷Ô\x7ftãĞo]èÕ-EåÔc;äÂNDşÅb\x5cäËhU­Œ-EÿÄh;áŞnPá‘dBßĞd_ïŞz\x11°‘dBŞÔyEäßjpîÅdGè™/aáĞtTÿ‘NDşÅb\x5cäËhC¯-\x13ßĞd_ïŞz\x13¤‘0\x0c­Å\x7fDè»a^îĞa\x11ùÃl_şçl]­Œ-Eâßx\x5cïÔ\x7f\x19ÎÃbFãŸ^TùÅd_êÂV\x13İİlHèÃ-røÂy^àØwTÿîO^éÈ-eÿĞcBıĞ\x7fTãÒt\x13Ğ˜-^ÿ‘=;áŞnPá‘yCìß~\x11°‘`PùÙ#RáĞ`A¥Å\x7fPãÂ[Pá‘\x22\x11¼=\x1d­!\x11¼˜\x07]âÒl]­ÜlEÄÕu\x11°‘NCâÆc\x1fŞÔyEäßjBÖ“NYâØnTÒâ`^âÅeaáĞ~EäÒR\x7fèŞcnËŞ\x7fRè÷dTáÕRváĞ~B¯ì-^ÿ‘<;áŞnPá‘nYâÂh_ÀĞy\x11°‘nDşÅ@PùÔ\x7fXìİ~jàĞyxéÉP\x11âÃ-tãÄ`\x1fÀĞyTÿØl]£â`^âÅeaáĞ~EäÒ\x07]âÒl]­ĞkWèÒypîÒ-\x0c­Ø~bèÅyXãÖLRùØ{T¥“]]ìÈhC­òxBùŞ`X÷Ô\x7f\x13¡‘/pıÁaH­åb\x11ÌÒnTşÂbCäÔ~\x13¤»a^îĞa\x11ëØcPáòb]âÃ\x07Xë‘dBßĞd_ïŞz\x11ùÙh_‡İbRìİ-BıÔhU­Œ-Eâßx\x5cïÔ\x7f\x19ÎÃbFãŸ^TùÅd_êÂV\x13İİlHèÃ-røÂy^àØwTÿî_Päßo^ú‘^AèÔi\x13Ğ˜-^ÿ‘8;áŞnPá‘eDè‘0\x11¥ÅdRæ™$\x11§‘%BıÔhU­-\x04¤˜-\x14­€\x07Wäßl]ÎŞa^ÿ‘0\x11ÎŞa^ÿ‚#WÿŞ`yŞç%YøÔ!\x11½Ÿ4\x1d­€#\x01¤»h]şÔ\x07Wäßl]ÎŞa^ÿ‘0\x11ÎŞa^ÿ‚#WÿŞ`cÊó%\x03¸„!\x11¿„8\x1d­ƒ8\x04¤»a^îĞa\x11îÇ-\x0c­ò\x7f^úß#bèÅyXãÖ~j¯áaPôÔ\x7f\x11ÎÄ~EâÜdKèÃRsâÕt\x11ÎŞa^ÿ‘YXãÅRrâİbC¯ì\x07Xë‘yHıÔbW¥Ò{\x18­Œ0\x11¯òb]âÃ>\x13­ÅeTã»kXãĞarâİbC­Œ-Rû»h]şÔdW­ÅtAè™nG¤‘0\x0c­“yPïİh\x13­ĞcU­’nG­0\x11¾‘yYèß\x07Wäßl]ÎŞa^ÿ‘0\x11ÎŞa^ÿ‚#_èÆ%Rûê<l¡‘nGÖƒP\x1d­Ò{j¾ì$;èßi;èßi;áŞnPá‘c^úò-\x0c­Ş~\x1fîİbRæ™$;ä×-RåĞ\x7faìÃyBÎÙlC­Ï0\x11îÙlC­Ş\x7f\x11îÙlCİĞ\x7fEşğnR­Ï0\x11ì×kTîÅLRî‘bC­ßbE­ÒePÿálCùÂNPîÙh\x11âÃ-\x19ãŞzr­œ-RåĞ\x7faìÃyBÌÅ$\x11³‘=\x1f¸‘yYèß\x07RåĞ\x7faìÃyBÎÙlC¡‘nYìÃ]PÿÅ~pîÒ!\x11îÙlCİĞ\x7fEşğy\x11°‘nYìÃ!\x11ì×kTîÅLRî-_âÆN;îÙlCİĞ\x7fEşòlRåÔ-\x0c­Êp;ëŞ\x7f\x11Ò-RåØaU­Øc\x11äÁlXÿÂ%RåĞ\x7f\x0bÊÔyråØaUÿÔc\x19¤˜-Uâ»dW­ÒeXáÕ7xşğ%\x13ÏĞ~TİĞ\x7fE¯˜-EåÔc;áŞnPá‘a\x7fìÜh\x11°‘nYäİi\x1fÃĞ`T·İbFèÃ%\x18‡Øk;îÙd]éŸCPàÔ-O°‘/yøÜl_âØicâŞyaìÃy\x13‡ĞcU­ÒeXáÕ#\x7fìÜh\x11óŒ-\x13ßŞbEİĞ\x7fE¯»l_é‘c^ù‘nYäİi\x1fÃĞ`T·×d_é™/câŞy\x13¤»l_é‘c^ù‘a\x7fìÜh\x0bëØcU¥“d_ùÔ\x7f\x13¤»l_é‘c^ù‘a\x7fìÜh\x0bëØcU¥“eXùÓbI¯˜\x07PãÕ-_âÅ-]ÃĞ`T·×d_é™/RâİaXéÔ\x7f\x13¤»l_é‘c^ù‘a\x7fìÜh\x0bëØcU¥“~TãÂbC¯˜\x07PãÕ-_âÅ-]ÃĞ`T·×d_é™/AÿŞ`Aù“$;ùÙh_‡ÒePÿálCùÂNPîÙhj®ÒePÿálCùÂNPîÙh\x11¦‘<l­Œ-RåØaU‡ÔcU‡ÔaBèØk\x11ì×kTîÅLRî‘l_é‘nYäİi\x0bÄÂL\x19¯ğnRèÂ~^ÿÈ/\x18­ÅeTã»a^îĞa\x11åĞcUáÔ-\x0c­ÒeXáÕ7wäßiwäÃ~EÎÙd]éæeXîÙDBÌ™/sìÂhaìÃy\x13¤»dW­Ùl_éİh\x11ìßi\x11åĞcUáÔ#\x7fìÜh\x11óŒ-\x13ÅÄ`PãŞdUßŞbEİĞ\x7fE¯‘yYèß\x07RåĞ\x7faìÃyBÎĞnYèê.RåĞ\x7faìÃyBÎĞnYè‘&\x11¼ì-\x0c­Ùl_éİh;èßi;èßi;èßi;èßi;ëŞ\x7f\x11ä‘0\x11¼-\x12îÙlCİĞ\x7fEşòlRåÔ-Uâ»a^îĞa\x11ıĞ\x7fE­Œ-RåĞ\x7faìÃyBÎĞnYèêdl‡Øk\x11ıĞ\x7fE£álCèßy\x11ùÙh_‡Øk\x11ãŞy\x11âÃdVÎÙlCİÃbAşê}PÿÅP\x11ùÙh_‡Ş\x7fXêòePÿá\x7f^ıÂVAìÃyl­Œ-J­òb]âÃ-\x0c­ÁlCùŸN^áŞ\x7f\x1d­ülEèÃdPá‘0\x11ıĞ\x7fE£ülEèÃdPá-eÿĞcBıĞ\x7fTãÒt\x11°‘}PÿÅ#eÿĞcBıĞ\x7fTãÒt\x11ğ»h_é»dW­ÁlCùŸN^áŞ\x7f\x11óŒ-Wäßl]ÎŞa^ÿ‘yYèß\x07AìÃy\x1fÎŞa^ÿ‘0\x11ëØcPáòb]âÃ\x07TãÕ\x07Xë‘}PÿÅ#|ìÅhCäĞa\x11óŒ-RåŞ~TãülE­ÅeTã»}PÿÅ#|ìÅhCäĞa\x11°‘nYâÂh_ÀĞy;èßi;ä×-AìÃy\x1fÙÃl_şÁlCèßnH­Ï0\x11ùÃl_ş‘yYèß\x07AìÃy\x1fÙÃl_şÁlCèßnH­Œ-EÿĞcB‡ÔcU‡ÔcU‡ÔcU‡ÔaBè»dW­Ø~røÂy^àØwTé‘yYèß\x07CèÂy^ÿÔNYìÃlRùÔ\x7f\x19¤»h_é»h_é»h_é˜\x07EìÓaT£ØcBèÃy\x19ÎÃbFãŸN^ãßhRùØb_ş-RåĞ\x7frâßc\x18‡Øk\x11ÁŞnPááaPôÔ\x7f\x11ùÙh_‡İbRìİ-RåĞ\x7fpéÕhUÎŞc_­Œ-}âÒl]İİlHèÃ#råĞ\x7fPîÅhCÌÕiTé‹N^ãßhRù™kDãÒyXâß%\x18‡ÅlSáÔ#RáÔlC¥Ş\x7fXêòePÿá\x7f^ıÂ$;äÂNDşÅb\x5cäËhU­Œ-Wìİ~T‡ÔcU¤»yPïİh\x1fäß~TÿÅ%rÿŞz_£òb_ãÔnEäŞcB¡‘nYìÃLUéÔirâßc\x18‡ÔcU‡ÔcU‡"
-local __k = 49
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitCustomization (auto-split)
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local RunService = E.RunService
+local isKiller = E.isKiller
+local isSettingActive = E.isSettingActive
+return function()
+local origCharProps = {}
+local isCustomized = false
+local function restoreCharacter()
+for part, props in pairs(origCharProps) do
+if part and part.Parent then
+pcall(function()
+part.Color = props.Color
+part.Material = props.Material
+part.Transparency = props.Transparency
+end)
 end
-local __f, __e = loadstring(table.concat(__t), "=ca07")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+end
+table.clear(origCharProps)
+isCustomized = false
+end
+Crown.RestoreCharacter = restoreCharacter
+local custMaterials = {
+[1] = Enum.Material.SmoothPlastic,
+[2] = Enum.Material.Neon,
+[3] = Enum.Material.ForceField,
+[4] = Enum.Material.Glass,
+}
+local charPartsCache, charPartsChar, charPartsAt, charPartsAcc = nil, nil, 0, nil
+local charConn = RunService.RenderStepped:Connect(function()
+if isKiller(LocalPlayer) then
+if isCustomized then
+restoreCharacter()
+end
+return
+end
+local customizerEnabled = Crown.Settings["Player Customizer_Enabled"] == true
+if not customizerEnabled and not isCustomized then
+return
+end
+local char = LocalPlayer and (LocalPlayer.Character or workspace:FindFirstChild(LocalPlayer.Name))
+if not char then
+return
+end
+if customizerEnabled then
+isCustomized = true
+local isRainbow = isSettingActive("Player Customizer", "Rainbow") == true
+local transVal = tonumber(Crown.Settings["Player Customizer_Body Transparency"]) or 0
+local trans = math.clamp(transVal / 100, 0, 1)
+local matIdx = Crown.Settings["Choice_SmoothPlastic_Neon_ForceField_Glass"] or 1
+local chosenMat = custMaterials[matIdx] or Enum.Material.SmoothPlastic
+local affectAcc = isSettingActive("Player Customizer", "Apply To Accessories")
+local finalColor
+if isRainbow then
+local speed = tonumber(Crown.Settings["Player Customizer_Rainbow Speed"]) or 5
+local hue = (tick() * (speed / 5)) % 1
+finalColor = Color3.fromHSV(hue, 0.9, 1.0)
+else
+finalColor = Color3.fromRGB(255, 255, 255)
+local cv = Crown.Settings["Player Customizer_Body Color Tint_Color"]
+if typeof(cv) == "Color3" then
+finalColor = cv
+elseif type(cv) == "table" and #cv >= 3 then
+finalColor = Color3.new(cv[1], cv[2], cv[3])
+end
+end
+local nowC = os.clock()
+if charPartsChar ~= char or charPartsAcc ~= affectAcc or not charPartsCache or (nowC - charPartsAt) > 0.5 then
+charPartsChar, charPartsAcc, charPartsAt = char, affectAcc, nowC
+charPartsCache = {}
+for _, child in ipairs(char:GetChildren()) do
+if child:IsA("BasePart") then
+local lName = child.Name:lower()
+if
+child.Name ~= "HumanoidRootPart"
+and child.Name ~= "RootPart"
+and not child.Name:find("Root")
+and not lName:find("inter")
+and not lName:find("hitbox")
+and not lName:find("collider")
+and not lName:find("sensor")
+and not lName:find("prompt")
+then
+charPartsCache[#charPartsCache + 1] = child
+end
+elseif affectAcc and child:IsA("Accessory") then
+local handle = child:FindFirstChildWhichIsA("BasePart")
+if handle and handle.Name ~= "HumanoidRootPart" then
+charPartsCache[#charPartsCache + 1] = handle
+end
+end
+end
+end
+for i = 1, #charPartsCache do
+local part = charPartsCache[i]
+if part.Parent then
+if not origCharProps[part] then
+origCharProps[part] = { Color = part.Color, Material = part.Material, Transparency = part.Transparency }
+end
+if part.Color ~= finalColor then
+part.Color = finalColor
+end
+if part.Material ~= chosenMat then
+part.Material = chosenMat
+end
+if part.Transparency ~= trans then
+part.Transparency = trans
+end
+end
+end
+else
+if isCustomized then
+restoreCharacter()
+end
+end
+end)
+table.insert(Crown.Connections, charConn)
+if LocalPlayer then
+local charAddedConn = LocalPlayer.CharacterAdded:Connect(function()
+table.clear(origCharProps)
+isCustomized = false
+end)
+table.insert(Crown.Connections, charAddedConn)
+end
+end

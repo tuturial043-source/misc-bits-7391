@@ -1,15 +1,459 @@
--- chunk a15 (v32) | 11654 bytes
-local __s = "µ+x\x14QÅ“æõi<3tãâæÑh12Kö·©ş&p'mò·ëëv4/l¯Òª÷e9*8Ãøû¸(vh\x12ê·¥ùjx\x05wô½íox{8Ãö…÷t=\x01mïÒª÷e9*8Åª©ïhx{8Ãö…êi/(\x12ê·¥ùjx\x0awå¹ªÈj9?}ôøû¸Cv\x0awå¹ªÈj9?}ôÒª÷e9*8Ö´§ác*58»øƒ¶V4'aãªµ’j7%yêø•ût=#vÁ­¯¸;x\x036Õ»´ıc6\x01mïÒª÷e9*8ï«ñj4#j¦åæİ(15Sï´ªıtR*wå¹ª¸o+\x15}ò¬¯öa\x19%lï®£¸;x\x036ï«•ır,/vá™¥ìo.#\x12ê·¥ùjx2wç«²Õu?f%¦èìi95lË«¡’t=2mô¶æşs6%lï·¨°/R*wå¹ª¸r*'{í½¢Ôg:#tõøû¸u=2uã¬§ìg:*}®£»´&#fGÙµ©ücx{8¤³ä¸{qLté»§ô&4'zã´…÷h6#{ò±©öux{8õ½²õc,'lçºªı.#;4¦£æÇY5)|ãøû¸$3d8ûñÌôi;'t¦±µÍv<'lï¶¡Ìc 28»ø ùj+#\x12ê·¥ùjx mè»²ñi6fqõ›´÷q6\x13Q®·¤ò/R/~¦¶©ì&7$r¦¬®ıhR4}ò­´ö&,4mãÒ£öbR/~¦‹¥êc=(_ó±æùh<f0éº¬¸;efKåª£ıh\x1f3q¦·´¸i:,\x22Ï«‚ıu;#vâ¹¨ìI>nKåª£ıh\x1f3q¯ñæìn=(\x12ô½²ít6flô­£’c6\x22\x12ï¾ÌÛt71v¨Ÿ®÷u,\x05wè¬§ñh=48ç¶¢¸.7$r¦åû¸E*)oèöği+2[é¶²ùo6#j¦·´¸i:,\x22Ï«‚ıu;#vâ¹¨ìI>n[ô·±ö(\x1f.wõ¬…÷h,'qè½´±/R2pã¶Ìêc,3jèø²ês=L}è¼Ìêc,3jèø ùj+#\x12ã¶¢’j7%yêø íh;2qé¶æıu;'hãˆ§ìr=4v®«²ê/R/~¦¶©ì&+2j¦·´¸u,48»åæº$x2pã¶Ìêc,3jèøäº\x0c=(|Œª£ìs*(8®«²ê<?5mäğä°]}n=¯ıè½#}m=«ıì½9}\x1d=Ûı˜½\x22\x05o:ªøä½#}w:¯ñÌıh<Lté»§ô&>3vå¬¯÷hx+yí½„÷s6\x22}âˆ§ìr=4v®¶§õc\x0b2j¯Ò¯ş&6)l¦¶§õc\x0b2j¦·´¸%6'uã‹²ê&df*¦¬®ıhR4}ò­´ö&6/tŒ½¨ü\x0c4){ç´æìt1+uã¼æ¥&6'uã‹²ê<5'lå°îºX}52®öë±#+l<¤ñÌñ`x(wòø²êo5+}âø©ê&{2jïµ«ıbxz8´ø²ğc6Ljã¬³êhx(qêÒ£öbR*wå¹ª¸c+%yö½¢¸;x#kå¹¶ıV92lãª¨°r*/uë½¢±\x0c4){ç´æûox{8ã«¥ùv=\x22\x22á«³ú.zcy¤ôæşs6%lï·¨°eqLjã¬³êhx5lô±¨ÿ(>)jë¹²°$\x03ck£«›º*x%\x22ê·±ıtpo4¦»üív(#j®ñï’c6\x221Œ´©ûg4fkò¹´ìu\x0f)jâøû¸r*/uë½¢¢u-$0·ôæ©/b+yò»®°$}1:¯ø¸¥&6/tŒ´©ûg4f}è¼µÏi*\x228»ø²êo5+}ââµídpk)ªøë©/b+yò»®°$}1:¯ø¸¥&6/tŒ´©ûg4fhç¬²ıt6f%¦»¯’o>fkò¹´ìu\x0f)jâø²ğc6Lhç¬²ıt6f%¦úãş]}1E¤øè¶&('lò½´ö\x0c=(|Œ± ¸c6\x22kÑ·´ü&,.}èÒ¶ùr,#jèøû¸v92lãª¨¸(vf:£¾½Q\x05d\x12ã¶¢’t=2mô¶æèg,2}ô¶Ìıh<Lté»§ô&>3vå¬¯÷hx%pã»­Ñu\x13/tê½´°v4'aãªï’o>fvé¬æèj9?}ôø²ğc6Ljã¬³êhx yê«£’c6\x22\x12ï¾æñu\x13/tê½´°v4'aãªï¸r0#vŒª£ìs*(8òª³ı\x0c=(|Œ´©ûg4f{î¹´¸;x6tç¡£ê(\x1b.yô¹¥ìc*Lqàø¥ğg*flî½¨’o>f{î¹´¢A=2Yò¬´ñd-2}®ú”÷j=d1¦åû¸$\x13/tê½´º&748å°§ê<\x1f#lÇ¬²êo:3lãğäÑu\x13/tê½´º/x{%¦¬´ícx2pã¶Ìêc,3jèø²ês=L}è¼Ìñ`R%pçªüŞo6\x22^ïªµìE0/tâğäÕi*6pã¼ñj4#j¤ñÌ÷tx%pçªüŞo6\x22^ïªµìE0/tâğäÓo4*}ô‹¥êo(2:¯Ò©ê&;.yôâ€ñh<\x00qô«²Ûn1*|®úñj4#jÔ·©ì$qLlî½¨’t=2mô¶æìt-#\x12ã¶¢’c6\x22\x12ï¾æèj9?}ôâır\x192lô±¤ír=n:Ô·ªı$qf%»øäÓo4*}ôúæ÷tx6tç¡£ê<\x1f#lÇ¬²êo:3lãğäÑu\x13/tê½´º/x{%¦¬´ícx2pã¶Ìêc,3jèø²ês=L}è¼Ìêc,3jèø ùj+#\x12ã¶¢’j7%yêø íh;2qé¶æÿc,\x07{ò±°ıR94\x7fã¬–ùr,#jè«î±\x0c4){ç´æìg*!}ò•©ücx{8Åª©ïhv\x15}ò¬¯öa+\x1d:Õ¨©÷`x\x08yë½µÇR94\x7fã¬æÛg,#\x7féª¿º[x)j¦ú‡ôjzLté»§ô&*#hê¹¥ık=(l¦åæÛt71v¨‹£ìr1(\x7fõƒäËv7)~¦–§õc+\x19Kö·©şc<fVçµ£º[x)j¦ú…ğg56qé¶ä’o>fjã¨ªùe=+}è¬æ¥;xd:¦¬®ıhR4}ö´§ûc5#vòøû¸$\x1b.yë¨¯÷hzL}è¼Ìôi;'t¦»³ër7+Qè¨³ì&ef[ô·±ö(\x0b#lò±¨ÿu\x03dKö·©ş&\x16'uã«™Ûs+2wëø’ùt?#l¤…æ÷txd:Œ´©ûg4fjç¯ˆùk=5Tï«²¸;x=eŒ´©ûg4f~ó¶¥ìo7(8ç¼¢Èj9?}ô–§õc+nh¯Ò¯ş&6)l¦¨æìn=(\x12ô½²ít6L}è¼Ìñ`x66È¹«ı&9(|¦û¶¶H9+}¦æû¸4x2pã¶Ììg:*}¨±¨ëc*20ô¹±Ög5#kÊ±µì*x66È¹«ı/R#vâÒ¯ş&(h\x5cï«¶ôg!\x08yë½æùh<f;öö‚ñu(*yÿ–§õcxx%¦êæùh<fh¨œ¯ëv4'aÈ¹«ı&&{8ööˆùk=flî½¨’r9$tãö¯öu=4l®ª§ïH9+}õ”¯ërtfh¨œ¯ëv4'aÈ¹«ı/R#vâÒ£öbR/~¦»³ër7+Qè¨³ì&&{8¤úæùh<f;å­µìi5\x0fvö­²¸8ef*¦¬®ıhR2yä´£¶o65}ô¬îêg/\x08yë½µÔo+24¦»³ër7+Qè¨³ì/R#vâÒ¯ş&,'já½²Õi<#8»åæºG4*:¦¬®ıhR wôø™´&(fqèø¯èg14k®ˆªù\x7f=4k¼Ÿ£ìV4'aãªµ°/qf|éÒ§üb\x08*yÿ½´Ög5#k®¨ï’c6\x22\x12ã´µıo>flçª¡ır\x15)|ãøû¥&z\x0dqê´£ê$x2pã¶Ìşi*fGªø¶¸o6fqö¹¯êup\x16tç¡£êub\x01}òˆªù\x7f=4k®ñï¸b7Lqàø¥ğc;-Qõ“¯ôj=40öñæìn=(\x12ç¼¢Èj9?}ô–§õc+nh¯Ò£öbR#vâÒ£ôu=/~¦¬§êa=2Ué¼£¸;ef:Õ­´îo.)jõúæìn=(\x12à·´¸Ytfh¦±¨¸o('qô«îÈj9?}ô«üßc,\x16tç¡£êupo1¦¼©’o>fvé¬æûn=%sÏ«ñj4#j®¨ï¸r0#vŒ¹¢üV4'aãªˆùk=50öñÌıh<L}è¼Ìıj+#qàø²ùt?#lË·¢ı<>/vâğä½.\x01)m£ñä±&,.}èÒ§üb\x08*yÿ½´Ög5#k®”©ûg4\x16tç¡£ê/R#tõ½Ìôi;'t¦µ§ìe0#|¦åæşg45}Œ¾©ê&\x07j8öø¯ö&16yïªµ°V4'aãªµ¢A=2Hê¹¿ıt+n1¯ø¢÷\x0c1 8ööˆùk=|té¯£ê.qf%»ø²ùt?#lË·¢ı<4)oãªî±&748öö‚ñu(*yÿ–§õcb*wñ½´°/x{%¦¬§êa=2Ué¼£¢j71}ôğï¸r0#vŒ¹¢üV4'aãªˆùk=50öñÌõg,%pã¼æ¥&,4mãÒ¤êc9-\x12ã¶¢’c6\x22\x12ï¾æöi,fuç¬¥ğc<fyè¼æìg*!}ò•©ücx8%¦úä¸g6\x228ò¹´ÿc,\x0bwâ½ææ;xdVé¶£º&9(|¦û²ùt?#lË·¢ı&f{8´ø²ğc6Llçºªı(1(kãª²°t91Vçµ£ëJ15lªø²ùt?#lË·¢ı/R#vâÒ£öbR2yä´£¶u74l®ª§ïH9+}õ”¯ërtf~ó¶¥ìo7(0çôæú/R4}ò­´ö&{'8¸øåú\x0c=(|¯Òª÷e9*8ö¹²ìc*(k¦åæã{R*wå¹ª¸u=#vÖ¹²ìc*(k¦åæã{R wôø™´&6'uã‹²ê&1(8ï¨§ñt+njç¯ˆùk=5Tï«²±&<)\x12ê·¥ùjx6yòøû¸k9-}Ä·³öb=\x22Hç¬²ıt6nvçµ£Ër*o\x12ï¾æèg,fyè¼æöi,fkã½¨Èg,2}ô¶µÃv92E¦¬®ıhR5}ã¶–ùr,#jè«èg,\x1b8»ø²ês=Llçºªı(1(kãª²°v92lãª¨ë*x6yòñÌıh<L}è¼Ìêc,3jèø¶ùr,#jè«ê¸t=6tç»£õc62\x12ã¶¢’j7%yêø íh;2qé¶æës:5lï¬³ìc\x0c#`òğ´ùq\x0c#`òôæìg*!}òˆ§ìr=4võôæêc(*yå½«ıh,o\x12ï¾æöi,fjç¯’ı~,fwôø´ùq\x0c#`òøû¥&zd8éªæöi,flçª¡ır\x08'lò½´öux)j¦û²ùt?#lÖ¹²ìc*(k¦åû¸6x2pã¶Ìêc,3jèø´ùq\x0c#`òÒ£öbR*wå¹ª¸t=5mê¬æ¥&*'oÒ½¾ì\x0c4){ç´æèj9%}î·ªüc*58»ø½å\x0c4){ç´æìi3#vÅ·³örx{8¶Ò ÷tx\x194¦¨§ì&1(8ï¨§ñt+nlçª¡ır\x08'lò½´öuqf|éÒ¯ş&('l¦¹¨ü&('l¦¦û¸$zflî½¨’t=5mê¬æ¥&*#kó´²¢a+3z®¨§ì*x mè»²ñi6n1Œ¬©óc6\x05wó¶²¸;x2wí½¨Ûi-(l¦óæ©\x0c4){ç´æìi3#v¦åæër*/váö ÷t5'l®úš©Y\x07\x15HÉ—€Ç#<\x19GÚéä´&,)sã¶…÷s621Œ¨ªùe=.wê¼£êu\x032wí½¨Å&efjã¨ªùe=+}è¬Ìêc,3jèø²÷m=(\x12ã¶¢±\x0c=(|Œ½¨ü\x0c1 8ò·­ıh\x1b)mè¬æ¦&hflî½¨’`748ò·­ıhtfjã¨æñhx6yïªµ°v4'{ã°©ôb=4k¯ø¢÷\x0c*#kó´²¸;x4}õ­ªì<?5mäğ²÷m=(4¦¾³öe,/wèğï’t=2mô¶æêc(L}è¼ï’c6\x22\x12ã¶¢’t=2mô¶æêc+3tòÒ£öbR*wå¹ª¸`-({ò±©ö&(4wå½µëR=>lÉº¬ıe,nwä²ê¸r94\x7fã¬–ùr,#jè«ê¸t=61Œ± ¸h728éº¬¸i*fvé¬æ÷d2hHçª£örx2pã¶Ìêc,3jèÒ£öbR/~¦±µÛt71vÓ‘î÷d2o8ò°£ö\x0c*#lóª¨’c6\x22\x12ï¾æöi,f0éº¬¢O+\x070¤Œ£àr\x14'zã´ä±&748éº¬¢O+\x070¤Œ£àr\x1a3lò·¨º/x)j¦·¤ò<\x115Y®ú’ı~,\x04wşúï±&,.}èÒ´ır-4vŒ½¨ü\x0c1 8è·²¸r94\x7fã¬–ùr,#jè«æ÷tx(wòø´ıvx2pã¶Ììg*!}òˆ§ìr=4võôæêc(f%¦¿£ìG;2qğ½’ùt?#lÖ¹²ìc*(k®ñÌıh<Lqàø¨÷rx2yô¿£ìV92lãª¨ë&748¥¬§êa=2Hç¬²ıt658»åæ¨&,.}èÒ´ır-4vŒ½¨ü\x0c1 8òª§ûm=\x22Tçº£ôu\x03)zì…æ¥;x(qêø²ğc6Llô¹¥óc<\x0ayä½ªë]7$rÛøû¸i:,6Ò½¾ì\x0c=(|Œ´©ûg4fzç«£ôo6#8»ø²êg;-}â”§úc45Céº¬Å&748éº¬¶R=>lŒ´©ûg4flçª¡ır\x0c#`òøû¸u-$kò±²ír=\x12}ş¬îúg+#tï¶£´&,'já½²Èg,2}ô¶µ´&*#h¯Ò¯ş&7$r¨Œ£àrx8%¦¬§êa=2Lã ²¸r0#vŒ±µÍv<'lï¶¡Ìc 28»ø²ês=Lhå¹ªô.>3vå¬¯÷hpo\x12éº¬¶R=>l¦åæìg*!}òŒ£àrR#vâñÌñu\x0d6|ç¬¯öa\x0c#`òøû¸`9*kãÒ£öbR/~¦¶©ì&4'zã´…÷h6#{ò±©öu\x03)zì…æìn=(\x12ê¹¤ıj\x1b)vè½¥ìo7(kİ·¤ò[x{8éº¬¢A=2Hô·¶ıt,?[î¹¨ÿc<\x15qá¶§ô.z\x12}ş¬ä±<\x1b)vè½¥ì.>3vå¬¯÷hpo\x12ï¾æñu\x0d6|ç¬¯öa\x0c#`òø²ğc6Ljã¬³êhR#vâÒ¯ş&6)l¦±µËc,2qè¿‡ûr10}®ú•èi7 8È¹«ıuzj8¤‹¶÷i>fVçµ£ëY\x1d(yä´£ü$qflî½¨’t=2mô¶Ìıh<Lqàø¯ëE*)oè°i:,1¦¬®ıhR4}ò­´ö\x0c=(|Œ´©ûg4f{óª´ıh,\x12}ş¬æ¥&7$r¨Œ£àrR*wå¹ª¸e-4jã¶²Èg,54¦»³êt=(lÔ½¶¸;x!}ò™¥ìo.#Lçª¡ır\x08'lò½´öupo\x12ï¾æûs*4}è¬”ıvx'vâø¥ít*#vòŠ£è&&{8¤úæùh<fvé¬æûs*4}è¬’ı~,|~ï¶¢°e-4jã¶²Êc(j8·ôæìt-#1¦¬®ıhR2jç»­ıb\x14'zã´µÃi:,E¦åæûs*4}è¬’ı~,L}è¼Ìôi;'t¦¶£ïR 28»øµíd+2qò­²ıR=>l®¬´ùe3#|Ê¹¤ıj+\x1dwä²›¸i*fwä²èÌc 24¦»³êt=(lÖ¹²ë*x%môª£ör\x0a#h¯Ò¯ş&7$r¨Œ£àrx8%¦¶£ïR 28ò°£ö\x0c15Mö¼§ìo6!Lã ²¸;x2jó½Ìèe9*t®¾³öe,/wèğï’i:,6Ò½¾ì&efvã¯’àrR#vâñÌñu\x0d6|ç¬¯öa\x0c#`òøû¸`9*kãÒ£öbR#vâñÌıh<L}è¼Ìôi;'t¦¾³öe,/wèøµïc=6[é¶²ùo6#j®»©ör9/vãªê¸r94\x7fã¬–ùr,#jè«ê¸t=61Œ± ¸h728å·¨ìg1(}ôø©ê&15[ô·±öS\x11n{é¶²ùo6#j¯ø²ğc6Ljã¬³êhR#vâÒ²ùt?#lÖ¹²ìc*(k¦åæìg*!}òˆ§ìr=4võø©ê&?#lÇ»²ñp=\x12yô¿£ìV92lãª¨ë.qLhå¹ªô.>3vå¬¯÷hpo\x12à·´¸Ytf|ã«¥¸o6fqö¹¯êup%wè¬§ñh=4\x22Á½²Üc+%}è¼§ör+n1¯ø¢÷\x0c1 \x12è·²¸o+\x05jé¯¨ÍOp\x22}õ»ï¸g6\x228®¼£ëeb\x0fkÇğäÌc 2Tçº£ô$qfwôø¢ıu;|Qõ™îºR=>lÄ­²ìi6d1¦·´¸b=5{¼‘µÙ.z\x12}ş¬„÷~zo1Œ¬®ıhR6jé»£ëu\x0c#`ò—¤òc;20â½µû*x2yô¿£ìV92lãª¨ë*x4}öñÌıh<L}è¼Ìıh<o\x12ã¶¢’j7%yêø íh;2qé¶æês6\x00mê´•ïc=60¯Ò¯ş&6)l¦±µËc,2qè¿‡ûr10}®ú•èi7 8È¹«ıuzj8¤‹¶÷i>fVçµ£ëY\x1d(yä´£ü$qflî½¨’t=2mô¶Ìıh<Lté»§ô&,'já½²Èg,2}ô¶µ´&*#h¦åæÿc,\x07{ò±°ıR94\x7fã¬–ùr,#jè«î±\x0c1 8è·²¸r94\x7fã¬–ùr,#jè«æ÷txelçª¡ır\x08'lò½´öux{%¦èæìn=(\x12ô½²ít6L}è¼Ìôi;'t¦«¶÷i>\x01mïøû¸o+\x15}ò¬¯öa\x19%lï®£°$\x0b6wé¾æÖg5#k¤ôæºV4'aãªíox`8Ï¶ëßg5#8Î‚º/x8%¦¾§ôu=Lté»§ô&+6wé¾’ùa+f%¦±µËc,2qè¿‡ûr10}®ú•èi7 8È¹«ıuzj8¤—°ıt0#yâøˆùk=2yá«ä±&&{8à¹ªëcR*wå¹ª¸u()wà›©êcx{8ï«•ır,/vá™¥ìo.#0¤‹¶÷i>fVçµ£ë$tf:Å·´ıA-/8Ê½§üc*$wçª¢º/x8%¦¾§ôu=Lqàøµèi7 _ó±æìn=(\x12ê·¥ùjx6\x7f¦åæÔi;'tÖ´§ác*|^ï¶¢Şo*5lÅ°¯ôb\x17 [ê¹µë.z\x16tç¡£êA-/:¯Ò¯ş&(!8ò°£ö\x0c+1}ã¨…÷h,'qè½´°v?j8ò¹´ÿc,\x16yò¬£êh+j8ô½¶±\x0c=(|Œ½¨ü\x0c1 8õ¨©÷`\x0c'\x7fõø²ğc6Lhå¹ªô.>3vå¬¯÷hpo\x12à·´¸Ytfh¦±¨¸o('qô«îÈj9?}ô«üßc,\x16tç¡£êupo1¦¼©’j7%yêø¥ğg*f%¦¨èÛn94yå¬£ê\x0c1 8å°§ê&,.}èÒ ÷tx\x194¦¼£ëex/v¦±¶ùo*50å°§ê<\x1f#lÂ½µûc6\x22yè¬µ°/qf|éÒ¯ş&<#kåâëGpdZï´ªúi94|Á­¯º/x)j¦¼£ëeb\x0fkÇğäËs* yå½íozo8ò°£ö\x0c+1}ã¨…÷h,'qè½´°b=5{ªø²ùt?#lÖ¹²ìc*(kªø´ıvqL}è¼Ìıh<L}è¼Ìıh<L}è¼ï’c6\x22\x12ï¾æëv7)~Å·´ı&,.}èÒ¶ûg4*0à­¨ûr1)v®ñÌşi*fGªø¥ğo4\x228ï¶æñv9/jõğ…÷t=\x01mïâır\x1b.qê¼´ıhpo1¦¼©’o>fvé¬æñu\x1b4wñ¶“Ñ.;.qê¼ï¸r0#vŒ«±ıc(\x05wè¬§ñh=40å°¯ôbtflçª¡ır\x08'lò½´öutfjã¨ï’c6\x22\x12ã¶¢’c6\x221Œ½¨ü\x0c=(|Œ´©ûg4f~ó¶¥ìo7(8ô½µìi*#Yê´‰êo?/vç´’ı~,50¯Ò¯ëS(\x22yò±¨ÿR=>l¦åæìt-#\x12à·´¸i:,4¦·´ña\x0c#`òø¯ö&('qô«îìt9%sã¼Šùd=*k¯ø¢÷\x0c1 8éº¬¸g6\x228éº¬¶V94}è¬æùh<fvé¬æñu\x1b4wñ¶“Ñ.7$r¯ø²ğc6Lhå¹ªô.>3vå¬¯÷hpo\x12éº¬¶R=>l¦åæ÷t1!Lã ²’c6\x221Œ½¨ü\x0c=(|Œ±µÍv<'lï¶¡Ìc 28»ø ùj+#\x12òª§ûm=\x22Tçº£ôux{8õ½²õc,'lçºªı.#;4¦£æÇY5)|ãøû¸$3d8ûñÌıh<Lté»§ô&(!Pé·­ıbx{8è±ª’j7%yêø íh;2qé¶æği7-Hê¹¿ıt\x1f3q®¨¡±\x0c1 8è·²¸v?fwôø¶ÿN7)sã¼æ¥;x6\x7f¦¬®ıhR4}ò­´ö\x0c=(|Œ¨¡Ği7-}âøû¸v?Lté»§ô&(![é¶¨¸;x6\x7f¨œ£ëe=(|ç¶²Ùb<#|¼›©öh=%l®¾³öe,/wèğ¢ıu;o\x12ï¾æöi,fqõ‹£ìr1(\x7fÇ»²ñp=n:Õ¨©÷`x\x08yë½µº*xdKö·©ş&\x16'uã«™İh9$tã¼ä±&,.}èÒ´ır-4vŒ½¨ü\x0c1 8ï«•ır,/vá™¥ìo.#0¤‹¶÷i>fVçµ£ë$tf:Ö´§ác*\x01mïøà¸O6k_çµ£¸N\x0d\x02:¯øû¥&>'tõ½æìn=(\x12ô½²ít6L}è¼Ìñ`x/kÅª©ïh\x0d\x0f0â½µû/x2pã¶Ìêc,3jèÒ£öbR/~¦¼£ëeb\x0fkÇğäÌc 2Tçº£ô$qfwôø¢ıu;|Qõ™îºR=>lÄ­²ìi6d1¦·´¸b=5{¼‘µÙ.z\x12}ş¬„÷~zo8ò°£ö\x0c,'kíö¢ı`=40à­¨ûr1)v®ñÌèt7%}õ«’ı~,\x09zì½¥ì.<#kåñÌıh<o\x12ã¶¢’c6\x221Œ¬§új=hqè«£êrp\x05jé¯¨¶E7(vã»²ñi654¦¨¡Ûi6(1Œ½¨ü\x0c4){ç´æı~15lï¶¡Èax{8Ê·¥ùj\x08*yÿ½´¸g6\x228Ê·¥ùj\x08*yÿ½´¢@1(|À±´ër\x1b.qê¼‰şE4'kõğäÈj9?}ôŸ³ñ$qLqàø£ào+2qè¿–ÿ&,.}èÒ®÷i3\x16tç¡£êA-/0ã ¯ër1(\x7fÖ¿ï’c45}ï¾æÔi;'tÖ´§ác*flî½¨’r9$tãö¯öu=4l®Ò…êi/(6Å·¨öc;2qé¶µ´\x0c\x14){ç´–ôg!#j¨›®ñj<\x07|â½¢¢E7(vã»²°`-({ò±©ö.;.1Œ± ¸e0fyè¼æûnb\x0fkÇğäÈj9?}ôŸ³ñ$qflî½¨’n7)sÖ´§ác*\x01mïğ¥ğ/R#vâÒ£öbqL1Œ½¨ü\x0c4){ç´æşs6%lï·¨¸n7)sÅ°§êg;2}ôğ¥ğg*o\x12ï¾æöi,f{î¹´¸r0#vŒª£ìs*(\x12ã¶¢’o>Lqõ‹£ìr1(\x7fÇ»²ñp=n:Õ¨©÷`x\x08yë½µº*xdKö·©ş&\x16'uã«™İh9$tã¼ä±\x0c9(|¦±µËc,2qè¿‡ûr10}®ú•èi7 8È¹«ıuzj8¤—°ıt0#yâøˆùk=2yá«ä±&&{8à¹ªëcR2pã¶Ììg+-6â½ ıtp mè»²ñi6n1Œ¾©ê&\x07j8â½µû&1(8ï¨§ñt+n{î¹´¢A=2\x5cã«¥ıh<'vò«î±/x\x22wŒ± ¸b=5{¼‘µÙ.z\x04qê´¤÷g*\x22_ó±ä±&748â½µû<\x115Y®ú•ít>'{ãŸ³ñ$qflî½¨’u/#}ö›©ör9/vãªîüc+%1Œ½¨ü\x0c=(|Œ½¨ü/R#vâÒª÷e9*8å°§êE7(v¦åæûn946Â½µûc6\x22yè¬‡üb=\x22\x22Å·¨öc;20à­¨ûr1)v®¼£ëeqLqàø¨÷rx/kÕ½²ìo6!Yå¬¯îcpdKö·©ş&\x16'uã«ä´&z\x15hé· ¸H9+}õ‡ƒög:*}âúï¸r0#vŒª£ìs*(\x12ã¶¢’o>fqõ‹£ìr1(\x7fÇ»²ñp=n:Õ¨©÷`x\x08yë½µº*xdWğ½´ğc9\x228È¹«ır9!k¤ñæ¥;x yê«£¸r0#vŒª£ìs*(\x12ã¶¢’o>f|ã«¥¢O+\x070¤š¯ôj:)yô¼íozo8éªæüc+%\x22Ï«‡°$\x0b3jà¹¥ıA-/:¯ø²ğc6Llç«­¶b= }ôğ íh;2qé¶î±\x0c+1}ã¨…÷h,'qè½´°b=5{¯Ò£öbqL}ê«£ñ`x\x22}õ»üÑu\x19n:Ò½¾ìJ9$}êúï¸i*f|ã«¥¢O+\x070¤Œ£àr\x1a3lò·¨º/x)j¦¼£ëeb\x0fkÇğäÌc 2Zé ä±&,.}èÒ¯ş&<#kåâ€ñh<\x00qô«²Ùh;#kò·´×`\x1b*yõ«îºD1*tä·§êb\x1f3q¤ñæ÷tx\x22}õ»üŞo6\x22^ïªµìG6%}õ¬©êI>\x05tç«µ°$\x0b3jà¹¥ıA-/:¯ø²ğc6Llç«­¶b= }ôğ íh;2qé¶î±\x0c(4wå½µëR=>lÉº¬ıe,n|ã«¥±\x0c=(|¯Ò£öbR#vâÒ£öbqLlçºªı(1(kãª²°E*)oèö…÷h6#{ò±©öutf{î¹´Ûi6(1Œ½¨ü\x0c4){ç´æşs6%lï·¨¸n7)sÖ´§ác*nh¯Ò¯ş&6)l¦¨æìn=(\x12ô½²ít6L}è¼Ìñ`x66Å°§êg;2}ôø²ğc6Lpé·­Ûn94yå¬£ê.(h[î¹´ùe,#j¯Ò£öbR*wå¹ª¸v\x1b.yô›©öhx{8öö…ğg*'{ò½´Ùb<#|¼›©öh=%l®°©÷m\x1b.yô¹¥ìc*o\x12ò¹¤ôcv/võ½´ì.\x1b4wñ¶èÛi6(}å¬¯÷h+j8ö›®ùt\x1b)vèñÌıh<L~éªæÇ*x68ï¶æñv9/jõğ–ôg!#jõâır\x08*yÿ½´ë.qo8â·Ìği7-Hê¹¿ıtp61Œ½¨ü\x0c4){ç´æèG<\x22}â›©öhx{8Ö´§ác*56Ö´§ác*\x07|â½¢¢E7(vã»²°n7)sÖ´§ác*o\x12ò¹¤ôcv/võ½´ì.\x1b4wñ¶èÛi6(}å¬¯÷h+j8ö™¢üc<\x05wè¶ï’v;'têğ íh;2qé¶î±\x0c4){ç´æûi*#[é¶¨¸;x\x05wô½íov\x02}õ»£öb9(lÇ¼¢ıbb\x05wè¶£ûrp mè»²ñi6n|ã«¥±\x0c1 8è·²¸o+\x15}ò¬¯öa\x19%lï®£°$\x0b6wé¾æÖg5#k¤ôæºU()wàøˆùk=5GÃ¶§új=\x22:¯ø²ğc6Ljã¬³êhR#vâÒ¯ş&15Kã¬²ñh?\x07{ò±°ı.z\x15hé· ¸H9+}õúê¸$\x1b)jãŸ³ñ&\x14#yâ½´úi94|¤ñæ¥;x yê«£¸r0#vŒª£ìs*(\x12ã¶¢’o>fqõ›´÷q6\x13Q®¼£ëeqflî½¨’t=2mô¶Ìıh<Lqàø¢ıu;|Qõ™îºR=>lÊ¹¤ıjzo8éªæüc+%\x22Ï«‡°$\x0c#`òš³ìr7(:¯ø©ê&<#kåâëGpdLã ²Úi d1¦¬®ıhR2yõ³èüc>#j®¾³öe,/wèğï’v*){ã«µÌc 2Wä²£ûrp\x22}õ»ï’c6\x221Œ½¨ü\x0c=(|¯Ò²ùd4#6ï¶µıt,n[ô·±ö(\x1b)vè½¥ìo7(kªø¥÷t=\x05wè¶ï’c6\x221Œ¾³öe,/wèø…êi/(6Ò·¡ÿj=\x08yë½•èi7 }ôğµìg,#1Œ± ¸u,'lãø²ğc6Ljó¶€íj4\x15oã½¶°/R*wå¹ª¸r94\x7fã¬‹÷b=f%¦›´÷q6hKã¬²ñh?5C¤‹¶÷i>fVçµ£ëY\x0c'já½²¸E92}á·´á$\x05fwôøäÙj4d\x12ê·¥ùjx4}öøû¸E*)oèö•ır,/vá«ºU()wàøˆùk=5GÕ¨©÷`=\x228È¹«ı$\x05fwôøäÛn9+hï·¨º\x0c,)yõ¬‹ëapL:È¹«ı&\x0b6wé¾£ê&\x19%lï®£º*R5lô±¨ÿ(>)jë¹²°$\x0c'já½²¸!}5?¦õø¸!}5?¦¹¥êi+58ç´ª¸S\x1156¤ôæìg*!}ò•©üctfjã¨ï´\x0cz\x0fvà·ä´\x0cjh-ŒñÌıj+#\x12ô½µìi*#Yê´‰êo?/vç´’ı~,50¯Ò²÷g+2Uõ¿îºH9+}¦‹¶÷i>#j¦œ¯ëg:*}âúê¸$\x0a#kò·´ıbx'têø¶ôg!#j¦¶§õc+fyåª©ëux\x13Qõöä´&z\x0fvà·ä´&jh(¯Ò£öbR#vâÒ íh;2qé¶æÛt71v¨‹£ìU()wà½´Ìg*!}ò›§ìc?)jÿğ¥ùrqLqàø¯ëU=2lï¶¡Ùe,/nãğäËv7)~¦–§õc+d4¦ú•èi7 8È¹«ıu\x07\x03vçºªıbzo8ò°£ö\x0c*#kò·´ıG4*Wô±¡ñh9*Lã ²ë.qLjó¶€íj4\x15oã½¶°/R#vâÒ£öbR mè»²ñi6f[ô·±ö(\x0d6|ç¬£Ûs+2wë‹¶÷i>\x12yô¿£ì.6'uãñÌñ`x/kÕ½²ìo6!Yå¬¯îcpdKö·©ş&\x16'uã«ä´&z\x15hé· ¸H9+}õ‡ƒög:*}âúï¸r0#vŒª£ër74}Ç´ª×t1!qè¹ªÌc 2k®ñÌês6\x00mê´•ïc=60¯Ò£öbR#vâÒ íh;2qé¶æÛt71v¨¶üg,#Kö·©şc<\x08yë½îög5#1Œ± ¸o+\x15}ò¬¯öa\x19%lï®£°$\x0b6wé¾æÖg5#k¤ôæºU()wàøˆùk=5GÃ¶§új=\x22:¯ø²ğc6Ljã«²÷t=\x07tê—´ña1(yêŒ£àr+n1Œª³ö@-*tÕ¯£ıvpo\x12ã¶¢’c6\x22\x12à­¨ûr1)v¦›´÷q6hJã¾´ıu0\x08yë½•èi7 qè¿î±\x0c*#kò·´ıG4*Wô±¡ñh9*Lã ²ë.qLjó¶€íj4\x15oã½¶°/R2wç«²Õu?n:È¹«ıux\x14}àª£ën=\x22:ªøäÊc+%yè¶£ü&9(|¦­¶üg,#|¦¹ªô&\x0d\x0f8è¹«ı&4'zã´µ¶$tf:Ï¶ ÷$tf*¨èï’c6\x22\x12à­¨ûr1)v¦›´÷q6hJã«£ìH9+}Õ¨©÷`1(\x7f®ñÌêc+2wô½‡ôj\x174qá±¨ùj\x0c#`ò«î±\x0c,)yõ¬‹ëapdVçµ£ë&\x0a#nãª²ıbzj8¤™ªô&+6wé¾£ü&4'zã´µ¸t=5léª£ü&,)8éª¯ÿo6't¦®§ôs=56¤ôæºO6 w¤ôæª(ho\x12ã¶¢’`-({ò±©ö&\x1b4wñ¶èÌc94|é¯¨Ëv7)~®ñÌêc+2wô½‡ôj\x174qá±¨ùj\x0c#`ò«î±\x0c>)j¦‡ê¸e7(v¦±¨¸v9/jõğªùd=*[é¶¨ıe,/wè«ï¸b7Lhå¹ªô.>3vå¬¯÷hpo\x12å·¨ö<\x1c/kå·¨öc;20¯Ò£öbqL}è¼Ìôg:#tÅ·¨öc;2qé¶µ¸;x5}òµ£ìg,'zê½îã{tfc¦‡™õi<#8»øäó$x;1Œ½¨ü\x0c=(|Œ"
-local __k = 152
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitSpoof (auto-split)
+local E = ...
+local CoreGui = E.CoreGui
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local Players = E.Players
+local ScreenGui = E.ScreenGui
+local isKiller = E.isKiller
+local isSettingActive = E.isSettingActive
+local toastMsg = E.toastMsg
+return function()
+local trackedLabels = setmetatable({}, { __mode = "k" })
+local labelConnections = setmetatable({}, { __mode = "k" })
+local isUpdatingText = false
+local function isCrownUI(obj)
+if not obj then
+return true
 end
-local __f, __e = loadstring(table.concat(__t), "=ca15")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+if ScreenGui and (obj == ScreenGui or obj:IsDescendantOf(ScreenGui)) then
+return true
+end
+if
+Crown.GhostContainer and (obj == Crown.GhostContainer or obj:IsDescendantOf(Crown.GhostContainer))
+then
+return true
+end
+return false
+end
+local function escapePattern(str)
+if not str or str == "" then
+return ""
+end
+return (str:gsub("([%(%)%.%%%+%-%*%?%[%]%^%$])", "%%%1"))
+end
+local function makeBoundedPattern(nameStr)
+if not nameStr or #nameStr < 2 then
+return nil
+end
+local trimmed = nameStr:match("^%s*(.-)%s*$")
+if not trimmed or #trimmed < 2 then
+return nil
+end
+local escaped = escapePattern(trimmed)
+local ci = escaped:gsub("%a", function(c)
+return string.format("[%s%s]", c:lower(), c:upper())
+end)
+local startsWord = trimmed:sub(1, 1):match("%w") ~= nil
+local endsWord = trimmed:sub(-1, -1):match("%w") ~= nil
+local pattern = ci
+if startsWord then
+pattern = "%f[%w]" .. pattern
+end
+if endsWord then
+pattern = pattern .. "%f[%W]"
+end
+return pattern
+end
+local function checkIsKiller(player)
+if not player then
+return false
+end
+if isKiller(player) then
+return true
+end
+local char = player.Character
+if char then
+if char:GetAttribute("Role") == "Killer" or char:GetAttribute("IsKiller") == true then
+return true
+end
+if
+char:FindFirstChild("MorphedKiller")
+or char:FindFirstChild("KillerScript")
+or char:FindFirstChild("KillerRoot")
+then
+return true
+end
+end
+if player:GetAttribute("Role") == "Killer" or player:GetAttribute("IsKiller") == true then
+return true
+end
+return false
+end
+local function getActiveTargetPatterns()
+local targetMode = Crown.Settings["Spoof Names_Target Category"] or "All"
+local replacement = Crown.Settings["Spoof Names_Spoofed Name"] or "Champion"
+if replacement == "" then
+replacement = "Champion"
+end
+local customInput = Crown.Settings["Spoof Names_Custom Target"] or ""
+local rawNamesList = {}
+local function addPlayerNames(p)
+if not p then
+return
+end
+if p.Name and #p.Name >= 2 then
+table.insert(rawNamesList, p.Name)
+end
+if p.DisplayName and #p.DisplayName >= 2 and p.DisplayName ~= p.Name then
+table.insert(rawNamesList, p.DisplayName)
+end
+end
+if customInput ~= "" and #customInput >= 2 then
+table.insert(rawNamesList, customInput)
+end
+if targetMode == "All" then
+for _, p in ipairs(Players:GetPlayers()) do
+addPlayerNames(p)
+end
+elseif targetMode == "Killer" then
+for _, p in ipairs(Players:GetPlayers()) do
+if checkIsKiller(p) then
+addPlayerNames(p)
+end
+end
+elseif targetMode == "Survivors" then
+for _, p in ipairs(Players:GetPlayers()) do
+if not checkIsKiller(p) then
+addPlayerNames(p)
+end
+end
+elseif targetMode:find("%(You%)") then
+addPlayerNames(LocalPlayer)
+else
+local matched = false
+for _, p in ipairs(Players:GetPlayers()) do
+if p.Name:lower() == targetMode:lower() or p.DisplayName:lower() == targetMode:lower() then
+addPlayerNames(p)
+matched = true
+break
+end
+end
+if not matched and targetMode ~= "" and targetMode ~= "None" and #targetMode >= 2 then
+table.insert(rawNamesList, targetMode)
+end
+end
+table.sort(rawNamesList, function(a, b)
+return #a > #b
+end)
+local patterns = {}
+local seenPatterns = {}
+for _, nameStr in ipairs(rawNamesList) do
+local pat = makeBoundedPattern(nameStr)
+if pat and not seenPatterns[pat] then
+seenPatterns[pat] = true
+table.insert(patterns, pat)
+end
+end
+return patterns, replacement
+end
+local function substituteText(rawText, targetPatterns, replacement)
+if not rawText or rawText == "" or not targetPatterns or #targetPatterns == 0 then
+return rawText
+end
+local result = rawText
+local placeholders = {}
+local tokenCount = 0
+for _, pat in ipairs(targetPatterns) do
+if pat and pat ~= "" then
+result = result:gsub(pat, function()
+tokenCount = tokenCount + 1
+local token = string.format("\1__SPOOF_%d__\1", tokenCount)
+placeholders[token] = replacement
+return token
+end)
+end
+end
+if tokenCount > 0 then
+for token, rep in pairs(placeholders) do
+result = result:gsub(token, function()
+return rep
+end)
+end
+end
+return result
+end
+local function processTextObject(obj, targetPatterns, rep)
+if not obj or not obj.Parent then
+return
+end
+if isCrownUI(obj) then
+return
+end
+if not (obj:IsA("TextLabel") or obj:IsA("TextButton") or obj:IsA("TextBox")) then
+return
+end
+if not targetPatterns or not rep then
+targetPatterns, rep = getActiveTargetPatterns()
+end
+if not targetPatterns or #targetPatterns == 0 then
+return
+end
+if trackedLabels[obj] == nil then
+trackedLabels[obj] = obj.Text
+end
+local baseline = trackedLabels[obj] or obj.Text
+local targetText = substituteText(baseline, targetPatterns, rep)
+if obj.Text ~= targetText then
+isUpdatingText = true
+pcall(function()
+obj.Text = targetText
+end)
+isUpdatingText = false
+end
+if not labelConnections[obj] then
+labelConnections[obj] = obj:GetPropertyChangedSignal("Text"):Connect(function()
+if isUpdatingText then
+return
+end
+if not isSettingActive("Spoof Names", "Spoof Names_Enabled") then
+return
+end
+if isCrownUI(obj) then
+return
+end
+local currentText = obj.Text
+local currentPats, currentRep = getActiveTargetPatterns()
+if currentRep and currentRep ~= "" and not currentText:find(currentRep, 1, true) then
+trackedLabels[obj] = currentText
+end
+local newTxt = substituteText(trackedLabels[obj] or obj.Text, currentPats, currentRep)
+if obj.Text ~= newTxt then
+isUpdatingText = true
+pcall(function()
+obj.Text = newTxt
+end)
+isUpdatingText = false
+end
+end)
+end
+end
+local function sweepContainer(container, targetPatterns, rep)
+if not container or isCrownUI(container) then
+return
+end
+targetPatterns = targetPatterns or getActiveTargetPatterns()
+pcall(function()
+for _, desc in ipairs(container:GetDescendants()) do
+if
+not isCrownUI(desc) and (desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("TextBox"))
+then
+processTextObject(desc, targetPatterns, rep)
+end
+end
+end)
+end
+local function runFullSweep()
+if not isSettingActive("Spoof Names", "Spoof Names_Enabled") then
+return
+end
+local targetPatterns, rep = getActiveTargetPatterns()
+if not targetPatterns or #targetPatterns == 0 then
+return
+end
+local spoofGui = isSettingActive("Spoof Names", "PlayerGui & In-Game HUD") ~= false
+local spoofTags = isSettingActive("Spoof Names", "Overhead Nametags") ~= false
+local spoofCore = isSettingActive("Spoof Names", "CoreGui Leaderboard") ~= false
+if spoofGui then
+local pg = LocalPlayer:FindFirstChildOfClass("PlayerGui")
+if pg then
+sweepContainer(pg, targetPatterns, rep)
+end
+end
+if spoofTags then
+pcall(function()
+for _, p in ipairs(Players:GetPlayers()) do
+local char = p.Character
+if char then
+for _, desc in ipairs(char:GetDescendants()) do
+if desc:IsA("BillboardGui") or desc:IsA("SurfaceGui") then
+sweepContainer(desc, targetPatterns, rep)
+end
+end
+end
+end
+end)
+end
+if spoofCore then
+pcall(function()
+for _, child in ipairs(CoreGui:GetChildren()) do
+if not isCrownUI(child) then
+sweepContainer(child, targetPatterns, rep)
+end
+end
+end)
+end
+end
+local function restoreAllOriginalTexts()
+isUpdatingText = true
+for obj, origText in pairs(trackedLabels) do
+if obj and obj.Parent and not isCrownUI(obj) then
+pcall(function()
+obj.Text = origText
+end)
+end
+end
+isUpdatingText = false
+trackedLabels = setmetatable({}, { __mode = "k" })
+end
+local pgHooked = nil
+local function hookPlayerGui(pg)
+if not pg or pgHooked == pg then
+return
+end
+pgHooked = pg
+local pgConn = pg.DescendantAdded:Connect(function(desc)
+if not isSettingActive("Spoof Names", "Spoof Names_Enabled") then
+return
+end
+if isSettingActive("Spoof Names", "PlayerGui & In-Game HUD") == false then
+return
+end
+if isCrownUI(desc) then
+return
+end
+if desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("TextBox") then
+task.defer(function()
+processTextObject(desc)
+end)
+end
+end)
+table.insert(Crown.Connections, pgConn)
+end
+local existingPg = LocalPlayer and LocalPlayer:FindFirstChildOfClass("PlayerGui")
+if existingPg then
+hookPlayerGui(existingPg)
+elseif LocalPlayer then
+table.insert(
+Crown.Connections,
+LocalPlayer.ChildAdded:Connect(function(ch)
+if ch and ch:IsA("PlayerGui") then
+hookPlayerGui(ch)
+end
+end)
+)
+end
+local function hookCharacter(char)
+if not char then
+return
+end
+if
+isSettingActive("Spoof Names", "Spoof Names_Enabled")
+and isSettingActive("Spoof Names", "Overhead Nametags") ~= false
+then
+task.defer(function()
+for _, desc in ipairs(char:GetDescendants()) do
+if desc:IsA("BillboardGui") or desc:IsA("SurfaceGui") then
+sweepContainer(desc)
+end
+end
+end)
+end
+local charConn = char.DescendantAdded:Connect(function(desc)
+if not isSettingActive("Spoof Names", "Spoof Names_Enabled") then
+return
+end
+if isSettingActive("Spoof Names", "Overhead Nametags") == false then
+return
+end
+if desc:IsA("BillboardGui") or desc:IsA("SurfaceGui") then
+task.defer(function()
+sweepContainer(desc)
+end)
+elseif desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("TextBox") then
+if desc:FindFirstAncestorOfClass("BillboardGui") or desc:FindFirstAncestorOfClass("SurfaceGui") then
+task.defer(function()
+processTextObject(desc)
+end)
+end
+end
+end)
+table.insert(Crown.Connections, charConn)
+end
+local function hookPlayer(p)
+if not p then
+return
+end
+if p.Character then
+hookCharacter(p.Character)
+end
+local pCharConn = p.CharacterAdded:Connect(hookCharacter)
+table.insert(Crown.Connections, pCharConn)
+end
+for _, p in ipairs(Players:GetPlayers()) do
+hookPlayer(p)
+end
+local pAddedConn = Players.PlayerAdded:Connect(hookPlayer)
+table.insert(Crown.Connections, pAddedConn)
+pcall(function()
+local coreConn = CoreGui.DescendantAdded:Connect(function(desc)
+if not isSettingActive("Spoof Names", "Spoof Names_Enabled") then
+return
+end
+if isSettingActive("Spoof Names", "CoreGui Leaderboard") == false then
+return
+end
+if isCrownUI(desc) then
+return
+end
+if desc:IsA("TextLabel") or desc:IsA("TextButton") or desc:IsA("TextBox") then
+task.defer(function()
+processTextObject(desc)
+end)
+end
+end)
+table.insert(Crown.Connections, coreConn)
+end)
+function Crown.ToggleNameSpoofer(state)
+if state then
+runFullSweep()
+local targetMode = Crown.Settings["Spoof Names_Target Category"] or "All"
+local rep = Crown.Settings["Spoof Names_Spoofed Name"] or "Champion"
+toastMsg(
+"Name Spoofer Active",
+string.format("Target '%s' -> '%s' across all UIs.", targetMode, rep),
+"Info",
+2.5
+)
+else
+restoreAllOriginalTexts()
+toastMsg("Name Spoofer Disabled", "Restored all player names across UIs.", "Info", 2.0)
+end
+end
+function Crown.SetSpooferTargetCategory(cat)
+if isSettingActive("Spoof Names", "Spoof Names_Enabled") then
+restoreAllOriginalTexts()
+runFullSweep()
+end
+end
+function Crown.UpdateCustomSpoofTarget(name)
+if isSettingActive("Spoof Names", "Spoof Names_Enabled") then
+restoreAllOriginalTexts()
+runFullSweep()
+end
+end
+function Crown.UpdateSpoofedName(name)
+if isSettingActive("Spoof Names", "Spoof Names_Enabled") then
+restoreAllOriginalTexts()
+runFullSweep()
+end
+end
+function Crown.RefreshNameSpoofing()
+restoreAllOriginalTexts()
+runFullSweep()
+toastMsg("Names Refreshed", "Rescanned and updated all UI name labels.", "Info", 2.0)
+end
+function Crown.ResetNameSpoofing()
+restoreAllOriginalTexts()
+toastMsg("Names Reverted", "All spoofed labels restored to original values.", "Info", 2.0)
+end
+function Crown.TeardownSpoof()
+restoreAllOriginalTexts()
+for _, conn in pairs(labelConnections) do
+pcall(function()
+conn:Disconnect()
+end)
+end
+labelConnections = setmetatable({}, { __mode = "k" })
+end
+end

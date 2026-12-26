@@ -1,15 +1,132 @@
--- chunk a20 (v32) | 3876 bytes
-local __s = "\x10,ù”tBˆ°PnŸÙQdá°to‘ıiv‘ÚIB’‡Ofÿ°\x15`»ıR,ŒÒQh…®7m“‚\x5cmùƒ\x1d<ùØ\x13/∑ÌRb‹Ì\x1dBœÓJoùº\x1dDì¬On Ô7m“‚\x5cmùÕRb‹Ìmm‹¯Xsùº\x1dDìÕRb‹Ìmm‹¯Xs∑ÌRb‹Ì\x1dSÿÒQhﬁ‡IdŸ“Inœ‡Zdùº\x1dDì”Xq—Ë^`…‰YR…ÓO`⁄‰7m“‚\x5cmù”HoÓ‰Ow‘‚X!Ä°x/ÔÙSRÿÛKhﬁ‰7m“‚\x5cmùÚXuÚÒI!Ä°x/Œ‰INÕı7sÿıHs”°[t”‚Ih“Ô\x15(∑ÌRb‹Ì\x1du“Áit”ËSfÓYt—‰\x1d<ùÔTm∑ÌRb‹Ì\x1dnœËZh”‡QR…‰MG“Û\x1d<ùÔTm∑ÌRb‹Ì\x1du“Áun“ÍtoŒı\x5cm—‰Y!Ä°[`—ÚX\x0b—Ó^`—°[t”‚Ih“Ô\x1dd”ÚHsÿ’RgÈÙSh”Ê\x15(∑Ë[!…Ó[U»ÔTo⁄ÃRe»ÌX!‹ÔY!…Ó[U»ÔTo⁄ÃRe»ÌX/Ó’xQÓ°IiÿÔ7sÿıHs”°In€’Ho‘ÔZL“ÂHmÿãXoŸãQnﬁ‡Q!“Í\x11!…ÙSh”Ê\x1d<ùÒ^`—Ì\x15g»Ô^u‘ÓS)îãQnﬁ‡Q!–ÓYrùº\x1dSÿÒQhﬁ‡IdŸ“Inœ‡Zdá«ToŸ«TsŒı~i‘ÌY)üÃRe»ÌXrü®7m“‚\x5cmùËId–Ú\x1d<ùÏReŒ°\x5coŸ°PnŸÚ\x07G‘ÔYG‘ÛNu˛ÈTmŸ©\x1fH…‰Prü®7m“‚\x5cmùıRgùº\x1dh…‰Prù‡SeùËId–Ú\x07G‘ÔYG‘ÛNu˛ÈTmŸ©\x1fU ËNuÚÁ{`…‰\x1f(∑ÌRb‹Ì\x1dl“Â\x1d<ùıRgù‡SeùıRgá«ToŸ«TsŒı~i‘ÌY)ü’JhŒıRg€‡IdÈÙSh”Ê\x1f(∑ÛXu»ÛS!–ÓY!‹ÔY!œ‰Lt‘ÛX)–ÓY(ùÓO!”ËQ\x0bÿÔY(∑Ë[!“Í\x1d`”Â\x1du»ÔTo⁄°\x5coŸ°It”ËSfì“iDÌ“\x1du’‰S\x0b…Ó[U»ÔTo⁄ÃRe»ÌX!Ä°It”ËSf∑‰Se∑ÛXu»ÛS!…Ó[U»ÔTo⁄ÃRe»ÌX\x0bÿÔY\x0bê¨\x1dQÿÛ_`‘Í\x5coá°KdœÚT!—‡P`ù©\x0c(ùÏXo⁄Ê\x5co…Ë\x1dR¯Ãh@ùÙMw‹ÌHdù„Xs”ËQ`‘°\x0d!ŸË\x1dU ËNu“Á[`…‰~m‘‰SuùÎ\x5ce‘°\x0d/ä¥\x1dr‹‡I!ŸËP`…ËV`”ã\x10,ù©PdœÙN`÷°Nu‹ıX!ﬁÌTd”ı\x14-ùÂ\x5coù©\x0f(ùÏXo“ÌV`”°W`–ÆXlÕıD!Œ‰Uh”ÊZ`ù‚QhÿÔI!–‰SxÿÏ_t”¯Tj‹Ô\x1di‹ÚTmùÊ\x5cf‹Ì\x1dx‹ÔZ!‹ÚQhìã\x10,ù“Xj‹Û\x5co⁄°U`”¯\x5c!ŒıXq˚ÓO!ƒ‡SfùÂTf‹ÔIhÜ°I`ﬂ‰Q!Ó’xQÓ°Z`–‰\x1du‘Â\x5cjùÂTrÿÔIt’Ø7,ê°nh‹Ò\x1duÿÏ_`÷°_d⁄ËItùÂT,’ÓQeá°^m‘‰SuùÊ\x5clÿ°Pd”ÓQ`÷°QdÕ‡N,…‰Pc‹Í\x1drÿ„Xm»Ï\x1dRÈƒmRÊ∞`/‹ı\x1d)çØ\x0a4ùÂIjî≠\x1dk‹ÂT\x0bê¨\x1dv‹ÍItùÚIdÕ°Yh”ÓQj‹Ô\x1d)‹ı\x12b‹ÚH`—ÆO`”ÍXeîØ\x1dk‹Ï\x12d–ÒIxù’tE¸ \x1de‘Ù_`’°NtÕ‡D`ùÈ\x5cr‘Ì\x1df‹Ê\x5cmù‡Nm‘°Id…‡M!…‰Om‘È\x5cuìã\x10,ù¬\x5cu‹ı\x5coá°^m‘‰SuùÊ\x5clÿ°Pd”¯\x5cm‘Ô\x1dRÈƒmRÊ∞`/‹ı\x1dr‹‡I!ÕËNu“Ì\x1de‘ÚT`ÕÍ\x5coë°W`ŸË\x1doƒ‡Q`÷‡S!Œ‰_d—ÙP!–‰Pd⁄‡SfùÒTr…ÓQ\x0bê¨\x1d)‹ı\x5ctù„Xs—‡VtùÏHm‹Ë\x1drÕ‡JoíÛRoŸ‰\x1dcÿÛTj»ıSx‹®\x13\x0b—Ó^`—°iHƒbGÙƒqEÓ°\x00!∆°\x1f`…£\x11!ü‚\x5cr»‡Q#ë°\x1fs‹ÔVdŸ£\x1d|∑ÌRb‹Ì\x1dr‹˜XeÈËPdŒ°\x00!”ËQ\x0b—Ó^`—°[t”‚Ih“Ô\x1d`ÕÒQxÙÔNu‹ÔIB’‡Ofÿ©Xo‹„QdîãQnﬁ‡Q!–ÓY!Ä°Xo‹„Qdù‡Seù‰Sr»ÛXU“Áit”ËSfï®\x1dnœ°In€’Ho‘ÔZL“ÂHmÿãTgùÔRuùÏReùıUd”ãOd…ÙOo∑‰Se∑Ë[!ÿÔ\x5cc—‰\x1du’‰S\x0b‘Á\x1do“ı\x1dnœËZh”‡QR…‰MG“Û\x1du’‰S\x0b“ÛTf‘Ô\x5cmÓıXq˚ÓO!Ä°PnŸØNuÿÒ{nœãXoŸãTgùÔRuùÚ\x5cwÿÂih–‰N!…ÈXo∑Ú\x5cwÿÂih–‰N!Ä°F|∑ÁRsùË\x11!ŒıXqùËS!‘Ò\x5chœÚ\x15l“Â\x13RÈƒmRî°Yn∑Ú\x5cwÿÂih–‰NZ‘‹\x1d<ù˙\x1d`…°\x00!ŒıXqì‡I-ù‚\x5cr»‡Q!Ä°NuÿÒ\x13b‹ÚH`—≠\x1ds‹ÔVdŸ°\x00!ŒıXqìÛ\x5co÷‰Y!¿ãXoŸãXoŸãMb‹ÌQ)€ÙSb…ËRoï®7g“Û\x1d^ë°NuÿÒ\x1dh”°Tq‹ËOrïÏReì“iDÌ“\x14!ŸÓ7g“Û\x1d^ë°[!‘Ô\x1dhÕ‡TsŒ©iHƒbGÙƒqEÓ®\x1de“ãTgùÚIdÕ⁄[\x5cùˇ\x00!”ËQ!…ÈXo∑ÚIdÕ⁄[\x5cùº\x1d1∑‰Se∑‰Se∑‰Se∑‰SeîãPnŸØNuÿÒ{nœ°\x00!€ÙSb…ËRoï®7sÿıHs”°\x0e\x0bÿÔY\x0bÿÌNd∑Ë[!Œ‡KdŸ’TlÿÚ\x1du’‰S\x0bÕ‚\x5cm—©[t”‚Ih“Ô\x15(∑ÁRsùË\x11!ŒıXqùËS!‘Ò\x5chœÚ\x15l“Â\x13RÈƒmRî°Yn∑ÁRsùﬁ\x11!€°ToùËM`‘ÛN)È»pD‚«tDÒ≈n(ùÂR\x0b‘Á\x1dr‹˜XeÈËPdŒ⁄T\x5cù‡SeùÚ\x5cwÿÂih–‰NZ‘‹fg‡°C<ùÔTmùıUd”ãNuÿÒfg‡°\x00!Œ‡KdŸ’TlÿÚfh‡⁄[\x5c∑‰Se∑‰Se∑‰Se∑‰SeîãXoŸãTgùÓOh⁄ËS`—“IdÕ«RsùıUd”ãPnŸØNuÿÒ{nœ°\x00!“ÛTf‘Ô\x5cmÓıXq˚ÓO\x0bÿÔY\x0bÿÔY\x0bÿÔY\x0b—Ó^`—°[t”‚Ih“Ô\x1dd”ÚHsÿ’RgÛ‡Pdﬁ‡QmıÓRjï®7h€°In€…Rn÷»Sr…‡QmÿÂ\x1dnœ°~s“ˆS/‚’RgıÓRjÙÔNu‹ÌQdŸ°IiÿÔ7sÿıHs”ãXoŸãQnﬁ‡Q!“Íun“Í\x1d<ù¬On Ô\x13^ıÓRj˙Ù\x5csŸ©[t”‚Ih“Ô\x15n—Âs`–‰^`—Ì\x11!Œ‰QgÔ‰Pn…‰\x11!ìØ\x13(∑ÌRb‹Ì\x1dlÿıUnŸ°\x00!⁄‰Io‹ÏXb‹ÌQlÿıUnŸ©\x14\x0b‘Á7)–‰Ii“Â\x1d<Ä°\x1fG‘ÛXRÿÛKdœ£\x1dnœ°Pd…ÈReùº\x00!üÁTsÿ“XsÀ‰O#îã\x5coŸ°IxÕ‰RgïÚXm€”Xl“ıX(ùº\x00!ü»Sr…‡Sbÿ£7`”Â\x1drÿÌ[SÿÏRuÿØs`–‰\x1d<Ä°\x1fG‘ÛX#∑ıUd”ãQnﬁ‡Q!‘Úxo‹„QdŸ°\x00!˛ÛRv”Ønd…ıTo⁄Úf#ÈˆTr…°Rgù«\x5cuÿ°toŒı\x5co…°~i‹ÛZd‚ƒS`ﬂÌXeü‹\x1d<Ä°Is»‰7m“‚\x5cmù‰Sg“Û^dé°\x00!˛ÛRv”Ønd…ıTo⁄Úf#ÈˆTr…°Rgù«\x5cuÿ°toŒı\x5co…°~i‹ÛZd‚ƒSg“Û^dù“I`⁄‰\x1d2ü‹\x1d\x7fÄ°[`—ÚX\x0b‘Á\x1dhŒƒS`ﬂÌXeù‡Seù‰Sg“Û^dé°IiÿÔ7m“‚\x5cmùÒ\x5csÿÔI!Ä°Nd—Áod–ÓIdì—\x5csÿÔI\x0b‘Á\x1dq‹ÛXo…°\x5coŸ°M`œ‰Suìœ\x5clÿ°\x00<ù£iv‘ÚI!“Á\x1dG‹ıX#ùıUd”ãQnﬁ‡Q!‹ÛZrùº\x1dzùØ\x13/ù¸7h€°\x1e`œÊN!Éº\x1d2ùıUd”ã\x5cs⁄Úf2‡°\x00!éãOd…ÙOoùÓQeÛ‡Pdﬁ‡QmïÚXm€”Xl“ıX-ù©I`ﬂÌX/»ÔM`ﬁÍ\x1dnœ°HoÕ‡^jî©\x5cs⁄Ú\x14(∑‰Se∑‰Se∑‰Se∑‰Se∑ÛXu»ÛS!“ÌYO‹ÏXb‹ÌQ)Œ‰QgÔ‰Pn…‰\x11!ìØ\x13(∑‰SeîãTgùÓVI“ÓV!…ÈXo∑ıRgıÓRjÙÔNu‹ÌQdŸ°\x00!…ÛHd∑¬On Ô\x13^ÈÓ[I“ÓVH”ÚI`—ÌXeùº\x1duœÙX\x0bÿÔY\x0bÿÔY\x0b—Ó^`—°In€…X`œı_d‹ı\x1d<ù”HoÓ‰Ow‘‚X/ı‰\x5cs…„X`…ª~n”ÔXb…©[t”‚Ih“Ô\x15(∑Ë[!˛ÛRv”Ønd…ıTo⁄Úf#ÈˆTr…°Rgù«\x5cuÿ°toŒı\x5co…°~i‹ÛZd‚ƒS`ﬂÌXeü‹\x1d\x7fÄ°Is»‰\x1du’‰S\x0bœ‰ItœÔ7d”Â7h€°Sn…°In€…Rn÷»Sr…‡QmÿÂ\x1d`”Â\x1dBœÓJoì“Xu…ËSfŒ⁄\x1fU ËNuùÓ[!˚‡Idù»Sr…‡Suù¬U`œÊX^¯Ô[nœ‚X!Óı\x5cfÿ°\x0e#‡°C<ùÁ\x5cmŒ‰\x1du’‰S\x0bÿÔNtœ‰in€œ\x5clÿ‚\x5cm—…Rn÷©\x14\x0bÿÔY\x0bÿÔY(∑ı\x5cc—‰\x13h”ÚXs…©~s“ˆS/˛ÓSoÿ‚Ih“ÔN-ùıRgı‰\x5cs…„X`…®7h€°~s“ˆS/Ó‰Iu‘ÔZrÊ£iv‘ÚI!“Á\x1dG‹ıX!ÙÔNu‹ÔI!˛È\x5cs⁄‰bD”‡_mÿÂ\x1f\x5cùº\x00!…ÛHdùıUd”ãXoŒÙOdÈÓ[O‹ÏXb‹ÌQI“ÓV)îã\x5cqÕÌDH”ÚI`”ı~i‹ÛZdïıOtÿ®7d”Â7g»Ô^u‘ÓS!˛ÛRv”Øin⁄ÊQdÈˆTr…Œ[G‹ıXH”ÚI`”ı~i‹ÛZdïÚI`…‰\x14\x0bŒ‰INÕı\x15#ÈˆTr…°Rgù«\x5cuÿ°toŒı\x5co…°~i‹ÛZd‚ƒS`ﬂÌXeü≠\x1dr…‡IdîãTgùÚI`…‰\x1du’‰S\x0bÿÔNtœ‰in€œ\x5clÿ‚\x5cm—…Rn÷©\x14\x0bÿÔY\x0b‹ÒMmƒ»Sr…‡Su˛È\x5cs⁄‰\x15r…‡IdîãXoŸãXoŸã"
-local __k = 61
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitTwistCharge (auto-split)
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local ReplicatedStorage = E.ReplicatedStorage
+local RunService = E.RunService
+local setOpt = E.setOpt
+return function()
+local tofTuningModule = nil
+local originalStepFor = nil
+local tofHookInstalled = false
+local function ensureTofTuning()
+if tofTuningModule and tofTuningModule.STEPS then
+return tofTuningModule
 end
-local __f, __e = loadstring(table.concat(__t), "=ca20")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+local ok, tuning = pcall(function()
+local mods = ReplicatedStorage:FindFirstChild("Modules")
+local items = mods and mods:FindFirstChild("Items")
+local tof = items and items:FindFirstChild("TwistOfFate")
+local mod = tof and tof:FindFirstChild("TwistoffateTuning")
+return mod and require(mod) or nil
+end)
+if ok and tuning and tuning.STEPS then
+tofTuningModule = tuning
+end
+return tofTuningModule
+end
+-- Perbaikan: versi lama (1) mengganti SEMUA upvalue bernilai 0 di TwistoffateClient jadi 0.75 saat dimatikan
+-- (merusak state client), dan (2) menolkan jam/empty sehingga client menyembunyikan hasil gagal yang asli.
+-- Sekarang hanya stepFor yang diganti; tabel STEPS game tidak disentuh.
+-- Siap tembak begitu di-hold: client game menolak lepas-tembak sebelum STEPS[1].at (0.75 dtk), jadi
+-- waktu step dinolkan (at/casual/ranked). jam/empty TIDAK diubah supaya hasil gagal asli tetap terlihat.
+-- Catatan: client game menyalin STEPS[1].at saat pistol disiapkan, jadi nyalakan sebelum memegang pistol
+-- (atau berlaku mulai spawn/ronde berikutnya).
+local TIME_FIELDS = { "at", "casual", "ranked" }
+local savedTimes = nil
+local function applyInstantCharge(enable)
+local mod = enable and ensureTofTuning() or tofTuningModule
+if not mod then
+return
+end
+if enable then
+if not originalStepFor then
+originalStepFor = mod.stepFor
+end
+if not savedTimes then
+savedTimes = {}
+for i, step in ipairs(mod.STEPS) do
+savedTimes[i] = { at = step.at, casual = step.casual, ranked = step.ranked }
+end
+end
+pcall(function()
+for _, step in ipairs(mod.STEPS) do
+for _, f in ipairs(TIME_FIELDS) do
+if step[f] ~= nil then
+step[f] = 0
+end
+end
+end
+end)
+mod.stepFor = function()
+return 3
+end
+else
+if savedTimes then
+pcall(function()
+for i, step in ipairs(mod.STEPS) do
+for _, f in ipairs(TIME_FIELDS) do
+if savedTimes[i] and savedTimes[i][f] ~= nil then
+step[f] = savedTimes[i][f]
+end
+end
+end
+end)
+end
+if originalStepFor then
+mod.stepFor = originalStepFor
+end
+end
+end
+local function ensureTofNamecallHook()
+if tofHookInstalled or Crown._TofHookInstalled then
+return
+end
+local okHook = Crown._HookGuard(function(oldNamecall, selfRemote, ...)
+local method = getnamecallmethod()
+if
+(method == "FireServer" or method == "fireServer")
+and typeof(selfRemote) == "Instance"
+and selfRemote.Name == "Fire"
+then
+local isEnabled = Crown.Settings["Twist of Fate Instant Charge_Enabled"] == true
+local enforce3 = Crown.Settings["Twist of Fate Instant Charge_Enforce Stage 3"] ~= false
+if isEnabled and enforce3 then
+local parent = selfRemote.Parent
+if parent and parent.Name == "Twist of Fate" then
+local args = { ... }
+if #args >= 3 then
+args[3] = 3
+return oldNamecall(selfRemote, (table.unpack or unpack)(args))
+end
+end
+end
+end
+return oldNamecall(selfRemote, ...)
+end)
+if okHook then
+tofHookInstalled = true
+Crown._TofHookInstalled = true
+end
+end
+local tofHeartbeat = RunService.Heartbeat:Connect(function()
+if Crown.Settings["Twist of Fate Instant Charge_Enabled"] ~= true then
+return
+end
+if not tofHookInstalled and Crown.Settings["Twist of Fate Instant Charge_Enforce Stage 3"] ~= false then
+ensureTofNamecallHook()
+end
+end)
+table.insert(Crown.Connections, tofHeartbeat)
+if Crown.Settings["Twist of Fate Instant Charge_Enabled"] == true then
+ensureTofNamecallHook()
+applyInstantCharge(true)
+end
+function Crown.ToggleTwistOfFateInstantCharge(state)
+setOpt("Twist of Fate Instant Charge_Enabled", state)
+if state then
+ensureTofNamecallHook()
+end
+applyInstantCharge(state)
+end
+end

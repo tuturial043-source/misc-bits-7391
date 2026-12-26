@@ -1,15 +1,1403 @@
--- chunk a02 (v32) | 37792 bytes
-local __s = "\x18$•Û|Jş©XfÑüYl©|gÜıfbÜåYJİìVb•¡T|Áæ\x18zÅå\x5c}œƒYfÖèY)ğ©\x08)›§\x1b\x03ÙæVhÙ©v{Úş[)ˆ©p'öûZ~ÛƒYfÖèY)ùæVhÙÙYhÌìG)ˆ©p'ùæVhÙÙYhÌìG\x03ÙæVhÙ©eeÔğP{Æ©\x08)ğ§eeÔğP{ÆƒYfÖèY)çü[ZĞûC`Öì\x154•Ì\x1b[ÀçflÇÿ\x5cjĞƒYfÖèY)àúP{üçE|ÁÚP{ÃàVl•´\x15L›ÜFlÇÀ[yÀıflÇÿ\x5cjĞƒYfÖèY)ÒìAYÚú\x5c}Üæ[)ˆ©p'ÒìAYÚú\x5c}Üæ[\x03ÙæVhÙ©\x5czòì[lÇèAfÇÄZmĞå\x154•Ì\x1b`ÆÎPgĞûT}ÚûxfÑìY\x03ÙæVhÙ©\x5czşàYeĞû\x154•Ì\x1b`ÆÂ\x5ceÙìG\x03ÙæVhÙ©\x5czåáZgĞÊY`ĞçA)ˆ©p'ÜúeaÚçPJÙàPgÁƒGlÁüGg•ï@gÖı\x5cfÛ¡\x1c\x03ÙæVhÙ©c`Çı@hÙÀ[yÀıxhÛèRlÇ©\x08)ÛàY\x03ÅêTeÙ¡S|ÛêA`Úç\x1d ¿ß\x5c{ÁüTeüçE|ÁÄTgÔîP{•´\x15nÔäP3òìAZĞûC`Öì\x1d+ãàG}ÀèY@Ûù@}øè[hÒìG+œƒPgÑ ?eÚêTe•ß\x5c{ÁüTeàúP{•´\x15gÜå?yÖèYeï@gÖı\x5cfÛ¡\x1c\x03ãàG}ÀèY\x5cÆìG)ˆ©RhØì\x0fNĞıflÇÿ\x5cjĞ¡\x17_ÜûA|Ôå`zĞû\x17 ¿ì[mœƒYfÖèY)Úş[ZÖû\x5cyÁÌ[\x7f•´\x15nĞıSlÛÿ\x15hÛí\x15nĞıSlÛÿ\x1d8œ©Z{•ç\x5ce¿åZjÔå\x15oÀçV}Üæ[)ÛæxfÑàS`ĞûqfÂç\x1d ¿ûP}Àû[)ÓèYzĞƒPgÑƒYfÖèY)ÖèVaĞí~lÌë\x5cgÑúvoÒ©\x08)ÛàY\x03ÙæVhÙ©S|ÛêA`Úç\x15nĞı~lÌë\x5cgÑúvfÛï\x5cn ?`Ó©VhÖáPmşìLkÜçQzöïR)Ë´\x15gÜå\x15}İì[\x03ÇìA|Çç\x15jÔê]lÑÂPp×à[mÆÊSn•æG)ÛàY\x03ĞçQ\x03ÙæVhÙ©Zb™©GlÆ©\x08)ÅêTeÙ¡S|ÛêA`Úç\x1d ¿åZjÔå\x15{Ğù\x154•îTdĞ³rlÁÚP{ÃàVl«glÅå\x5cjÔıPmæıZ{ÔîP+œƒYfÖèY)ØæQ)ˆ©GlÅ³s`Ûís`ÇúAJİàYm«xfÑüYlÆ«\x1c\x03ÙæVhÙ©F|Çÿ\x154•äZm•è[m•äZmÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!—Ú@{ÃàCfÇú\x17 ¿åZjÔå\x15bÖ©\x08)ÆüG\x7f•è[m•ú@{Ã³s`Ûís`ÇúAJİàYm«~lÌë\x5cgÑúvfÛï\x5cn— ?`Ó©^j•ı]lÛƒGlÁüGg•ûPxÀàGlâV ¿ì[m¿ì[mœƒ\x5co•æ^)ÔçQ)ÁğElûPzœ©\x084•«Ah×åP+•ı]lÛƒVhÖáPmşìLkÜçQzöïR)ˆ©GlÆƒGlÁüGg•ûPz¿ì[m¿êTjİìQBĞğW`ÛíFJÓî\x154•ïTeÆì?{Ğı@{Û©[`ÙƒPgÑƒYfÖèY)øÆ`ZğÖw@ûÍj@ûÍpQ•´\x15r•ÄZ|Æìw|ÁıZg„©\x08)…¥\x15DÚüFl÷üA}Úç\x07)ˆ©\x04%•ÄZ|Æìw|ÁıZg†©\x08)‡©H\x03ÙæVhÙ©xFàÚpV÷À{MêÌ{\x5cø©\x08)ÎƒxfÀúPKÀıAfÛ¸\x154•Ì[|Ø§`zĞû|gÅüA]ÌùP'øæ@zĞË@}Áæ[8™ƒxfÀúPKÀıAfÛ»\x154•Ì[|Ø§`zĞû|gÅüA]ÌùP'øæ@zĞË@}Áæ[;™ƒxfÀúPKÀıAfÛº\x154•Ì[|Ø§`zĞû|gÅüA]ÌùP'øæ@zĞË@}Áæ[:™ƒH\x03ÙæVhÙ©W`ÛípgÁûLJÔê]l•´\x15rÈƒYfÖèY)Óü[jÁàZg•äTbĞË\x5cgÑÌ[}Çğ\x1d{ÔşchÙ ?eÚêTe•âPpæıG)ˆ©[`Ùƒ\x5co•ıLyĞæS!ÇèB_Ôå\x1c)ˆ´\x15+ğç@düıPd—©AaĞç?`Ó©GhÂßTe›Ì[|ØİLyĞ©\x084•Ì[|Ø§~lÌÊZmĞ©TgÑ©GhÂßTe•÷\x08)ğç@d›ÂPpöæQl›Ü[bÛæBg•ı]lÛƒ^lÌÚA{•´\x15{ÔşchÙ§{hØì?lÙúP`Ó©GhÂßTe›Ì[|ØİLyĞ©\x084•Ì[|Ø§`zĞû|gÅüA]ÌùP)ÔçQ)øÆ`ZğÖw@ûÍj@ûÍpQîûT~ãèY'ûèXlè©K4•ç\x5ce•ı]lÛƒ^lÌÚA{•´\x15{ÔşchÙ§{hØì?lÛí?lÙúP`Ó©ApÅì\x1d{ÔşchÙ \x154ˆ©\x17zÁû\x5cgÒ«\x15hÛí\x15{ÔşchÙ©K4•«\x17)ÁáPg¿âPpæıG)ˆ©GhÂßTe¿ì[m¿àS)ÛæA)ŞìLZÁû\x15}İì[\x03ÇìA|Çç\x15gÜå?lÛí?eÚêTe•êTjİìQ)ˆ©W`ÛípgÁûLJÔê]lîâPpæıGT¿àS)ÖèVaĞí\x15wˆ©[`Ù©AaĞç?{Ğı@{Û©VhÖáPm•æG)ÛàY\x03ĞçQ\x03ÙæVhÙ©XfÀúP@Ññ\x154•Äz\x5cæÌjKüÇqVüÇqLíÒ^lÌÚA{èƒ\x5co•äZ|Æì|mÍ©K4•ç\x5ce•ı]lÛƒYfÖèY)ÀàapÅì\x154•Äz\x5cæÌjKüÇqVğÇ`DîâPpæıGT¿åZjÔå\x15lÛıGp•´\x15r¿çTdĞ©\x08)ŞìLZÁû\x19\x03Şà[m•´\x15+øæ@zĞ«\x19\x03ŞìLJÚíP)ˆ©pgÀä\x1bBĞğvfÑì\x1b\x5cÛâ[fÂç\x19\x03ÀúP{üçE|ÁİLyĞ©\x08)ÀàapÅì\x19\x03Øæ@zĞËAg•´\x15dÚüFlüíM%¿ïTbĞÀ[yÀı\x154•ò?BĞğvfÑì\x154•Ì[|Ø§~lÌÊZmĞ§`gŞçZ~Û¥?\x5cÆìG@Ûù@}áğEl•´\x15|ÜİLyĞ¥?\x5cÆìG@Ûù@}æıT}Ğ©\x08)ğç@d›ÜFlÇÀ[yÀıf}ÔıP'÷ìR`Û¥?YÚú\x5c}Üæ[)ˆ©clÖıZ{†§OlÇæ\x19\x03ñìY}Ô©\x08)ãìV}Úû\x06'ÏìGf™ƒ|zøæQ`ÓàP{şìLMÚş[)ˆ©[føæQ`ÓàP{ñæBg™ƒH%¿ô?kÜçQLÛıGpöèVaĞÒ^lÌÚA{è©\x08)ĞçA{ÌƒGlÁüGg•ì[}Çğ?lÛí?eÚêTe•æ^BÖ¥\x15bÖ©\x08)ÅêTeÙ¡S|ÛêA`Úç\x1d ¿ûP}Àû[)ğç@d›ÂPpöæQlîâPpæıGT¿ì[mœƒ\x5co•æ^BÖ©TgÑ©ApÅìZoâV •´\x08)—Ì[|ØÀAlØ«\x15hÛí\x15bÖ©K4•Ì[|Ø§~lÌÊZmĞ§`gŞçZ~Û©AaĞç?eÚêTe•àFYÔí\x154•¡F}Çà[n›ú@kâPpæıG%•¸\x19)ƒ \x154ˆ©\x17KÀıAfÛ«\x1c\x03Úû\x15!ÆıG`Ûî\x1bzÀë\x1dbĞğf}Ç¥\x158™©\x01 •´\x08)—ÍehÑ«\x1c\x03Úû\x15!ÆıG`Ûî\x1bzÀë\x1dbĞğf}Ç¥\x158™©\x049œ©\x084•«aaÀäWzÁàVb— ?eÚêTe•ü\x5c]ÌùP)ˆ©\x5czåèQ)ÔçQ)ğç@d›ÜFlÇÀ[yÀıapÅì\x1bNÔäPyÔí\x04)Úû\x15LÛüX'àúP{üçE|ÁİLyĞ§~lÌëZhÇí?eÚêTe•ì[}Çğ\x154•ò?gÔäP)ˆ©^lÌÚA{™ƒ^`Ûí\x154•àFYÔí\x15hÛí\x15+åèQ+•æG)—ÂPp—¥?bĞğvfÑì\x154•âV%¿üFlÇÀ[yÀıapÅì\x154•ü\x5c]ÌùP%¿ïTbĞÀ[yÀı\x154•ò?BĞğvfÑì\x154•âV%¿ÜFlÇÀ[yÀıapÅì\x154•ü\x5c]ÌùP%¿ÜFlÇÀ[yÀıf}ÔıP)ˆ©pgÀä\x1b\x5cÆìG@Ûù@}æıT}Ğ§wlÒà[%¿ÙZzÜı\x5cfÛ©\x08)ãìV}Úû\x06'ÏìGf™ƒqlÙıT)ˆ©clÖıZ{†§OlÇæ\x19\x03üúxfÑàS`Ğû~lÌÍZ~Û©\x08)ÛæxfÑàS`ĞûqfÂç\x19\x03È¥?t¿ë\x5cgÑÌ[}ÇğvhÖáPRŞìLZÁûh)ˆ©PgÁûL\x03ÇìA|Çç\x15lÛıGp¿ì[m¿ë\x5cgÑÌ[}ÇğvhÖáPRŞìLZÁûh)ˆ©ShÙúP\x03ÇìA|Çç\x15gÜå?lÛí?eÚêTe•ï@gÖı\x5cfÛ©GlÆæY\x7fĞÚ^`ÙåvaĞê^KÜçQzà[jÙüQlåèQ ¿åZjÔå\x15kÜçQz•´\x15rÈƒYfÖèY)ÆìPg•´\x15rÈƒYfÖèY)Óü[jÁàZg•èQmçèB!ÇèB_Ôå\x1c\x03ÙæVhÙ©PgÁûL)ˆ©XhŞìw`ÛípgÁûL!ÇèB_Ôå\x1c\x03Üï\x15lÛıGp•è[m•çZ}•úPlÛÒPgÁûL'ÛèXlè©AaĞç?zĞì[RĞçA{Ì§[hØìh)ˆ©A{Àì?}ÔëYl›à[zĞûA!×à[mÆ¥\x15lÛıGpœƒPgÑƒPgÑƒYfÖèY)ÖïR)ˆ©RlÁÂPp×à[mÆÊZgÓàR!œƒ\x5co•êSn•è[m•ıLyĞ¡VoÒ§RlÁÛT~œ©\x084•«S|ÛêA`Úç\x17)ÁáPg¿åZjÔå\x15fŞÛT~™©GhÂÂW)ˆ©EjÔåY!ÖïR'ÒìA[Ôş\x19)—ú^`ÙåVaĞê^+œƒ\x5co•æ^[Ôş\x15hÛí\x15{Ôş~k•ı]lÛƒTmÑÛT~ûT~şë\x1c\x03ĞçQ\x03ĞçQ\x03Üï\x15EÚêTeååTpĞû\x15}İì[\x03ÔíQ[Ôş\x1dEÚêTeååTpĞû\x0fNĞıt}Áû\x5ckÀıP!—âWVÆâ\x5ceÙê]lÖâ\x17 œƒPgÑƒ\x5co•êSn•è[m•êSn›ÂPp×à[mÆ©TgÑ©VoÒ§~lÌë\x5cgÑú\x1bzŞàYeÖáPjŞ©AaĞç?eÚêTe•ë\x154•êSn›ÂPp×à[mÆ§FbÜåYjİìVb¿àS)ÁğElÚï\x1dkœ©\x084•«pgÀä|}Ğä\x17)Úû\x15}ÌùP!× \x154ˆ©\x17zÁû\x5cgÒ«\x15}İì[\x03ÔíQ[Ôş\x1dkœƒPeÆì\x5co•ıLyĞ¡W •´\x08)—ıTkÙì\x17)ÁáPg¿ïZ{•Ö\x19)Ş©\x5cg•ùT`Çú\x1dkœ©Qf¿èQmçèB!Ş ?lÛí?lÛí?lÛí?hÑíghÂ¡\x17ZÅèVl— ?`Ó©\x5cgÖå@mĞÙTm•ı]lÛƒ\x5co•êSn•è[m•ıLyĞ¡VoÒ§RlÁÙTmçèB •´\x08)—ï@gÖı\x5cfÛ«\x15}İì[\x03ÙæVhÙ©ZbåèQ%•ûT~åèQ)ˆ©EjÔåY!ÖïR'ÒìAYÔíghÂ¥\x15+Æâ\x5ceÙê]lÖâ\x17 ¿àS)ÚâehÑ©TgÑ©GhÂÙTm•ı]lÛƒTmÑÛT~ûT~åèQ ¿ì[m¿ì[m¿àS)ùæVhÙÙYhÌìG)ÁáPg¿èQmçèB!ùæVhÙÙYhÌìG3òìAHÁıG`×üAl«EhÑÖFbÜåYjİìVb— \x1c\x03ĞçQ\x03ÔíQ[Ôş\x1d+÷üA}Úçy8— ?hÑíghÂ¡\x17KÀıAfÛÑ\x17 ¿ì[m¿ûP}Àû[)×à[mÆƒPgÑƒYfÖèY)Óü[jÁàZg•úPeĞêADÔıVaÜçRKÜçQzë\x5cgÑú\x1c\x03ÙæVhÙ©VoÒ©\x08)ÒìABĞğW`ÛíFJÚçS`Ò¡\x1c\x03ÙæVhÙ©XhÁê]lÆÏ[)ˆ©\x1djÓî\x15hÛí\x15}ÌùP!ÖïR'ØèAjİìF •´\x08)—ï@gÖı\x5cfÛ«\x1c)ÔçQ)ÖïR'ØèAjİìF)Úû\x15gÜå?`Ó©[fÁ©XhÁê]lÆÏ[)ÁáPg¿ûP}Àû[)×à[mÆ¥\x15oÔåFl¿ì[m¿åZjÔå\x15dÔıVaĞí\x154•òH\x03ÓæG)ê¥\x15lÛıGp•à[)ÜùT`Çú\x1dkÜçQzœ©Qf¿åZjÔå\x15fŞ¥\x15aÜı\x154•ùVhÙå\x1ddÔıVaĞúsg™©\x17zŞàYeÖáPjŞ«\x19)ĞçA{Ì§ShŞì|gÅüA ¿àS)Úâ\x15hÛí\x15aÜı\x15}İì[\x03ÁèWeĞ§\x5cgÆìG}äT}ÖáPm™©PgÁûL ¿ì[m¿ì[m¿àS)–äT}ÖáPm•·\x159•ı]lÛƒGlÁüGg•äT}ÖáPm™©A{Àì?lÛí?{Ğı@{Û©W`ÛíF%•ïTeÆì?lÛí?eÚêTe•àFBÜçRzæêZ|ÇîPHÖı\x5c\x7fĞ©\x08)ÓèYzĞƒYfÖèY)Şà[nÆÚVfÀûRlæıT{Áİ\x5cdĞ©\x08)…ƒEjÔåY!Óü[jÁàZg ?eÚêTe•ûPy•´\x15nÔäP3òìAZĞûC`Öì\x1d+çìEeÜêT}Ğíf}ÚûTnĞ«\x1c\x03ÙæVhÙ©GlØ©\x08)ÇìE3óà[móàGzÁÊ]`Ùí\x1d+çìXfÁìF+œƒYfÖèY)Şù\x154•ûPd•è[m•ûPdÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!—Â\x5ceÙìGYĞû^z— ?eÚêTe•âF)ˆ©^y•è[m•âE3óà[móàGzÁÊ]`Ùí\x1d+Şà[nÆêZ|ÇîP+œƒ\x5co•âF)ÁáPg¿åZjÔå\x15zÁèG}ğÿ\x154•âF3óà[móàGzÁÊ]`Ùí\x1d+şà[næêZ|ÇîPZÁèG}— ?`Ó©F}ÔûALÃ©AaĞç?}ÔëYl›à[zĞûA!¿ÊGfÂç\x1bJÚç[lÖı\x5cfÛú\x19\x03ÆıT{ÁÌC'úçveÜì[}ğÿPgÁ³vfÛçPjÁ¡S|ÛêA`Úç\x1d ¿àS)öûZ~Û§j\x5cÛåZhÑìQ)ÁáPg¿ûP}Àû[\x03ĞçQ\x03Üú~`ÛîFZÖæ@{ÒìtjÁàCl•´\x15}ÇüP\x03Şà[nÆÚVfÀûRlæıT{Áİ\x5cdĞ©\x08)Úú\x1bjÙæVb ?lÛí\x1c\x03œƒPgÑƒYfÖèY)ĞçQLÃ©\x08)Şú\x0fOÜçQOÜûF}öá\x5ceÑ¡\x17BÜçRZÖæ@{ÒìpgÑ«\x1c\x03Üï\x15lÛíp\x7f•ı]lÛƒAh×åP'ÜçFlÇı\x1d\x03öûZ~Û§vfÛçPjÁàZgÆ¥?lÛíp\x7f›Æ[JÙàPgÁÌClÛı\x0fJÚç[lÖı\x1doÀçV}Üæ[!œƒ\x5co•ÊGfÂç\x1bVàçYfÔíPm•ı]lÛƒGlÁüGg¿ì[m¿àFBÜçRzæêZ|ÇîPHÖı\x5c\x7fĞ©\x08)ÓèYzĞƒPgÑ ? ¿ì[m¿ì[m¿ì[mœƒYfÖèY)ÙèF}şàYeĞûfjÚüGnĞÊ]lÖâ\x154•¹?eÚêTe•êTjİìQBÜåYlÇÁTzæêZ|ÇîP)ˆ©ShÙúP\x03ÙæVhÙ©S|ÛêA`Úç\x15jİìVbşàYeĞû}hÆÚVfÀûRl ?eÚêTe•çZ~•´\x15fÆ§VeÚê^!œƒ\x5co•çZ~•¤\x15eÔúABÜåYlÇÚVfÀûRlöáPjŞ©\x09)†§\x05)ÁáPg¿ûP}Àû[)ÖèVaĞí~`ÙåP{ıèFZÖæ@{Òì?lÛí?eÔúABÜåYlÇÚVfÀûRlöáPjŞ©\x08)ÛæB\x03ÓæG)ê¥\x15y•à[)ÜùT`Çú\x1dYÙèLlÇú\x0fNĞıeeÔğP{Æ¡\x1c •íZ\x03ÙæVhÙ©VaÔû\x154•ù\x1bJİèGhÖıP{¿àS\x03ÖáT{¿è[m•¡?jİèG3óà[móàGzÁÊ]`Ùí\x1d+şà[n’ú\x15ZÖæ@{Òì\x17%•ıG|Ğ ?fÇ©\x1d\x03Å§alÔä?hÛí\x15zÁû\x5cgÒ§S`Ûí\x1dzÁû\x5cgÒ§YfÂìG!Å§alÔä\x1bGÔäP ™©\x17bÜåYlÇ«\x1c\x03ÔçQ)Å³s`Ûís`ÇúAJİàYm«~`Ûî\x12z•ÚVfÀûRl—¥\x15}ÇüP ¿ ? ¿ı]lÛƒVhÖáPmşàYeĞû}hÆÚVfÀûRl•´\x15}ÇüP\x03ÇìA|Çç\x15}ÇüP\x03ĞçQ\x03ĞçQ\x03ÖèVaĞí~`ÙåP{ıèFZÖæ@{Òì\x154•ïTeÆì?{Ğı@{Û©ShÙúP\x03ĞçQ\x03ÙæVhÙ©YhÆı}`Òáe{ÚîrlÛÊ]lÖâ\x154•¹?eÚêTe•êTjİìQGĞèGAÜî]YÇæRNĞç\x154•ïTeÆì?eÚêTe•ï@gÖı\x5cfÛ©\x5czòì[DÚíPeıàRaåûZnÇìFzíPzÖ¥\x15{ÚæAYÚú\x1c\x03Üï\x15gÚı\x15`ÆÎPgĞûT}ÚûxfÑìY!ÑìFjœ©AaĞç?{Ğı@{Û©ShÙúP\x03ĞçQ\x03ÙæVhÙ©EfÆ©\x08)ÒìAYÚú\x5c}Üæ[!ÑìFjœƒ\x5co•ùZz•è[m•¡EfÆ©\x18)ÇæZ}åæF ›ÄTnÛàA|Ñì\x155ˆ©\x04<•ı]lÛƒYfÖèY)ÅûZn•´\x15mĞúV3òìAHÁıG`×üAl«glÅè\x5c{åûZnÇìFz— \x15fÇ©QlÆê\x0fNĞıt}Áû\x5ckÀıP!—ÙGfÒûPzÆ«\x1c\x03Üï\x15gÚı\x15yÇæR)ÁáPg¿åZjÔå\x15j•´\x15mĞúV3óà[móàGzÁÊ]`Ùí\x1d+çìEhÜûe{ÚîGlÆú\x17 •æG)ÑìFjÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!—ÙGfÒûPzÆ«\x1c\x03Üï\x15j•è[m•ê\x0f@ÆÈ\x1d+ãèY|ĞËTzĞ«\x1c)ÁáPg¿ùGfÒ©\x08)Ö§chÙüP\x03ĞçQ\x03ĞçQ\x03ÙæVhÙ©[)ˆ©AfÛüXkĞû\x1dyÇæR ¿àS)Û©TgÑ©\x1dg•·\x08)¹\x15fÇ©\x1dg•µ\x08)„§\x058•è[m•ç\x157ˆ©\x05'¹\x1c •ı]lÛƒGlÁüGg•ıG|ĞƒPgÑƒPgÑƒGlÁüGg•ïTeÆì?lÛí?eÚêTe•ï@gÖı\x5cfÛ©\x5czûìT{ıàRaåûZnÇìFzòì[!œƒYfÖèY)ÛæB)ˆ©Zz›êYfÖâ\x1d ¿àS)ÛæB)˜©YhÆı}`Òáe{ÚîrlÛÊ]lÖâ\x155•¹\x1b;€©AaĞç?{Ğı@{Û©VhÖáPmûìT{ıàRaåûZnòì[\x03ĞçQ\x03ÙèF}ıàRaåûZnòì[JİìVb•´\x15gÚş?eÚêTe•ê]hÇ©\x08)ùæVhÙÙYhÌìG)ÔçQ)ùæVhÙÙYhÌìG'öáT{ÔêAlÇƒYfÖèY)ÇæZ}•´\x15jİèG)ÔçQ)ÖáT{Ï\x5cgÑÏ\x5c{ÆıvaÜåQ!—Á@dÔçZ`ÑÛZfÁÙT{Á«\x1c\x03Üï\x15gÚı\x15{ÚæA)ÁáPg¿êTjİìQGĞèGAÜî]YÇæRNĞç\x154•ïTeÆì?{Ğı@{Û©ShÙúP\x03ĞçQ\x03ÙæVhÙ©XhÅ©\x08)ÂæGbÆùTjĞ³s`Ûís`ÇúAJİàYm«xhÅ«\x1c\x03Úû\x15~Úû^zÅèVlÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!—Ê@{Çì[}øèE+œƒZ{•şZ{ŞúEhÖì\x0fOÜçQOÜûF}öá\x5ceÑ¡\x17dÔù\x17 ¿àS)ÛæA)ØèE)ÁáPg¿êTjİìQGĞèGAÜî]YÇæRNĞç\x154•ïTeÆì?{Ğı@{Û©ShÙúP\x03ĞçQ\x03ÙæVhÙ©GfÚıefÆ©\x08)ÇæZ}›ÙZzÜı\x5cfÛƒYfÖèY)ÆáT{ĞírlÛú\x154•¡v{Úş['êÊTjİìQDÔù\x154ˆ©XhÅ \x15hÛí\x15JÇæBg›ÖvhÖáPmòì[lÇèAfÇú?`Ó©FaÔûPmòì[z•ı]lÛƒSfÇ©j%•îPg•à[)ÜùT`Çú\x1dzİèGlÑÎPgÆ \x15mÚƒ\x5co•àFNĞçxfÑìYAÜî]YÇæR{ĞúF!Òì[%•ûZfÁÙZzœ©AaĞç?jÔê]lÑÇPhÇÁ\x5cnİÙGfÒÎPg•´\x15}ÇüP\x03ÇìA|Çç\x15}ÇüP\x03ĞçQ\x03ĞçQ\x03ĞåFl¿ïZ{•Ö\x19)ÑìFj•à[)ÜùT`Çú\x1ddÔù\x0fNĞıqlÆêPgÑè[}Æ¡\x1c •íZ\x03Üï\x15`ÆÎPgøæQlÙÁ\x5cnİÙGfÒûPzÆ¡QlÆê\x19)ÇæZ}åæF •ı]lÛƒVhÖáPmûìT{ıàRaåûZnòì[)ˆ©A{Àì?{Ğı@{Û©A{Àì?lÛí?lÛí?lÛí?jÔê]lÑÇPhÇÁ\x5cnİÙGfÒÎPg•´\x15oÔåFl¿ûP}Àû[)ÓèYzĞƒPgÑƒYfÖèY)Óü[jÁàZg•àFBÜçRzæêZ|ÇîPLÛîTnĞí\x1d ¿àS)Üú~`ÛîFZÖæ@{ÒìtjÁàCl•ı]lÛƒ\x5co•æF'ÖåZjŞ¡\x1c)˜©^`ÛîFZÖæ@{Òìf}ÔûA]ÜäP)‰©\x07<•ı]lÛƒGlÁüGg•ıG|ĞƒPeÆì?`ÆÂ\x5cgÒúfjÚüGnĞÈV}ÜÿP)ˆ©ShÙúP\x03ĞçQ\x03ĞçQ\x03Üï\x15!ÖèVaĞí~`ÙåP{ıèFZÖæ@{Òì\x15fÇ©VaĞê^BÜåYlÇÁTzæêZ|ÇîP!œ \x15hÛí\x15`ÆÇPhÇÁ\x5cnİÙGfÒûPzÆÎPg \x15}İì[\x03ÇìA|Çç\x15}ÇüP\x03ĞçQ\x03ÇìA|Çç\x15oÔåFl¿ì[m¿åZjÔå\x15`ÆÀ[yÀı}lÙí\x154•ïTeÆì?eÚêTe•ùGlÆúrlÛìGhÁàZg•´\x159¿åZjÔå\x15aĞåQBĞğvfÑìF)ˆ©Nt¿åZjÔå\x15aĞåQDÚüFl÷üA}ÚçF)ˆ©Nt¿åZjÔå\x15aĞåQ_ÜûA|ÔåfyÔêP)ˆ©ShÙúP\x03ÙæVhÙ©S|ÛêA`Úç\x15{ĞåPhÆì|gÅüAz ?`Ó©[fÁ©\x5czüçE|ÁÁPeÑ©AaĞç?{Ğı@{ÛƒPgÑƒ\x5czüçE|ÁÁPeÑ©\x08)ÓèYzĞƒYfÖèY)ŞìLzáæglÙìTzĞ©\x08)İìYmşìLJÚíPz¿åZjÔå\x15dÜêP]ÚÛPeĞèFl•´\x15aĞåQDÚüFl÷üA}ÚçF\x03ÙæVhÙ©GlÙß\x5c{ÁÚEhÖì\x154•áPeÑß\x5c{ÁüTeæùTjĞƒ]lÙí~lÌÊZmĞú\x154•òH\x03İìYmøæ@zĞË@}Áæ[z•´\x15rÈƒ]lÙíc`Çı@hÙÚEhÖì\x154•ïTeÆì?yÖèYeï@gÖı\x5cfÛ¡\x1c\x03Üï\x15_ÜûA|Ôå|gÅüADÔçTnĞû\x15}İì[\x03ÓæG)ê¥\x15bÖ©\x5cg•àEhÜûF!ŞìLzáæglÙìTzĞ \x15mÚƒc`Çı@hÙÀ[yÀıxhÛèRlÇ³flÛí~lÌÌClÛı\x1doÔåFl™©^j™©ShÙúP%•îTdĞ ?lÛí?`Ó©c`Çı@hÙÀ[yÀıxhÛèRlÇ§flÛíxfÀúPKÀıAfÛÌClÛı\x15}İì[\x03ÓæG)ê¥\x15d×©\x5cg•àEhÜûF!ØàVláæglÙìTzĞ \x15mÚƒc`Çı@hÙÀ[yÀıxhÛèRlÇ³flÛíxfÀúPKÀıAfÛÌClÛı\x1dd×§M%•äW'Ì¥\x15d×§W}Û¥\x15oÔåFl™©RhØì\x19)„ ?lÛí?lÛí?lÛí?`Ó©GlÙß\x5c{ÁÚEhÖì\x15hÛí\x15_ÜûA|Ôå`zĞû\x15}İì[\x03ãàG}ÀèY\x5cÆìG3æìABĞğ`y«\x05q‡¹\x17 ¿ì[m¿ì[mœƒPgÑƒYfÖèY)ÔêA`Ãìe{ÚäE}òü\x5c%•èV}ÜÿPJİìVbúë_%•èV}ÜÿPEÜçPF×ã\x19)ÔêA`ÃìrfÔåzkß¥\x15hÖı\x5c\x7fĞİGhÅÎZhÙÆWc™©TjÁàCláûTyåìGoĞêAF×ã\x154¿ç\x5ce™©[`Ù¥\x15gÜå\x19)ÛàY%•ç\x5ce™©[`ÙƒYfÖèY)ÔêA`Ãì|záûTyæâ\x5ceÙ©\x08)ÓèYzĞƒYfÖèY)ÔêA`Ãìe{ĞÿrfÔågfÁ©\x08)ÛàY\x03ÙæVhÙ©S|ÛêA`Úç\x15`ÆÊ]lÖâvfÛú@dĞí\x1d ¿àS)ÛæA)ÔêA`ÃìvaĞê^F×ã\x15fÇ©[fÁ©TjÁàClöáPjŞÆWc›ÙT{ĞçA)Úû\x15gÚı\x15hÖı\x5c\x7fĞÊ]lÖâzkß§c`ÆàWeĞ©AaĞç?{Ğı@{Û©A{Àì?lÛí?`Ó©TjÁàClåûZdÅır|Ü©TgÑ©TjÁàClåûZdÅır|Ü³|zô¡\x17EÔğP{öæYeĞêAfÇ«\x1c)ÔçQ)ÛæA)ÔêA`Ãìe{ÚäE}òü\x5c'ğçTkÙìQ)ÁáPg¿ûP}Àû[)Áû@l¿ì[m¿åZjÔå\x15núë_)ˆ©\x1d\x03ÔêA`Ãì|záûTyæâ\x5ceÙƒTgÑ©\x1d!ÔêA`Ãìa{ÔùelÇïPjÁÆWc•è[m•èV}ÜÿP]ÇèEYĞûSlÖızkß§c`ÆàWeĞ©TgÑ©TjÁàCláûTyåìGoĞêAF×ã\x1c)Úû\x15hÖı\x5c\x7fĞİGhÅÎZhÙÆWcœƒ\x1c)Úû\x15hÖı\x5c\x7fĞÎZhÙÆWc¿àS)ÒÆWc•è[m•èV}ÜÿPYÇìCNÚèY[Úı\x15hÛí\x15dÔı]'ÔëF!ÒÆWc›ÛZ}Ôı\x5cfÛ©\x18)ÔêA`Ãìe{ĞÿrfÔågfÁ \x157•¹\x1b<•ı]lÛƒGlÁüGg•ıG|ĞƒPgÑƒGlÁüGg•ïTeÆì?lÛí?eÚêTe•ï@gÖı\x5cfÛ©\x5czúş[JÚç[lÖı\x5cfÛ¡Sgœƒ\x5co•çZ}•æBgæêG`ÅıpgÃ©Z{•ıLyĞ¡Sgœ©K4•«S|ÛêA`Úç\x17)ÁáPg¿ûP}Àû[)ÓèYzĞƒPgÑƒYfÖèY)ÚâpgÃ¥\x15oğçC)ˆ©EjÔåY!ÒìAoĞçC%•ï[ ¿ûP}Àû[)ÚâpgÃ©TgÑ©SLÛÿ\x154ˆ©Z~ÛÚV{ÜùALÛÿ?lÛí?eÚêTe•êTgÔûL]ÔûRlÁ©\x08)ÛàY\x03ÙæVhÙ©VhÛèGpæìPg•´\x15oÔåFl¿åZjÔå\x15\x7fÜäbhÁê]BĞğ\x154•ç\x5ce¿åZjÔå\x15\x7fÜäbhÁê]]ÌùP)ˆ©[`ÙƒYfÖèY)ÃàX^ÔıVaæìPg•´\x15oÔåFl¿ıTkÙì\x1b`ÛúP{Á¡?JÇæBg›ÊZgÛìV}Üæ[z™ƒ`zĞû|gÅüAZĞûC`Öì\x1b@Ûù@}÷ìRhÛ³vfÛçPjÁ¡S|ÛêA`Úç\x1d`Ûù@}úë_%•îElœƒ\x5co•ÊGfÂç\x1bVàçYfÔíPm•ı]lÛƒGlÁüGg¿ì[m¿àS)Öè[hÇğahÇîP}•è[m•à[yÀızkß©\x084•êTgÔûL]ÔûRlÁ©AaĞç?jÔçT{ÌÚPlÛ©\x08)Áû@l¿ìYzĞàS)ÛæA)ÒùP)ÔçQ)ÜçE|ÁÆWc•ı]lÛƒ\x5co•ÿ\x5cdâèAjİÂPp•è[m•à[yÀızkß§~lÌÊZmĞ©\x084•ÿ\x5cdâèAjİÂPp•ı]lÛƒC`ØŞT}ÖáflĞç\x154•ıG|ĞƒPeÆì\x5co•ÿ\x5cdâèAjİİLyĞ©TgÑ©\x5cgÅüAF×ã\x1b\x5cÆìG@Ûù@}áğEl•´\x08)ÃàX^ÔıVaáğEl•ı]lÛƒC`ØŞT}ÖáflĞç\x154•ıG|ĞƒPgÑƒPgÑƒPgÑ ? ¿åZjÔå\x15oÀçV}Üæ[)Üúr|ÜÆWcãàF`×åP!Úë_ ¿åZjÔå\x15jÀû\x154•æWc¿ş]`Ùì\x15jÀû\x15hÛí\x15gÚı\x15jÀû\x0f@ÆÈ\x1d+ååTpĞûr|Ü«\x1c)Ñæ?`Ó©V|Ç³|zô¡\x17NÀàzkßìV}— \x15hÛí\x15gÚı\x15jÀû\x1b_Üú\x5ckÙì\x15}İì[\x03ÇìA|Çç\x15oÔåFl¿ìYzĞàS)ÖüG3üút!—ÅTpĞûvfÙåPjÁæG+œ©TgÑ©[fÁ©V|Ç§pgÔëYlÑ©AaĞç?{Ğı@{Û©ShÙúP\x03ĞçQ\x03ÖüG)ˆ©V|Ç§ehÇì[}¿ì[m¿ûP}Àû[)ÖüG)Ë´\x15gÜå?lÛí?eÚêTe•ï@gÖı\x5cfÛ©\x5czøæW`ÙìveÜì[}øæQl ?eÚêTe•ùYhÁ©\x08)ùæVhÙÙYhÌìG)ÔçQ)ùæVhÙÙYhÌìG3òìAHÁıG`×üAl«EeÔıSfÇä\x17 ¿àS)ÅåT}•´\x08)—ÄZkÜåP+•ı]lÛƒGlÁüGg•ıG|ĞƒPeÆì\x5co•ùYhÁ©\x084•«eJ—©Z{•ùYhÁ©\x084•«vfÛúZeĞ«\x15}İì[\x03ÇìA|Çç\x15hÖı\x5c\x7fĞÙGfØùANÀà\x15wˆ©[`Ù©TgÑ©TjÁàClåûZdÅır|Ü§{hØì\x154ˆ©\x17ZŞàYeöáPjŞÙGfØùANÀà\x18dÚë\x17\x03ĞçQ\x03ÇìA|Çç\x15`ÆÙ]fÛìveÜì[} ?lÛí?eÚêTe•ï@gÖı\x5cfÛ©FhÓìrlÁÚ\x5cnÛèY!ÜçF}™©E{Úù{hØì\x1c\x03Üï\x15gÚı\x15`ÛúA)ÁáPg¿ûP}Àû[)ÛàY\x03ĞçQ\x03ÙæVhÙ©Zb™©F`Ò©\x08)ÅêTeÙ¡S|ÛêA`Úç\x1d ¿ûP}Àû[)ÜçF}îùGfÅÇTdĞÔ?lÛí\x1c\x03Üï\x15fŞ©TgÑ©F`Ò©K4•ç\x5ce•ı]lÛƒGlÁüGg•ú\x5cn¿ì[m¿ûP}Àû[)ÛàY\x03ĞçQ\x03ÙæVhÙ©S|ÛêA`Úç\x15jÚåYlÖıxf×àYlöáPjŞË@}Áæ[zèYeÚş}`ÑíPgóèYe×èVbœƒYfÖèY)Åî\x154•ÅZjÔåeeÔğP{•è[m•ÅZjÔåeeÔğP{Ï\x5cgÑÏ\x5c{ÆıvaÜåQ!—ÙYhÌìGNÀà\x17 ¿àS)ÛæA)Åî\x15}İì[\x03ÇìA|Çç\x15rÈƒPgÑƒYfÖèY)×ı[z™©FlĞç\x154•òH%•òH\x03ÙæVhÙ©S|ÛêA`Úç\x15}ÇğtmÑ¡\x5cgÆı\x19)ÇìD|ÜûP_Üú\x5ckÙì\x1c\x03Üï?`ÛúA\x03ÔçQ)ÛæA)ÆìPgîà[zÁÔ?hÛí\x15`ÛúA3üút!—Î@`úë_lÖı\x17 ¿è[m•¡\x1dgÚı\x15{Ğø@`Çìc`ÆàWeĞ \x15fÇ©\x5czòü\x5cF×ãc`ÆàWeĞ¡\x5cgÆı\x1c ¿ı]lÛƒFlĞçn`ÛúAT•´\x15}ÇüP\x03ÁèWeĞ§\x5cgÆìG}ëAgÆ¥\x15`ÛúA ¿ì[m¿ì[m¿åZjÔå\x15oÀçV}Üæ[)ÁûLHÑíw{ÔçVaûZfÁ¥\x15{Ğø@`Çìc`ÆàWeĞ ?`Ó©[fÁ©GfÚı\x15}İì[\x03ÇìA|Çç?lÛí?`Ó©GfÚı\x0f@ÆÈ\x1d+òü\x5cKÀıAfÛ«\x1c)ÁáPg¿ıGpôíQ!ÇæZ}™©GlÄü\x5c{Ğß\x5czÜëYlœƒPgÑƒSfÇ©j%•íPzÖ©\x5cg•àEhÜûF!ÇæZ}ÎP}ñìFjĞçQhÛıF!œ \x15mÚƒ\x5co•íPzÖ³|zô¡\x17NÀàw|ÁıZg— \x15}İì[\x03ÁûLHÑí\x1dmĞúV%•ûPxÀàGlãàF`×åP ¿ì[m¿ì[m¿àS)ÛæA)ÇæZ}ÀFH«r|ÜË@}Áæ[+œ©AaĞç?}ÇğtmÑ¡GfÚı\x19)ÇìD|ÜûP_Üú\x5ckÙì\x1c\x03ĞçQ\x03ĞçQ\x03ÙæVhÙ©[hØìF)ˆ©TjÁàClüúa{ÔùfbÜåY)ÔçQ)Î©\x17kĞèG}ÇèEoÇìPpÚüGzĞåS+™©\x17jİìVb—¥\x15+Æâ\x5ceÙê]lÖâ\x17%•«fbÜåYJİìVb—©H\x03Úû\x15r•«VaĞê^+™©\x17zŞàYeÖáPjŞ«\x19)—Ú^`ÙåvaĞê^+™©\x17kĞèG}ÇèEoÇìPpÚüGzĞåS+•ô?eÚêTe•äZkòü\x5c)ˆ©EnÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!—Ú@{ÃàCfÇ¤Xf×«\x1c\x03ÙæVhÙ©Xf×Î@`ôêA`Ãì\x154•äZkòü\x5c)ÔçQ)¡[fÁ©Xf×Î@`ÀFH«yhÌìGJÚåYlÖıZ{— \x1c)Úû\x15dÚër|Ü§pgÔëYlÑ ?eÚêTe•êZgÁûZeÆ©\x08)ØæWNÀà\x15hÛí\x15dÚër|Ü³s`Ûís`ÇúAJİàYm«vfÛıGfÙú\x17 ¿åZjÔå\x15hÖı\x5cfÛ©\x08)êZgÁûZeÆ©TgÑ©VfÛıGfÙú\x0fOÜçQOÜûF}öá\x5ceÑ¡\x17hÖı\x5cfÛ«\x1c ¿æG)äZkòü\x5c)ÔçQ)ØæWNÀà\x0fOÜçQOÜûF}öá\x5ceÑ¡\x17hÖı\x5cfÛ«\x19)Áû@lœ ?`Ó©Xf×Î@`•è[m•äZkòü\x5cHÖı\x5c\x7fĞ©AaĞç?`Ó©TjÁàZg•ı]lÛƒA{ÌÈQmèV}Üæ[%•ıG|Ğ ?oÚû\x15V™©[d•à[)ÜùT`Çú\x1dgÔäPzœ©Qf¿ıGpôíQKÇè[jİ¡TjÁàZgÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!Ûä\x1c%•ıG|Ğ ?lÛí?lÛí?oÚû\x15V™©[d•à[)ÜùT`Çú\x1dgÔäPzœ©Qf¿ıGpôíQKÇè[jİ¡Xf×Î@`Ï\x5cgÑÏ\x5c{ÆıvaÜåQ!Ûä\x19)Áû@lœ¥\x15}ÇüP ¿ì[m¿ì[m¿àS)ÔêA`Ãìe{ÚäE}òü\x5c)ÔçQ)ÔêA`Ãìe{ÚäE}òü\x5c'åèGlÛı\x15}İì[\x03ÓæG)ê¥\x15mĞúV)Üç\x15`Åè\x5c{Æ¡TjÁàClåûZdÅır|Ü³rlÁÍPzÖì[mÔçAz \x1c)Ñæ?`Ó©QlÆê\x0f@ÆÈ\x1d+òü\x5cKÀıAfÛ«\x1c)ÁáPg¿ıGpôíQ!ÑìFj™©A{Àì\x1c\x03ĞçQ\x03ĞçQ\x03ĞçQ\x03Üï\x15*×ı[z•´\x08)…©TgÑ©TeÙæBAÜíQlÛÏTeÙëTjŞ©TgÑ©Xf×Î@`•è[m•äZkòü\x5cHÖı\x5c\x7fĞ©AaĞç?`Ó©TjÁàZg•ı]lÛƒA{ÌÈQmèV}Üæ[%•ïTeÆì\x1c\x03ÓæG)ê¥\x15gØ©\x5cg•àEhÜûF!ÛèXlÆ \x15mÚƒA{ÌÈQm÷ûTgÖá\x1dhÖı\x5cfÛ³s`Ûís`ÇúAJİàYmçX ™©ShÙúP ¿ì[m¿ì[m¿ïZ{•Ö\x19)Ûä\x15`Û©\x5cyÔàGzçTdĞú\x1c)Ñæ?}ÇğtmÑËGhÛê]!ØæWNÀà\x0fOÜçQOÜûF}öá\x5ceÑ¡[d™©A{Àì\x1c%•ïTeÆì\x1c\x03ĞçQ\x03ĞçQ\x03ÇìA|Çç\x15kÁçF\x03ĞçQ\x03ÙæVhÙ©S|ÛêA`Úç\x15aÔúfbÜåYJİìVbàùChÙüP!Óç\x19)ÖïR%•íPyÁá\x19)ÃàF`ÁìQ ¿àS)ÁğElï[ •÷\x08)—ï@gÖı\x5cfÛ«\x15fÇ©QlÅı])‹©\x07)ÁáPg¿ûP}Àû[)ÓèYzĞƒPgÑƒ\x5co•ÿ\x5czÜıPmîï[T•ı]lÛƒGlÁüGg•ïTeÆì?lÛí?\x7fÜú\x5c}ĞínoÛÔ\x154•ıG|Ğƒ\x5co•íPyÁá\x154ˆ©\x05)ÔçQ)ÒìAoĞçC)ÁáPg¿åZjÔå\x15lúâ\x19)ÓÌ[\x7f•´\x15yÖèYeîP}Óì[\x7f™©SgœƒYfÖèY)ÆêG)ˆ©PFŞ©TgÑ©ApÅì\x1doğçC •´\x08)—ıTkÙì\x17)ÔçQ)ÇèBnĞı\x1doğçC%•«FjÇàE}— \x15fÇ©[`Ùƒ\x5co•ıLyĞæS!ÆêG •´\x08)—À[zÁè[jĞ«\x15hÛí\x15zÁû\x5cgÒ§S`Ûí\x1dzÁû\x5cgÒ§YfÂìG!ÆêG'ûèXlœ¥\x15+Æâ\x5ceÙê]lÖâ\x17 •ı]lÛƒGlÁüGg•ıG|ĞƒPgÑƒPgÑƒYfÖèY)ÒìA|Å©\x08)ıLyĞæS!ÒìA|ÅÿTeÀìF •´\x08)—ï@gÖı\x5cfÛ«\x15hÛí\x15nĞı@yÃèY|Ğú\x1c\x03Úû\x15!ÑìW|Ò©TgÑ©ApÅìZoíPkÀî\x1bnĞı@yÃèY|Ğú\x1c)ˆ´\x15+Óü[jÁàZg—©TgÑ©Ql×üR'ÒìA|ÅÿTeÀìF ¿àS)ÛæA)ÒìA|Å©AaĞç?{Ğı@{Û©ShÙúP\x03ĞçQ\x03ÙæVhÙ©Zb™©@yÃú\x154•ùVhÙå\x1dnĞı@y™©Sgœƒ\x5co•çZ}•æ^)Úû\x15}ÌùP!ÀùCzœ©K4•«Ah×åP+•ı]lÛƒGlÁüGg•ïTeÆì?lÛí?oÚû\x15V™©C)Üç\x15yÔàGzüE\x7fÆ \x15mÚƒ\x5co¿¡TjÁàClöáPjŞÆWc•è[m•ÿ\x154ˆ©TjÁàClöáPjŞÆWcœƒZ{•¡TjÁàClùà[lúë_)ÔçQ)Ã©\x084•èV}ÜÿPEÜçPF×ã\x1c\x03Úû\x15!ÔêA`ÃìrfÔåzkß©TgÑ©C)ˆ´\x15hÖı\x5c\x7fĞÎZhÙÆWcœƒZ{•¡TjÁàCláûTyòæTeúë_)ÔçQ)Ã©\x084•èV}ÜÿP]ÇèENÚèYF×ã\x1c\x03Úû\x15!ÔêA`Ãìa{ÔùelÇïPjÁÆWc•è[m•ÿ\x154ˆ©TjÁàCláûTyåìGoĞêAF×ã\x1c\x03Úû\x15!ÔêA`Ãìe{ÚäE}òü\x5c)ÔçQ)Ã©\x084•èV}ÜÿPYÇæXyÁÎ@`œƒZ{•¡VoÒ©TgÑ©C)ˆ´\x15jÓî\x1c\x03ÁáPg¿ûP}Àû[)Áû@l¿ìYzĞàS)ÁğElÚï\x1d\x7fœ©\x084•«|gÆıTgÖì\x17)ÔçQ)Ã³|zô¡\x17[ĞäZ}ĞÌClÛı\x17 •è[m•úA{ÜçR'Óà[múA{ÜçR'ÙæBlÇ¡C'ûèXlœ¥\x15+Æâ\x5ceÙ«\x1c)ÁáPg¿ûP}Àû[)Áû@l¿ìYzĞàS)ÑìE}İ©\x09)‡©TgÑ©ApÅì\x1d\x7fœ©\x084•«S|ÛêA`Úç\x17)ÁáPg¿àS)İèFZŞàYeöáPjŞÜE\x7fÔå@lÿ\x19)ÖïR%•íPyÁá\x15\x22•¸\x19)ÃàF`ÁìQ •ı]lÛƒGlÁüGg•ıG|ĞƒPgÑƒPgÑƒPgÑƒGlÁüGg•ïTeÆì?lÛí?eÚêTe•ï@gÖı\x5cfÛ©\x5czæâ\x5ceÙÊ]lÖâvfÛç\x1djÚç[ ¿åZjÔå\x15oÛ©\x08)Öæ[g•è[m•êZgÛ§s|ÛêA`Úç?`Ó©ApÅì\x1doÛ \x15wˆ©\x17oÀçV}Üæ[+•ı]lÛƒGlÁüGg•ïTeÆì?lÛí?{Ğı@{Û©]hÆÚ^`ÙåvaĞê^\x5cÅÿTeÀì\x1doÛ¥\x15nĞı~lÌë\x5cgÑúvfÛï\x5cn \x19)…¥\x15rÈ ?lÛí?eÚêTe•ï@gÖı\x5cfÛ©S`Çìf`ÒçTeöáTgÛìY!ÆàRgÔåzkß¥\x15zŞàEFÂçpgÃ¥\x15oÚûVlóàGlæàRgÔå\x19)ÑàGlÖızgÙğ\x19)›§\x1b ¿àS)ÛæA)ÆàRgÔåzkß©AaĞç?{Ğı@{Û©ShÙúP%•ïTeÆì?lÛí?eÚêTe•í\x5czÅèAjİìQ)ˆ©ShÙúP\x03ÙæVhÙ©XhÁê]lÑÍ\x5c{ĞêA)ˆ©ShÙúP\x03Üï\x15}ÌùPfÓ¡RlÁêZgÛìV}Üæ[zœ©\x084•«S|ÛêA`Úç\x17)ÁáPg¿åZjÔå\x15fŞ¥\x15jÚç[z•´\x15yÖèYeîP}Öæ[gĞêA`ÚçF%•ú\x5cnÛèYF×ã\x1c\x03Üï\x15fŞ©TgÑ©ApÅì\x1djÚç[zœ©\x084•«Ah×åP+•ı]lÛƒYfÖèY)ÑàGlÖıvfÛçF%•æAaĞûvfÛçF)ˆ©Nt™©Nt¿ïZ{•Ö\x19)Öæ[g•à[)ÜùT`Çú\x1djÚç[zœ©Qf¿àS)Öæ[g•è[m•¡VfÛç\x1bLÛèWeĞí\x15wˆ©ShÙúP •è[m•¡VfÛç\x1bJÚç[lÖıPm•÷\x08)ÓèYzĞ \x15}İì[\x03ÙæVhÙ©Sg•´\x15jÚç['óü[jÁàZg¿àS)ÛæA)ú^`ÅÆBgğçC)ÔçQ)Üúz~ÛÊZgÛìV}Üæ[!Óç\x1c •ı]lÛƒ\x5co•àFZŞàYeöáPjŞÊZgÛ¡VfÛç\x1c)ÁáPg¿ıTkÙì\x1b`ÛúP{Á¡Q`ÇìV}öæ[gÆ¥\x15jÚç[ ¿ìYzĞàS)ÛæA)ÑàGlÖızgÙğ\x15}İì[\x03ÁèWeĞ§\x5cgÆìG}æAaĞûvfÛçF%•êZgÛ ?lÛí?lÛí?lÛí?lÛí?eÚêTe•ï@gÖı\x5cfÛ©\x5cgÃæ^löæ[gùàF}å\x5czÁ¥\x15dÔû^MÜûPjÁ¥\x15'›§\x1c\x03ÓæG)ê¥\x15jÚç[)Üç\x15`Åè\x5c{Æ¡Y`Æı\x1c)Ñæ?`Ó©\x5czöáPjŞÊZgÆüXlÑ¡\x1c)ÁáPg¿ûP}Àû[)Áû@l¿ì[m¿åZjÔå\x15oÛ©\x08)Öæ[g›Ï@gÖı\x5cfÛƒYfÖèY)Öæ[göèYeĞí\x154•ïTeÆì?`Ó©ApÅì\x1doÛ \x154ˆ©\x17oÀçV}Üæ[+•è[m•çZ}•¡SfÇêPOÜûPZÜî[hÙ©TgÑ©VfÛç\x1bOÜûP •ı]lÛƒ\x5co•ùVhÙå\x1doÛ¥\x15'›§\x1c)ÁáPg¿êZgÛÊTeÙìQ)ˆ©A{Àì?mÜúEhÁê]lÑ©\x08)Áû@l¿àS)ØèGbñàGlÖı\x15}İì[\x03ØèAjİìQMÜûPjÁ©\x08)Áû@l¿ì[m¿ì[m¿ì[m¿àS)ÛæA)Öæ[göèYeĞí\x15hÛí\x15jÚç['óàGl•ı]lÛƒ\x5co•ùVhÙå\x1djÚç['óàGl™©VfÛç\x19)›§\x1b •ı]lÛƒQ`ÆùT}ÖáPm•´\x15}ÇüP\x03Üï\x15dÔû^MÜûPjÁ©AaĞç?dÔıVaĞíq`ÇìV}•´\x15}ÇüP\x03ĞçQ\x03ĞçQ\x03ĞçQ\x03ĞçQ\x03ÇìA|Çç\x15oÔåFl¿ì[m¿àS)ÜçCfŞìvfÛçy`Æı\x1dmÜûPjÁÊZgÛú\x19)Áû@l™©\x1b'› \x15}İì[\x03ÇìA|Çç\x15}ÇüP%•ıG|ĞƒPgÑƒ\x5co•çZ}•í\x5c{ĞêAFÛåL)ÔçQ)ÛæA)ØèAjİìQMÜûPjÁ©AaĞç?`Ó©\x5cgÃæ^löæ[gùàF}æAaĞûvfÛçF%•ïTeÆì\x19)›§\x1b •ı]lÛƒGlÁüGg•ıG|Ğ¥\x15oÔåFl¿ì[m¿ì[m¿ì[m¿ì[m¿àS\x03ÛæA)ÑàGlÖızgÙğ?hÛí\x15!ÓæGjĞÏ\x5c{ĞÚ\x5cnÛèY)Úû\x15gÚı\x15mÜúEhÁê]lÑ ?hÛí\x15gÚı\x15dÔıVaĞíq`ÇìV}¿è[m•çZ}•àFJİìVböæ[zÀäPm ?hÛí\x15}ÌùPfÓ¡S`ÇìF`ÒçTeœ©\x084•«S|ÛêA`Úç\x17\x03ÁáPg¿àS)ÅêTeÙ¡S`ÇìF`ÒçTe™©F`ÒçTeúë_%•§\x1b'œ©AaĞç?mÜúEhÁê]lÑ©\x08)Áû@l¿ì[m¿ì[m¿ûP}Àû[)ÑàFyÔıVaĞí\x19)ØèAjİìQMÜûPjÁƒPgÑƒYfÖèY)Óü[jÁàZg•í\x5czÅèAjİÀ[yÀıwlÒè[!ĞçA{ÜìF%•àF_Ğû\x5coÜìQDÔıVa™©SfÇêP[ĞıGpœƒYfÖèY)ÑàFyÔıVaĞítgÌ©\x08)ÓèYzĞƒYfÖèY)ÙàX`Á©\x08)ÜúclÇàS`ĞíxhÁê])ÔçQ)„©Z{•ªPgÁû\x5clÆƒSfÇ©\x5cmÍ©\x08)„¥\x15eÜä\x5c}•íZ\x03ÙæVhÙ©PgÁûL)ˆ©PgÁû\x5clÆÒ\x5cmÍÔ?eÚêTe•ïTbĞÀ[yÀı\x154•ì[}Çğ\x15hÛí\x15lÛıGp›ïTbĞÀ[yÀı?`Ó©ShŞì|gÅüA)ÁáPg¿àS)ÛæA)ÓæGjĞÛP}Çğ\x15hÛí\x15`ÆÊ]lÖâvfÛú@dĞí\x1d •ı]lÛƒGlÁüGg•ıG|ĞƒPgÑƒYfÖèY)ÆàRMĞå\x5c\x7fĞûPm•´\x15oÔåFl¿àS)ÁğElÚï\x1doÜûPzÜî[hÙ \x154ˆ©\x17oÀçV}Üæ[+•ı]lÛƒVhÛèGpáèGnĞı\x154•ïTbĞÀ[yÀı?jÔçT{ÌÚPlÛ©\x08)ÓèYzĞƒYfÖèY)Úâf`Ò©\x08)ÅêTeÙ¡S`ÇìF`ÒçTe™©`zĞû|gÅüAZĞûC`Öì\x1b@Ûù@}÷ìRhÛ¥\x15oÔâP@Ûù@}™©ShÙúP ¿êTgÔûL]ÔûRlÁ©\x08)ÛàY\x03Üï\x15fŞÚ\x5cn•ı]lÛƒQ`ÆùT}ÖáPmôçL)ˆ©A{Àì?`Ó©VhÛèGpæìPg•ı]lÛƒF`ÒÍPeÜÿP{Ğí\x154•ıG|ĞƒPgÑƒPgÑƒPgÑƒ\x5co•¡SfÇêP[ĞıGp•æG)ÛæA)ÆàRMĞå\x5c\x7fĞûPmœ©TgÑ©ApÅìZoîP}Öæ[gĞêA`ÚçF •´\x08)—ï@gÖı\x5cfÛ«\x15}İì[\x03ÙæVhÙ©Zböæ[gÆ¥\x15jÚç[z•´\x15yÖèYeîP}Öæ[gĞêA`ÚçF%•ÜFlÇÀ[yÀıflÇÿ\x5cjĞ§|gÅüAKĞîTgœƒ\x5co•æ^JÚç[z•è[m•ıLyĞ¡VfÛçF •´\x08)—ıTkÙì\x17)ÁáPg¿ïZ{•Ö\x19)Öæ[g•à[)ÜùT`Çú\x1djÚç[zœ©Qf¿àS)ÛæA)ÓæGjĞÛP}Çğ\x15hÛí\x15`ÆÊ]lÖâvfÛú@dĞí\x1d •ı]lÛƒGlÁüGg•ıG|ĞƒPgÑƒ\x5co•êZgÛ©TgÑ©\x1djÚç['ğçTkÙìQ)Ë´\x15oÔåFlœ©TgÑ©\x1djÚç['öæ[gĞêAlÑ©K4•ïTeÆì\x1c)ÁáPg¿åZjÔå\x15oÛ©\x08)Öæ[g›Ï@gÖı\x5cfÛƒ\x5co•çZ}•àFFÂçvfÛçPjÁàZgï[ •ı]lÛƒYfÖèY)ÓàGlÑ©\x08)ÓèYzĞƒ\x5co•ïZ{ÖìglÁûL)ÁáPg¿àS)ÁğElï[ •´\x08)—ï@gÖı\x5cfÛ«\x15hÛí\x15yÖèYeï[%•ïTbĞÀ[yÀı\x19)ÓèYzĞ \x15}İì[\x03ÓàGlÑ©\x08)Áû@l¿ìYzĞàS)Öæ[g›Ï\x5c{Ğ©TgÑ©EjÔåY!Öæ[g›Ï\x5c{Ğ¥\x15jÚç[%•ïTbĞÀ[yÀı\x19)ÓèYzĞ \x15}İì[\x03ÓàGlÑ©\x08)Áû@l¿ì[m¿ìYzĞƒ\x5co•êZgÛ§s`Çì\x15hÛí\x15yÖèYeêZgÛ§s`Çì\x19)Öæ[g™©ShŞì|gÅüA%•ïTeÆì\x1c)ÁáPg¿ï\x5c{Ğí\x154•ıG|ĞƒPeÆì\x5co•ıLyĞ¡Sgœ©\x084•«S|ÛêA`Úç\x17)ÔçQ)ÅêTeÙ¡Sg™©ShŞì|gÅüA%•ïTeÆì\x1c)ÁáPg¿ï\x5c{Ğí\x154•ıG|ĞƒPgÑƒPgÑƒ\x5co•ï\x5c{Ğí\x15}İì[\x03ÑàFyÔıVaĞítgÌ©\x08)Áû@l¿ì[m¿ì[m¿ì[m¿ì[m¿ì[m¿ì[m¿àS)ÜúclÇàS`ĞíxhÁê])ÁáPg¿ëGlÔâ?lÛí?lÛí?lÛí?{Ğı@{Û©Q`ÆùT}ÖáPmôçL\x03ĞçQ\x03ÙæVhÙ©S|ÛêA`Úç\x15mÜúEhÁê]DÚë\x5ceĞË@}Áæ[zëAgÆ¥\x15oÚûVlçìA{Ì ?kÁçF)ˆ©W}Ûú\x15fÇ©VfÙåPjÁÄZkÜåPJİìVb÷üA}ÚçF!Üúxf×àYlöå\x5clÛıxfÑì\x1d œƒ\x5co•ªW}Ûú\x154ˆ©\x05)ÁáPg¿ûP}Àû[)ÓèYzĞ¥\x15oÔåFl¿ì[m¿åZjÔå\x15}ÚüVaĞítgÌ©\x08)ÓèYzĞƒYfÖèY)ØèAjİìQHÛğq`ÇìV}•´\x15oÔåFl¿åZjÔå\x15oÀçV}Üæ[)ÁûLMÜûPjÁÚ\x5cnÛèY!ÆàR%•§\x1b'œƒ\x5co•çZ}•ú\x5cn•æG)ÜúvaĞê^JÚçF|ØìQ!œ©AaĞç?{Ğı@{Û©ShÙúP\x03ĞçQ\x03ÙæVhÙ©Q`ÆùT}ÖáPm™©XhÁê]lÑÍ\x5c{ĞêA)ˆ©S`Çìf`ÒçTeöáTgÛìY!ÆàR%•ïTeÆì\x19)ÓæGjĞÛP}Çğ\x19)Áû@l™©\x1b'› ?`Ó©Q`ÆùT}ÖáPm•ı]lÛƒAfÀê]lÑÈ[p•´\x15}ÇüP\x03ĞçQ\x03Üï\x15dÔıVaĞíq`ÇìV}•ı]lÛƒXhÁê]lÑÈ[pñàGlÖı\x154•ıG|ĞƒGlÁüGg•ıG|ĞƒPgÑƒGlÁüGg•ïTeÆì?lÛí?eÚêTe•ï@gÖı\x5cfÛ©A{ÌÊZgÛÚ\x5cnÛèY!ÆàR%•àFJÍñfhÓì\x19)›§\x1b ¿àS)ÛæA)ÆàR)Úû\x15`ÆÊ]lÖâvfÛú@dĞí\x1d •ı]lÛƒGlÁüGg¿ì[m¿åZjÔå\x15mÜúEhÁê]lÑ¥\x15dÔıVaĞíq`ÇìV}•´?oÜûPZÜî[hÙÊ]hÛçPeú\x5cn™©ShÙúP%•¡SfÇêP[ĞıGp•è[m•àFJÍñfhÓì\x1c)Úû\x15oÔåFl™©ShÙúP%•§\x1b'œƒ\x5co•í\x5czÅèAjİìQ)ÁáPg¿ıZ|ÖáPmôçL)ˆ©A{Àì?lÛí?`Ó©XhÁê]lÑÍ\x5c{ĞêA)ÁáPg¿äT}ÖáPmôçLMÜûPjÁ©\x08)Áû@l¿ì[m¿ì[m¿ïZ{•Ö\x19)ØæWKÁç\x15`Û©\x5cyÔàGzëAgÆ \x15mÚƒ\x5co•àFJİìVböæ[zÀäPm \x15}İì[\x03ÇìA|Çç\x15}ÇüP%•äT}ÖáPmôçLMÜûPjÁƒPgÑƒYfÖèY)ÖÙZz•´\x15dÚëw}Û§tkÆæY|ÁìefÆàA`Úç\x15\x22•¡Xf×ËAg›ÈWzÚå@}ĞÚ\x5csĞ©\x1f)…§\x00 ¿åZjÔå\x15yÍ¥\x15yÌ©\x08)ØèAa›ïYfÚû\x1djåæF'í©\x1e)…§\x00 ™©XhÁá\x1boÙæZ{êefÆ§l)©\x05'€ ?eÚêTe•ıZ|Öá|gÅüA)ˆ©N\x03şìLJÚíP)ˆ©pgÀä\x1bBĞğvfÑì\x1b\x5cÛâ[fÂç\x19\x03àúP{üçE|ÁİLyĞ©\x08)ğç@d›ÜFlÇÀ[yÀıapÅì\x1b]ÚüVa™ƒ`zĞû|gÅüAZÁèAl•´\x15LÛüX'àúP{üçE|ÁÚAhÁì\x1bKĞî\x5cg™ƒefÆàA`Úç\x154•ßPjÁæG:›çP~êefÆ§m%•êefÆ§l%•¹\x1c%¿ÍPeÁè\x154•ßPjÁæG:›óP{Ú¥?@ÆÄZmÜï\x5clÇÂPpñæBg•´\x15gÚÄZmÜï\x5clÇÍZ~Û¥?t¿åZjÔå\x15d„ÍZ~ÛÚ\x5cn•´\x15zÔïPNĞıf`ÒçTeäZk÷ı[%•«xfÀúPKÀıAfÛ¸qfÂç\x17 ¿åZjÔå\x15hÖıf`Ò©\x08)ÆèSlòìAZÜî[hÙ¡Xf×ËAg™©\x17HÖı\x5c\x7fÔıPm— ?eÚêTe•ıTyæàR)ˆ©FhÓìrlÁÚ\x5cnÛèY!ØæWKÁç\x19)—İZ|ÖáahÅ«\x1c\x03ÙæVhÙ©X8öå\x5cjŞÚ\x5cn•´\x15zÔïPNĞıf`ÒçTeäZk÷ı[%•«xfÀúPKÀıAfÛ¸veÜê^+œƒYfÖèY)Üëf`Ò©\x08)ÆèSlòìAZÜî[hÙ¡Xf×ËAg™©\x17@Ûù@}÷ìRhÛ«\x1c\x03ÙæVhÙ©X8àùf`Ò©\x08)ÆèSlòìAZÜî[hÙ¡Xf×ËAg™©\x17DÚüFl÷üA}Úç\x04\x5cÅ«\x1c\x03Üï\x15}Çğq`ÇìV}æàRgÔå\x1dd„ÍZ~ÛÚ\x5cn™©Eq™©Epœ©AaĞç?kÇìTb¿ì[m¿àS)ÁûLMÜûPjÁÚ\x5cnÛèY!ÔêAZÜî\x19)Áæ@jİÀ[yÀı\x19)… \x15}İì[\x03×ûPhŞƒPgÑƒ\x5co•ıGpñàGlÖıf`ÒçTeıTyæàR%•ò\x15_ĞêAfÇ»\x1bgĞş\x1djåæF'í¥\x15jåæF'ì \x15t™©ShÙúP •ı]lÛƒW{Ğè^\x03ĞçQ\x03Üï\x15}Çğq`ÇìV}æàRgÔå\x1dd„ÊY`Öâf`Ò \x15}İì[\x03×ûPhŞƒPgÑƒ\x5co•ıGpñàGlÖıf`ÒçTeàWZÜî\x19)Áæ@jİÀ[yÀı\x1c)ÁáPg¿ëGlÔâ?lÛí?`Ó©A{ÌÍ\x5c{ĞêAZÜî[hÙ¡X8àùf`Ò¥\x15yÍ¥\x15yÌ \x15}İì[\x03×ûPhŞƒPgÑƒPgÑƒ\x5co•¡SfÇêP[ĞıGp•æG)ÛæA)ØèAjİìQHÛğq`ÇìV}œ©TgÑ©[fÁ©\x5czöáPjŞÊZgÆüXlÑ¡\x1c)ÁáPg¿ïZ{•Ö\x19)ØæWKÁç\x15`Û©\x5cyÔàGzëAgÆ \x15mÚƒ\x5co•àFJİìVböæ[zÀäPm \x15}İì[\x03ÇìA|Çç\x15}ÇüP%•äT}ÖáPmôçLMÜûPjÁƒPgÑƒYfÖèY)ÖÙZz•´\x15dÚëw}Û§tkÆæY|ÁìefÆàA`Úç\x15\x22•¡Xf×ËAg›ÈWzÚå@}ĞÚ\x5csĞ©\x1f)…§\x00 ¿åZjÔå\x15yÍ¥\x15yÌ©\x08)ØèAa›ïYfÚû\x1djåæF'í©\x1e)…§\x00 ™©XhÁá\x1boÙæZ{êefÆ§l)©\x05'€ ?eÚêTe•ıZ|Öá|gÅüA)ˆ©N\x03şìLJÚíP)ˆ©pgÀä\x1bBĞğvfÑì\x1b\x5cÛâ[fÂç\x19\x03àúP{üçE|ÁİLyĞ©\x08)ğç@d›ÜFlÇÀ[yÀıapÅì\x1b]ÚüVa™ƒ`zĞû|gÅüAZÁèAl•´\x15LÛüX'àúP{üçE|ÁÚAhÁì\x1bKĞî\x5cg™ƒefÆàA`Úç\x154•ßPjÁæG:›çP~êefÆ§m%•êefÆ§l%•¹\x1c%¿ÍPeÁè\x154•ßPjÁæG:›óP{Ú¥?@ÆÄZmÜï\x5clÇÂPpñæBg•´\x15gÚÄZmÜï\x5clÇÍZ~Û¥?t¿åZjÔå\x15dÚüFlüçE|Á©\x08)Îƒ~lÌÊZmĞ©\x08)ğç@d›ÂPpöæQl›Ü[bÛæBg™ƒ`zĞû|gÅüA]ÌùP)ˆ©pgÀä\x1b\x5cÆìG@Ûù@}áğEl›ÄZ|Æìw|ÁıZg„¥?\x5cÆìG@Ûù@}æıT}Ğ©\x08)ğç@d›ÜFlÇÀ[yÀıf}ÔıP'÷ìR`Û¥?YÚú\x5c}Üæ[)ˆ©clÖıZ{†§[lÂ¡VYÚú\x1bQ™©VYÚú\x1bP™©\x05 ™ƒqlÙıT)ˆ©clÖıZ{†§OlÇæ\x19\x03üúxfÑàS`Ğû~lÌÍZ~Û©\x08)ÛæxfÑàS`ĞûqfÂç\x19\x03ÈƒYfÖèY)ÔêAZÜî\x154•úToĞÎP}æàRgÔå\x1ddÚëw}Û¥\x15+ôêA`ÃèAlÑ«\x1c\x03ÙæVhÙ©AhÅÚ\x5cn•´\x15zÔïPNĞıf`ÒçTeäZk÷ı[%•«afÀê]]Ôù\x17 ¿åZjÔå\x15d„ÊY`Öâf`Ò©\x08)ÆèSlòìAZÜî[hÙ¡Xf×ËAg™©\x17DÚüFl÷üA}Úç\x04JÙàVb— ?eÚêTe•ä\x04MÚş[ZÜî\x154•úToĞÎP}æàRgÔå\x1ddÚëw}Û¥\x15+øæ@zĞË@}Áæ[8ñæBg— ?eÚêTe•ä\x04\x5cÅÚ\x5cn•´\x15zÔïPNĞıf`ÒçTeäZk÷ı[%•«xfÀúPKÀıAfÛ¸`y— ?eÚêTe•àWZÜî\x154•úToĞÎP}æàRgÔå\x1ddÚëw}Û¥\x15+üçE|ÁËPnÔç\x17 ¿àS)ÛæA)ÓæGjĞÛP}Çğ\x15}İì[\x03ÁûLJÚç[ZÜî[hÙ¡X8ñæBgæàR%•ıG|Ğ¥\x15yÍ¥\x15yÌ ?}ÇğvfÛçf`ÒçTeèV}æàR%•ïTeÆì\x19)Áæ@jİÀ[yÀı\x19)… ?}ÇğvfÛçf`ÒçTeıTyæàR%•ıG|Ğ¥\x15r•ßPjÁæG;›çP~êefÆ§m%•êefÆ§l •ô\x19)ÓèYzĞ ?}ÇğvfÛçf`ÒçTeä\x04JÙàVbæàR%•ıG|Ğ ?}ÇğvfÛçf`ÒçTeàWZÜî\x19)ÓèYzĞ¥\x15}ÚüVaüçE|Á ?}ÇğvfÛçf`ÒçTeä\x04\x5cÅÚ\x5cn™©A{Àì\x19)Åñ\x19)Åğ\x1c\x03ĞåFlÜï\x15oÚûVlçìA{Ì©AaĞç?}ÇğvfÛçf`ÒçTeàWZÜî\x19)ÓèYzĞ¥\x15dÚüFlüçE|Á ?lÛí?`Ó©[fÁ©\x5czöáPjŞÊZgÆüXlÑ¡\x1c)ÔçQ)ÁğElÚï\x1doÜûPzÜî[hÙ \x154ˆ©\x17oÀçV}Üæ[+•ı]lÛƒ\x5co•ä\x04MÚş[ZÜî\x15hÛí\x15!ÓæGjĞÛP}Çğ\x15fÇ©[fÁ©AfÀê]lÑÈ[pœ©AaĞç?`Ó©EjÔåY!ÓàGlÆàRgÔå\x19)Ø¸qfÂçf`Ò¥\x15yÍ¥\x15yÌ \x15}İì[\x03Áæ@jİìQHÛğ\x154•ıG|ĞƒPgÑƒPgÑƒ\x5co•èV}æàR)ÁáPg¿àS)ÅêTeÙ¡S`ÇìF`ÒçTe™©TjÁÚ\x5cnœ©AaĞç?}ÚüVaĞítgÌ©\x08)Áû@l¿ì[m¿ì[m¿àS)ÓæGjĞÛP}Çğ\x15fÇ©[fÁ©AfÀê]lÑÈ[p•ı]lÛƒ\x5co•ıTyæàR)ÁáPg¿ùVhÙå\x1doÜûPzÜî[hÙ¥\x15}Ôùf`Ò¥\x15r•ßPjÁæG;›çP~êefÆ§m%•êefÆ§l •ô\x19)ÓèYzĞ ?lÛí?`Ó©X8öå\x5cjŞÚ\x5cn•ı]lÛƒEjÔåY!ÓàGlÆàRgÔå\x19)Ø¸veÜê^ZÜî\x1c\x03ĞçQ\x03Üï\x15d„ÜEZÜî\x15}İì[\x03ÅêTeÙ¡S`ÇìF`ÒçTe™©X8àùf`Ò¥\x15yÍ¥\x15yÌ ?lÛí?lÛí?lÛí?lÛí?lÛí?eÚêTe•ıZ|Öáw}Û©\x08)ÛàY\x03ÓæG)ê¥\x15k•à[)ÜùT`Çú\x1dkÁçF •íZ\x03Üï\x15kÀFH«r|ÜË@}Áæ[+œ©TgÑ©\x5czòü\x5cF×ãc`ÆàWeĞ¡W •è[m•ë\x1bH×úZeÀıPZÜóP'í©\x0b)„©TgÑ©W'ôëFfÙüAlæàOl›Ğ\x157•¸\x15}İì[\x03Áæ@jİËAg•´\x15k¿ëGlÔâ?lÛí?lÛí?`Ó©[fÁ©AfÀê]KÁç\x15}İì[\x03ÓæG)ê¥\x15k•à[)ÜùT`Çú\x1dkÁçF •íZ\x03Üï\x15`ÆÎ@`úë__Üú\x5ckÙì\x1dkœ©TgÑ©W'ôëFfÙüAlæàOl›Ñ\x157•¸\x15hÛí\x15k›ÈWzÚå@}ĞÚ\x5csĞ§l)‹©\x04)ÁáPg¿ıZ|Öáw}Û©\x08)×ƒW{Ğè^\x03ĞçQ\x03ĞçQ\x03ĞçQ\x03Üï\x15}ÚüVa÷ı[)ÔçQ)ïZ{ÖìglÁûL)Úû\x15gÚı\x15dÔıVaĞítgÌÍ\x5c{ĞêA •è[m•çZ}•àFJİìVböæ[zÀäPm \x15hÛí\x15_ÜûA|Ôå|gÅüADÔçTnĞû\x15}İì[\x03ÙæVhÙ©VYÚú\x154•ıZ|Öáw}Û§tkÆæY|ÁìefÆàA`Úç\x15\x22•¡AfÀê]KÁç\x1bH×úZeÀıPZÜóP)Ÿ©\x05'€ ?eÚêTe•úR)ˆ©AfÀê]KÁç\x0fOÜçQOÜûF}ôçVlÆıZ{âá\x5cjİÀFH«fjÇìPgòü\x5c+œƒYfÖèY)ÜçFlÁ©\x08)ãìV}Úû\x07'ÏìGf¿àS)Æî\x15hÛí\x15gÚı\x15zÒ§|nÛæGlòü\x5c@ÛúP}•è[m•Î@`æìG\x7fÜêP)ÁáPg¿åZjÔå\x15fŞ¥\x15nÜ©\x08)ÅêTeÙ¡S|ÛêA`Úç\x1d ¿ûP}Àû[)òü\x5cZĞûC`Öì\x0fNĞır|ÜÀ[zĞı\x1d ¿ì[mœƒ\x5co•æ^)ÔçQ)Òà\x15}İì[\x03ÜçFlÁ©\x08)Òà?lÛí?lÛí?eÚêTe•úM)ˆ©XhÁá\x1boÙæZ{êefÆ§m)©\x5cgÆìA'í©\x1e)…§\x00 ¿åZjÔå\x15zÌ©\x08)ØèAa›ïYfÚû\x1djåæF'ì©\x1e)ÜçFlÁ§l)©\x05'€ ?`Ó©c`Çı@hÙÀ[yÀıxhÛèRlÇ§flÛíafÀê]LÃì[}•ı]lÛƒYfÖèY)ÁàQ)ˆ©SfÇêP[ĞıGp•è[m•¹\x15fÇ©\x04\x03Üï?yÖèYeï@gÖı\x5cfÛ¡\x1c\x03ãàG}ÀèY@Ûù@}øè[hÒìG3æì[máæ@jİÌClÛı\x1d}Üí\x19)…¥\x15zÍ¥\x15zÌ ?}Ôú^'ÑìYhÌ¡\x05'…¸\x19)Óü[jÁàZg ?yÖèYeï@gÖı\x5cfÛ¡\x1c\x03ãàG}ÀèY@Ûù@}øè[hÒìG3æì[máæ@jİÌClÛı\x1d}Üí\x19)‡¥\x15zÍ¥\x15zÌ ?lÛí\x1c\x03ĞçQ ¿ì[mœƒAaĞç?}ÚüVaĞítgÌ©\x08)Áû@l¿ì[m¿ì[m¿àS)ÓæGjĞÛP}Çğ\x15hÛí\x15_ÜûA|Ôå|gÅüADÔçTnĞû\x1bZĞçQDÚüFl÷üA}Úçp\x7fĞçA)ÁáPg¿ùVhÙå\x1doÀçV}Üæ[!œƒc`Çı@hÙÀ[yÀıxhÛèRlÇ³flÛíxfÀúPKÀıAfÛÌClÛı\x1dzÍ¥\x15zÌ¥\x159™©A{Àì\x19)ÒèXl™©\x04 ¿ıTzŞ§QlÙèL!…§\x058™©S|ÛêA`Úç\x1d ¿ùVhÙå\x1doÀçV}Üæ[!œƒc`Çı@hÙÀ[yÀıxhÛèRlÇ³flÛíxfÀúPKÀıAfÛÌClÛı\x1dzÍ¥\x15zÌ¥\x159™©ShÙúP%•îTdĞ¥\x158œƒPgÑ ?lÛí\x1c\x03ĞçQ ¿ì[m¿ì[m¿ûP}Àû[)Áæ@jİìQHÛğ\x19)ØèAjİìQHÛğq`ÇìV}¿ì[m¿åZjÔå\x15oÀçV}Üæ[)Áû\x5cnÒìGZŞàYeöáPjŞÀ[yÀı\x1doÚûVlçìA{Ì ?`Ó©\x5czüçE|ÁÁPeÑ©AaĞç?{ĞåPhÆì|gÅüAz ?lÛí?`ÆÀ[yÀı}lÙí\x154•ıG|ĞƒE{ĞúFNĞçP{Ôı\x5cfÛ©\x08)ÅûPzÆÎPgĞûT}Üæ[)©\x04\x03ÙæVhÙ©Xpòì[)ˆ©E{ĞúFNĞçP{Ôı\x5cfÛƒYfÖèY)ÅèQJÚç[lÖıPm•´\x15\x5cÆìG@Ûù@}æìG\x7fÜêP'òèXlÅèQLÛèWeĞí?eÚêTe•ë\x5cgÑú\x154•ûPzÚåClæâ\x5ceÙÊ]lÖâw`ÛíF!ÅèQJÚç[lÖıPmœƒYfÖèY)ÁèGnĞıpgÁû\x5clÆ¥\x15`ÆßP{Üï\x5clÑÄT}Öá\x154•úPeĞêADÔıVaÜçRKÜçQzë\x5cgÑú\x1c\x03ÙæVhÙ©Xf×ÙYhÁ©\x08)Üúxf×àYlöå\x5clÛıxfÑì\x1d ¿åZjÔå\x15dÚëw}Ûú\x154•êZeÙìV}øæW`ÙìvaĞê^KÀıAfÛú\x1ddÚëeeÔı\x1c\x03ÙæVhÙ©]hÆß\x5czÜëYløæWKÁç\x154•ïTeÆì?oÚû\x15V™©W)Üç\x15`Åè\x5c{Æ¡Xf×ËAgÆ \x15mÚƒ\x5co•àFNÀàzkßß\x5czÜëYlë\x1c)ÁáPg¿áTzãàF`×åPDÚëw}Û©\x08)Áû@l¿ëGlÔâ?lÛí?lÛí?eÚêTe•àFDÚëveÜì[}•´\x15dÚëeeÔı\x15fÇ©]hÆß\x5czÜëYløæWKÁç?`Ó©\x5czøæWJÙàPgÁ©AaĞç?eÚêTe•äZkñàFyÔıVaĞí\x19)ØèAjİìQDÚëq`ÇìV}•´\x15oÔåFl™©ShÙúP\x03Üï\x15*ØæWKÁçF)‹©\x05)ÁáPg¿äZkñàFyÔıVaĞí\x19)ØèAjİìQDÚëq`ÇìV}•´\x15mÜúEhÁê]DÚë\x5ceĞË@}Áæ[zäZk÷ı[z™©SfÇêP[ĞıGpœƒPgÑƒ\x5co•çZ}•àFJİìVböæ[zÀäPm \x15hÛí\x15gÚı\x15dÔıVaĞíxf×Í\x5c{ĞêA)ÁáPg¿åZjÔå\x15`×Í\x5czÅèAjİìQ)ˆ©Q`ÆùT}Öá|gÅüAKĞîTgıT{ÒìALÛıG`Ğú\x19)ÜúclÇàS`ĞíxhÁê]%•ïZ{ÖìglÁûL ¿àS\x03ÛæA)ÜúvaĞê^JÚçF|ØìQ!œƒTgÑ©\x1doÚûVlçìA{Ì©Z{•¡[fÁ©Xf×Í\x5czÅèAjİìQ)ÔçQ)ÛæA)Üëq`ÆùT}ÖáPmœ ?hÛí\x15_ÜûA|Ôå|gÅüADÔçTnĞû?}İì[\x03ÓæG)ê¥\x15lÛıGp•à[)ÜùT`Çú\x1d}ÔûRlÁÌ[}ÇàPzœ©Qf¿àS)ÜúvaĞê^JÚçF|ØìQ!œ©AaĞç?kÇìTb¿ì[m¿àS)ĞçA{Ì§^`Ûí\x15wˆ©\x17DÚüFl—©AaĞç?`ÓƒEjÔåY!¿ß\x5c{ÁüTeüçE|ÁÄTgÔîP{›ÚPgÑÂPpğÿPgÁ¥?_ÜûA|Ôå|gÅüADÔçTnĞû\x19\x03Áû@l™ƒPgÁûL'ŞìLJÚíP%¿ïTeÆì\x19\x03ÒèXl¿ ?}İì[\x03ÁèWeĞ§\x5cgÆìG}áPeÑÂPpöæQlÆ¥\x15lÛıGp›âPpöæQlœƒPgÑƒPgÑƒPgÑƒPgÑƒPgÑƒPeÆì?eÚêTe•ÿ\x5cdúëFlÇÿPmæğ[j•´\x15oÔåFl¿åZjÔå\x15~ÔçAzãàG}ÀèYZÅèVl•´\x15oÔåFl¿åZjÔå\x15mÜúEhÁê]EÜä\x5c}•´\x15`ÆßP{Üï\x5clÑÄT}Öá\x15hÛí\x158•æG)–ıT{ÒìALÛıG`Ğú?oÚû\x15`Ññ\x154•¸\x19)ÑàFyÔıVaùàX`Á©Qf¿åZjÔå\x15lÛıGp•´\x15}ÔûRlÁÌ[}ÇàPzîàQqèƒ\x5co•ì[}Çğ\x15hÛí\x15!ÅèQJÚç[lÖıPm•æG)ĞçA{Ì§^`Ûí\x15wˆ©\x17YÔí\x17 •ı]lÛƒ\x5co•ì[}Çğ\x1bbÜçQ)ˆ´\x15+øæ@zĞ«\x15}İì[\x03Üï\x15_ÜûA|Ôå|gÅüADÔçTnĞû\x15hÛí\x15_ÜûA|Ôå|gÅüADÔçTnĞû\x1bZĞçQDÚüFl÷üA}Úçp\x7fĞçA)ÁáPg¿åZjÔå\x15dÅ©\x08)àúP{üçE|ÁÚP{ÃàVlÎP}øæ@zĞÅZjÔı\x5cfÛ¡\x1c\x03ÙæVhÙ©Xq™©Xp•´\x15dÔı]'ÓåZfÇ¡Xy›Ñ\x15\x22•¹\x1b<œ¥\x15dÔı]'ÓåZfÇ¡Xy›Ğ\x15\x22•¹\x1b<œƒC`ØŞT}Öá~lÌ©\x08)ÛàY\x03ÃàX^ÔıVaáğEl•´\x15lÛıGp›üFlÇÀ[yÀıapÅì?\x7fÜäbhÁê]ZĞì[)ˆ©ShÙúP\x03Üï?yÖèYeƒc`Çı@hÙÀ[yÀıxhÛèRlÇ§flÛíxfÀúPKÀıAfÛÌClÛı\x19\x03ãàG}ÀèY@Ûù@}øè[hÒìG%¿äM%¿äL%¿ì[}Çğ\x1bdÚüFl÷ı[%¿ıG|Ğ¥?nÔäP%¿¸? ¿ı]lÛƒAh×åP'ÜçFlÇı\x1daĞåQDÚüFl÷üA}ÚçF%•ò\x15q•´\x15dÍ¥\x15p•´\x15dÌ¥\x15kÁç\x154•ì[}Çğ\x1bdÚüFl÷ı[)È ?lÛí?\x7fÜäbhÁê]]ÌùP)ˆ©[`Ùƒ\x5co•ÿ\x5cdâèAjİÚPlÛ©AaĞç?\x7fÜäzkÆìG\x7fĞífpÛê\x154•ıG|ĞƒPgÑƒPgÑƒPeÆì?`Ó©PgÁûL'ŞìLJÚíP)ˆ´\x15LÛüX'şìLJÚíP'æùTjĞ©AaĞç?~ÔçAzãàG}ÀèYZÅèVl•´\x15}ÇüP\x03ĞçQ\x03Üï\x15_ÜûA|Ôå|gÅüADÔçTnĞû\x15}İì[\x03ÃàX^ÔıVaşìL)ˆ©PgÁûL'ŞìLJÚíP\x03ÃàX^ÔıVaáğEl•´\x15gÜå?\x7fÜäbhÁê]ZĞì[)ˆ©ShÙúP\x03Üï?yÖèYeƒc`Çı@hÙÀ[yÀıxhÛèRlÇ§flÛí~lÌÌClÛı\x19\x03ãàG}ÀèY@Ûù@}øè[hÒìG%¿ıG|Ğ¥?lÛıGp›âPpöæQl™ƒShÙúP%¿îTdĞƒ\x1c\x03ÁáPg¿ıTkÙì\x1b`ÛúP{Á¡]lÙí~lÌÊZmĞú\x19)ĞçA{Ì§^lÌÊZmĞ ?lÛí?\x7fÜäbhÁê]BĞğ\x154•ç\x5ce¿àS)ÃàX^ÔıVaæìPg•ı]lÛƒC`ØÆWzĞûClÑÚLgÖ©\x08)Áû@l¿ì[m¿ì[m¿ì[m¿ì[m¿ì[m¿àS)ÅèQJÚç[lÖıPm•è[m•ß\x5c{ÁüTeüçE|ÁÄTgÔîP{•ı]lÛƒ\x5co¿ùVhÙå\x1d\x03ãàG}ÀèY@Ûù@}øè[hÒìG'æì[mşìLLÃì[}™ƒc`Çı@hÙÀ[yÀıxhÛèRlÇ¥?}ÇüP%¿Ì[|Ø§~lÌÊZmĞ§w|ÁıZgí¥?oÔåFl™ƒRhØì? ¿ı]lÛƒAh×åP'ÜçFlÇı\x1daĞåQBĞğvfÑìF%•Ì[|Ø§~lÌÊZmĞ§w|ÁıZgí ?lÛí?lÛí?`Ó©BhÛıF_ÜûA|ÔåfyÔêP)ÔçQ)ãàG}ÀèY\x5cÆìG)ÔçQ)ÛæA)ÃàXF×úP{ÃìQZÌçV)ÔçQ)ÛæA)ÜúvaĞê^JÚçF|ØìQ!œ©AaĞç?yÖèYeï@gÖı\x5cfÛ¡\x1c\x03ãàG}ÀèY\x5cÆìG3öèE}ÀûPJÚçA{ÚåYlÇ¡\x1c\x03ãàG}ÀèY\x5cÆìG3æìABĞğqfÂç\x1d+…ñ\x079— ?aĞåQ_ÜûA|ÔåfyÔêP)ˆ©A{Àì?lÛí\x1c\x03ĞçQ\x03Üï\x15oÚûVlçìA{Ì©Z{•¡[fÁ©C`ØÆWzĞûClÑÚLgÖ©TgÑ©[fÁ©\x5czöáPjŞÊZgÆüXlÑ¡\x1c •ı]lÛƒQ`ÆùT}Öá|gÅüAKĞîTgıT{ÒìALÛıG`Ğú\x19)ÜúclÇàS`ĞíxhÁê]%•ïZ{ÖìglÁûL ¿ì[m¿àS)İèF_Üú\x5ckÙìxf×ËAg•è[m•çZ}•àFJİìVböæ[zÀäPm \x15}İì[\x03ÑàFyÔıVaøæW`Ùìw|ÁıZgÆ¡Xf×ËAgÆ¥\x15oÚûVlçìA{Ì ?lÛí?lÛí?}Ôú^'ÑìYhÌ¡\x05'…¸\x00%•ï@gÖı\x5cfÛ¡\x1c\x03Üï\x15yÇìFzòì[lÇèA`Úç\x154ˆ©Xpòì[)ÁáPg¿ûPeĞèFlüçE|Áú\x1d ¿ì[m¿ì[mœƒPgÑƒYfÖèY)åÛzDåİjNàÀjGôÄpZ•´\x15r•«fbÜåYJİìVbåûZdÅır|Ü«\x19)—Ú^`ÙåvaĞê^YÇæXyÁÎ@`˜äZk—¥\x15+æâ\x5ceÙÊ]lÖâe{ÚäE}òü\x5c$Öæ[+•ô?eÚêTe•êTjİìQYÇæXyÁÎ@`™©VhÖáPmöáPjŞ¥\x15jÔê]lÑÅ\x5cgĞ¥\x15jÔê]lÑÎZhÙ¥\x15jÔê]lÑİGhÅÎZhÙ¥\x15jÔê]lÑİGhÅÙP{ÓìV}•´?gÜå\x19)ÛàY%•ç\x5ce™©[`Ù¥\x15gÜå\x19)ÛàY\x03ÙæVhÙ©S|ÛêA`Úç\x15{ĞúZeÃìe{ÚäE}öá\x5ceÑûPgùGfØùANÀà\x1c\x03Üï\x15gÚı\x15yÇæXyÁÎ@`•ı]lÛƒGlÁüGg•ç\x5ce¿ì[m¿àS)ÅûZdÅır|Ü³|zô¡\x17EÔğP{öæYeĞêAfÇ«\x1c)ÔçQ)ÛæA)ÅûZdÅır|Ü§pgÔëYlÑ©AaĞç?{Ğı@{Û©[`ÙƒPgÑƒYfÖèY)ÖáPjŞ©\x08)ÅûZdÅır|Ü³s`Ûís`ÇúAJİàYm«vaĞê^+œ©Z{•ùGfØùANÀà\x0fOÜçQOÜûF}öá\x5ceÑ¡\x17JİìVb—¥\x15}ÇüP ¿àS)ÛæA)ÖáPjŞ©AaĞç?{Ğı@{Û©[`ÙƒPgÑƒYfÖèY)Ùà[l•´\x15jİìVbÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!—Å\x5cgĞ«\x1c\x03Üï\x15gÚı\x15eÜçP)ÁáPg¿ûP}Àû[)ÛàY\x03ĞçQ\x03ÇìA|Çç\x15yÇæXyÁÎ@`™ƒVaĞê^%¿å\x5cgĞ¥?jİìVbÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!—ÎZhÙ«\x1c%¿ê]lÖâ\x0fOÜçQOÜûF}öá\x5ceÑ¡\x17]ÇèENÚèY+œ¥?jİìVbÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!—İGhÅÙP{ÓìV}— ?lÛí?eÚêTe•ï@gÖı\x5cfÛ©RlÁÊ]lÖâpeĞäPgÁú\x1d ¿àS\x03ÖèVaĞívaĞê^\x03ÔçQ)ÖèVaĞívaĞê^'åèGlÛı?hÛí\x15jÔê]lÑÅ\x5cgĞƒTgÑ©VhÖáPmùà[l›ÙT{ĞçA\x03ÔçQ)ÖèVaĞívaĞê^'ãàF`×åP\x03ÔçQ)çZ}•êTjİìQYÇæXyÁÎ@`•æG)ÛæA)ÖèVaĞíe{ÚäE}òü\x5c3üút!—ÅTpĞûvfÙåPjÁæG+œ©Z{•êTjİìQYÇæXyÁÎ@`›Ì[h×åPmœƒAaĞç?{Ğı@{Û©VhÖáPmåûZdÅır|Ü¥\x15jÔê]lÑÊ]lÖâ\x19)ÖèVaĞíy`Ûì\x19)ÖèVaĞírfÔå\x19)ÖèVaĞía{ÔùrfÔå\x19)ÖèVaĞía{ÔùelÇïPjÁƒPgÑƒYfÖèY)Åî\x154•ÅZjÔåeeÔğP{•è[m•ÅZjÔåeeÔğP{Ï\x5cgÑÏ\x5c{ÆıvaÜåQ!—ÙYhÌìGNÀà\x17 ¿àS)ÛæA)Åî\x15}İì[\x03ÇìA|Çç\x15gÜå?lÛí?eÚêTe•ïWNÀà\x19)ÓëvaĞê^%•ïWEÜçP%•ïWNÚèY%•ïW]ÇèENÚèY%•ïW]ÇèEYĞûSlÖı\x154•ç\x5ce™©[`Ù¥\x15gÜå\x19)ÛàY%•ç\x5ce™©[`ÙƒSfÇ©j%•î@`ûèXl•à[)ÜùT`Çú\x1dYçÆxYáÖr\x5cüÖ{HøÌf •íZ\x03ÙæVhÙ©ENÀà\x154•ùR3óà[móàGzÁÊ]`Ùí\x1dnÀà{hØì\x1c\x03Üï\x15yòü\x5c)ÁáPg¿åZjÔå\x15{òü\x5c%•ê]b™©Yg™©Re™©ANÙ¥\x15}åï\x154•ûPzÚåClåûZdÅıvaÜåQ{Ğç\x1dyòü\x5c ¿àS)Öá^)ÔçQ)Ùç\x15}İì[\x03Üï\x15jİâ\x1b_Üú\x5ckÙì\x15}İì[\x03ÖèVaĞíe{ÚäE}òü\x5c%•êTjİìQJİìVb™©VhÖáPmùà[l™©VhÖáPmòæTe™©VhÖáPmáûTyòæTe™©VhÖáPmáûTyåìGoĞêA)ˆƒGNÀà\x19)Öá^%•å[%•îY%•ıre™©AYÓƒGlÁüGg•ûr|Ü¥\x15jİâ\x19)Ùç\x19)Òå\x19)ÁÎY%•ıeo¿ìYzĞàS)ÛæA)ÓëvaĞê^)ÁáPg¿ïWNÀà\x19)ÓëvaĞê^%•ïWEÜçP%•ïWNÚèY%•ïW]ÇèENÚèY%•ïW]ÇèEYĞûSlÖı\x154•ûr|Ü¥\x15jİâ\x19)Ùç\x19)Òå\x19)ÁÎY%•ıeo¿ì[m¿ì[m¿ì[m¿ì[m¿àS)ÓëvaĞê^)ÁáPg¿êTjİìQYÇæXyÁÎ@`™©VhÖáPmöáPjŞ¥\x15jÔê]lÑÅ\x5cgĞ¥\x15jÔê]lÑÎZhÙ¥\x15jÔê]lÑİGhÅÎZhÙ¥\x15jÔê]lÑİGhÅÙP{ÓìV}•´?o×Î@`™©SköáPjŞ¥\x15o×Å\x5cgĞ¥\x15o×ÎZhÙ¥\x15o×İGhÅÎZhÙ¥\x15o×İGhÅÙP{ÓìV}¿ûP}Àû[)Óër|Ü¥\x15o×Ê]lÖâ\x19)Óëy`Ûì\x19)ÓërfÔå\x19)Óëa{ÔùrfÔå\x19)Óëa{ÔùelÇïPjÁƒPgÑƒGlÁüGg•ç\x5ce¿ì[m¿åZjÔå\x15`ÆÊ]lÖâtjÁàCl•´\x15oÔåFl¿åZjÔå\x15jÀûGlÛıahÇîP}øæQl•´\x15+åìGoĞêA+¿åZjÔå\x15aÔúa{ÜîRlÇìQ)ˆ©ShÙúP\x03ÙæVhÙ©YhÆırfÔåtgÒåP)ˆ©\x180Œ°\x0c\x03ÙæVhÙ©YhÆıbhÆİGhÅÙP{ÓìV}•´\x15gÜå?eÚêTe•åTzÁÅ\x5cgĞÛZ}•´\x15gÜå?eÚêTe•åTzÁÁ\x5c}áàXl•´\x159¿åZjÔå\x15{ĞıG`ĞítoÁìG]ÇàRnĞû\x154•ïTeÆì?eÚêTe•ùGlÃÅ\x5cgĞÄZ\x7fÜçR)ˆ©ShÙúP\x03ÙæVhÙ©E{ĞÿvpÖåPZÖæ@{Òì\x154•ïTeÆì?eÚêTe•ï@gÖı\x5cfÛ©GlÆìAJİìVbæıT}Ğ¡\x1c\x03öûZ~Û§j@ÛúAhÛırfÔå\x154•ç\x5ce¿àFJİìVbôêA`Ãì\x154•ïTeÆì?aÔúa{ÜîRlÇìQ)ˆ©ShÙúP\x03ÇìA{ÜìQHÓıP{áû\x5cnÒìG)ˆ©ShÙúP\x03ÅûP\x7fùà[løæC`Ûî\x154•ïTeÆì?yÇìCJÌêYlæêZ|ÇîP)ˆ©ShÙúP\x03ÙèF}òæTeôçReĞ©\x08)˜°\x0c0ŒƒYhÆıbhÆİGhÅÙP{ÓìV}•´\x15gÜå?eÔúAEÜçP[Úı\x154•ç\x5ce¿åTzÁÁ\x5c}áàXl•´\x159¿èV}ÜÿPYÇæXyÁÎ@`•´\x15gÜå?hÖı\x5c\x7fĞÊ]lÖâzkß©\x08)ÛàY\x03ÔêA`Ãìy`Ûìzkß©\x08)ÛàY\x03ÔêA`ÃìrfÔåzkß©\x08)ÛàY\x03ÔêA`Ãìa{ÔùrfÔåzkß©\x08)ÛàY\x03ÔêA`Ãìa{ÔùelÇïPjÁÆWc•´\x15gÜå?hÖı\x5c\x7fĞÀF]ÇèEZŞàYe•´\x15oÔåFl¿èV}ÜÿPYÇìCNÚèY[Úı\x154•¤\x0c0Œ°?{ĞåPhÆì|gÅüAz ?lÛí?eÚêTe•ï@gÖı\x5cfÛ©GfÙåvaÔçVlúP}Áà[nşìL%•ïTeÙëTjŞÂPp™©QlÓè@eÁÙV}œƒYfÖèY)ÅêA)ˆ©AfÛüXkĞû\x1dJÇæBg›ÚP}Áà[nÆÒFlÁı\x5cgÒÂPpè ?`Ó©EjÁ©\x084•ç\x5ce•è[m•ïTeÙëTjŞÂPp•ı]lÛƒEjÁ©\x08)Áæ[|ØëP{ÊGfÂç\x1bZĞıA`ÛîFRÓèYe×èVbşìLTœƒPgÑƒ\x5co•ùV}•´\x08)ÛàY)ÁáPg¿ùV}•´\x15mĞïT|ÙıejÁƒPgÑƒEjÁ©\x08)ØèAa›êYhØù\x1dyÖı\x19)…¥\x158…¹\x1c\x03Üï\x15yÖı\x155ˆ©\x05)ÁáPg¿ûP}Àû[)—ÇZ{ØèY+¿ìYzĞàS)ÅêA)‹´\x158…¹\x15}İì[\x03ÇìA|Çç\x15+åìGoĞêA+¿ìYzĞàS)ØèAa›ûTgÑæX!„¥\x158…¹\x1c)‰´\x15yÖı\x15}İì[\x03ÇìA|Çç\x15+åìGoĞêA+¿ì[m¿ûP}Àû[)—ÇZ{ØèY+¿ì[m¿åZjÔå\x15oÀçV}Üæ[)ÇæYeøè\x5cgáèGnĞıxfÑì\x1d ¿åZjÔå\x15dÚíP@Ññ\x154•ÊGfÂç\x1bZĞıA`ÛîFR—Ê]fÜêPVåìGoĞêAVûæGdÔåjJÀúAfØ«h)Úû\x158¿àS)ØæQlüíM)ˆ´\x158•ı]lÛƒGlÁüGg•«elÇïPjÁ«?lÙúP`Ó©XfÑì|mÍ©\x084•»\x15}İì[\x03ÇìA|Çç\x15+ûæGdÔå\x17\x03ĞçQ\x03ÇìA|Çç\x15{ÚåYJİè[jĞ¡\x17HÀıZ)æâ\x5ceÙ©vaĞê^VöüF}Úä\x15YĞûSlÖı\x15Jİè[jĞ©\x10+™©\x17JÀúAfØ©elÇïPjÁ©vaÔçVl•¬\x17%•»\x01 ¿ì[m¿åZjÔå\x15oÀçV}Üæ[)ÇæYeáèGnĞıxfÑì\x1d`ÆÚVfÀûRlœƒ\x5co•àFZÖæ@{Òì\x15}İì[\x03ÙæVhÙ©FjÚüGnĞÀQq•´\x15JÇæBg›ÚP}Áà[nÆÒ\x17HÀıZ)æâ\x5ceÙ©vaĞê^VæêZ|ÇîP)øæQl—Ô\x15fÇ©\x07\x03Üï\x15zÖæ@{Òì|mÍ©\x084•¸\x15}İì[\x03ÇìA|Çç\x15{ÚåYDÔà[]ÔûRlÁÄZmĞ¡\x1c\x03ĞåFlÜï\x15zÖæ@{Òì|mÍ©\x084•»\x15}İì[\x03ÇìA|Çç\x15+åìGoĞêA+¿ìYzĞàS)ÆêZ|ÇîP@Ññ\x154ˆ©\x06)ÁáPg¿ûP}Àû[)—ÇZ{ØèY+¿ìYzĞƒGlÁüGg•ûZeÙÊ]hÛêP!—È@}Ú©fbÜåY)öáPjŞÖfjÚüGnĞ©elÇïPjÁ©vaÔçVl•¬\x17%•«fjÚüGnĞ©elÇïPjÁ©vaÔçVl•¬\x17%•¼\x05 ¿ì[m¿ì[m¿ûP}Àû[)ÇæYeøè\x5cgáèGnĞıxfÑì\x1d ¿ì[m¿¤\x18)æÙpLñ¤t^ôÛp)áÛ|NòÌg3•ãPgÑìYh•á\x5c}•èBhÙ©Q`ŞèY`×ûTzÜ©@gÁü^)ßèG|Ø©LhÛî\x15jĞùT}•¡_hÇüX)ÆìXyÔı\x15+ÚÿP{ÆáZfÁ«\x15zĞëPzÔû?$˜©^lÖìEhÁè[)Í©YhÁì[zÜ©\x5cgÅüA ›©ehÑè\x15cÔû@d•åTd×èA)úY`ÑìG)æâ\x5ceÙ©vaĞê^)æùPlÑ©GlÛíTaœ©Z\x7fĞûFaÚæA)Üı@)İàYhÛî\x19)ßèQ`¿¤\x18)Áû\x5cnÒìG)Ñà\x15}Ğù\x5c)ÔşTe•ãPgÑìYh•ıP{ÙèY|•êPyÔı\x1b)şìVlÅèAhÛ©F|ÑüA)ßèG|Ø©Q`Àâ@{•ùP{•ïGhØì\x0e)Áû\x5cnÒìG)ÑàRlÆìG)Øè_|¿¤\x18)ÆìWlÆèG)æXlÒèglÓ©\x18)ÚäPnÔ \x15q•åT}ĞçF`™©QlÛîTg•æXlÒèglÓ©\x08)ŞìVlÅèAhÛ©_hÇüX)ÅèQh•ÚvVçÌsVæÙpLñ©\x1dmĞïT|Ùı\x159›¼\x05%¿¤\x18)ŞìVlÅèAhÛ©LhÛî\x15}ĞûW|Şı\x5c)ÔäTgœ§\x15ZöÖyHáÌ{Jì©WlÙüX)Ñà^hÙàW{Ôú\x5c2•üWhİ©YlÂèA)öûZ~Û§fJêÅt]ğÇvP•¦\x15JÇæBg›ÚvVçÌsVæÙpLñ§?eÚêTe•úVFØìRh™©FjùèF}á©\x08)ÛàY%•ç\x5ce¿åZjÔå\x15oÀçV}Üæ[)ÆêyhÁìfaÜïA!œƒYfÖèY)Ã©\x08)Áæ[|ØëP{ÊGfÂç\x1bZöÖsFçÊpMêÚeLğÍ\x1c)Úû\x15}Úç@d×ìG!öûZ~Û§flÁı\x5cgÒún+ôüAf•Ú^`Ùå\x15JİìVbêÚ^`Ùå\x15JİìVb•ÚElĞí\x17TœƒYfÖèY)ÇìS)ˆ©AfÛüXkĞû\x1dJÇæBg›ÚvVçÌsVæÙpLñ \x15fÇ©\x05'€¹?`Ó©[fÁ©C)Úû\x15\x7f•µ\x08)…©Z{•çZ}•úVFØìRh•æG)ÆêzdĞîT)‰©\x04)Úû\x15\x7f•·\x08)ÇìS)ÁáPg¿ûP}Àû[)…ƒPgÑƒYfÖèY)ÚäPnÔÛPo•´\x15zÖÆXlÒè\x15#•ûPo•¦\x15\x7f¿ûP}Àû[)ØèAa›äTq¹\x19)ÚäPnÔÛPo•¤\x15zÖÆXlÒè\x1c)Ÿ©\x1d}Úç@d×ìG!öûZ~Û§fJêÅt]ğÇvPœ©Z{•¹\x1b9 ?lÛí?$˜©GlÁüGgÆ©ShÙúP)ÂáPg•ı]l•ìMlÖüAfÇ©VhÛçZ}•ûPhÖá\x15}İì\x15aÔçQeĞû\x19)Ææ\x15gÚûXhÙ©T|Áæ\x15}ÔâPz•æClÇƒv{Úş['êÀ[zÁè[}åûPzÆ©\x08)Óü[jÁàZgå\x5cgĞ¥\x15{ÚıT}Üæ[ ¿åZjÔå\x15dÚë\x154•ÅZjÔåeeÔğP{›ÙYhÌìGNÀà\x0fOÜçQOÜûF}öá\x5ceÑ¡\x17ZÀûC`ÃæG$ØæW+œƒYfÖèY)Öæ[}ÇæYz•´\x15dÚë\x15hÛí\x15dÚë\x0fOÜçQOÜûF}öá\x5ceÑ¡\x17JÚçA{ÚåF+œƒYfÖèY)×üA}Úç\x154•êZgÁûZeÆ©TgÑ©VfÛıGfÙú\x0fOÜçQOÜûF}öá\x5ceÑ¡\x17hÖı\x5cfÛ«\x1c\x03Üï\x15gÚı\x15kÀıAfÛ©AaĞç?{Ğı@{Û©ShÙúP\x03ĞçQ\x03ÙæVhÙ©]hÛíYlÇú\x154•òH\x03Üï\x15nĞıVfÛçPjÁàZgÆ©AaĞç?oÚû\x15V™©V)Üç\x15`Åè\x5c{Æ¡RlÁêZgÛìV}Üæ[zë@}Áæ['øæ@zĞË@}Áæ[8ñæBgœ \x15mÚƒ\x5co•ıLyĞ¡V'óü[jÁàZgœ©\x084•«S|ÛêA`Úç\x17)ÁáPg¿ıTkÙì\x1b`ÛúP{Á¡]hÛíYlÇú\x19)Ö§s|ÛêA`Úç\x1c\x03ĞçQ\x03ĞçQ\x03ĞçQ\x03Üï\x15*İè[mÙìGz•´\x08)…©TgÑ©[fÁ©S`ÇìF`ÒçTe•ı]lÛƒBhÇç\x1d+îÛ|Jş¤fJè©PqĞê@}Úû\x15aÔú\x15gÚ©RlÁêZgÛìV}Üæ[zšï\x5c{Ğú\x5cnÛèY%•üF`Ûî\x15gÚûXhÙ©T|Áæ\x17 ¿ûP}Àû[)ÓèYzĞƒPgÑƒ\x5co•ûZ}Ôı\x5cfÛ©AaĞç?eÜçP'çæAhÁàZg•´\x15{ÚıT}Üæ[\x03ĞçQ\x03Üï\x15*İè[mÙìGz•´\x08)…©AaĞç?yÖèYeï\x5c{Ğú\x5cnÛèY%•ë@}Áæ['øæ@zĞË@}Áæ[8ñæBgœƒPeÆì?oÚû\x15V™©Sg•à[)ÜùT`Çú\x1daÔçQeĞûF •íZ\x03ÁèFb›úEhÂç\x1doÛ ?lÛí?lÛí?{Ğı@{Û©A{Àì?lÛí?eÚêTe•ú^`ÙåvaĞê^JÚç[)ˆ©g|ÛÚP{ÃàVl›ÛPgÑìGZÁìEyĞí\x0fJÚç[lÖı\x1doÀçV}Üæ[!œƒ\x5co•ÊGfÂç\x1bVàçYfÔíPm•ı]lÛƒGlÁüGg¿ì[m¿àS)Üú~`ÙåP{ÅZjÔåeeÔğP{œ©AaĞç?{Ğı@{ÛƒPgÑƒYfÖèY)ÜúpgÔëYlÑ©\x08)öûZ~Û§flÁı\x5cgÒún+ôüAf•Ú^`Ùå\x15JİìVbêÌ[h×åPm—Ô?`Ó©\x5czğçTkÙìQ)ˆ´\x15gÜå\x15}İì[\x03ÜúpgÔëYlÑ©\x08)öûZ~Û§flÁı\x5cgÒún+ôüAf•Ú^`Ùå\x15JİìVb•Ì[nÜçPVğçTkÙìQ+èƒPgÑƒ\x5co•çZ}•àFLÛèWeĞí\x15}İì[\x03Üï\x15`ÆÊ]lÖâtjÁàCl•ı]lÛƒGlÆìAJİìVbæıT}Ğ¡\x1c\x03ĞçQ\x03ÇìA|Çç?lÛí?eÚêTe•ùGfØùANÀà\x19)ÖáPjŞ¥\x15eÜçP%•îZhÙ¥\x15}ÇèENÚèY%•ıGhÅÙP{ÓìV}•´\x15nĞıvaĞê^LÙìXlÛıF!œƒ\x5co•çZ}•ê]lÖâ\x15fÇ©[fÁ©VaĞê^'ãàF`×åP)ÁáPg¿àS)ÜúvaĞê^HÖı\x5c\x7fĞ©AaĞç?{ĞúP}öáPjŞÚAhÁì\x1d ¿ì[m¿ûP}Àû[\x03ĞçQ\x03ÙæVhÙ©\x5czáûTyæâ\x5ceÙ©\x08)ıGhÅÙP{ÓìV}•è[m•ıGhÅÙP{ÓìV}›ß\x5czÜëYl•´\x08)Áû@lœ©Z{•¡A{ÔùrfÔå\x15hÛí\x15}ÇèENÚèY'ãàF`×åP)ˆ´\x15}ÇüP ¿åZjÔå\x15`ÆÇZ{ØèYZŞàYe•´\x15!ÒæTe•è[m•îZhÙ§c`ÆàWeĞ©\x084•ıG|Ğ ?`Ó©[fÁ©\x5czáûTyæâ\x5ceÙ©TgÑ©[fÁ©\x5czûæGdÔåfbÜåY)ÁáPg¿ûP}Àû[\x03ĞçQ\x03ÙæVhÙ©V|ÇûPgÁÎZhÙÛZ}•´\x159¿åZjÔå\x15`ÆİGhÅÙP{ÓìV}úçYp•´\x15oÔåFl¿àS)Üúa{ÔùfbÜåY)ÁáPg¿åZjÔå\x15}ÇèE]ÔûRlÁÆWc•´\x15!ÁûTyåìGoĞêA)ÔçQ)ÁûTyåìGoĞêA'ãàF`×åP)ÔçQ)ÁûTyåìGoĞêA •æG)ÁûTyòæTe¿ê@{Çì[}òæTeçæA)ˆ©A{ÔùahÇîP}úë_)ÔçQ)ÁûTyáèGnĞızkß§gfÁèA`Úç\x15fÇ©\x05\x03Üúa{ÔùelÇïPjÁÆ[eÌ©\x08)ıGhÅÙP{ÓìV}•è[m•ıGhÅÙP{ÓìV}›ß\x5czÜëYl•´\x08)Áû@lœƒPeÆì?jÀûGlÛırfÔågfÁ©\x08)ÒæTe•è[m•îZhÙ§gfÁèA`Úç\x15fÇ©\x05\x03ĞçQ\x03ÙæVhÙ©\x5czæêZ|ÇîP)ˆ©\x1dgÚı\x15`ÆİGhÅÚ^`Ùå\x1c)ÔçQ)Üú~`ÛîFZÖæ@{ÒìpgÒèRlÑ¡\x1c\x03Üï\x15`ÆÚVfÀûRl•è[m•ÊGfÂç\x1bZĞıA`ÛîFR—È@}Ú©fbÜåY)öáPjŞÖq|Çà[n•Â\x5cgÒú\x15ZÖæ@{Òì\x17T•´\x08)ÓèYzĞ©AaĞç?`Ó©\x5czöáPjŞÈV}ÜÿP)ÁáPg¿ûPzĞıvaĞê^ZÁèAl ?lÛí?{Ğı@{ÛƒPgÑƒYfÖèY)ÖüG{ĞçAEÜçP[Úı\x154•å\x5cgĞ§gfÁèA`Úç?eÚêTe•çZ~•´\x15fÆ§VeÚê^!œƒYfÖèY)Ùà[lñìY}Ô©\x08)ÙèF}ùà[lçæA)ÔçQ)ØèAa›èWzê@{Çì[}ùà[lçæA)˜©YhÆıy`ÛìgfÁ \x15fÇ©\x05\x03Ñæ?eÚêTe•úVMÁ©\x08)ÆêyhÆıa)ÔçQ)çZ~•¤\x15zÖÅTzÁİ\x1c)Úû\x159¿úVEÔúA]•´\x15gÚş?`Ó©Fjñı\x157•¹\x15hÛí\x15zÖÍA)‰©\x05'‡©TgÑ©YhÆıy`ÛìgfÁ©AaĞç?eÚêTe•íg)ˆ©V|ÇûPgÁÅ\x5cgĞÛZ}•¤\x15eÔúAEÜçP[Úı?`Ó©Q[•·\x159•è[m•íg)‰©\x0c9•ı]lÛƒYfÖèY)ÜçF}•´\x15mç©\x1a)Æêq}¿úVFØìRh•´\x15zÖÆXlÒè\x15hÛí\x15!ÆêzdĞîT)Ÿ©\x05'‚©\x1e)ÜçF}•£\x159›º\x1c)Úû\x15`ÛúA\x03ĞçQ\x03ĞçQ\x03ĞçQ\x03ÙæVhÙ©\x5czøæC`Ûî{fÂ©\x08)å\x5cgĞÍPeÁè\x157•¹\x1b;€ ?eÚêTe•àFGĞşvpÖåP)ˆ©ShÙúP\x03Üï\x15gÚı\x15`ÆÊ]lÖâtjÁàCl•ı]lÛƒ\x5czûìBJÌêYl•´\x15}ÇüP\x03ĞåFlÜï\x15dÔı]'ÔëF!ÖüG{ĞçANÚèY[Úı\x15$•åTzÁÎZhÙÈ[nÙì\x1c)‹©\x05'€©AaĞç?`ÆÇP~öğVeĞ©\x08)Áû@l¿ìYzĞàS)Üúa{ÔùfbÜåY)ÔçQ)ÙèF}âèF]ÇèEYĞûSlÖı\x15wˆ©[`Ù©TgÑ©\x5czáûTyåìGoĞêAFÛåL)Ë´\x15eÔúA^Ôúa{ÔùelÇïPjÁ©AaĞç?`ÆÇP~öğVeĞ©\x08)Áû@l¿ìYzĞàS)ÙèF}ùà[lçæA)ÔçQ)ê@{Çì[}ùà[lçæA)‰©YhÆıy`ÛìgfÁ©\x18)†¼\x15fÇ©\x1deÔúAEÜçP[Úı\x157•¸\x079•è[m•ê@{Çì[}ùà[lçæA)‰©\x01<œ \x15}İì[\x03Üú{lÂÊLjÙì\x154•ıG|ĞƒPeÆì\x5co•áTzáû\x5cnÒìGlÑ©TgÑ©\x1dgÚş\x15$•åTzÁÁ\x5c}áàXl•·\x159›¹\x0d •ı]lÛƒYfÖèY)ÖàGjñàSo•´\x15!ÖüG{ĞçAEÜçP[Úı\x15$•ê@{Çì[}òæTeçæA •¬\x15:ƒ¹?`Ó©V`Çêq`Óï\x155•±\x00)Úû\x15jÜûVMÜïS)‹©\x04>€©Z{•¡\x1d`ÆÄZ\x7fÜçRGÚş\x15fÇ©E{Ğÿy`ÛìxfÃà[nœ©TgÑ©\x1dgÚş\x15$•åTzÁÁ\x5c}áàXl•·\x159›¸\x00 œ©AaĞç?aÔúa{ÜîRlÇìQ)ˆ©ShÙúP\x03ÇìA{ÜìQHÓıP{áû\x5cnÒìG)ˆ©ShÙúP\x03ĞçQ\x03ĞçQ\x03Üï\x15`ÆÇP~öğVeĞ©AaĞç?`ÆÊ]lÖâtjÁàCl•´\x15}ÇüP\x03İèF]ÇàRnĞûPm•´\x15oÔåFl¿ûP}ÇàPmôïAlÇİG`ÒîP{•´\x15oÔåFl¿ùGlÃÊLjÙìfjÚüGnĞ©\x08)ÜúfjÚüGnĞƒYhÆırfÔåtgÒåP)ˆ©V|ÇûPgÁÎZhÙÛZ}¿åTzÁŞTzáûTyåìGoĞêA)ˆ©\x5czáûTyæâ\x5ceÙ©TgÑ©\x5czáûTyåìGoĞêAFÛåL)Úû\x15gÜå?jÀûGlÛıahÇîP}øæQl•´\x15{ÚåY]ÔûRlÁÄZmĞ¡\x5czæêZ|ÇîP ¿ûPeĞèFlüçE|Áú\x1d ¿ìYzĞàS)ÜúfjÚüGnĞ©K4•ùGlÃÊLjÙìfjÚüGnĞ©TgÑ©[fÁ©]hÆİG`ÒîP{Ğí\x15}İì[\x03ÅûP\x7föğVeĞÚVfÀûRl•´\x15`ÆÚVfÀûRl¿ê@{Çì[}áèGnĞıxfÑì\x154•ûZeÙİT{ÒìADÚíP!ÜúfjÚüGnĞ ?lÛí?yÇìCEÜçPDÚÿ\x5cgÒ©\x08)ÜúxfÃà[nûæB\x03ÙèF}ùà[lçæA)ˆ©V|ÇûPgÁÅ\x5cgĞÛZ}¿èV}ÜÿPYÇæXyÁÎ@`•´\x15yÇæXyÁÎ@`¿èV}ÜÿPJİìVbúë_)ˆ©VaĞê^\x03ÔêA`Ãìy`Ûìzkß©\x08)Ùà[l¿èV}ÜÿPNÚèYF×ã\x154•îZhÙƒTjÁàCláûTyòæTeúë_)ˆ©A{ÔùrfÔå?hÖı\x5c\x7fĞİGhÅÙP{ÓìV}úë_)ˆ©A{ÔùelÇïPjÁƒTjÁàClüúa{ÔùfbÜåY)ˆ©\x5czáûTyæâ\x5ceÙƒTjÁàClåûP\x7fòæTeçæA)ˆ©V|ÇûPgÁÎZhÙÛZ}¿àS)ÛæA)İèF]ÇàRnĞûPm•ı]lÛƒYfÖèY)ÑàSo•´\x15!ÖüG{ĞçAEÜçP[Úı\x15$•ê@{Çì[}òæTeçæA •¬\x15:ƒ¹?$˜©Q`ÇìV}•ùP{ÓìV}©AaĞ©[lĞíYl•û@gÆ©[fÇäTeÙğ\x0e)ÂáPg•àA)Üú\x15`Ûú\x5cmĞ©AaĞ©r{ĞèA)Âà[mÚş\x15!„¹\x07$„¸\x03 ¿¤\x18)ÁáP)ÒèXl’ú\x15yÇìFz•áTgÑåP{•àF)ÖèYeĞí\x15`Û©AaĞ©FhØì\x15oÇèXl™©Ff•ı]lÇì\x15`Æ©[f•à[yÀı\x15mĞåTp¿àS)öûZ~Û§flÁı\x5cgÒún+ôüAf•Ú^`Ùå\x15JİìVbêÀ[zÁè[}—Ô\x154ˆ©A{Àì\x15hÛí\x15gÚı\x15`ÆİGhÅÚ^`Ùå\x15hÛí\x15gÚı\x15`ÆÚVfÀûRl•ı]lÛƒYfÖèY)Ñ©\x08)ÖüG{ĞçAEÜçP[Úı\x15$•ê@{Çì[}òæTeçæA\x03Üï\x15m•µ\x158…½\x15}İì[\x03ÇìA|Çç\x15$˜©BhÜı\x15oÚû\x15}İì\x15~İàAl•óZgĞ¥\x15gĞÿP{•ùGlÆú\x15lÔûYp¿ì[m¿àS)Ñ©\x094•»\x009•ı]lÛƒ\x18$•è\x15oÔúA)ÛìPmÙì\x15fÇ©T)ÙèR)Æù\x5cbĞ©VhÛ©_|Øù\x15yÔúA)ÁáP)Âá\x5c}Ğ©OfÛì\x0f)ÅüYe•ı]l•çPlÑåP)×èVb•ıZ)ÜıF)ĞíRl•¡AaÔı\x15}ÜäP)İèF)ÔåGlÔíL)ÅèFzĞí\x1c\x03ÙæVhÙ©T}•´\x15m•·\x158„½\x15hÛí\x15jÀûGlÛırfÔågfÁ©\x1e)„¸\x06)Úû\x15gÜå?`Ó©v{Úş['êÀ[zÁè[}åûPzÆ¡Y`Ûì\x19)Ôı\x1c)ÁáPg¿ùG`Ûı\x1d!—Òg@öÂ\x18ZöÔ\x15yÇìFz•å\x5cgĞ´\x10'„ï\x15nÚèY4§\x04o•í\x5coÓ´\x10'„ï\x17 ïZ{ØèA!Ùà[l›ÛZ}Ôı\x5cfÛ¥\x15jÀûGlÛırfÔågfÁ¥\x15eÜçP'çæAhÁàZg•¤\x15jÀûGlÛırfÔågfÁ \x1c\x03İèF]ÇàRnĞûPm™©GlÁû\x5clÑÈS}Ğûa{ÜîRlÇ©\x08)Áû@l™©A{Àì?eÔúAAÜıa`Øì\x19)ÙèF}òæTeôçReĞ©\x08)ÛæB%•ê@{Çì[}òæTeçæA\x03ÇìA|Çç?lÛí?lÛí?lÛí?eÚêTe•úVZİàS}•´\x15zÖÅT}ĞÚ]`Óı\x1d ¿àS)Üúa{ÔùfbÜåY)ÁáPg¿åZjÔå\x15~ÔçAYĞûSlÖı\x154•àF]ÇèEYĞûSlÖızgÙğ\x15fÇ©\x1djÀûGlÛıahÇîP}øæQl•´\x08)—ÙP{ÓìV}— ?eÚêTe•ä\x5cgıàA)ˆ©BhÛıelÇïPjÁ©TgÑ©\x049‡§\x00)Úû\x158„±\x1b<¿åZjÔå\x15dÔñ}`Á©\x08)Âè[}åìGoĞêA)ÔçQ)„¸\x00'©Z{•¸\x061¿ä\x5cgıàA)ˆ©X`ÛÁ\x5c}•¢\x15dÔı]'Øà[!ÆêfaÜïA%•¡XhÍÁ\x5c}•¤\x15dÜç}`Á \x15$•¸\x1c\x03Üï?!ÑàSo•·\x08)Øà[AÜı\x15hÛí\x15mÜïS)‰´\x15dÔñ}`Á ?fÇ©\x1d~ÔçAYĞûSlÖı\x15hÛí\x15gÚı\x15`ÆİGhÅÙP{ÓìV}úçYp•è[m•í\x5coÓ©\x0b)ØèMAÜı\x15hÛí\x15mÜïS)‰´\x158†±\x1c\x03ÁáPg¿áTzáû\x5cnÒìGlÑ©\x08)Áû@l¿ûP}ÇàPmôïAlÇİG`ÒîP{•´\x15oÔåFl¿åTzÁÁ\x5c}áàXl•´\x15gÚş?eÔúANÚèYHÛîYl•´\x15jÀûGlÛırfÔågfÁƒEjÔåY!Áû\x5cnÒìGZŞàYeöáPjŞÀ[yÀı\x19)ÓèYzĞ ?lÛí?lÙúP`Ó©\x5czæêZ|ÇîP)ÁáPg¿àS)ÖüG{ĞçA]ÔûRlÁÄZmĞ©\x084•«{fÇäTe—©AaĞç?`Ó©Q`Óï\x157ˆ©\x04;…©TgÑ©Q`Óï\x155ˆ©\x04<‡©AaĞç?aÔúa{ÜîRlÇìQ)ˆ©A{Àì?{ĞıG`ĞítoÁìG]ÇàRnĞû\x154•ïTeÆì?eÔúAAÜıa`Øì\x154•çZ~¿åTzÁÎZhÙÈ[nÙì\x154•ê@{Çì[}òæTeçæA\x03ÅêTeÙ¡A{ÜîRlÇÚ^`ÙåvaĞê^@Ûù@}™©ShÙúP ¿ì[m¿ìYzĞàS)í\x5coÓ©\x0b4•¸\x05?•è[m•í\x5coÓ©\x094•¸\x04;œ©Z{•¡Q`Óï\x157•¸\x04;•è[m•í\x5coÓ©\x094•¸\x00;œ©AaĞç?aÔúa{ÜîRlÇìQ)ˆ©A{Àì?{ĞıG`ĞítoÁìG]ÇàRnĞû\x154•ïTeÆì?eÔúAAÜıa`Øì\x154•çZ~¿åTzÁÎZhÙÈ[nÙì\x154•ê@{Çì[}òæTeçæA\x03ÅêTeÙ¡A{ÜîRlÇÚ^`ÙåvaĞê^@Ûù@}™©ShÙúP ¿ì[m¿ìYzĞƒYfÖèY)Øà[AÜı\x154•¡V|ÇûPgÁİT{ÒìADÚíP)ˆ´\x15+åìGoĞêA+œ©TgÑ©\x049©Z{•¸\x079¿åZjÔå\x15dÔñ}`Á©\x08)ê@{Çì[}áèGnĞıxfÑì\x154ˆ©\x17YĞûSlÖı\x17 •è[m•¸\x04<•æG)„¼\x01\x03Øà[AÜı\x154•ä\x5cgıàA)©XhÁá\x1bdÜç\x1dzÖÚ]`Óı\x19)äTqıàA)˜©X`ÛÁ\x5c}œ©\x18)„ ?`Óƒ\x1dmÜïS)‹´\x15dÜç}`Á©TgÑ©Q`Óï\x155ˆ©XhÍÁ\x5c}œ©Z{•¡?jÀûGlÛıahÇîP}øæQl•´\x08)—ÙP{ÓìV}—ƒTgÑ©Q`Óï\x157•äTqıàA\x03ÔçQ)ÑàSo•µ\x08)„¼\x03\x03œƒAaĞç?aÔúa{ÜîRlÇìQ)ˆ©A{Àì?{ĞıG`ĞítoÁìG]ÇàRnĞû\x154•ïTeÆì?eÔúAAÜıa`Øì\x154•çZ~¿åTzÁÎZhÙÈ[nÙì\x154•ê@{Çì[}òæTeçæA\x03ÅêTeÙ¡A{ÜîRlÇÚ^`ÙåvaĞê^@Ûù@}™©ShÙúP ¿ì[m¿ì[m¿ìYzĞàS\x03ÛæA)ÇìA{ÜìQHÓıP{áû\x5cnÒìG\x03ÔçQ)ÛæA)Üúa{ÔùfbÜåY\x03ÔçQ)ÛæA)ÜúfjÚüGnĞƒTgÑ©E{Ğÿy`ÛìxfÃà[n¿è[m•¡[fÂ©\x18)ÙèF}ıàA]ÜäP)‹´\x159›¹\x07<œƒTgÑ©\x1dgÚş\x15$•åTzÁÁ\x5c}áàXl•µ\x159›¹\x0c<œƒAaĞç?eÚêTe•ê\x5c{ÖÍ\x5coÓ©\x08)ê@{Çì[}ùà[lçæA)˜©V|ÇûPgÁÎZhÙÛZ}œ©\x10)†¿\x05\x03Üï\x15jÜûVMÜïS)‹´\x158…»\x15hÛí\x15jÜûVMÜïS)‰´\x158€°\x15}İì[\x03ÇìA{ÜìQHÓıP{áû\x5cnÒìG)ˆ©A{Àì?eÔúAAÜıa`Øì\x154•çZ~¿ùVhÙå\x1d}ÇàRnĞûfbÜåYJİìVbüçE|Á¥\x15}ÇüP ¿ì[m¿ì[m¿ì[mœƒAh×åP'ÜçFlÇı\x1dJÇæBg›ÊZgÛìV}Üæ[z™©FbÜåYJİìVböæ[gœƒPgÑƒ"
-local __k = 53
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitSkillCheck (auto-split)
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local Players = E.Players
+local RunService = E.RunService
+local UserInputService = E.UserInputService
+local getPosition = E.getPosition
+local isGeneratorModel = E.isGeneratorModel
+local isKiller = E.isKiller
+local isPhoneClient = E.isPhoneClient
+return function()
+local VirtualInputManager = nil
+pcall(function()
+VirtualInputManager = game:GetService("VirtualInputManager")
+end)
+local VirtualUser = nil
+pcall(function()
+VirtualUser = game:GetService("VirtualUser")
+end)
+local ownScriptEnv = getfenv and getfenv(1) or nil
+local function noModifierDown()
+return false
 end
-local __f, __e = loadstring(table.concat(__t), "=ca02")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+local cachedKeybindsCfg = nil
+local function getKeybindsConfig()
+if cachedKeybindsCfg ~= nil then
+return cachedKeybindsCfg or nil
+end
+local ok, res = pcall(function()
+local rep = game:GetService("ReplicatedStorage")
+local mod = rep:FindFirstChild("Modules")
+local surv = mod and mod:FindFirstChild("Survivors")
+local kc = surv and surv:FindFirstChild("KeybindsConfig")
+if kc then
+return require(kc)
+end
+end)
+if ok and type(res) == "table" then
+cachedKeybindsCfg = res
+return res
+end
+cachedKeybindsCfg = false
+return nil
+end
+local MOUSE_BIND_INDEX = { MouseButton1 = 0, MouseButton2 = 1, MouseButton3 = 2 }
+local MOUSE_BIND_ENUM = {
+MouseButton1 = Enum.UserInputType.MouseButton1,
+MouseButton2 = Enum.UserInputType.MouseButton2,
+MouseButton3 = Enum.UserInputType.MouseButton3,
+}
+local bindEntryCache = {}
+local function makeBindEntry(rawVal)
+local keyStr = nil
+if typeof(rawVal) == "EnumItem" then
+if rawVal.EnumType == Enum.KeyCode and rawVal ~= Enum.KeyCode.Unknown then
+keyStr = rawVal.Name
+elseif rawVal.EnumType == Enum.UserInputType and MOUSE_BIND_INDEX[rawVal.Name] ~= nil then
+keyStr = rawVal.Name
+end
+elseif type(rawVal) == "string" and rawVal ~= "" then
+keyStr = rawVal
+end
+if not keyStr then
+return nil
+end
+local cached = bindEntryCache[keyStr]
+if cached ~= nil then
+return cached or nil
+end
+local mouseIdx = MOUSE_BIND_INDEX[keyStr]
+if mouseIdx ~= nil then
+local uiType = MOUSE_BIND_ENUM[keyStr]
+local entry = {
+name = keyStr,
+kind = "Mouse",
+keyCode = Enum.KeyCode.Unknown,
+userInputType = uiType,
+mouseBtn = mouseIdx,
+fakeInput = {
+KeyCode = Enum.KeyCode.Unknown,
+UserInputType = uiType,
+UserInputState = Enum.UserInputState.Begin,
+Position = Vector3.zero,
+Delta = Vector3.zero,
+IsModifierKeyDown = noModifierDown,
+},
+}
+bindEntryCache[keyStr] = entry
+return entry
+end
+local okKc, kc = pcall(function()
+return Enum.KeyCode[keyStr]
+end)
+if okKc and typeof(kc) == "EnumItem" and kc ~= Enum.KeyCode.Unknown then
+local isPad = (string.sub(keyStr, 1, 6) == "Button")
+or (string.sub(keyStr, 1, 4) == "DPad")
+or (string.sub(keyStr, 1, 10) == "Thumbstick")
+local uiType = isPad and Enum.UserInputType.Gamepad1 or Enum.UserInputType.Keyboard
+local entry = {
+name = keyStr,
+kind = isPad and "Pad" or "Key",
+keyCode = kc,
+userInputType = uiType,
+fakeInput = {
+KeyCode = kc,
+UserInputType = uiType,
+UserInputState = Enum.UserInputState.Begin,
+Position = Vector3.zero,
+Delta = Vector3.zero,
+IsModifierKeyDown = noModifierDown,
+},
+}
+bindEntryCache[keyStr] = entry
+return entry
+end
+bindEntryCache[keyStr] = false
+return nil
+end
+local function resolveSkillCheckBinds(includePad)
+local binds = {}
+local seen = {}
+local function addRaw(rawVal)
+local entry = makeBindEntry(rawVal)
+if entry and not seen[entry.name] then
+seen[entry.name] = true
+table.insert(binds, entry)
+end
+end
+local cfg = getKeybindsConfig()
+if cfg and type(cfg.getRaw) == "function" then
+local okRaw, rawKb = pcall(cfg.getRaw, "skillcheck")
+if okRaw and rawKb then
+addRaw(rawKb)
+end
+end
+if LocalPlayer then
+addRaw(LocalPlayer:GetAttribute("kb_skillcheck"))
+end
+if cfg and cfg.Keybinds and cfg.Keybinds.skillcheck then
+local b = cfg.Keybinds.skillcheck
+if typeof(b) == "EnumItem" or type(b) == "string" then
+addRaw(b)
+elseif type(b) == "table" then
+for _, k in pairs(b) do
+addRaw(k)
+end
+end
+end
+addRaw("Space")
+if includePad then
+if cfg and type(cfg.getPadRaw) == "function" then
+local okPad, rawPad = pcall(cfg.getPadRaw, "skillcheck")
+if okPad and rawPad then
+addRaw(rawPad)
+end
+end
+if LocalPlayer then
+addRaw(LocalPlayer:GetAttribute("pad_skillcheck"))
+end
+addRaw("ButtonL1")
+addRaw("ButtonX")
+end
+return binds
+end
+local function selectMatchingBinds(binds)
+local cfg = getKeybindsConfig()
+local matchesFn = (cfg and type(cfg.matches) == "function") and cfg.matches or nil
+if not matchesFn then
+return binds, false
+end
+local matched = {}
+for _, entry in ipairs(binds) do
+local ok, hit = pcall(matchesFn, "skillcheck", entry.fakeInput)
+if ok and hit then
+table.insert(matched, entry)
+end
+end
+if #matched > 0 then
+return matched, true
+end
+return binds, false
+end
+local isKingsScourgeActive = false
+local kingsScourgeStartTime = 0
+pcall(function()
+local rep = game:GetService("ReplicatedStorage")
+local rem = rep:FindFirstChild("Remotes")
+local kp = rem and rem:FindFirstChild("KillerPerks")
+local ks = kp and kp:FindFirstChild("kingscourge")
+if ks then
+local startEv = ks:FindFirstChild("KingScourgeStart")
+if startEv then
+table.insert(
+Crown.Connections,
+startEv.OnClientEvent:Connect(function()
+if Crown._Unloaded then
+return
+end
+isKingsScourgeActive = true
+kingsScourgeStartTime = os.clock()
+end)
+)
+end
+local endEv = ks:FindFirstChild("KingScourgeEnd")
+if endEv then
+table.insert(
+Crown.Connections,
+endEv.OnClientEvent:Connect(function()
+if Crown._Unloaded then
+return
+end
+isKingsScourgeActive = false
+end)
+)
+end
+end
+end)
+local lastKillerScourgeCheck = 0
+local cachedKillerHasScourge = false
+local function checkKillerHasScourge()
+local now = os.clock()
+if now - lastKillerScourgeCheck < 3.0 then
+return cachedKillerHasScourge
+end
+lastKillerScourgeCheck = now
+for _, p in ipairs(Players:GetPlayers()) do
+local char = p.Character
+if
+char
+and (
+char:FindFirstChild("King's Scourge", true)
+or (
+p.Team
+and string.find(string.lower(p.Team.Name), "killer")
+and p:FindFirstChild("King's Scourge", true)
+)
+)
+then
+cachedKillerHasScourge = true
+return true
+end
+end
+cachedKillerHasScourge = false
+return false
+end
+local lastHighProgGenCheck = 0
+local cachedNearHighProgGen = false
+local function isGenModelHighProgress(desc, rootPos)
+if not isGeneratorModel(desc) then
+return false
+end
+local pos = getPosition(desc)
+if pos and (pos - rootPos).Magnitude <= 15 then
+local prog = desc:GetAttribute("RepairProgress") or desc:GetAttribute("Progress")
+if not prog then
+local c = desc:FindFirstChild("RepairProgress") or desc:FindFirstChild("Progress")
+if c and c:IsA("ValueBase") then
+prog = c.Value
+end
+end
+local n = tonumber(prog)
+if n and (n >= 80 or (n <= 1.01 and n >= 0.80)) then
+return true
+end
+end
+return false
+end
+local function isNearHighProgressGen()
+local now = os.clock()
+if now - lastHighProgGenCheck < 0.25 then
+return cachedNearHighProgGen
+end
+lastHighProgGenCheck = now
+local char = LocalPlayer and LocalPlayer.Character
+local root = char and char:FindFirstChild("HumanoidRootPart")
+if not root then
+cachedNearHighProgGen = false
+return false
+end
+local map = workspace:FindFirstChild("Map")
+or workspace:FindFirstChild("CurrentMap")
+or workspace:FindFirstChild("map")
+if not map then
+cachedNearHighProgGen = false
+return false
+end
+local rootPos = root.Position
+local sharedGens = (Crown._CachedMap == map) and Crown._CachedGenerators
+if sharedGens then
+for _, gen in ipairs(sharedGens) do
+if isGenModelHighProgress(gen, rootPos) then
+cachedNearHighProgGen = true
+return true
+end
+end
+else
+for _, desc in ipairs(map:GetDescendants()) do
+if isGenModelHighProgress(desc, rootPos) then
+cachedNearHighProgGen = true
+return true
+end
+end
+end
+cachedNearHighProgGen = false
+return false
+end
+local function isKingsScourgeEngaged()
+if isKingsScourgeActive then
+if os.clock() - kingsScourgeStartTime < 25 then
+return true
+else
+isKingsScourgeActive = false
+end
+end
+if (cachedKillerHasScourge or checkKillerHasScourge()) and isNearHighProgressGen() then
+return true
+end
+return false
+end
+local isInputHeld = false
+local pressGeneration = 0
+local heldKeyCodes = {}
+local heldMouseButtons = {}
+local heldVirtualSpace = false
+local function releaseInputs()
+if not isInputHeld then
+return
+end
+isInputHeld = false
+local keysToRelease = heldKeyCodes
+local miceToRelease = heldMouseButtons
+local relVirtSpace = heldVirtualSpace
+heldKeyCodes = {}
+heldMouseButtons = {}
+heldVirtualSpace = false
+pcall(function()
+if VirtualInputManager then
+for _, kc in ipairs(keysToRelease) do
+VirtualInputManager:SendKeyEvent(false, kc, false, game)
+end
+if VirtualInputManager.SendMouseButtonEvent then
+for _, mb in ipairs(miceToRelease) do
+VirtualInputManager:SendMouseButtonEvent(mb.x, mb.y, mb.btn, false, game, 1)
+end
+end
+end
+if relVirtSpace and VirtualUser then
+VirtualUser:SetKeyUp("0x20")
+end
+end)
+end
+local activePromptGui, activeCheckObj, activeLineObj, activeGoalObj, activeTrapGoalObj, activeTrapPerfectObj =
+nil, nil, nil, nil, nil, nil
+local activeIsTrapSkill = false
+local activePrevGoalRot = nil
+local function isCheckConsumed()
+if not activeCheckObj or not activeCheckObj.Parent or not activeCheckObj.Visible then
+return true
+end
+if activePromptGui and activePromptGui:IsA("LayerCollector") and not activePromptGui.Enabled then
+return true
+end
+local gObj = (
+activeIsTrapSkill
+and ((activeTrapPerfectObj and activeTrapPerfectObj.Visible and activeTrapPerfectObj) or activeTrapGoalObj)
+) or activeGoalObj
+if gObj and activePrevGoalRot and math.abs(gObj.Rotation - activePrevGoalRot) > 0.5 then
+return true
+end
+return false
+end
+local function isOwnConnection(fn)
+if not ownScriptEnv or type(fn) ~= "function" then
+return false
+end
+local okEnv, fEnv = pcall(getfenv, fn)
+return okEnv and fEnv == ownScriptEnv
+end
+local canaryTarget = nil
+local canarySeen = false
+local vimWatchKey = nil
+local vimWatchType = nil
+local vimWatchSeen = false
+table.insert(
+Crown.Connections,
+UserInputService.InputBegan:Connect(function(inputObj, gpe)
+if Crown._Unloaded then
+return
+end
+if canaryTarget and inputObj == canaryTarget then
+canarySeen = true
+elseif not gpe and inputObj then
+if vimWatchKey and inputObj.KeyCode == vimWatchKey then
+vimWatchSeen = true
+elseif vimWatchType and inputObj.UserInputType == vimWatchType then
+vimWatchSeen = true
+end
+end
+end)
+)
+local function isGuiObjVisible(obj)
+local cur = obj
+while cur and not cur:IsA("PlayerGui") do
+if cur:IsA("GuiObject") and not cur.Visible then
+return false
+elseif cur:IsA("LayerCollector") and not cur.Enabled then
+return false
+end
+cur = cur.Parent
+end
+return cur ~= nil
+end
+local function isMobileClientMode()
+local plat = LocalPlayer and LocalPlayer:GetAttribute("platform")
+if plat == "Mobile" then
+return true
+elseif plat == "PC" or plat == "Console" then
+return activePromptGui ~= nil and activePromptGui.Name == "SkillCheckPromptGui-mob"
+end
+return isPhoneClient()
+end
+local function safeGetSignal(inst, propName)
+if not inst then
+return nil
+end
+local ok, sig = pcall(function()
+return inst[propName]
+end)
+if ok and sig ~= nil then
+return sig
+end
+return nil
+end
+local function collectMobileCheckButtons(allowHiddenFallback)
+local pg = LocalPlayer and LocalPlayer:FindFirstChild("PlayerGui")
+if not pg then
+return {}
+end
+local btns, seen = {}, {}
+local function tryAdd(inst, requireVisible)
+if
+inst
+and not seen[inst]
+and inst:IsA("GuiObject")
+and ((not requireVisible) or isGuiObjVisible(inst))
+then
+seen[inst] = true
+table.insert(btns, inst)
+end
+end
+local function tryAddBranch(root, requireVisible)
+if not root then
+return
+end
+if root:IsA("GuiButton") then
+tryAdd(root, requireVisible)
+end
+for _, desc in ipairs(root:GetDescendants()) do
+if desc:IsA("GuiButton") then
+tryAdd(desc, requireVisible)
+end
+end
+if not root:IsA("GuiButton") then
+tryAdd(root, requireVisible)
+end
+end
+local names = activeIsTrapSkill and { "beartrapfreeyourself", "check", "skillcheck", "SkillCheck" }
+or { "check", "skillcheck", "SkillCheck", "beartrapfreeyourself" }
+local mobGui = pg:FindFirstChild("Survivor-mob")
+local mobGuiActive = mobGui and ((not mobGui:IsA("LayerCollector")) or mobGui.Enabled)
+local controls = mobGui and mobGui:FindFirstChild("Controls")
+local action = (controls and controls:FindFirstChild("action"))
+or (mobGui and mobGui:FindFirstChild("action", true))
+if mobGui and mobGuiActive then
+if action then
+tryAdd(action, true)
+for _, nm in ipairs(names) do
+tryAddBranch(action:FindFirstChild(nm), true)
+end
+end
+for _, nm in ipairs(names) do
+tryAddBranch(mobGui:FindFirstChild(nm, true), true)
+end
+end
+if activePromptGui and activePromptGui.Parent then
+for _, desc in ipairs(activePromptGui:GetDescendants()) do
+if desc:IsA("GuiButton") then
+tryAdd(desc, true)
+end
+end
+end
+if #btns == 0 and allowHiddenFallback and mobGui and mobGuiActive then
+if action then
+tryAdd(action, false)
+for _, nm in ipairs(names) do
+tryAddBranch(action:FindFirstChild(nm), false)
+end
+end
+for _, nm in ipairs(names) do
+tryAddBranch(mobGui:FindFirstChild(nm, true), false)
+end
+end
+return btns
+end
+local function hasSkillCheckUpvalue(fn, cfg, depth, visited)
+if type(fn) ~= "function" or depth > 2 then
+return false
+end
+if visited[fn] then
+return false
+end
+visited[fn] = true
+if depth == 0 and getfenv then
+local eOk, fEnv = pcall(getfenv, fn)
+local scr = eOk and type(fEnv) == "table" and rawget(fEnv, "script") or nil
+if typeof(scr) == "Instance" and string.find(string.lower(scr.Name), "skillcheck") then
+return true
+end
+end
+local getup = (typeof(getupvalues) == "function" and getupvalues)
+or (debug and typeof(debug.getupvalues) == "function" and debug.getupvalues)
+if not getup then
+return false
+end
+local ok, upvs = pcall(getup, fn)
+if not ok or type(upvs) ~= "table" then
+return false
+end
+for _, v in pairs(upvs) do
+if
+(activeCheckObj and v == activeCheckObj)
+or (activeLineObj and v == activeLineObj)
+or (activeGoalObj and v == activeGoalObj)
+or (activeTrapGoalObj and v == activeTrapGoalObj)
+or (activeTrapPerfectObj and v == activeTrapPerfectObj)
+or (activePromptGui and v == activePromptGui)
+or (cfg and v == cfg)
+then
+return true
+elseif typeof(v) == "Instance" and v:IsA("RemoteEvent") and string.find(string.lower(v.Name), "skill") then
+return true
+elseif depth < 2 and type(v) == "function" then
+if hasSkillCheckUpvalue(v, cfg, depth + 1, visited) then
+return true
+end
+end
+end
+return false
+end
+local function isSkillCheckConn(conn)
+local fn = conn and conn.Function
+if type(fn) ~= "function" then
+return false
+end
+return hasSkillCheckUpvalue(fn, getKeybindsConfig(), 0, {})
+end
+local function fireSignalChannel(signalObj, skipOwnEnv, forceFireSignal, directOnly, ...)
+if not signalObj then
+return false, false
+end
+local dispatched = false
+local matchedDirect = false
+if typeof(getconnections) == "function" then
+local ok, conns = pcall(getconnections, signalObj)
+if ok and type(conns) == "table" then
+local directConns, otherConns = {}, {}
+for _, conn in ipairs(conns) do
+if conn and (conn.Enabled ~= false) and (conn.Connected ~= false) then
+local fn = conn.Function
+if not (skipOwnEnv and isOwnConnection(fn)) then
+if isSkillCheckConn(conn) then
+table.insert(directConns, conn)
+elseif not directOnly then
+table.insert(otherConns, conn)
+end
+end
+end
+end
+local function invokeConnList(list, markDirect, ...)
+for _, conn in ipairs(list) do
+if isCheckConsumed() then
+return true
+end
+local fn = conn.Function
+local connCalled = false
+if type(fn) == "function" and not (forceFireSignal and conn.Fire) then
+if pcall(fn, ...) then
+connCalled = true
+dispatched = true
+if markDirect then
+matchedDirect = true
+end
+end
+end
+if not connCalled and conn.Fire then
+if pcall(conn.Fire, conn, ...) then
+dispatched = true
+if markDirect then
+matchedDirect = true
+end
+end
+end
+end
+return false
+end
+if invokeConnList(directConns, true, ...) then
+return true, true
+end
+if not directOnly and not matchedDirect then
+if invokeConnList(otherConns, false, ...) then
+return true, false
+end
+end
+end
+end
+if
+not directOnly
+and (forceFireSignal or not dispatched)
+and not matchedDirect
+and not isCheckConsumed()
+and typeof(firesignal) == "function"
+then
+if pcall(firesignal, signalObj, ...) then
+dispatched = true
+end
+end
+return dispatched, matchedDirect
+end
+local function dispatchInputBegan(entries, isVerifiedMatch, forceRetry)
+local dispatchedAny = false
+local limit = isVerifiedMatch and 1 or #entries
+for idx = 1, limit do
+local entry = entries[idx]
+local fakeInput = entry and entry.fakeInput
+if fakeInput then
+if not forceRetry and isCheckConsumed() then
+return true
+end
+local sigDelivered = false
+if typeof(firesignal) == "function" then
+canaryTarget = fakeInput
+canarySeen = false
+local okSig = pcall(firesignal, UserInputService.InputBegan, fakeInput, false)
+canaryTarget = nil
+if okSig then
+dispatchedAny = true
+if canarySeen then
+sigDelivered = true
+end
+end
+end
+if (forceRetry or not sigDelivered) and typeof(getconnections) == "function" then
+local okConns, conns = pcall(getconnections, UserInputService.InputBegan)
+if okConns and type(conns) == "table" then
+for _, conn in ipairs(conns) do
+if not forceRetry and isCheckConsumed() then
+return true
+end
+if conn and (conn.Enabled ~= false) and (conn.Connected ~= false) then
+local fn = conn.Function
+if not isOwnConnection(fn) then
+local fired = false
+if forceRetry then
+if type(fn) == "function" and pcall(fn, fakeInput, false) then
+fired = true
+elseif conn.Fire and pcall(conn.Fire, conn, fakeInput, false) then
+fired = true
+end
+else
+if conn.Fire and pcall(conn.Fire, conn, fakeInput, false) then
+fired = true
+elseif type(fn) == "function" and pcall(fn, fakeInput, false) then
+fired = true
+end
+end
+if fired then
+dispatchedAny = true
+end
+end
+end
+end
+end
+end
+if isVerifiedMatch then
+break
+end
+end
+end
+return dispatchedAny
+end
+local function dispatchMobileButtons(btns, forceRetry)
+btns = btns or collectMobileCheckButtons(isMobileClientMode())
+if #btns == 0 then
+return false, false
+end
+local touchedAny = false
+local matchedAnyDirect = false
+local function tryDirectSignal(sig, ...)
+if not sig or isCheckConsumed() then
+return false
+end
+local dispatched, matchedDirect = fireSignalChannel(sig, false, forceRetry, true, ...)
+if dispatched then
+touchedAny = true
+end
+if matchedDirect then
+matchedAnyDirect = true
+return true
+end
+return false
+end
+local function tryConnSignal(sig, isCxxSafe, ...)
+if not sig or isCheckConsumed() then
+return
+end
+local dispatched, matchedDirect =
+fireSignalChannel(sig, false, (forceRetry and isCxxSafe) or false, false, ...)
+if dispatched then
+touchedAny = true
+end
+if matchedDirect then
+matchedAnyDirect = true
+end
+end
+for _, mobBtn in ipairs(btns) do
+if isCheckConsumed() then
+return true, matchedAnyDirect
+end
+local cPos = mobBtn.AbsolutePosition + (mobBtn.AbsoluteSize * 0.5)
+local px, py = math.floor(cPos.X + 0.5), math.floor(cPos.Y + 0.5)
+local touchInput = {
+KeyCode = Enum.KeyCode.Unknown,
+UserInputType = Enum.UserInputType.Touch,
+UserInputState = Enum.UserInputState.Begin,
+Position = Vector3.new(cPos.X, cPos.Y, 0),
+Delta = Vector3.zero,
+IsModifierKeyDown = noModifierDown,
+}
+local m1DownSig = safeGetSignal(mobBtn, "MouseButton1Down")
+local actSig = safeGetSignal(mobBtn, "Activated")
+local tapSig = safeGetSignal(mobBtn, "TouchTap")
+local m1ClickSig = safeGetSignal(mobBtn, "MouseButton1Click")
+local ibSig = safeGetSignal(mobBtn, "InputBegan")
+local m1UpSig = safeGetSignal(mobBtn, "MouseButton1Up")
+if tryDirectSignal(m1DownSig, px, py) then
+break
+end
+if tryDirectSignal(actSig, touchInput, 0) then
+break
+end
+if tryDirectSignal(tapSig, { Vector2.new(cPos.X, cPos.Y) }, false) then
+break
+end
+if tryDirectSignal(m1ClickSig) then
+break
+end
+if tryDirectSignal(ibSig, touchInput) then
+break
+end
+if tryDirectSignal(m1UpSig, px, py) then
+break
+end
+end
+if (forceRetry or not matchedAnyDirect) and not isCheckConsumed() then
+for _, mobBtn in ipairs(btns) do
+if isCheckConsumed() then
+return true, matchedAnyDirect
+end
+local cPos = mobBtn.AbsolutePosition + (mobBtn.AbsoluteSize * 0.5)
+local px, py = math.floor(cPos.X + 0.5), math.floor(cPos.Y + 0.5)
+local touchInput = {
+KeyCode = Enum.KeyCode.Unknown,
+UserInputType = Enum.UserInputType.Touch,
+UserInputState = Enum.UserInputState.Begin,
+Position = Vector3.new(cPos.X, cPos.Y, 0),
+Delta = Vector3.zero,
+IsModifierKeyDown = noModifierDown,
+}
+local mouseInput = {
+KeyCode = Enum.KeyCode.Unknown,
+UserInputType = Enum.UserInputType.MouseButton1,
+UserInputState = Enum.UserInputState.Begin,
+Position = Vector3.new(cPos.X, cPos.Y, 0),
+Delta = Vector3.zero,
+IsModifierKeyDown = noModifierDown,
+}
+local actSig = safeGetSignal(mobBtn, "Activated")
+local tapSig = safeGetSignal(mobBtn, "TouchTap")
+local m1ClickSig = safeGetSignal(mobBtn, "MouseButton1Click")
+local m1DownSig = safeGetSignal(mobBtn, "MouseButton1Down")
+local m1UpSig = safeGetSignal(mobBtn, "MouseButton1Up")
+local ibSig = safeGetSignal(mobBtn, "InputBegan")
+if not forceRetry then
+tryConnSignal(m1DownSig, true, px, py)
+tryConnSignal(actSig, false, touchInput, 0)
+tryConnSignal(tapSig, true, { Vector2.new(cPos.X, cPos.Y) }, false)
+tryConnSignal(m1ClickSig, true)
+tryConnSignal(ibSig, false, touchInput)
+tryConnSignal(m1UpSig, true, px, py)
+elseif forceRetry then
+tryConnSignal(ibSig, false, mouseInput)
+end
+if not isCheckConsumed() and typeof(firesignal) == "function" then
+if m1DownSig and (forceRetry or not touchedAny) then
+if pcall(firesignal, m1DownSig, px, py) then
+touchedAny = true
+end
+end
+if actSig then
+if pcall(firesignal, actSig) then
+touchedAny = true
+end
+end
+if forceRetry or not touchedAny then
+if tapSig then
+pcall(firesignal, tapSig, { Vector2.new(cPos.X, cPos.Y) }, false)
+end
+if m1ClickSig then
+pcall(firesignal, m1ClickSig)
+end
+if m1UpSig then
+pcall(firesignal, m1UpSig, px, py)
+end
+end
+end
+end
+end
+local touchBtn = nil
+for _, b in ipairs(btns) do
+if b:IsA("GuiButton") and isGuiObjVisible(b) and b.AbsoluteSize.X > 1 and b.AbsoluteSize.Y > 1 then
+touchBtn = b
+break
+end
+end
+if not touchBtn then
+for _, b in ipairs(btns) do
+if isGuiObjVisible(b) and b.AbsoluteSize.X > 1 and b.AbsoluteSize.Y > 1 then
+touchBtn = b
+break
+end
+end
+end
+if touchBtn and (forceRetry or not matchedAnyDirect) and not isCheckConsumed() and VirtualInputManager then
+local cPos = touchBtn.AbsolutePosition + (touchBtn.AbsoluteSize * 0.5)
+local sg = touchBtn:FindFirstAncestorWhichIsA("ScreenGui")
+local inset = Vector2.zero
+if sg and not sg.IgnoreGuiInset and GuiService then
+local ok, gi = pcall(function()
+return GuiService:GetGuiInset()
+end)
+if ok and gi then
+inset = gi
+end
+end
+local sx = math.floor(cPos.X + inset.X + 0.5)
+local sy = math.floor(cPos.Y + inset.Y + 0.5)
+if VirtualInputManager.SendTouchEvent then
+local tid = forceRetry and 0 or 1
+if
+pcall(function()
+VirtualInputManager:SendTouchEvent(tid, 0, sx, sy)
+task.delay(0.01, function()
+pcall(function()
+VirtualInputManager:SendTouchEvent(tid, 2, sx, sy)
+end)
+end)
+end)
+then
+touchedAny = true
+end
+end
+if forceRetry and VirtualInputManager.SendMouseButtonEvent then
+pcall(function()
+VirtualInputManager:SendMouseButtonEvent(sx, sy, 0, true, game, 1)
+task.delay(0.01, function()
+pcall(function()
+VirtualInputManager:SendMouseButtonEvent(sx, sy, 0, false, game, 1)
+end)
+end)
+end)
+end
+end
+return touchedAny, matchedAnyDirect
+end
+local function triggerSkillCheckInput(forceRetry)
+if isInputHeld then
+releaseInputs()
+end
+isInputHeld = true
+pressGeneration = pressGeneration + 1
+local myGen = pressGeneration
+local padConnected = UserInputService.GamepadEnabled
+local binds = resolveSkillCheckBinds(padConnected)
+local targetEntries, isVerifiedMatch = selectMatchingBinds(binds)
+local mobPlat = isMobileClientMode()
+local mobBtns = collectMobileCheckButtons(mobPlat)
+local hasVisibleMobBtn = false
+for _, b in ipairs(mobBtns) do
+if isGuiObjVisible(b) then
+hasVisibleMobBtn = true
+break
+end
+end
+local isMobClient = mobPlat or hasVisibleMobBtn
+if isMobClient then
+local mobDispatched, matchedMobDirect = false, false
+if #mobBtns > 0 then
+mobDispatched, matchedMobDirect = dispatchMobileButtons(mobBtns, forceRetry)
+end
+if not isCheckConsumed() and not matchedMobDirect then
+local ibDispatched = dispatchInputBegan(targetEntries, isVerifiedMatch, forceRetry)
+if
+not isCheckConsumed()
+and (forceRetry or (not mobDispatched and not ibDispatched))
+and VirtualInputManager
+then
+for _, entry in ipairs(targetEntries) do
+if isCheckConsumed() then
+break
+end
+if entry.kind ~= "Mouse" then
+if
+pcall(
+VirtualInputManager.SendKeyEvent,
+VirtualInputManager,
+true,
+entry.keyCode,
+false,
+game
+)
+then
+table.insert(heldKeyCodes, entry.keyCode)
+end
+end
+end
+end
+end
+else
+local vimObservedSync = false
+local wantsVirtualSpace = false
+local dispatchLimit = isVerifiedMatch and 1 or #targetEntries
+for idx = 1, dispatchLimit do
+local entry = targetEntries[idx]
+if entry and (padConnected or entry.kind ~= "Pad") then
+if entry.kind == "Mouse" then
+if VirtualInputManager and VirtualInputManager.SendMouseButtonEvent then
+local mp = UserInputService:GetMouseLocation()
+local mx, my = math.floor(mp.X + 0.5), math.floor(mp.Y + 0.5)
+vimWatchKey = nil
+vimWatchType = entry.userInputType
+vimWatchSeen = false
+if
+pcall(
+VirtualInputManager.SendMouseButtonEvent,
+VirtualInputManager,
+mx,
+my,
+entry.mouseBtn,
+true,
+game,
+1
+)
+then
+table.insert(heldMouseButtons, { x = mx, y = my, btn = entry.mouseBtn })
+end
+vimWatchType = nil
+if vimWatchSeen then
+vimObservedSync = true
+end
+end
+else
+if entry.keyCode == Enum.KeyCode.Space then
+wantsVirtualSpace = true
+end
+if VirtualInputManager then
+vimWatchKey = entry.keyCode
+vimWatchType = nil
+vimWatchSeen = false
+if
+pcall(
+VirtualInputManager.SendKeyEvent,
+VirtualInputManager,
+true,
+entry.keyCode,
+false,
+game
+)
+then
+table.insert(heldKeyCodes, entry.keyCode)
+end
+vimWatchKey = nil
+if vimWatchSeen then
+vimObservedSync = true
+end
+end
+end
+end
+end
+if padConnected and VirtualInputManager then
+if
+pcall(
+VirtualInputManager.SendKeyEvent,
+VirtualInputManager,
+true,
+Enum.KeyCode.ButtonX,
+false,
+game
+)
+then
+table.insert(heldKeyCodes, Enum.KeyCode.ButtonX)
+end
+end
+if wantsVirtualSpace and VirtualUser and not vimObservedSync and not isCheckConsumed() then
+pcall(function()
+VirtualUser:CaptureController()
+VirtualUser:SetKeyDown("0x20")
+heldVirtualSpace = true
+end)
+end
+if forceRetry or (not vimObservedSync and not isCheckConsumed()) then
+dispatchInputBegan(targetEntries, isVerifiedMatch, forceRetry)
+end
+if hasVisibleMobBtn and not isCheckConsumed() then
+dispatchMobileButtons(mobBtns, forceRetry)
+end
+end
+task.delay(0.015, function()
+if pressGeneration == myGen then
+releaseInputs()
+end
+end)
+end
+local PROMPT_GUI_NAMES = { "SkillCheckPromptGui", "SkillCheckPromptGui-mob", "SkillCheckPromptGui-con" }
+local cachedPromptGui, cachedCheck, cachedLine, cachedGoal, cachedTrapGoal, cachedTrapPerfect =
+nil, nil, nil, nil, nil, nil
+local function resolvePromptChildren(promptGui)
+if not promptGui then
+return nil
+end
+if promptGui:IsA("LayerCollector") and not promptGui.Enabled then
+return nil
+end
+local check = promptGui:FindFirstChild("Check") or promptGui:FindFirstChild("Check", true)
+if not check then
+return nil
+end
+local line = check:FindFirstChild("Line")
+if not line then
+return nil
+end
+return promptGui,
+check,
+line,
+check:FindFirstChild("Goal"),
+check:FindFirstChild("TrapGoal"),
+check:FindFirstChild("TrapPerfect")
+end
+local function getCheckElements()
+if
+cachedCheck
+and cachedCheck.Parent
+and cachedLine
+and cachedLine.Parent
+and cachedCheck.Visible
+and (not cachedPromptGui or not cachedPromptGui:IsA("LayerCollector") or cachedPromptGui.Enabled)
+then
+return cachedPromptGui, cachedCheck, cachedLine, cachedGoal, cachedTrapGoal, cachedTrapPerfect
+end
+local pg = LocalPlayer and LocalPlayer:FindFirstChild("PlayerGui")
+if not pg then
+return nil
+end
+local fbGui, fbCheck, fbLine, fbGoal, fbTrapGoal, fbTrapPerfect = nil, nil, nil, nil, nil, nil
+for _, guiName in ipairs(PROMPT_GUI_NAMES) do
+local pGui = pg:FindFirstChild(guiName)
+if pGui then
+local rGui, chk, ln, gl, tGl, tPf = resolvePromptChildren(pGui)
+if chk and ln then
+if chk.Visible then
+cachedPromptGui, cachedCheck, cachedLine, cachedGoal, cachedTrapGoal, cachedTrapPerfect =
+rGui, chk, ln, gl, tGl, tPf
+return rGui, chk, ln, gl, tGl, tPf
+elseif not fbCheck then
+fbGui, fbCheck, fbLine, fbGoal, fbTrapGoal, fbTrapPerfect = rGui, chk, ln, gl, tGl, tPf
+end
+end
+end
+end
+if fbCheck then
+cachedPromptGui, cachedCheck, cachedLine, cachedGoal, cachedTrapGoal, cachedTrapPerfect =
+fbGui, fbCheck, fbLine, fbGoal, fbTrapGoal, fbTrapPerfect
+return fbGui, fbCheck, fbLine, fbGoal, fbTrapGoal, fbTrapPerfect
+end
+return nil
+end
+local isCheckActive = false
+local currentTargetMode = "Perfect"
+local hasTriggered = false
+local lastGoalAngle = -9999
+local lastWasTrapPerfect = nil
+local lastLineRot = nil
+local lastHitTime = 0
+local retriedAfterTrigger = false
+local prevLineMoving = false
+local prevCycleScourge = false
+local function resetCheckState()
+Crown._InstantGoal = nil
+isCheckActive = false
+hasTriggered = false
+retriedAfterTrigger = false
+prevLineMoving = false
+prevCycleScourge = false
+lastGoalAngle = -9999
+lastWasTrapPerfect = nil
+lastLineRot = nil
+lastHitTime = 0
+activePromptGui = nil
+activeCheckObj = nil
+activeLineObj = nil
+activeGoalObj = nil
+activeTrapGoalObj = nil
+activeTrapPerfectObj = nil
+activeIsTrapSkill = false
+activePrevGoalRot = -9999
+releaseInputs()
+end
+local function rollChance(settingKey, fallbackKey, defaultPct)
+local pct = tonumber(Crown.Settings[settingKey])
+if pct == nil and fallbackKey then
+pct = tonumber(Crown.Settings[fallbackKey])
+end
+if pct == nil then
+pct = defaultPct
+end
+pct = math.clamp(pct, 0, 100)
+if pct <= 0 then
+return "Normal"
+elseif pct >= 100 then
+return "Perfect"
+elseif math.random(1, 100) <= pct then
+return "Perfect"
+end
+return "Normal"
+end
+local function rollMainTargetMode()
+local modeIdx = Crown.Settings["Choice_Perfect_Normal_Custom"] or 1
+if modeIdx == 1 then
+return "Perfect"
+elseif modeIdx == 2 then
+return "Normal"
+end
+return rollChance("Auto Skill Check_Custom Perfect Chance %", "Custom Perfect Chance %", 24)
+end
+local function rollTargetMode(isScourge)
+if isScourge then
+local scourgeIdx = Crown.Settings["Auto Skill Check_Scourge Mode"] or 2
+if scourgeIdx == 1 then
+return rollMainTargetMode()
+elseif scourgeIdx == 2 then
+return "Perfect"
+elseif scourgeIdx == 3 then
+return "Normal"
+else
+return rollChance("Auto Skill Check_Scourge Perfect Chance %", "Scourge Perfect Chance %", 50)
+end
+end
+return rollMainTargetMode()
+end
+-- SPEED-AWARE TRIGGER: jendela hit awal dikalibrasi untuk jarum yang cepat (jarum sempat "overshoot" sebesar
+-- kecepatan x latensi input). Pada jarum lambat (slider Skill Check Speed rendah) overshoot itu hilang, jadi
+-- trigger di tepi awal jendela terlalu cepat. Kecepatan sudut jarum diukur per frame; trigger digeser maju
+-- sebesar (omegaRef - omega) x latensi, dengan omegaRef = kecepatan jarum pada SC_REF_SPEED (default 0.50,
+-- kecepatan yang terbukti aman). SC_LATENCY belum dikalibrasi; ubah lewat Crown.SC_LATENCY / Crown.SC_REF_SPEED.
+local scOmega, scLastT = nil, nil
+local function scLateShift()
+local v = tonumber(Crown.SC_FORCED_SPEED) or tonumber(Crown.Settings["Auto Skill Check_Skill Check Speed"])
+local ref = tonumber(Crown.SC_REF_SPEED) or 0.50
+if not v or v <= 0 or not scOmega or scOmega < 1 or v >= ref then
+return 0
+end
+local omegaRef = scOmega * ref / v
+return math.max(0, omegaRef - scOmega) * (tonumber(Crown.SC_LATENCY) or 0.04)
+end
+-- returns false when the executor cannot reach the handler, so normal auto takes over
+Crown._InstantPress = function(line, rotation)
+local mob = LocalPlayer.PlayerGui:FindFirstChild("Survivor-mob")
+local controls = mob and mob:FindFirstChild("Controls")
+local button = controls and controls:FindFirstChild("action")
+if not button then
+return false
+end
+local handlers = {}
+if getconnections then
+for _, c in ipairs(getconnections(button.MouseButton1Down)) do
+if type(c.Function) == "function" then
+table.insert(handlers, c.Function)
+end
+end
+end
+if #handlers == 0 and not firesignal then
+warn("[RICK-SC] executor has no getconnections/firesignal, using normal auto")
+return false
+end
+if rotation then
+line.Rotation = rotation
+end
+if #handlers == 0 then
+pcall(firesignal, button.MouseButton1Down)
+else
+for _, fn in ipairs(handlers) do
+task.spawn(fn)
+end
+end
+return true
+end
+local skillCheckConn = RunService.RenderStepped:Connect(function()
+if Crown._Unloaded then
+return
+end
+if isKiller(LocalPlayer) then
+return
+end
+local isEnabled = Crown.Settings["Auto Skill Check_Enabled"]
+if isEnabled == nil then
+isEnabled = Crown.Settings["Auto Skill Check Engine_Enabled"]
+end
+if not isEnabled then
+if isCheckActive then
+resetCheckState()
+end
+return
+end
+local promptGui, check, line, goal, trapGoal, trapPerfect = getCheckElements()
+if not check or not check.Visible then
+if isCheckActive then
+resetCheckState()
+end
+return
+end
+local isTrapSkill = (trapPerfect and trapPerfect.Visible == true) or (trapGoal and trapGoal.Visible == true)
+local isNormalSkill = (goal and goal.Visible == true)
+if not isTrapSkill and not isNormalSkill then
+return
+end
+local currentGoalRot = 0
+local isTrapPerfectOnly = false
+if isTrapSkill then
+local trapTargetObj = (trapPerfect and trapPerfect.Visible and trapPerfect) or trapGoal
+currentGoalRot = trapTargetObj and trapTargetObj.Rotation or 0
+isTrapPerfectOnly = (trapPerfect and trapPerfect.Visible == true)
+else
+currentGoalRot = goal and goal.Rotation or 0
+end
+local isScourge = (not isTrapSkill) and isKingsScourgeEngaged()
+if isScourge and Crown.Settings["Auto Skill Check_During Kings Scourge"] == false then
+if isCheckActive then
+resetCheckState()
+end
+return
+end
+local currentLineRot = line.Rotation
+local now = os.clock()
+local lineDelta = lastLineRot and math.abs(currentLineRot - lastLineRot) or 0
+do
+local scDt = scLastT and (now - scLastT) or 0
+scLastT = now
+if scDt > 0 and scDt < 0.2 and lastLineRot then
+local dR = currentLineRot - lastLineRot
+if dR > 0 and dR < 90 then
+local inst = dR / scDt
+scOmega = scOmega and (scOmega * 0.7 + inst * 0.3) or inst
+end
+end
+end
+local isMovingNow = (lineDelta > 0.25)
+local isNewCycle = false
+if not isCheckActive then
+isNewCycle = true
+elseif math.abs(currentGoalRot - lastGoalAngle) > 0.5 then
+isNewCycle = true
+elseif isTrapSkill and lastWasTrapPerfect ~= nil and isTrapPerfectOnly ~= lastWasTrapPerfect then
+isNewCycle = true
+elseif lastLineRot and (currentLineRot < lastLineRot - 35 or (lastLineRot > 120 and currentLineRot < 45)) then
+isNewCycle = true
+elseif hasTriggered and (now - lastHitTime > 0.08) then
+local circDiff = (currentLineRot - currentGoalRot) % 360
+if circDiff < 85 or circDiff > 175 or ((isMovingNow or prevLineMoving) and (now - lastHitTime > 0.15)) then
+hasTriggered = false
+retriedAfterTrigger = false
+end
+end
+if isNewCycle then
+isCheckActive = true
+hasTriggered = false
+retriedAfterTrigger = false
+prevCycleScourge = isScourge
+lastGoalAngle = currentGoalRot
+lastWasTrapPerfect = isTrapSkill and isTrapPerfectOnly or nil
+currentTargetMode = rollTargetMode(isScourge)
+releaseInputs()
+elseif isScourge ~= prevCycleScourge and not hasTriggered then
+prevCycleScourge = isScourge
+currentTargetMode = rollTargetMode(isScourge)
+end
+prevLineMoving = isMovingNow
+lastLineRot = currentLineRot
+activePromptGui = promptGui
+activeCheckObj = check
+activeLineObj = line
+activeGoalObj = goal
+activeTrapGoalObj = trapGoal
+activeTrapPerfectObj = trapPerfect
+activeIsTrapSkill = isTrapSkill
+activePrevGoalRot = currentGoalRot
+if not hasTriggered then
+local diff = (currentLineRot - currentGoalRot) % 360
+-- direct perfect: the needle runs normally; when it is inside the Great window (102-116)
+-- the game's press handler is called in the same frame, so there is no input delay
+if Crown.Settings["Auto Skill Check_Instant"] == true and not isTrapSkill and not isScourge then
+local d = currentLineRot - currentGoalRot
+if d < 104 then
+return -- wait for the white zone, never press early
+end
+if d <= 250 then
+-- a fast needle or a lag spike can jump past the white zone: pull the needle back to its edge (that time has already passed)
+local at = d > 114 and currentGoalRot + 113 or nil
+if Crown._InstantPress(line, at) then
+print(("[RICK-SC] press line=%.1f goal=%.1f diff=%.1f"):format(line.Rotation, currentGoalRot, line.Rotation - currentGoalRot))
+hasTriggered, retriedAfterTrigger = true, true
+lastHitTime, lastGoalAngle = now, currentGoalRot
+return
+end
+end
+end
+local scShift = scLateShift()
+if isTrapSkill then
+local wantPerfect = isTrapPerfectOnly or (currentTargetMode == "Perfect")
+local minHit = wantPerfect and 102.5 or 118.5
+local maxHit = wantPerfect and 115.8 or 138
+minHit = minHit + math.min(scShift, (maxHit - minHit) - 1)
+if
+(diff >= minHit and diff <= maxHit)
+or (wantPerfect and not isTrapPerfectOnly and diff > maxHit and diff <= 138)
+then
+hasTriggered = true
+retriedAfterTrigger = false
+lastHitTime = now
+lastGoalAngle = currentGoalRot
+pcall(triggerSkillCheckInput, false)
+end
+elseif isScourge then
+if currentTargetMode == "Normal" then
+if diff >= 120 and diff <= 152 then
+hasTriggered = true
+retriedAfterTrigger = false
+lastHitTime = now
+lastGoalAngle = currentGoalRot
+pcall(triggerSkillCheckInput, false)
+end
+elseif (diff >= 106 and diff <= 112) or (diff > 112 and diff <= 152) then
+hasTriggered = true
+retriedAfterTrigger = false
+lastHitTime = now
+lastGoalAngle = currentGoalRot
+pcall(triggerSkillCheckInput, false)
+end
+else
+local minHit = (currentTargetMode == "Perfect") and 104 or 120
+local maxHit = (currentTargetMode == "Perfect") and 115 or 154
+minHit = minHit + math.min(scShift, (maxHit - minHit) - 1)
+if
+(diff >= minHit and diff <= maxHit) or (
+currentTargetMode == "Perfect"
+and diff > maxHit
+and diff <= 156
+)
+then
+hasTriggered = true
+retriedAfterTrigger = false
+lastHitTime = now
+lastGoalAngle = currentGoalRot
+pcall(triggerSkillCheckInput, false)
+end
+end
+elseif
+not retriedAfterTrigger
+and not isTrapSkill
+and not isScourge
+and prevLineMoving
+and (now - lastHitTime >= 0.025)
+and (now - lastHitTime < 0.095)
+then
+local circDiff = (currentLineRot - currentGoalRot) % 360
+if circDiff >= 102 and circDiff <= 159 then
+retriedAfterTrigger = true
+lastHitTime = now
+pcall(triggerSkillCheckInput, true)
+end
+end
+end)
+table.insert(Crown.Connections, skillCheckConn)
+end

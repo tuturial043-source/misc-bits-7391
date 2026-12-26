@@ -1,15 +1,433 @@
--- chunk a24 (v32) | 14124 bytes
-local __s = "ño¼Ğ\x15W\x22±-ø÷0§&\x22•,õö\x1e£rl¹0¼ª=·hmñ1ìî5¶5\x08°-ÿã0âY\x22áb²¬rÈpm¿#ğ¢\x1f°su²b¡¢\x19ì_p³5òˆ0­\x7fc°b×Ë\x10YPƒ\x06ÙÄ\x0fâ!\x22™l×Ë\x10YPƒ\x06ÙÄ\x0fÈpm¿#ğ¢\x10­\x7fc°\x12ğã%§n\x22ábÙ¬\x10­\x7fc°\x12ğã%§n\x08°-ÿã0âLc°'èö9â!\x22™lÌã0§hv¹Hğí?£p\x22Œ.ıû9°o\x22ábÙ¬\x0c®}{¹0ïˆ0­\x7fc°bÎ÷2‘ypª+ÿç|ÿ<Gò\x10éì\x0f§ntµ!ùˆ0­\x7fc°bÏá.§yl›7õ¢aâY,!îç9¬[wµHğí?£p\x22¾+òæ\x0f©ulü\x7f¼Çr ul¸\x11÷ë2Èpm¿#ğ¢;§hIµ.ğç.ƒna´'èû,§<?ü\x07²å9¶Wk°.ùğ\x1d°\x7fj¹6åò9Èpm¿#ğ¢5±Wk°.ùğ|ÿ<Gò+ïÉ5®pg®Hğí?£p\x22¯'èÍ,¶<?ü\x07²ñ9¶Sr¨Hîç(·nlü$éì?¶um²jµˆ0­\x7fc°bşã2¬ypš0ıï9â!\x22•,ïö=¬\x7fgò,ùõtàZp½/ù uÈ~c²,ùğ\x1a°}o¹lÒã1§<?ü`ßğ3µr]6ıö)±^c²,ùğ~È~c²,ùğ\x1a°}o¹lÏë&§<?ü\x17Øë1ğ2l¹5´²pâ,.ür°¢nú5\x08¾#òì9°Zp½/ù¬\x1d·hm±#èë?‘ux¹b¡¢\x19¬ioò\x03éö3¯}vµ!Ïë&§2ZÖ ıì2§nD®#ñçr’sqµ6õí2â!\x22‰\x06õïnìrg«j¬¬iî<2ğb¬®|ó,+Ö ıì2§nD®#ñçrƒra´-îÒ3«rvü\x7f¼Ô9¡hm®p²ì9µ42òw°¢lë\x16`½,òç.„nc±'²À=¡we®-éì8sn³0¯¢aâLc°'èö9ìKk²&óõ\x1e¥\x16`½,òç.„nc±'²À=¡we®-éì8–nc²1ìã.§ra¥b¡¢lì-2Ö ıì2§nD®#ñçr€sp¸'îÑ5¸yRµ:ùî|ÿ<2Ö ıì2§nD®#ñçr˜Ul¸'ä¢aâ-7Ö ıì2§nD®#ñçr’}p¹,è¢aâOa®'ùì\x1b·u\x08¾+òæ\x0f©ulô ıì2§nD®#ñçpâ>@½!÷å.­il¸\x01óî3°/ ğb¾Õ5¬xm«\x00û uÈpm¿#ğ¢?­nl¹0¼¿|‹rq¨#òá9ìrg«j¾×\x15sp²'î pâ~c²,ùğ\x1a°}o¹k–á3°rg®lßí.¬yp#øë)±<?ü\x17Øë1ìrg«j¬®|ö5\x08°-ÿã0âov®-÷ç|ÿ<K²1èã2¡y,²'ëª~—UQ¨0óé9à0\x22¾#òì9°Zp½/ù«V±hp³)ù¬\x1f­pm®b¡¢\x0c£pg¨6ù¬\x1e­nf¹0–ñ(°si¹lÈê5¡wl¹1ï¢aâ-\x08¯6îí7§2V®#òñ,£ng²!å¢aâ,,îHşë2¦Oiµ,´ñ(°si¹n¼ \x1f­pm®`°¢~€sp¸'î uÈpm¿#ğ¢,£x\x22ábÕì/¶}l¿'²ì9µ4 ‰\x0bÌã8¦ul»`°¢>£rl¹0Úğ=¯y+Ö2ıær’}f¸+òå\x10§zvü\x7f¼×\x18«q,²'ëªlî<3ìk–ò=¦2R½&øë2¥Nk»*è¢aâIFµ/²ì9µ42ğb­²uÈlc¸lÌã8¦ul»\x16óò|ÿ<W˜+ñ¬2§k*ìn¼¶uÈlc¸lÌã8¦ul»\x00óö(­q\x22ábÉÆ5¯2l¹5´²pâ(+Ö.óá=®<n½;ó÷(â!\x22•,ïö=¬\x7fgò,ùõtàIK+ïö\x10£em©6¾®| }l²'îÄ.£qgõHğã%­ivò\x04õî0†up¹!èë3¬<?ü\x07ò÷1ìZk°.Øë.§\x7fvµ-ò¬\x14­nk¦-òö=®\x16n½;ó÷(ìTm®+æí2¶}n.õå2¯yl¨b¡¢\x19¬ioò\x0aóğ5¸sl¨#ğÃ0«{l±'òöryl¨'îˆ0£em©6²Ô9°hk¿#ğÃ0«{l±'òö|ÿ<G²7ñ¬\x0a§nvµ!ıî\x1d®ue²/ùì(ì_g²6ùğV®}{³7è¬\x0f­nv“0øç.â!\x22™,éïr‘sp¨\x0dîæ9°2N½;ó÷(nf¹0–î=»sw¨lÌã8¦ul»b¡¢\x09†uoò,ùõtò0\x22äk–î3¡}nü$éì?¶um²bÿğ9£hg'ìã.£hm®jóğ8§n+Ö.óá=®<q¹2¼¿|‹rq¨#òá9ìrg«j¾Ä.£qgşn¼à=¬rg®\x04îã1§5\x08¯'ì¬\x12£qgü\x7f¼ \x0f§l]şb²¬|¶sq¨0õì;êsp¸'î«V±yrò\x11õø9â!\x22‰\x06õïnìrg«j¬®|ó0\x22ìn¼³hë\x16q¹2²À=¡we®-éì8sn³0¯¢aâLc°'èö9ìXkª+øç.Èog¬lŞí.¦yp+æç\x0c«dg°b¡¢lÈog¬lĞã%­iv“0øç.â!\x22³0øç.È~k²&Ïé5¬4q¹2°¢~€}a·%îí)¬xA³.óğoà0\x22ş\x06õô5¦ypşk–ğ9¶ip²bïç,Èyl¸Hğí?£p\x22¾0ıì8~nü\x7f¼Ë2±hc²!ù¬2§k*ş\x16ùú(}`¹.¾®| }l²'îÄ.£qgõHşğ=¬xN¾.²Ì=¯y\x22áb¾À.£rfşHşğ=¬xN¾.²Ñ5¸y\x22ábÉÆ5¯.,²'ëªlî<2ğb­®|ò5\x08¾0ıì8~nò\x03éö3¯}vµ!Ïë&§<?ü\x07ò÷1ì]w¨-ñã(«\x7fQµ8ù¬\x04È~p½,øÎ>®2@½!÷å.­il¸\x16îã2±lc®'òá%â!\x22íHşğ=¬xN¾.²Ä3¬h\x22ábÙì)¯2D³,è¬\x1b­hj½/Şí0¦\x16`®#òæ\x10 p,ˆ'äö|ÿ< ”\x10¾ˆ>°}l¸\x0eşîr–yz¨\x01óî3°/\x22ábÌã0§hv¹lİá?§rvÖ îã2¦P`°lÈç$¶Ok¦'¼¿|ó,,éHşğ=¬xN¾.²Î=»sw¨\x0dîæ9°<?üs–à5¬xQ·+òª>°}l¸\x0eşîpâ>V¹:èÁ3®spï`°¢~ƒ\x7fa¹,è uÈpm¿#ğ¢/§l3ü\x7f¼á.§}v¹\x11ùò=°}v³0´°uÈpm¿#ğ¢1£lN¾.¼¿|‹rq¨#òá9ìrg«j¾Ö9ºhN½ ùî~î<`½,òç.„nc±'µˆ1£lN¾.²Ì=¯y\x22áb¾Ï=²Pc¾'ğ V¯}r ğ¬\x0f«fgü\x7f¼×\x18«q0ò,ùõtò0\x22ìn¼³pâ,+Ö/ıò\x10 p,7èí1£hk¿\x11õø9â!\x22™,éïrƒiv³/ıö5¡Ok¦'²ÚV¯}r ğ¬\x1e£\x7fi»0ó÷2¦Hp½,ïò=°yl¿;¼¿|ó\x16o½2Ğà0ìZm²6¼¿|‡rw±lÚí2¶2E³6ôã1yfµ7ñˆ1£lN¾.²Ğ5¡tV¹:è¢aâhp©'–ï=²P`°lÈç$¶<?üe ä3¬h\x22¿-ğí.ÿ>!är¤²dú><‘\x03Ì¾s¤sl¨|¼¾:­rvü!óî3°! ÿ\x04ÚÄ\x1a„Z â\x0eÓÀ\x1e› -º-òöbå\x16o½2Ğà0ìHg¤6Ïë&§<?üs¬¬iÈqc¬\x0eşîr}{³7èÍ.¦ypü\x7f¼±V®sa½.¼ñ9².\x22ábÿğ9£hg'ìã.£hm®j¨«V®sa½.¼é5®pg®\x0eşî|ÿ<K²1èã2¡y,²'ëª~–yz¨\x0eıà9®>.ü ıì2§nD®#ñçuÈwk°.ùğ\x10 p,’#ñç|ÿ< —+ğî9°Pc¾'ğ V©un°'îÎ>®2Qµ8ù¢aâIFµ/®¬2§k*ìn¼²pâ-.ürµˆ7«pn¹0Ğà0ì]w¨-ñã(«\x7fQµ8ù¢aâYl©/²Ã)¶so½6õá\x0f«fgò\x1a–é5®pg®\x0eşîr€}a·%îí)¬xV®#òñ,£ng²!å¢aâ-\x08·+ğî9°P`°lÚí2¶<?ü\x07ò÷1ìZm²6²Å3¶tc±\x0fùæ5·q\x08·+ğî9°P`°lÎë?ªHg¤6¼¿|¶nw¹H÷ë0®yp ğ¬\x08§dvü\x7f¼¥`¤sl¨bÿí0­n?şa¤²dò$:ş|×Ë\x10YPàmúí2¶\x22\x22à$óì(â\x7fm°-î¿~áZDš\x04ÚÄ~üRM’\x07 ­:­rvâe–é5®pg®\x0eşîr–yz¨\x11õø9â!\x22ír²·V©un°'îÎ>®2N½;ó÷(nf¹0¼¿|÷\x16n³!ıî|±yrïb¡¢?°yc¨'Ïç,£nc¨-îªjë\x16n³!ıî|£~k°+èû\x1f­rv½+òç.â!\x22•,ïö=¬\x7fgò,ùõtàZp½/ù pâ~c²,ùğ\x1a°}o¹k–ã>«pk¨;ßí2¶}k²'î¬\x12£qgü\x7f¼ \x1d unµ6õç/à\x16c¾+ğë(»_m²6ıë2§n,+æç|ÿ<W˜+ñ°r¬yuôr°¢lî<3ğb¬«V£~k°+èû\x1f­rv½+òç.ì]w¨-ñã(«\x7fQµ8ù¢aâYl©/²Ã)¶so½6õá\x0f«fgò\x1a–ã>«pk¨;ßí2¶}k²'î¬\x1e£\x7fi»0ó÷2¦Hp½,ïò=°yl¿;¼¿|ó\x16c¾+ğë(»_m²6ıë2§n,#åí)¶Sp¸'î¢aâ+\x08°-ÿã0â}N½;ó÷(â!\x22•,ïö=¬\x7fgò,ùõtàIK+ïö\x10£em©6¾®|£~k°+èû\x1f­rv½+òç.ë\x16c#åí)¶2Dµ.ğÆ5°ya¨+óì|ÿ<G²7ñ¬\x1a«pn˜+îç?¶um²lÔí.«fm²6ıîV£Pc¥-éör”yp¨+ÿã0ƒpk»,ñç2¶<?ü\x07ò÷1ìJg®6õá=®]nµ%òï9¬h,Ÿ'òö9°\x16c#åí)¶2Q³0èÍ.¦ypü\x7f¼Ç2·q,-îö\x13°xg®lĞã%­iv“0øç.È}N½;ó÷(ìLc¸&õì;â!\x22‰\x06õïr¬yuôr°¢ië\x16n³!ıî|±yrèb¡¢?°yc¨'Ïç,£nc¨-îªdë\x16n³!ıî|±hc¨1Ğà0â!\x22•,ïö=¬\x7fgò,ùõtàHg¤6Ğã>§p ğbşã2¬ypš0ıï9ë\x16q¨#èñ\x10 p,’#ñç|ÿ< 6ıö/}`¹.¾ˆ/¶}v¯\x0eşîr‘ux¹b¡¢\x09†uoîlòç+ê,.ür°¢mî<2õHïö=¶oN¾.²Ã)¶so½6õá\x0f«fgü\x7f¼Ç2·q,7èí1£hk¿\x11õø9ìD\x08¯6ıö/~nò\x00ıá7¥nm©,øÖ.£rq¬#îç2¡e\x22áb­ˆ/¶}v¯\x0eşîr„sl¨b¡¢\x19¬ioò\x04óì(ì[m¨*ıï\x11§xk©/–ñ(£hq ğ¬\x0e«\x7fjˆ'äö|ÿ<v®7ùˆ/¶}v¯\x0eşîr–yz¨b¡ˆ{şzm²6¼á3®spá`¿ºlú,:ä`¢Ä\x0c‘ -º-òöbâ d³,è¢?­pm®\x7f¾¡\x1a„ZDš\x04¾¼jò -º-òöbâ<>º-òö|¡sn³0¡ \x7fú,:ìz¤ b’UL›~³ä3¬h<ü~úí2¶<a³.óğaà?Dš\x04ÚÄ\x1aà\x227ì/ï¾s¤sl¨|»ˆ/¶}v¯\x0eşîr–yz¨\x11õø9â!\x22ír²·V±hc¨1Ğà0ìPc¥-éö\x13°xg®b¡¢eÈ_p³5ò¬\x0f£jg”7øÒ3±4 ‰\x0bÃÒ3±CQ¨#è÷/€}l²'î pâ~c²,ùğ\x1a°}o¹n¼×\x18«q0ò,ùõtò27ğb¬®|ò0\x22írµ«Vnm«,²Æ.£{J©&´à=¬rg®\x04îã1§0\x22²+ğ®|¹<R³1×ç%â!\x22ş\x17Õİ\x0c­o]6ıö)±^c²,ùğ~âa+Ö.óá=®<a½!ôç8}rˆ+èî9~nü\x7f¼ì5®\x16n³!ıî|®}q¨\x0fıò\x08«hn¹\x0eóí7·l\x22áb¬ˆ0­\x7fc°bÿã?ªyf‘#ìÌ=¯y\x22áb¾Î3 ~{üm¼Ô3¶ul»`–î3¡}nü!ıá4§xO½2Óà6â!\x22²+ğˆ0­\x7fc°bğã/¶Qc¬\x06ùö9¡hVµ!÷¢aâ,\x08°-ÿã0âzw²!èë3¬<e¹6Ñã,–uv°'Èç$¶4+Ö+ú¢?£\x7fj¹&Ñã,–uv°'Ğà0â}l¸bÿã?ªyf‘#ìÖ5¶pg ğ¬\x0c£ng²6¼ö4§r\x08®'è÷.¬<a½!ôç8}rˆ+èî9~nò\x16ùú(Èyl¸Hğí?£p\x22²-ë¢aâsqò!ğí?©4+Ö+ú¢2­k\x22ñbğã/¶Qc¬\x16õö0§Pm³)éò|ş<3òr¼ö4§r\x08®'è÷.¬<lµ.–ç2¦\x16n½1èÏ=²Hk¨.ùÎ3­ww¬b¡¢2­k\x08°-ÿã0âleü\x7f¼Î3¡}nŒ.ıû9°<c²&¼Î3¡}nŒ.ıû9°&Dµ,øÄ5°ovŸ*õî8ê>R°#åç.…ikşk–î3¡}nü&ığ7¬yq¯b¡¢,¥<c²&¼ò;øZk²&Úë.±hA´+ğætàXc®)òç/±>+Ö.óá=®<d®#ñç|ÿ<f½0÷ì9±o\x22½,ø¢8£ni²'ïñf„ul¸\x04õğ/¶_jµ.øª~„nc±'¾«V®sa½.¼ï=²Ulº-¼¿|¤nc±'¼ã2¦<d®#ñçf„ul¸\x04õğ/¶_jµ.øª~}r•,úí~ë\x16n³!ıî|¶uv°'¼¿|¯}r•,úí|£rfü/ıò\x15¬zmæ\x04õì8„up¯6ßê5®x*ş\x0fıò\x08«hn¹`µˆ5¤<vµ6ğç|¶tg²Hÿã?ªyf‘#ìÖ5¶pg ğ¢aâhk¨.ùˆ.§hw®,¼ö5¶pgò\x16ùú(Èyl¸Hîç(·nlü,õîV§rfÖ.óá=®<d©,ÿö5­r\x22¸'èç?¶Qc¬\x0cıï9êrm«k–î3¡}nü6ùú(â!\x22»'èÏ=²Hk¨.ùÖ9ºh*õHõä|¶yz¨bıì8âhg¤6¼üaâ> ü#òæ|¶yz¨xéò,§n*õbâ¿|àRM\x16ÎÍ\x11>\x22¨*ùìV¡}a´'øÏ=²Rc±'¼¿|¶yz¨Hğã/¶Qc¬\x06ùö9¡hVµ!÷¢aârm«Hîç(·nlü6ùú(Èyl¸Hğí?£p\x22±#ì¢aâkm®)ïò=¡y8š+òæ\x1a«nq¨\x01ôë0¦4 ‘#ì uÈudü/ıò|¼!\x22¿#ÿê9¦Qc¬\x0dşè|­n\x22ô,óõ|ï<n½1èÏ=²Xg¨'ÿö\x08«\x7fiõb¢¿|ğ22ü6ôç2È\x7fc¿*ùæ\x11£lM¾(¼¿|¯}rÖ.ıñ(}r˜'èç?¶Hk¿)¼¿|¬suÖ+ú¢1£l\x22¨*ùìV«z\x22±#ì¸\x1a«rfš+îñ(tk°&´ \x14­si¯\x0fùã(à0\x22¨0éçuâhj¹,–á=¡tg¸\x0fıò\x12£qgü\x7f¼ \x1e®sm¸ ıö4â_n© ¾ˆ9®ogµ$¼ï=²&Dµ,øÄ5°ovŸ*õî8ê>P³-úö3²>.ü6î÷9ë<v´'òˆ?£\x7fj¹&Ñã,Œ}o¹b¡¢~yp¿;¼Ê3±lk¨#ğ V§pq¹Hğí?£p\x22¿7î¢aâqc¬xÚë2¦Zk®1èÁ4«pf“$ßî=±o*ş\x0fóæ9®>+ü-î¢1£l8š+òæ\x1a«nq¨\x01ôë0¦SdŸ.ıñ/ê>D³.øç.à5\x08¿#ÿê9¦Qc¬\x0cıï9â!\x22¿7î¢=¬x\x22¿7î¬\x12£qgü-î¢~s`¾;¼­|”svµ,û V§rfÖ'ğñ9È\x7fc¿*ùæ\x11£lL½/ù¢aâ>N³ şû|í<T³6õì;à\x16g²&–ç2¦\x16p¹6éğ2â\x7fc¿*ùæ\x11£lL½/ùˆ9¬x\x08°-ÿã0âpc¯6Ïö=¶Ir¸#èç|ÿ<2Ö.óá=®<d¬1ßí)¬h\x22ábª²V®sa½.¼ä,±Zp½/ùÁ3·rvü\x7f¼²V®sa½.¼ä,±Pc¯6Èë1§<?ü-ï¬?®sa·jµˆ0­\x7fc°bÿã?ªyfŒ+ğî/â!\x22§?–î3¡}nü7ïç8’un°1¼¿|¹a\x08°-ÿã0âpc¯6Ñã,}p·7ì¢aârk°Hğí?£p\x22°#ïö\x17«pn¹0Ñã.©irü\x7f¼ì5®\x16n³!ıî|®}q¨\x11èã(±Qc®)éò|ÿ<lµ.–î3¡}nü.ıñ(€}l²'îÉ5®pg®\x0cıï9â!\x22ş\x0cóì9à\x16n³!ıî|®}q¨\x00ıì2§nIµ.ğç.‘\x7fc²\x16õá7â!\x22ìHğí?£p\x22°#ïö\x1e£rl¹0×ë0®ypŸ*ığ|ÿ<lµ.–î3¡}nü.ıñ(€}l²'îÉ5®pg®\x10ùä|ÿ<lµ.–î3¡}nü\x11èã(±Og®4õá9â!\x22»#ñçf…yv'îô5¡y*ş\x11èã(±>+Ö.óá=®<a½!ôç8’ul»\x0bèç1â!\x22²+ğˆ0­\x7fc°bğã/¶Lk²%Ğí3©irü\x7f¼²V®sa½.¼ä)¬\x7fvµ-ò¢;§hM®\x01îç=¶yRµ.ğª5¦0\x22¨'äöuÈpm¿#ğ¢,«pnü\x7f¼á=¡tg¸\x12õî0±Gk¸\x1f–ë:ârm¨bìë0®<m®bòí(âlk°.²ä.£qgü-î¢2­h\x22¬+ğîr¤nc±'²Ò=°yl¨bèê9¬\x16n³!ıî|¤nc±'¼¿|‹rq¨#òá9ìrg«j¾Ä.£qgşn¼ã>«pk¨;ßí2¶}k²'î«V¤nc±'²Ì=¯y\x22áb¾Ò5®p]şb²¬|«x\x08º0ıï9ìOk¦'¼¿|—Xk±p²ì9µ42ğb¬®|ò0\x22ízµˆ:°}o¹lİ÷(­qc¨+ÿÑ5¸y\x22ábÙì)¯2C©6óï=¶ua+æçrš\x16d®#ñçr€}a·%îí)¬xA³.óğoâ!\x22Ÿ-ğí.ñ2d®-ñĞ\x1b€43än¼³dî<0îk–ä.£qgò\x00óğ8§nQµ8ùÒ5ºynü\x7f¼²V®sa½.¼ò\x1f­nl¹0¼¿|‹rq¨#òá9ìrg«j¾×\x15sp²'î pâzp½/ù«V²_m®,ùğrsp²'îĞ=¦uw¯b¡¢\x09†uoò,ùõtò0\x22ïk–î3¡}nü2Ïö.­wgü\x7f¼Ë2±hc²!ù¬2§k*ş\x17ÕÑ(°si¹`°¢:°}o¹k–ò\x0f¶nm·'²Á3®spü\x7f¼Á3®spïlúğ3¯NEj¨°pâ(0ğb©²uÈlQ¨0óé9ìHjµ!÷ì9±o\x22áb¬¬dÈpm¿#ğ¢,’}fü\x7f¼Ë2±hc²!ù¬2§k*ş\x17ÕÒ=¦xk²%¾®|¤nc±'µˆ,’}fò\x12ıæ8«re'úö|ÿ<W˜+ñ¬2§k*ìn¼´uÈlR½&²Ò=¦xk²%Îë;ªh\x22ábÉÆ5¯2l¹5´²pâ*+Ö2Ìã8ìLc¸&õì;–srü\x7f¼×\x18«q,²'ëªlî<0õHìÒ=¦2R½&øë2¥^m¨6óï|ÿ<W˜+ñ¬2§k*ìn¼°uÈpm¿#ğ¢0 p\x22ábÕì/¶}l¿'²ì9µ4 ˆ'äö\x10£~g°`°¢:°}o¹k–î>®2L½/ù¢aâ>V¹:è V®~nò\x11õø9â!\x22‰\x06õïnìrg«j¬®|ò0\x22ín¼²uÈp`°lİ÷(­qc¨+ÿÑ5¸y\x22ábÙì)¯2C©6óï=¶ua+æçrš\x16n¾.²À=¡we®-éì8–nc²1ìã.§ra¥b¡¢mÈp`°lÚí2¶<?ü\x07ò÷1ìZm²6²Å3¶tc±\x00óî8Èp`°lÈç$¶Ok¦'¼¿|û27Ö.şîr–yz¨\x01óî3°/\x22ábßí0­n1ò$îí1[@ôp¨²pâ.6ìn¼°h÷5\x08¬+ğî|ÿ<yü$îã1§<?ü$îã1§0\x22°#şç0â!\x22° ğ®|±hp³)ù¢aâlQ¨0óé9î<n½1èÖ9ºh\x22ábòë0î<n½1èÔ5±ic°\x11èã(§<?ü,õî|¿\x16a½!ôç8’un°1Çë8Ÿ<?ü2õî0Èyl¸Hõä|²un°lğã/¶Hg¤6¼üaâhg¤6¼ö4§r\x08¬+ğîr®}q¨\x16ùú(â!\x22¨'äöV²un°lğã>§p,ˆ'äö|ÿ<v¹:èˆ9¬x\x08µ$¼ì3¶<rµ.ğ¬:°}o¹lÊë/«~n¹bèê9¬\x16rµ.ğ¬:°}o¹lÊë/«~n¹b¡¢(°igÖ'òæV°yv©0ò¢,«pnÖ'òæV®sa½.¼ä)¬\x7fvµ-ò¢.§om°4ùÉ5®pg®\x06õñ,®}{’#ñçt£na´k–ë:ârm¨bığ?ª<m®bığ?ª<?áb¾Ì3¬y ü-î¢=°\x7fjü\x7f¡¢~‰un°'î |¶tg²Hîç(·nlü,õîV§rfÖ.óá=®<i˜'úñ|ÿ<A®-ëìr‰un°'îÆ9¤o\x22³0¼É\x15PG\x1dØÇ\x1a‘\x16n³!ıî|¦Xgºb¡¢7†yd¯bıì8âwF¹$ïÙ=°\x7fjHõä|¬svü&Øç:â}l¸b÷Æ9¤o\x22¨*ùìV®sa½.¼î3µ]p¿*¼¿|±hpµ,û¬0­kg®jèí/¶nk²%´ã.¡t+õHúí.âw.ü4¼ë2âlcµ0ïª7†yd¯k¼æ3Èudü1èğ5¬{,°-ëç.êw+ü\x7f¡¢0­kC®!ô¢(ªylÖ&Øç:â!\x22ªHşğ9£w\x08¹,øˆ9¬x\x08¹,øˆ.§hw®,¼ª8†ydü#òæ|¦Xgºlòã1§5\x22³0¼ö3±hpµ,ûª=°\x7fjõHùì8Èpm¿#ğ¢>£rl¹0Éò8£hgŸ-òìV }l²'î×,¦}v¹\x01óì2â!\x227òÑ9°jk¿'²Ğ9¬xg®\x11èç,²yfæ\x01óì2§\x7fvô$éì?¶um²jµˆ0­\x7fc°bõñ\x19¬}`°'ø¢aâzc°1ù¢qï<Q¨#è÷/â^c²,ùğ|¦uj½2éñ|¦}pµbÉËgâhg¨#ì¢1£hkü5ıî=·<a³,úë;âpc±#¼ï9¬ek±2ıì|¶nw¹Hõä|¬svü+ïÇ2£~n¹&¼ö4§r\x08¾#òì9°Zp½/ù¬\x0a«ok¾.ù¢aâzc°1ùˆ>£rl¹0Éò8£hgŸ-òìf†uq¿-òì9¡h*õHîç(·nlÖ'òæV«z\x22²-è¢>£rl¹0Úğ=¯y,Š+ïë>®y\x22¨*ùìV }l²'îÄ.£qgò\x14õñ5 pgü\x7f¼ö.·y\x08¹,øˆ0­\x7fc°bòí+â!\x22³1²á0­\x7fiôk–ä,±Zp½/ùÁ3·rvü\x7f¼ä,±Zp½/ùÁ3·rvüi¼³V«z\x22²-ë¢qâzr¯\x0eıñ(–uo¹b¢¿|ò27ü6ôç2Èzr¯\x01ó÷2¶<?ü/ıö4ìzn³-îª:²oD®#ñç\x1f­il¨b³¢t¬suüo¼ä,±Pc¯6Èë1§5+Ö$ìñ\x1a°}o¹\x01ó÷2¶<?ür–ä,±Pc¯6Èë1§<?ü,óõV§rfÖ.óá=®<q´-ëÏ=²<?ü\x01îí+¬2Q¹6èë2¥oYş\x11èã(·o\x22#òì9°CQ´-ë¢\x11£l bâ¿|¤}n¯'–ë:âqc¬\x0eşîr”uqµ ğç|¼!\x22¯*óõ\x11£l\x22¨*ùìV¯}r ğ¬\x0a«ok¾.ù¢aâoj³5Ñã,Èog¬s²Ô5±u`°'¼¿|±tm«\x0fıòV§rfÖ+ú¢/ªsu‘#ì¢(ªylÖ.óá=®<o½2Ïö.â!\x22¸'èç?¶Qc¬\x0cıï9êrm«k–ë:âqc¬\x11èğ|¼!\x22°#ïö\x11£lO½0÷÷,âhj¹,–î=±hO½2Ñã.©irü\x7f¼ï=²Ov®Hñã,~nò\x16ùú(â!\x22¯6îë2¥2d³0ñã(ê;>º-òö|¡sn³0¡ \x7fú,:ìz¤ b]Ràmúí2¶\x22\x22à$óì(â\x7fm°-î¿~áZDš\x04ÚÄ~ü9qàmúí2¶\x22%ğbñã,‘hpõHùì8Èyl¸Hğí?£p\x22¯*óõ\x17«pn¹0¼¿|nm«,²Ñ9¶hk²%ïÙ~‘hc¨7ï¢\x1e£rl¹0ÃÑ4­k\x22—+ğî9°>_ü<¡¢:£pq¹Hõä|©un°'îÎ>®2Tµ1õà0§<|ábïê3µWk°.ùğ|¶tg²H÷ë0®yp ğ¬\x0a«ok¾.ù¢aâoj³5×ë0®ypÖ1ùònìJk¯+şî9â!\x22¯*óõ\x17«pn¹0–ç2¦\x16n³!ıî|£\x7fvµ4ùÉ5®pg®b¡¢\x1f°su²lİá(«jg—+ğî9°Xc¨#–ë:âoj³5×ë0®ypü6ôç2Èpm¿#ğ¢=©_j½0¼¿|£\x7fvµ4ùÉ5®pg®bıì8â}a¨+êç\x17«pn¹0²á4£nc¿6ùğ|­n\x22²+ğˆ5¤\x16c¿6õô9‰un°'î¢\x22ÿ<n½1èÀ=¬rg®\x09õî0§nP¹$–í.â}iŸ*ığ|¼!\x22°#ïö\x1e£rl¹0×ë0®ypŸ*ığV­n\x22ô,óõ|ï<n½1èÀ=¬rg®\x09õî0§nQ¿#òÖ5¡w+ü|¡¢lì+7Ö6ôç2Èpc¯6Şã2¬yp—+ğî9°Ngºb¡¢=¡hkª'×ë0®ypÖ.ıñ(€}l²'îÉ5®pg®\x01ôã.â!\x22½)ßê=°\x16n½1èÀ=¬rg®\x09õî0§nQ¿#òÖ5¡w\x22ábòí+Èpm¿#ğ¢7Œ}o¹b¡¢2«p\x08µ$¼ã7tc®bèê9¬\x16n³!ıî|¦el0ÿê|ÿ<e¹6×ë0®yp0ÿê9¶er¹jıé\x1fª}põH÷Ì=¯y\x22ábîç/­pt¹\x09õî0§nFµ1ìî=»Rc±'´æ%¬]p¿*µˆ9¬x\x08µ$¼ì3¶<i’#ñç|­n\x22·\x0cıï9â!?ü`Òí2§>\x22³0¼é\x12£qgü\x7f¡¢~‰un°'î |­n\x22·\x0cıï9â!?ü`Èê9âWk°.ùğ~âhj¹,–ë:È}a¨+êç\x17«pn¹0–ã2¦<c¿6õô9‰un°'î¬2£qgÖ#òæ|£\x7fvµ4ùÉ5®pg®lòã1§<|áb¾Ö4§<Iµ.ğç.à\x16c²&¼ã?¶ut¹\x09õî0§n,²#ñç|¼!\x22ş\x09õî0§n Ö6ôç2ÈwL½/ù¢aâ}a¨+êç\x17«pn¹0²ì=¯y\x08¹.ïçV¤spü\x1d°¢,âulü+ìã5°o*Œ.ıû9°o8›'èÒ0£eg®1´«uâxmÖ+ú¢5±Wk°.ùğt²5\x22¨*ùìV®sa½.¼á|ÿ<rò\x01ôã.£\x7fv¹0¼í.â4u³0÷ñ,£\x7fgü#òæ|µsp·1ìã?§&Dµ,øÄ5°ovŸ*õî8êl,’#ñçuë\x16n³!ıî|£na´b¡¢t¡<c²&¼å9¶Wk°.ùğ\x1d°\x7fj¹6åò9ê\x7f+õbóğ|²&E¹6İö(°u`©6ùª~‘yn¹!èç8‰un°'î uÈpm¿#ğ¢.§om°4ùæ|ÿ<p¹1óî*§Wk°.ùğ\x18«or°#åÌ=¯y*½0ÿêuÈudü0ùñ3®jg¸bèê9¬\x16i’#ñç|ÿ<p¹1óî*§x\x08¾0ùã7Èyl¸Hùì8Èyl¸Hùì8Èyl¸Hğã/¶^c²,ùğ\x17«pn¹0Òã1§<?ü)Òã1§<m®b´ã?¶ut¹\x09õî0§n\x22½,ø¢=¡hkª'×ë0®ypò,ıï9ë<m®b¾Ì3¬y Ö'òæV«z\x22°#ïö\x1e£rl¹0×ë0®yp’#ñç|¼!\x22°#ïö\x17«pn¹0Ñã.©irü6ôç2Èpc¯6×ë0®yp‘#îé)²<?ü.ıñ(€}l²'îÉ5®pg®\x0cıï9Èwk°.ùğ\x10 p,ˆ'äö|ÿ<q¨0õì;ìzm®/ıötÈ;>º-òö|¡sn³0¡ \x7fú,:ìz¤ b‰UN\x07Î¾s¤sl¨|¼¾:­rvü!óî3°! ÿ\x04ÚÄ\x1a„Z âgï¾s¤sl¨|»®V±hpµ,û¬)²lg®jğã/¶^c²,ùğ\x17«pn¹0Òã1§5\x08õHùì8Èyl¸Hğí?£p\x22¯*óõ\x1d un¯b¡¢\x1f°su²lÏç(¶ul»1Ç \x0f¶}v©1¼À=¬rg®\x1dÏê3µ<C¾+ğë(»<A³-ğæ3µrqş\x1f¼üaâzc°1ùˆ5¤<c¾+ğë(»_m²6ıë2§n,Š+ïë>®y\x22¢\x7f¼ñ4­kC¾+ğñ|¶tg²Hıà5®uv¥\x01óì(£ul¹0²Ô5±u`°'¼¿|±tm«\x03şë0±\x16q¹2¯¬\x0a«ok¾.ù¢aâoj³5İà5®o\x08¹,øˆ5¤<q´-ëÃ>«pqü#òæ|£\x7fvµ4ùÉ5®pg®bıì8â}a¨+êç\x17«pn¹0²ã>«pk¨+ùñ|¶tg²Húí.âw\x22µ,¼ò=«nqô7ïç8’un°1µ¢8­\x16w¯'øÒ5®pq‡)Á¢aârk°Hùì8Èzm®bıà\x15¦0\x22½ ¼ë2âlcµ0ïª=¡hkª'×ë0®ypò#şë0«hk¹1µ¢8­\x16w¯'øÒ5®pq‡#şË8Ÿ<?ü6î÷9Èpm¿#ğ¢/¶}v¹b¡¢= 2q¨#èç|­n\x22ş\x10ÙÃ\x18›>\x08°-ÿã0âlk°.Èç$¶\x16n³!ıî|´uq6ıö9â!\x22ìHõä|±hc¨'¼¿aâ>CŸ\x16ÕÔ\x19à<v´'òˆ*«oQ¨#èç|ÿ<0Ö.óá=®<p¹/¼¿|¯}v´lñã$ê,.üjıàr£\x7fvµ4ùÇ2¦<m®b¬«|ï<l³5µˆ,«pnˆ'äö|ÿ<q¨0õì;ìzm®/ıötà9qæbİÁ\x08‹JGüj¹¬m¤o+şn¼ã>ìCw¬2ùğ\x12£qgü-î¢/¶nk²%²÷,²ypô#ş¬2£qgü-î¢= Ufõn¼ğ9¯5\x08¹.ïç5¤<q¨#èç|ÿ!\x22ş\x04İÖ\x15…IGşbèê9¬\x16n³!ıî|°yoü\x7f¼ï=¶t,±#äªlî<*½ ²ä=¶ue©'Ùì8âspürµ¢qârm«k–ò5®pV¹:è¢aâov®+òår¤sp±#èª~ço8ü\x04İÖ\x15…IGüj¹¬m¤o+şn¼ã>ìCw¬2ùğ\x12£qgü-î¢/¶nk²%²÷,²ypô#ş¬2£qgü-î¢= Ufõn¼ğ9¯5\x08¹.ïç5¤<q¨#èç|ÿ!\x22ş\x01ÓÍ\x10†SU’`¼ö4§r\x08°-ÿã0âng±b¡¢1£hjò/ıútò0\x22ô#ş¬?¦Yl¸bóğ|ò5\x22ñbòí+ë\x16n³!ıî|·Rc±'¼¿|£~,ƒ7ìò9°Rc±'–ë:ârm¨béÌ=¯y\x22¨*ùìV·Rc±'¼¿|±hpµ,û¬)²lg®jıàr¬}o¹bóğ|£~K¸k–ã>ìCw¬2ùğ\x12£qgü\x7f¼÷\x12£qgÖ'òæV«z\x22½ ²ï=º_j½0ûç/â}l¸bıàr¯}zŸ*ığ;§o\x22âb­¢(ªylÖ2õî0–yz¨b¡¢/¶nk²%²ä3°qc¨j¾§/ø<'¸m¹æ|ê9,í$ï«~î<w’#ñçpâ}`ò!éğ.§rvŸ*ığ;§o\x22³0¼²pâ}`ò/ıú\x1fª}p»'ï®|°yoõHùî/§\x16rµ.ğÖ9ºh\x22ábïö.«reò$óğ1£h*şgï¸|ç23º1¾®|·Rc±'°¢.§q+Ö'òæV§pq¹Hêë/‘hc¨'¼¿|ó\x16n³!ıî|·Rc±'¼¿|£~,ƒ7ìò9°Rc±'–ë:ârm¨béÌ=¯y\x22¨*ùìV·Rc±'¼¿|±hpµ,û¬)²lg®jıàr¬}o¹bóğ|£~K¸k–ã>ìCw¬2ùğ\x12£qgü\x7f¼÷\x12£qgÖ'òæV«z\x22½ ²ï=º_j½0ûç/â}l¸bıàr¯}zŸ*ığ;§o\x22âb­¢(ªylÖ2õî0–yz¨b¡ˆ/¶nk²%²ä3°qc¨j¾§/ø<'¸m¹æ|YC˜\x1b¾®|·Rc±'°¢= 2a©0îç2¶_j½0ûç/âspü#ş¬1£dA´#îå9±0\x22½ ²ï=º_j½0ûç/ë\x16g°1ùˆ,«pnˆ'äö|ÿ<w’#ñç|ì2\x22şx¼Ğ\x19ƒX[şHùì8Èyl¸Hõä|¬svü#ş¬\x03·lr¹0Òã1§<v´'òˆ= 2]©2ìç.Œ}o¹b¡¢/¶nk²%²÷,²ypô#ş¬2£qgü-î¢= UfõHùì8Èpm¿#ğ¢,«pnü\x7f¼å9¶SpŸ0ùã(§Lk°.´ã>‹x.ü2õî0–yz¨k–ë:âlk°.²î=±hTµ1éã0‘hc¨'¼üaâjk¯\x11èã(§<v´'òˆ,«pnò.ıñ(”uq©#ğÑ(£hgü\x7f¼ô5±Ov½6ùˆ5¤<tµ1Ïö=¶y\x22á\x7f¼³|¶tg²Hìë0®2d®#ñçr€}a·%îí)¬xA³.óğoâ!\x22Ÿ-ğí.ñ2d®-ñĞ\x1b€40èn¼°hî<1ìk–ò5®p,¯6îí7§2A³.óğ|ÿ<A³.óğoìzp³/ÎÅ\x1eê*2ğbª²pâ+0õHìë0®2n½ ùîr–yz¨\x01óî3°/\x22ábßí0­n1ò$îí1[@ôp©·pâ.7én¼°i÷5\x08¹.ïç5¤<tµ1Ïö=¶y\x22á\x7f¼°|¶tg²Hìë0®2d®#ñçr€}a·%îí)¬xA³.óğoâ!\x22Ÿ-ğí.ñ2d®-ñĞ\x1b€41én¼±iî<6ék–ò5®p,¯6îí7§2A³.óğ|ÿ<A³.óğoìzp³/ÎÅ\x1eê-0ìn¼³nò0\x22ív¬«V²un°lğã>§p,ˆ'äö\x1f­pm®q¼¿|sn³0¯¬:°so\x05Şªn÷).üp©·pâ.7ék–ç0±y\x08¬+ğîr¤nc±'²À=¡we®-éì8sn³0¯¢aâ_m°-î±r¤nm±\x10ÛÀtó(.üs¨®|ó$+Ö2õî0ìov®-÷çrsn³0¼¿|sn³0¯¬:°so\x05Şªoö0\x22ïv°¢hò5\x08¬+ğîr®}`¹.²Ö9ºhA³.óğoâ!\x22Ÿ-ğí.ñ2d®-ñĞ\x1b€43êr°¢mô,.üs«²uÈyl¸Hùì8Èyl¸Húí.âlK¸n¼ò\x18£hcü+ò¢,£up¯jÿã?ªyfŒ+ğî/ë<f³Hõä|¬svü7ïç8’un°1Çò\x15¦A\x22½,ø¢,†}v½lúğ=¯y,Š+ïë>®y\x22¨*ùìV²Xc¨#²ä.£qgò\x14õñ5 pgü\x7f¼ä=®ogÖ'òæV§rfÖ'ğñ9Èzm®bÃ®|²Xc¨#¼ë2âlcµ0ïª?£\x7fj¹&Ìë0®o+ü&óˆ5¤<r˜#èãr¤nc±'²Ô5±u`°'¼ö4§r\x08¬\x06ıö=ìzp½/ù¬\x0a«ok¾.ù¢aâzc°1ùˆ9¬x\x08¹,øˆ9¬x\x08°-ÿã0âoj³5Ïö=¶o\x22ábßğ3µr,'èö5¬{q‡`Ïö=¶iqü\x00ıì2§n]*óõ|’ypº-îï=¬\x7fgü\x11èã(±>_ü<¡¢:£pq¹Hõä|±hc¨1Ğà0ìJk¯+şî9âb?ü1ôí+‘hc¨1¼ö4§r\x08¯6ıö/~nò\x14õñ5 pgü\x7f¼ñ4­kQ¨#èñV±yrèlÊë/«~n¹b¡¢/ªsu6ıö/Èyl¸Hõä|±tm«\x11èã(±<c²&¼ì3µ</ü.ıñ(‘hc¨\x17ìæ=¶y\x22â\x7f¼²rğ)\x22¨*ùìV®}q¨\x11èã(—lf½6ù¢aârm«Hğí?£p\x22¬+òå\x0a£p\x22áb©²V«z\x22ô,óö|¡}a´'øÒ5¬{K¨'ñ¢3°<l³6¼á=¡tg¸\x12õì;‹hg±lÌã.§rvõbıì8â4l³5¼¯|®}q¨\x12õì;sm·7ì¢bÿ<0òrµ¢(ªylÖ.ıñ(’ul»\x0eóí7·l\x22ábòí+Èpm¿#ğ¢2§h\x22ábÏö=¶oQ¹0êë?§<c²&¼Ñ(£hq'îô5¡y8š+òæ\x1a«nq¨\x01ôë0¦4 ’'èõ3°w õHğí?£p\x22¯'îô9°Ov½6ïË(§q\x22ábòç(â}l¸bòç(øZk²&Úë.±hA´+ğætàOg®4ùğ\x0f¶}v¯\x0bèç1à5\x08¿#ÿê9¦Lk²%Õö9¯<?ü1ùğ*§nQ¨#èñ\x15¶yoü#òæ|±ypª'îÑ(£hq•6ùïf„ul¸\x04õğ/¶_jµ.øª~†}v½bÌë2¥>+Ö'òæV«z\x22¿#ÿê9¦Lk²%Õö9¯<v´'òˆ,«reŠ#ğ¢aâqc¨*²ä0­spô!ıá4§xRµ,ûË(§q8›'èÔ=®igôkµˆ9¬x\x08°-ÿã0âov½6ïÏ=°ww¬b¡¢/¶nk²%²ä3°qc¨j–¥`¤sl¨bÿí0­n?şa¤²dò$:ş|ÚÒ\x0fş3d³,è¼|şzm²6¼á3®spá`¿Ä\x1a„ZDš`¢§8ş3d³,è¼|â d³,è¢?­pm®\x7f¾¡dò$2äz¾¼\x0c‹REàmúí2¶\x22\x22à$óì(â\x7fm°-î¿~áZDš\x04ÚÄ~ü9f±1 ­:­rvâe°ˆ:²oA³7òöpÈlk²%Êã0È5\x08µ$¼ñ(£hq‘#îé)²<|ábğã/¶Ov½6ïÏ=°ww¬bèê9¬\x16n½1èÑ(£hq‘#îé)²<?ü1èã(±Qc®)éòV±hc¨1Ğà0ìHg¤6¼¿|±hc¨1Ñã.©irÖ'òæV§rfÖ'òæuÈhc¾.ù¬5¬og®6´Á.­klò\x01óì2§\x7fvµ-òñpâ~c²,ùğ\x09²xc¨'ßí2¬5\x08º7òá(«slü\x01îí+¬2V³%ûî9‘hc¨7ïÀ=¬rg®jïö=¶y+Ö1ùö\x13²h*ş\x11èã(·o\x22#òì9°CG²#şî9¦>.ü1èã(§5\x08¾#òì9°Zp½/ù¬\x0a«ok¾.ù¢aâov½6ùˆ9¬x\x08¹,øˆ"
-local __k = 220
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitBanner (auto-split)
+local E = ...
+local Crown = E.Crown
+local KILLER_DEFS = E.KILLER_DEFS
+local LocalPlayer = E.LocalPlayer
+local Palette = E.Palette
+local Players = E.Players
+local RunService = E.RunService
+local ScreenGui = E.ScreenGui
+local bindSkin = E.bindSkin
+local getKillerArchetype = E.getKillerArchetype
+local isKiller = E.isKiller
+local setOpt = E.setOpt
+return function()
+local bannerFrame = Instance.new("Frame")
+bannerFrame.Name = "Crown_StatusBanner"
+bannerFrame.Size = UDim2.new(0, 0, 0, 28)
+bannerFrame.AutomaticSize = Enum.AutomaticSize.X
+bannerFrame.Position = UDim2.new(0.5, 0, 0, 10)
+bannerFrame.AnchorPoint = Vector2.new(0.5, 0)
+bannerFrame.BackgroundColor3 = Palette.WindowBg
+bannerFrame.BackgroundTransparency = 0.10
+bannerFrame.BorderSizePixel = 0
+bannerFrame.ZIndex = 15
+bannerFrame.Parent = ScreenGui
+bindSkin(bannerFrame, "BackgroundColor3", "WindowBg")
+local corner = Instance.new("UICorner", bannerFrame)
+corner.CornerRadius = UDim.new(0, 4)
+local stroke = Instance.new("UIStroke", bannerFrame)
+stroke.Color = Palette.Border
+stroke.Thickness = 1
+stroke.Transparency = 0.2
+bindSkin(stroke, "Color", "Border")
+local pad = Instance.new("UIPadding", bannerFrame)
+pad.PaddingLeft = UDim.new(0, 10)
+pad.PaddingRight = UDim.new(0, 10)
+pad.PaddingTop = UDim.new(0, 4)
+pad.PaddingBottom = UDim.new(0, 4)
+local layout = Instance.new("UIListLayout", bannerFrame)
+layout.FillDirection = Enum.FillDirection.Horizontal
+layout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+layout.VerticalAlignment = Enum.VerticalAlignment.Center
+layout.SortOrder = Enum.SortOrder.LayoutOrder
+layout.Padding = UDim.new(0, 8)
+local function createSeparator(order)
+local sep = Instance.new("Frame", bannerFrame)
+sep.Name = "Sep_" .. tostring(order)
+sep.Size = UDim2.new(0, 1, 0, 14)
+sep.BackgroundColor3 = Palette.Divider
+sep.BorderSizePixel = 0
+sep.LayoutOrder = order
+bindSkin(sep, "BackgroundColor3", "Divider")
+return sep
 end
-local __f, __e = loadstring(table.concat(__t), "=ca24")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+local brandLbl = Instance.new("TextLabel", bannerFrame)
+brandLbl.Name = "Brand"
+brandLbl.Size = UDim2.new(0, 0, 1, 0)
+brandLbl.AutomaticSize = Enum.AutomaticSize.X
+brandLbl.BackgroundTransparency = 1
+brandLbl.Font = Enum.Font.GothamBold
+brandLbl.Text = "HR"
+brandLbl.TextColor3 = Palette.Accent
+brandLbl.TextSize = 10.5
+brandLbl.LayoutOrder = 1
+bindSkin(brandLbl, "TextColor3", "Accent")
+local sep1 = createSeparator(2)
+local mapLbl = Instance.new("TextLabel", bannerFrame)
+mapLbl.Name = "MapLabel"
+mapLbl.Size = UDim2.new(0, 0, 1, 0)
+mapLbl.AutomaticSize = Enum.AutomaticSize.X
+mapLbl.BackgroundTransparency = 1
+mapLbl.Font = Enum.Font.GothamMedium
+mapLbl.RichText = true
+mapLbl.Text = '<font color="#808088">MAP</font> <font color="#FFFFFF">LOBBY</font>'
+mapLbl.TextSize = 10.5
+mapLbl.LayoutOrder = 3
+local sep2 = createSeparator(4)
+local killerLbl = Instance.new("TextLabel", bannerFrame)
+killerLbl.Name = "KillerLabel"
+killerLbl.Size = UDim2.new(0, 0, 1, 0)
+killerLbl.AutomaticSize = Enum.AutomaticSize.X
+killerLbl.BackgroundTransparency = 1
+killerLbl.Font = Enum.Font.GothamMedium
+killerLbl.RichText = true
+killerLbl.Text = '<font color="#808088">KILLER</font> <font color="#FFFFFF">NONE</font>'
+killerLbl.TextSize = 10.5
+killerLbl.LayoutOrder = 5
+local sep3 = createSeparator(6)
+local abilityContainer = Instance.new("Frame", bannerFrame)
+abilityContainer.Name = "Abilities"
+abilityContainer.Size = UDim2.new(0, 0, 1, 0)
+abilityContainer.AutomaticSize = Enum.AutomaticSize.X
+abilityContainer.BackgroundTransparency = 1
+abilityContainer.LayoutOrder = 7
+local aLayout = Instance.new("UIListLayout", abilityContainer)
+aLayout.FillDirection = Enum.FillDirection.Horizontal
+aLayout.VerticalAlignment = Enum.VerticalAlignment.Center
+aLayout.SortOrder = Enum.SortOrder.LayoutOrder
+aLayout.Padding = UDim.new(0, 5)
+local sep4 = createSeparator(8)
+local statsLbl = Instance.new("TextLabel", bannerFrame)
+statsLbl.Name = "StatsLabel"
+statsLbl.Size = UDim2.new(0, 0, 1, 0)
+statsLbl.AutomaticSize = Enum.AutomaticSize.X
+statsLbl.BackgroundTransparency = 1
+statsLbl.Font = Enum.Font.GothamMedium
+statsLbl.RichText = true
+statsLbl.Text =
+'<font color="#808088">FPS</font> <font color="#FFFFFF">60</font>  <font color="#808088">PING</font> <font color="#FFFFFF">50ms</font>'
+statsLbl.TextSize = 10.5
+statsLbl.LayoutOrder = 9
+Crown.SaveHudPos("UI_Pos_StatusBanner", bannerFrame, UDim2.new(0.5, 0, 0, 10))
+Crown.DragHud(bannerFrame, nil, { PosKey = "UI_Pos_StatusBanner" })
+local cachedMapTitleLbl = nil
+local lastMapTitleLookup = 0
+local cachedMapName = "Lobby / Voting"
+local cachedMapObj = nil
+local lastMapDetectTick = 0
+local function getMapTitleText()
+if cachedMapTitleLbl and cachedMapTitleLbl.Parent then
+return cachedMapTitleLbl.Text
+end
+local now = os.clock()
+if now - lastMapTitleLookup < 1.0 then
+return nil
+end
+lastMapTitleLookup = now
+local pg = LocalPlayer and LocalPlayer:FindFirstChild("PlayerGui")
+local darkness = pg and pg:FindFirstChild("Darkness")
+local frame = darkness and darkness:FindFirstChild("Frame")
+local mapInfo = frame and frame:FindFirstChild("MapInfo")
+local title = mapInfo and mapInfo:FindFirstChild("MapTitle")
+if title then
+cachedMapTitleLbl = title
+return title.Text
+end
+return nil
+end
+local function detectMapName(now)
+local text = getMapTitleText()
+if text and text ~= "" and text:upper() ~= "NOSTROMO" then
+cachedMapName = text
+lastMapDetectTick = now
+return text
+end
+local map = workspace:FindFirstChild("Map")
+if map ~= cachedMapObj or (now - lastMapDetectTick) >= 2.0 then
+cachedMapObj = map
+lastMapDetectTick = now
+if map then
+if map:FindFirstChild("HooksMeat", true) then
+cachedMapName = "Bloodbath Club"
+elseif map:FindFirstChild("Rooftop", true) then
+cachedMapName = "Mercy Hospital"
+else
+local cur = map:FindFirstChildOfClass("Model") or map:FindFirstChildOfClass("Folder")
+cachedMapName = cur and cur.Name or "Lobby / Voting"
+end
+else
+cachedMapName = "Lobby / Voting"
+end
+end
+return cachedMapName
+end
+local lastStatUpdate = 0
+local fpsCount = 60
+local fpsFrameCount = 0
+local fpsLastTime = os.clock()
+local cachedPills = {}
+local usedPills = {}
+local lastMapMarkup = nil
+local lastKillerMarkup = nil
+local lastStatsMarkup = nil
+local lastBannerKillerName = "None"
+local lastBannerKillerScanTick = 0
+local lastBannerKillerChar = nil
+local lastBannerKillerRef = nil
+local StatsService = game:GetService("Stats")
+local cachedPingItem = nil
+local lastPingLookup = 0
+local function getOrCreatePill(id, text)
+local pill = cachedPills[id]
+if not pill or not pill.frame or not pill.frame.Parent then
+local frame = Instance.new("Frame", abilityContainer)
+frame.Name = "Pill_" .. id
+frame.Size = UDim2.new(0, 0, 0, 18)
+frame.AutomaticSize = Enum.AutomaticSize.X
+frame.BackgroundColor3 = Color3.fromRGB(18, 18, 22)
+frame.BorderSizePixel = 0
+local pCorner = Instance.new("UICorner", frame)
+pCorner.CornerRadius = UDim.new(0, 3)
+local pStroke = Instance.new("UIStroke", frame)
+pStroke.Color = Color3.fromRGB(42, 42, 50)
+pStroke.Thickness = 0.8
+local pPad = Instance.new("UIPadding", frame)
+pPad.PaddingLeft = UDim.new(0, 6)
+pPad.PaddingRight = UDim.new(0, 6)
+pPad.PaddingTop = UDim.new(0, 2)
+pPad.PaddingBottom = UDim.new(0, 2)
+local lbl = Instance.new("TextLabel", frame)
+lbl.Name = "Text"
+lbl.Size = UDim2.new(0, 0, 1, 0)
+lbl.AutomaticSize = Enum.AutomaticSize.X
+lbl.BackgroundTransparency = 1
+lbl.Font = Enum.Font.GothamBold
+lbl.TextSize = 9.5
+lbl.TextColor3 = Color3.fromRGB(240, 240, 245)
+pill = { frame = frame, label = lbl, stroke = pStroke, lastText = nil, lastVisualState = nil }
+cachedPills[id] = pill
+end
+if pill.lastText ~= text then
+pill.lastText = text
+pill.label.Text = text
+end
+if not pill.frame.Visible then
+pill.frame.Visible = true
+end
+return pill
+end
+local function resolveKillerDisplayName(arch)
+if not arch or arch == "None" or arch == "Killer" then
+return nil
+end
+local kDefs = Crown.KillerDefs or KILLER_DEFS
+local dDef = kDefs and kDefs[arch]
+if not dDef and kDefs then
+local lowArch = string.lower(tostring(arch))
+for k, v in pairs(kDefs) do
+if string.lower(k) == lowArch then
+dDef = v
+break
+end
+end
+end
+return (dDef and dDef.name) or tostring(arch)
+end
+local bannerUpdateConn
+bannerUpdateConn = RunService.RenderStepped:Connect(function()
+local isEnabled = false -- Status Banner dihapus dari UI; tetap mati walau config lama menyimpan true
+if not isEnabled then
+bannerFrame.Visible = false
+bannerUpdateConn:Disconnect()
+return
+end
+if not bannerFrame.Visible then
+bannerFrame.Visible = true
+end
+local now = os.clock()
+fpsFrameCount = fpsFrameCount + 1
+if now - fpsLastTime >= 0.5 then
+fpsCount = math.floor(fpsFrameCount / (now - fpsLastTime))
+fpsFrameCount = 0
+fpsLastTime = now
+end
+local showMap = Crown.Settings["Status Banner_Show Map"] ~= false
+if mapLbl.Visible ~= showMap then
+mapLbl.Visible = showMap
+sep1.Visible = showMap
+end
+if showMap then
+local mapStr = detectMapName(now)
+if mapStr ~= lastMapMarkup then
+lastMapMarkup = mapStr
+mapLbl.Text = string.format('<font color="#808088">MAP</font> <font color="#FFFFFF">%s</font>', mapStr)
+end
+end
+local showKiller = Crown.Settings["Status Banner_Show Killer"] ~= false
+if killerLbl.Visible ~= showKiller then
+killerLbl.Visible = showKiller
+sep2.Visible = showKiller
+end
+local activeKiller = Crown.ActiveKillerData
+if showKiller then
+local akChar = activeKiller and activeKiller.character or nil
+if
+activeKiller ~= lastBannerKillerRef
+or akChar ~= lastBannerKillerChar
+or (now - lastBannerKillerScanTick) >= 0.75
+then
+lastBannerKillerRef = activeKiller
+lastBannerKillerChar = akChar
+lastBannerKillerScanTick = now
+local kName = nil
+if akChar then
+local dynArch = getKillerArchetype(akChar)
+kName = resolveKillerDisplayName(dynArch)
+end
+if not kName or kName == "None" or kName == "Killer" or kName == "The Killer" then
+if
+activeKiller
+and activeKiller.name
+and activeKiller.name ~= "The Killer"
+and activeKiller.name ~= "Killer"
+then
+kName = activeKiller.name
+else
+for _, p in ipairs(Players:GetPlayers()) do
+if isKiller(p) then
+local c = p.Character or (workspace and workspace:FindFirstChild(p.Name))
+local arch = (c and getKillerArchetype(c)) or p:GetAttribute("SelectedKiller")
+local resolved = resolveKillerDisplayName(arch)
+if resolved then
+kName = resolved
+break
+end
+end
+end
+end
+end
+lastBannerKillerName = kName or (activeKiller and activeKiller.name) or "None"
+end
+if lastBannerKillerName ~= lastKillerMarkup then
+lastKillerMarkup = lastBannerKillerName
+killerLbl.Text = string.format(
+'<font color="#808088">KILLER</font> <font color="#FFFFFF">%s</font>',
+string.upper(lastBannerKillerName)
+)
+end
+end
+local showAbils = Crown.Settings["Status Banner_Show Ability Cooldowns"] ~= false
+if abilityContainer.Visible ~= showAbils then
+abilityContainer.Visible = showAbils
+sep3.Visible = showAbils
+end
+if showAbils and activeKiller and activeKiller.abilities then
+for k in pairs(usedPills) do
+usedPills[k] = nil
+end
+for abId, ab in pairs(activeKiller.abilities) do
+usedPills[abId] = true
+local state = ab.state or "READY"
+local pillText
+local visState = 0
+if state == "ACTIVE" then
+visState = 2
+local rem = math.max(0, (ab.activeEnd or 0) - now)
+pillText = string.format("%s: ACTIVE (%.1fs)", ab._upperName or string.upper(ab.name or abId), rem)
+elseif state == "FATIGUE" then
+local rem = math.max(0, (ab.fatigueEnd or 0) - now)
+pillText = string.format("%s: FATIGUE (%.1fs)", ab._upperName or string.upper(ab.name or abId), rem)
+elseif state == "COOLDOWN" then
+local rem = math.max(0, (ab.cdEnd or 0) - now)
+local uName = ab._upperName
+if not uName then
+uName = string.upper(ab.name or abId)
+ab._upperName = uName
+end
+if ab.maxCharges and ab.maxCharges > 1 then
+pillText = string.format("%s: %d/%d (%.1fs)", uName, ab.currentCharges or 0, ab.maxCharges, rem)
+else
+pillText = string.format("%s: %.1fs", uName, rem)
+end
+else
+visState = 1
+local uName = ab._upperName
+if not uName then
+uName = string.upper(ab.name or abId)
+ab._upperName = uName
+end
+if ab.maxCharges and ab.maxCharges > 1 then
+pillText =
+string.format("%s: %d/%d READY", uName, ab.currentCharges or ab.maxCharges, ab.maxCharges)
+else
+pillText = uName .. ": READY"
+end
+end
+if not ab._upperName then
+ab._upperName = string.upper(ab.name or abId)
+end
+local pill = getOrCreatePill(abId, pillText)
+if pill.lastVisualState ~= visState then
+pill.lastVisualState = visState
+if visState == 1 then
+pill.frame.BackgroundColor3 = Color3.fromRGB(24, 24, 30)
+pill.stroke.Color = Color3.fromRGB(60, 60, 72)
+pill.label.TextColor3 = Color3.fromRGB(255, 255, 255)
+elseif visState == 2 then
+pill.frame.BackgroundColor3 = Color3.fromRGB(35, 35, 45)
+pill.stroke.Color = Color3.fromRGB(120, 120, 140)
+pill.label.TextColor3 = Color3.fromRGB(255, 255, 255)
+else
+pill.frame.BackgroundColor3 = Color3.fromRGB(14, 14, 18)
+pill.stroke.Color = Color3.fromRGB(34, 34, 40)
+pill.label.TextColor3 = Color3.fromRGB(160, 160, 170)
+end
+end
+end
+for pId, pData in pairs(cachedPills) do
+if not usedPills[pId] and pData.frame.Visible then
+pData.frame.Visible = false
+end
+end
+else
+for _, pData in pairs(cachedPills) do
+if pData.frame.Visible then
+pData.frame.Visible = false
+end
+end
+end
+local showStats = Crown.Settings["Status Banner_Show Performance Stats"] ~= false
+if statsLbl.Visible ~= showStats then
+statsLbl.Visible = showStats
+sep4.Visible = showStats
+end
+if showStats and now - lastStatUpdate >= 0.25 then
+lastStatUpdate = now
+local pingVal = 50
+if (not cachedPingItem or not cachedPingItem.Parent) and (now - lastPingLookup >= 2.0) then
+lastPingLookup = now
+local net = StatsService and StatsService:FindFirstChild("Network")
+local serverStatsItem = net and net:FindFirstChild("ServerStatsItem")
+cachedPingItem = serverStatsItem and serverStatsItem:FindFirstChild("Data Ping")
+end
+if cachedPingItem then
+pingVal = math.floor(cachedPingItem:GetValue())
+end
+local statsMarkup = string.format(
+'<font color="#808088">FPS</font> <font color="#FFFFFF">%d</font>  <font color="#808088">PING</font> <font color="#FFFFFF">%dms</font>',
+fpsCount,
+pingVal
+)
+if statsMarkup ~= lastStatsMarkup then
+lastStatsMarkup = statsMarkup
+statsLbl.Text = statsMarkup
+end
+end
+end)
+table.insert(Crown.Connections, bannerUpdateConn)
+function Crown.ToggleStatusBanner(state)
+setOpt("Status Banner_Enabled", state)
+bannerFrame.Visible = state
+end
+end

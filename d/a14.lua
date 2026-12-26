@@ -1,15 +1,266 @@
--- chunk a14 (v32) | 7679 bytes
-local __s = "ˆ´\x05KìÚn9ÈöAlÉü\x1f9ì÷Lmçë@xÎÊU}…±DlÑö\x08jÕõLmŒ“IvÆøI9à¹\x189‹·\x0b\x13ÉöFxÉ¹fkÊîK9˜¹`7æëJnË“IvÆøI9éöFxÉÉIxÜüW9˜¹`7éöFxÉÉIxÜüW\x13ÉöFxÉ¹LjîğIuÀë\x05$…Ü\x0bpÖÒLuÉüW\x13ÉöFxÉ¹V|ÑÖUm…¤\x05\x5c‹ê@mêéQ\x13×üQl×÷\x05\x7fĞ÷FmÌöK1Œ“IvÆøI9ÄúQpÓünpÉõ@kæöKm×öIuÀë\x05$…÷Lu¯õJzÄõ\x05uÄêQ^ÆÊFxËÍLtÀ¹\x189•“IvÆøI9ÌêvzÄ÷KpËşbz…¤\x05\x7fÄõV|¯õJzÄõ\x05uÄêQ^ÆÊFxËÚMx×¹\x189ËğI\x13ÉöFxÉ¹BzöúDwæöPwÑßJkæñDk…¤\x05)¯õJzÄõ\x05zÄúM|ÁĞVRÌõI|×¹\x189ÃøIjÀ“IvÆøI9ÉøVmîğIuÀëfqÀúNMÌô@9˜¹\x15\x13ÉöFxÉ¹IxÖínpÉõ@kæñDk…¤\x05wÌõ/uÊúDu…ÿPwÆíLvË¹LjõõD`ÀëdzÑğS|îğIuÀë\x0d0¯õJzÄõ\x05zÍøW9˜¹ivÆøIIÉø\x5c|×¹DwÁ¹ivÆøIIÉø\x5c|×·fqÄëDzÑüW\x13Ìÿ\x05wÊí\x05zÍøW9Êë\x05wÊí\x05zÍøW#ãğK}ãğWjÑÚMpÉı\x0d;íìHxËöL}‡°\x05v×¹KvÑ¹FqÄë\x1f_Ì÷A_ÌëVmæñLuÁ±\x07QĞôDwÊğAKÊöQIÄëQ;Œ¹QqÀ÷/zÄúM|ÁĞVRÌõI|×¹\x189ÃøIjÀ“W|ÑìWw…ÿDuÖü/|Ëı/pÃ¹DzÑğS|îğIuÀëfvËíWvÉõ@k…øK}…øFmÌï@RÌõI|×ÚJwÑëJuÉüW7ÆñDkÄúQ|×¹\x18$…úMx×¹DwÁ¹DzÑğS|îğIuÀëfvËíWvÉõ@k‹êQxÑü\x05mÍüK\x13ÆøFqÀıljîğIuÀë\x05$…íWlÀ“W|ÑìWw…íWlÀ“@wÁ“IvÆøI9ËöR9˜¹QpÆò\x0d0¯ğC9ÆñDk…¤\x189ÉøVmîğIuÀëfqÄë\x05xËı\x051ËöR9ˆ¹IxÖínpÉõ@kæñ@zÎÍLtÀ¹\x199•·\x100…íM|Ë“W|ÑìWw…úDzÍüAPÖÒLuÉüW\x13À÷A\x13ÉøVmîğIuÀëfqÀúNMÌô@9˜¹KvÒ“IxÖínpÉõ@kæñDk…¤\x05zÍøW\x13ÉöFxÉ¹Q|Äô\x05$…ÕJzÄõuuÄà@k‹Í@xÈ“L\x7f…í@xÈ¹QqÀ÷/uÊúDu…íkxÈü\x05$…í@xÈ·kxÈü\x1fuÊî@k°/pÃ¹QWÄô@9˜¤\x05;ÖìWoÌïJkÖ»\x05v×¹QWÄô@#ÃğK}»Vl×ïLoÊë\x070…öW9Ñ×DtÀ£CpËı\x0d;Öé@zÑøQ;Œ¹Jk…íkxÈü\x1f\x7fÌ÷A1‡õJ{Çà\x070…íM|Ë“FxÆñ@}ìênpÉõ@k…¤\x05\x7fÄõV|¯ë@mĞëK9ÃøIjÀ“@wÁ“L\x7f…íkxÈü\x05$˜¹\x07rÌõI|×»\x05v×¹QWÄô@9˜¤\x05;ÎğIuÀëV;…öW9Ñ×DtÀ£CpËı\x0d;ÎğIuÀë\x070…öW9Ñ×DtÀ£CpËı\x0d;ÖõDjÍüW;Œ¹QqÀ÷/zÄúM|ÁĞVRÌõI|×¹\x189ÑëP|¯ë@mĞëK9ÑëP|¯üK}¯üK}¯ğC\x13ÆñDkŸŞ@mäíQkÌûPmÀ±\x07RÌõI|×»\x0c9˜¤\x05m×ì@\x13Êë\x05zÍøW#âüQXÑíWpÇìQ|»wvÉü\x070…¤\x189‡ÒLuÉüW;¯öW9éöFxÉÉIxÜüW#âüQXÑíWpÇìQ|»wvÉü\x070…¤\x189‡ÒLuÉüW;¯öW9ÆñDkŸßLwÁßLkÖífqÌõA1‡ÔDzÍüQ|‡°/v×¹FqÄë\x1f_Ì÷A_ÌëVmæñLuÁ±\x07RËğC|‡°/v×¹FqÄë\x1f_Ì÷A_ÌëVmæñLuÁ±\x07NÀøUvË»\x0c\x13Êë\x05pÖÒLuÉüW1éöFxÉÉIxÜüW0¯íM|Ë“FxÆñ@}ìênpÉõ@k…¤\x05m×ì@\x13×üQl×÷\x05m×ì@\x13À÷A\x13ÉöFxÉ¹U~…¤\x05UÊúDuõõD`Àë\x1f_Ì÷A_ÌëVmæñLuÁÖCZÉøVj»uuÄà@kâìL;Œ“L\x7f…éB9Ññ@w¯ÿJk…Æ\x099ÂìL9Ì÷\x05pÕøLkÖ±U~ŸŞ@mæñLuÁë@w°\x0c9Áö/pÃ¹BlÌ£ljä±\x07JÆë@|ËŞPp‡°\x05mÍüK\x13ÉöFxÉ¹BWÄô@9˜¹BlÌ·kxÈü\x1fuÊî@k°/pÃ“KvÑ¹BWÄô@#ÃğK}»Vl×ïLoÊë\x070¯øK}…±/jÑëLwÂ·CpËı\x0d~ëøH|‰¹\x07rÌõI|×»\x0c\x13Êë\x05jÑëLwÂ·CpËı\x0d~ëøH|‰¹\x07jÉøVqÀë\x070¯öW9ÖíWpËş\x0b\x7fÌ÷A1Â×DtÀµ\x05;ÖíDuÎüW;Œ“Jk…êQkÌ÷B7ÃğK}şkxÈü\x099‡ñL}ÁüK;Œ“Jk…êQkÌ÷B7ÃğK}şkxÈü\x099‡øG`Öê\x070¯öW9ÖíWpËş\x0b\x7fÌ÷A1Â×DtÀµ\x05;ÆìW|‡°/v×¹Vm×ğK~‹ÿLwÁ±BWÄô@5…»S|Ìõ\x070¯°/mÍüK\x13ÆøFqÀıljîğIuÀë\x05$…íWlÀ“W|ÑìWw…íWlÀ“@wÁ“@wÁ“@wÁ“@wÁ“FxÆñ@}ìênpÉõ@k…¤\x05\x7fÄõV|¯ë@mĞëK9ÃøIjÀ“@wÁ“IvÆøI9ÎÚJwÃğBIÄíFqÀı\x05$…ÿDuÖü/uÊúDu…ÿPwÆíLvË¹DiÕõ\x5c[×üDrõøIuÀíviÀüA1ÃöWzÀÊFxË°/uÊúDu…ô\x5cZÍøW9˜¹ivÆøIIÉø\x5c|×¹DwÁ¹ivÆøIIÉø\x5c|×·fqÄëDzÑüW\x13ÉöFxÉ¹LjîğIuÀë\x05$…ğVIÉø\x5c|×ØFmÌï@RÌõI|×±\x0c\x13ÉöFxÉ¹U{à÷D{ÉüA9˜¹\x0dZ×öRw‹Ê@mÑğK~ÖÂ\x07[×üDr…ÉDuÉüQ6âüK|×øQv×¹viÀüAFà÷D{ÉüA;ø¹\x18$…íWlÀ°/uÊúDu…éGTĞõQ9˜¹QvËìH{Àë\x0dZ×öRw‹Ê@mÑğK~ÖÂ\x07[×üDr…ÉDuÉüQ6âüK|×øQv×¹viÀüAFöé@|Á¹hlÉíLiÉğ@k‡Ä\x0c9Êë\x05+‹©/iÇÔPuÑ¹\x189ÈøQq‹úIxÈé\x0diÇÔPuÑµ\x05(‹©\x099”©\x0b)Œ“L\x7f…ğVRÌõI|×¹DwÁ¹H`æñDk…íM|Ë“L\x7f…éG\x5cËøGuÀı\x05mÍüK\x13Ìÿ\x05tÜÚMx×£b|ÑØQm×ğGlÑü\x0d;Çë@xÎêU|Àı\x070…ç\x189ÕûhlÉí\x05mÍüK\x13ÕúDuÉ±ClËúQpÊ÷\x0d0¯ô\x5cZÍøW#öüQXÑíWpÇìQ|»GkÀøNjÕü@}‡µ\x05iÇÔPuÑ°/|Ëı\x0c\x13À÷A\x13ÀõV|¯ğC9ÈàfqÄë\x1f^ÀídmÑëL{Ğí@1‡ûW|ÄòViÀüA;Œ¹DwÁ¹H`æñDkŸŞ@mäíQkÌûPmÀ±\x07{×üDrÖé@|Á»\x0c9›¹\x149Ññ@w¯éFxÉõ\x0d\x7fĞ÷FmÌöK1Œ“H`æñDkŸÊ@mäíQkÌûPmÀ±\x07{×üDrÖé@|Á»\x099”°/|Ëı\x0c\x13À÷A\x13À÷A\x13Ìÿ\x05iÇÜKxÇõ@}…öW9ÎÚJwÃğBIÄíFqÀı\x05mÍüK\x13ÕúDuÉ±ClËúQpÊ÷\x0d0¯õJzÄõ\x05Kö¹\x189ÂøH|ŸŞ@möüWoÌú@1‡Ë@iÉğFxÑüAJÑöWxÂü\x070¯õJzÄõ\x05rÌõI|×êhvÁ¹\x189÷Ê\x1f_Ì÷A_ÌëVmæñLuÁ±\x07TÊıPuÀê\x070…øK}…Ëv7èöAlÉüV#ãğK}ãğWjÑÚMpÉı\x0d;îğIuÀëV;Œ“IvÆøI9ÎÚJwÃğBTÊı\x05$…òLuÉüWjèöA9Ä÷A9ÎğIuÀëVTÊı\x1f_Ì÷A_ÌëVmæñLuÁ±\x07RÌõI|×ÚJwÃğB;Œ“L\x7f…òfvËÿL~èöA9Ññ@w¯õJzÄõ\x05ræöK\x7fÌş\x05$…ë@hĞğW|òfvËÿL~èöA0¯ğC9ÎÚJwÃğB9Ññ@w¯ğC9×øR~Àí\x0dræöK\x7fÌş\x099‡ÆJkÌşuxÉõ@mçë@xÎİPk‡°\x05$˜¹KpÉ¹QqÀ÷/kÄîV|Ñ±NZÊ÷CpÂµ\x05;úöWpÂÉDuÉüQ[×üDráìW;‰¹NZÊ÷CpÂ·uXéÕ`MúÛw\x5cäÒz]ğËdMìÖk9Êë\x05+‹¨\x130¯üK}¯õJzÄõ\x05v×ğB]Ğë\x05$…ëDnÂüQ1ÎÚJwÃğB5…»zv×ğBIÄõI|ÑÛW|Äòal×»\x0c9Êë\x05+‹¨\x13\x13Ìÿ\x05iÇÜKxÇõ@}…íM|Ë“NZÊ÷CpÂ·uXéÕ`MúÛw\x5cäÒz]ğËdMìÖk9˜¹HxÑñ\x0btÄá\x0d)‹¨\x099ÊëL~áìW9Š¹U{èìImŒ“NZÊ÷CpÂÉDmÆñ@}…¤\x05m×ì@\x13ÀõV|¯òfvËÿL~‹ÉdUéÜqFçË`XîÆaL÷ØqPê×\x05$…öWpÂİPk¯òfvËÿL~õøQzÍüA9˜¹CxÉê@\x13À÷A\x13À÷A\x13À÷A\x13À÷A0¯üK}¯üK}¯ğC9ËöQ9Õû`wÄûI|Á¹Jk…÷Jm…ğVRÌõI|×¹QqÀ÷/pÃ¹DzÑğS|îğIuÀëfvËíWvÉõ@k…øK}…í\x5ciÀ±DzÑğS|îğIuÀëfvËíWvÉõ@k‹éDuÉüQ[×üDrŒ¹\x18$…»QxÇõ@;…íM|Ë“IvÆøI9Õû\x05$…øFmÌï@RÌõI|×ÚJwÑëJuÉüW7ÕøIuÀígkÀøN\x13ÉöFxÉ¹JkÌşdwÌô\x05$…ëDnÂüQ1Õû\x099‡ÆJkÌşdwÌôhlÉí\x070…öW9”“IvÆøI9ÊëL~áìW9˜¹WxÒş@méG5…»zv×ğB]ĞëhlÉí\x070…öW9”“U{‹øKpÈøQpÊ÷viÀüATĞõQpÕõL|×¹\x189ÊëL~ä÷Lt¯éG7ÁìWxÑğJwöé@|ÁÔPuÑğUuÌüW9˜¹JkÌşal×“@wÁ“W|ÑìWw¯üK}¯ğC\x13ÄúQpÓünpÉõ@kæöKm×öIuÀë/xËı\x05xÆíLoÀÒLuÉüWZÊ÷QkÊõI|×·FqÄëDzÑüW9˜¤\x05tÜÚMx×“DwÁ¹Q`Õü\x0dxÆíLoÀÒLuÉüWZÊ÷QkÊõI|×·UxÉõ@mçë@xÎ°\x05$˜¹\x07mÄûI|‡“QqÀ÷/uÊúDu…éG9˜¹DzÑğS|îğIuÀëfvËíWvÉõ@k‹éDuÉüQ[×üDr¯ğC9×øR~Àí\x0diÇµ\x05;úöWpÂØKpÈÔPuÑ»\x0c9˜¤\x05wÌõ\x05mÍüK\x13×øRjÀí\x0diÇµ\x05;úöWpÂØKpÈÔPuÑ»\x099Õû\x0bxËğHxÑğJwöé@|ÁÔPuÑğUuÌüW9Êë\x05(Œ“WxÒê@méG5…»zv×ğB]ĞëhlÉí\x075…éG7ÁìWxÑğJwöé@|ÁÔPuÑğUuÌüW9Êë\x05(Œ“@wÁ“IvÆøI9ÊëL~ä÷Lt…¤\x05kÄîB|Ñ±U{‰¹\x07FÊëL~ä÷LtèìIm‡°\x05v×¹\x14\x13ÉöFxÉ¹JkÌşal×¹\x189×øR~Àí\x0diÇµ\x05;úöWpÂİPkèìIm‡°\x05v×¹\x14\x13Õû\x0bxËğHxÑğJwöé@|ÁÔPuÑğUuÌüW9˜¹JkÌşdwÌô\x053…éGTĞõQ\x13Õû\x0b}ĞëDmÌöKJÕü@}èìImÌéIpÀë\x05$…öWpÂİPk…³\x05iÇÔPuÑ“W|ÑìWw¯üK}¯õJzÄõ\x05wÊî\x05$…íLzÎ±\x0c\x13Ìÿ\x05pÖÊFxË÷LwÂŞF9Êë\x051ËöQ9ÃöWzÀÊFxË¹DwÁ¹\x0dwÊî\x054…õDjÑŞFJÆøKMÌô@9™¹\x177°\x0c9Ññ@w¯ë@mĞëK\x13À÷A\x13ÉøVmâúvzÄ÷qpÈü\x05$…÷Jn¯ğVJÆøKwÌ÷B^Æ¹\x189ÑëP|¯ğC9ÂüQ~Æ¹DwÁ¹H`æñDk…íM|Ë“UzÄõI1ÃìKzÑğJw°/uÊúDu…şFUÌêQ9˜¹B|ÑşF1ÑëP|Œ“L\x7f…÷Jm…şFUÌêQ9Ññ@w¯ë@mĞëK\x13À÷A\x13ÉöFxÉ¹BzæøU-—¹\x189•“Cv×¹z5…öGs…ğK9ÌéDp×ê\x0d~ÆÕLjÑ°\x05}Ê“BzæøU-—¹\x189ÂúfxÕ­\x179¹\x14\x13Ìÿ\x05~ÆÚDi‘«\x05'…ª\x15)•©\x05mÍüK9Çë@xÎ¹@wÁ“L\x7f…í\x5ciÀ±J{Ï°\x05$˜¹\x07mÄûI|‡¹QqÀ÷/pÃ“WxÒş@möGs‰¹\x07zÍøWxÆí@k‡°\x05$˜¹H`æñDk¯øK}…ëDnÂüQ1ÊûO5…»VmÄí@;Œ¹[$…÷Lu¯øK}…ëDnÂüQ1ÊûO5…»MlÈøKvÌı\x070…ç\x189ËğI\x13Ä÷A9ëDnÂüQ1ÊûO5…»UuÄàdwÌôDmÌöK;Œ¹[$…÷Lu…öW9×øR~Àí\x0dvÇó\x099‡éIxÜØKpÈøQpÊ÷kvöíJi‡°\x05g˜¹KpÉ°/mÍüK\x13ÄúQpÓünpÉõ@kæöKm×öIuÀë\x05$…öGs¯ğC9ÊûO7ÍìHxËöL}…øK}…öGs‹ñPtÄ÷JpÁ·olÈéuvÒüW9Û¤\x05)…íM|Ë“J{Ï·MlÈøKvÌı\x0bSĞôUIÊî@k…¤\x05)¯üK}¯ğC9ÑàU|öGs‹éDuÉüQ[×üDrŒ¹\x18$…»QxÇõ@;…íM|Ë“IvÆøI9Õû\x05$…öGs‹éDuÉüQ[×üDr¯ğC9×øR~Àí\x0diÇµ\x05;úöWpÂØKpÈÔPuÑ»\x0c9˜¤\x05wÌõ\x05mÍüK\x13×øRjÀí\x0diÇµ\x05;úöWpÂØKpÈÔPuÑ»\x099Õû\x0bxËğHxÑğJwöé@|ÁÔPuÑğUuÌüW9Êë\x05(Œ“WxÒê@méG5…»zv×ğB]ĞëhlÉí\x075…éG7ÁìWxÑğJwöé@|ÁÔPuÑğUuÌüW9Êë\x05(Œ“@wÁ“IvÆøI9ÊëL~ä÷Lt…¤\x05kÄîB|Ñ±U{‰¹\x07FÊëL~ä÷LtèìIm‡°\x05v×¹\x14\x13ÉöFxÉ¹JkÌşal×¹\x189×øR~Àí\x0diÇµ\x05;úöWpÂİPkèìIm‡°\x05v×¹\x14\x13Ìÿ\x05iÇÜKxÇõ@}…íM|Ë“U{‹øKpÈøQpÊ÷viÀüATĞõQpÕõL|×¹\x189ÊëL~ä÷Lt…³\x05iÇÔPuÑ“U{‹ıPkÄíLvËÊU|ÀıhlÉíLiÉğ@k…¤\x05v×ğB]Ğë\x053…éGTĞõQ\x13ÀõV|¯éG7Ä÷LtÄíLvËÊU|ÀıhlÉíLiÉğ@k…¤\x05v×ğBXËğH\x13Õû\x0b}ĞëDmÌöKJÕü@}èìImÌéIpÀë\x05$…öWpÂİPk¯üK}¯üK}¯ûW|Äò/|Ëı/|Ëı/|Ëı/mÄûI|‹úI|Äë\x0d~ÆÕLjÑ°/|Ëı\x0c\x13À÷A\x13ÌêvzÄ÷KpËşbz…¤\x05\x7fÄõV|¯üK}¯õJzÄõ\x05zÍøWXÁı@}æöKw…¤\x05UÊúDuõõD`Àë\x0bZÍøWxÆí@käıA|Á£fvË÷@zÑ±ClËúQpÊ÷\x0dwÀîfqÄë\x0c\x13ÄúQpÓünpÉõ@kæöKm×öIuÀë\x05$…÷Lu¯úDzÍüAPÖÒLuÉüW9˜¹CxÉê@\x13ÉøVmîğIuÀëfqÄë\x05$…÷Lu¯şFJÆøKZÊìKmãöWZÍøW9˜¹\x15\x13ÉøVmâúvzÄ÷fqÄë\x05$…÷@næñDk¯ÿJk…Æ\x099ÁüIxÜÍLtÀ¹Lw…ğUxÌëV1Ş¹\x147—µ\x05*‹©\x05dŒ¹Av¯íDjÎ·A|Éø\x5c1ÁüIxÜÍLtÀµ\x05\x7fĞ÷FmÌöK1Œ“L\x7f…ÕJzÄõuuÄà@k…øK}…ÕJzÄõuuÄà@k‹ÚMx×øFmÀë\x05$˜¹K|ÒÚMx×¹DwÁ¹LjõõD`ÀëdzÑğS|îğIuÀë\x0d0…íM|Ë“UzÄõI1ÄéUuÜÛW|ÄòuxÉõ@möé@|Áµ\x05m×ì@0¯üK}¯üK}Œ“@wÁ“@wÁ°/mÄûI|‹ğKjÀëQ1æëJnË·fvË÷@zÑğJwÖµ\x05zÍøWXÁı@}æöKwŒ“QxÖò\x0bjÕøRwÿPwÆíLvË±\x0c\x13ÒñLuÀ¹KvÑ¹fkÊîK7úÌKuÊøA|Á¹DwÁ¹KvÑ¹fkÊîK7úÍ@uÀéJkÑğK~…ıJ\x13ÑøVr‹îDpÑ±\x177°/pÃ¹fkÊîK7úÌKuÊøA|Á¹Jk…ÚWvÒ÷\x0bFñüI|ÕöWmÌ÷B9Ññ@w¯ûW|Äò/|Ëı/uÊúDu…ğV\x5cËøGuÀı\x05$…±fkÊîK7öüQmÌ÷Bjş»gkÀøN9õøIuÀí\x0a^À÷@kÄíJk…ÊU|Àız\x5cËøGuÀı\x07D…¤\x189ÑëP|Œ“L\x7f…ğV\x5cËøGuÀı\x05xËı\x05UÊúDuõõD`Àë\x05xËı\x05UÊúDuõõD`Àë\x0bZÍøWxÆí@k…íM|Ë“IvÆøI9ÆñDk…¤\x05UÊúDuõõD`Àë\x0bZÍøWxÆí@k¯ğC9ÆñDk…ç\x189ÉøVmâúvzÄ÷fqÄë\x05mÍüK\x13ÉøVmâúvzÄ÷fqÄë\x05$…úMx×“BzöúDwæöPwÑßJkæñDk…¤\x05)¯üK}¯õJzÄõ\x05wÀüAjöúDw…¤\x05\x7fÄõV|¯ğC\x13ËöQ9ÄúQpÓünpÉõ@kæöKm×öIuÀë/v×¹DzÑğS|îğIuÀëfvËíWvÉõ@k‹úMx×øFmÀë\x05g˜¹FqÄë/v×¹KvÑ¹DzÑğS|îğIuÀëfvËíWvÉõ@k‹êQxÑü/mÍüK\x13Ëü@}ÖÊFxË¹\x189ÑëP|¯üIjÀğC9ÄúQpÓünpÉõ@kæöKm×öIuÀë\x05xËı\x05mÜé@1ÄúQpÓünpÉõ@kæöKm×öIuÀë\x0biÄõI|ÑÛW|Äò\x0c9˜¤\x05;ÑøGuÀ»\x05mÍüK\x13ÉöFxÉ¹U{…¤\x05xÆíLoÀÒLuÉüWZÊ÷QkÊõI|×·UxÉõ@mçë@xÎ“IvÆøI9ÈìIm…¤\x05mÊ÷PtÇüW1æëJnË·v|ÑíLwÂê~;çë@xÎ¹uxÉõ@mŠŞ@wÀëDmÊë\x05JÕü@}úÊU|Àı\x05TĞõQpÕõL|×»x0…öW9—·\x15\x13ÈìIm…¤\x05tÄíM7ÆõDtÕ±HlÉí\x099”·\x155…¨\x157•°/pÃ¹U{‹ıPkÄíLvËÊU|ÀıhlÉíLiÉğ@k…ç\x189ÈìIm…íM|Ë“K|ÀıVJÆøK9˜¹QkĞü/|Ëı/|Ëı/pÃ¹K|ÀıVJÆøK9Ä÷A9ÂúvzÄ÷fvĞ÷Q_ÊëfqÄë\x05%…ª\x05xËı\x05pÖÉIxÜüWXÆíLoÀÒLuÉüW1Œ¹QqÀ÷/~ÆÊFxËÚJlËícv×ÚMx×¹\x189ÂúvzÄ÷fvĞ÷Q_ÊëfqÄë\x052…¨/iÆøIuøUiÉàgkÀøNIÄõI|ÑÊU|Àı\x099ÑëP|Œ“@wÁ“@wÁ“@wÁ“@wÁ°/pÃ¹ivÆøIIÉø\x5c|×·fqÄëDzÑüW9Ä÷A9ÌêuuÄà@käúQpÓünpÉõ@k°\x05mÍüK\x13ÕúDuÉ±DiÕõ\x5c[×üDrõøIuÀíviÀüA5…íWlÀ°/|Ëı/\x7fĞ÷FmÌöK9æëJnË·qvÂşI|çë@xÎÊU|Àı\x0djÑøQ|Œ“V|ÑÖUm»gkÀøN9õøIuÀí\x0a^À÷@kÄíJk…ÊU|Àız\x5cËøGuÀı\x075…êQxÑü\x0c\x13ÕúDuÉ±DiÕõ\x5c[×üDrõøIuÀíviÀüA5…íWlÀ°/|Ëı/\x7fĞ÷FmÌöK9æëJnË·piÁøQ|çë@xÎÊU|ÀıhlÉíLiÉğ@kïDuŒ“V|ÑÖUm»gkÀøN9õøIuÀí\x0a^À÷@kÄíJk…ÊU|ÀızJÕü@}…ÔPuÑğUuÌüW;‰¹SxÉ°/iÆøIuøUiÉàgkÀøNIÄõI|ÑÊU|Àı\x099ÃøIjÀ°/|Ëı/|Ëı/"
-local __k = 165
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitBreakSpd (auto-split)
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local isKiller = E.isKiller
+local setOpt = E.setOpt
+return function()
+local activeKillerController = nil
+local lastGcScanTime = 0
+local isScanningGc = false
+local lastGcScanChar = nil
+local gcScanCountForChar = 0
+local cachedIsKiller = false
+local lastKillerCheckTime = 0
+local lastKillerChar = nil
+local function isPlayerActiveKiller()
+local char = LocalPlayer and LocalPlayer.Character
+if not char or not char:FindFirstChild("Humanoid") or not char:FindFirstChild("HumanoidRootPart") then
+cachedIsKiller = false
+return false
 end
-local __f, __e = loadstring(table.concat(__t), "=ca14")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+if activeKillerController and activeKillerController.character == char and activeKillerController.state then
+cachedIsKiller = true
+return true
+end
+local now = tick()
+if char == lastKillerChar and (now - lastKillerCheckTime < 0.5) then
+return cachedIsKiller
+end
+lastKillerCheckTime = now
+lastKillerChar = char
+local team = LocalPlayer.Team
+if team then
+local tName = team.Name:lower()
+if tName == "survivors" or tName:find("survivor") or tName:find("spectat") or tName:find("lobby") then
+cachedIsKiller = false
+return false
+end
+if tName == "killer" or tName == "killers" or tName:find("killer") or tName:find("slasher") then
+cachedIsKiller = true
+return true
+end
+end
+if
+char:GetAttribute("Killer") == true
+or char:GetAttribute("Role") == "Killer"
+or LocalPlayer:GetAttribute("Role") == "Killer"
+or char:FindFirstChild("Machete")
+or char:FindFirstChild("Knife")
+or char:FindFirstChild("Weapon")
+or isKiller(LocalPlayer)
+then
+cachedIsKiller = true
+return true
+end
+local pg = LocalPlayer:FindFirstChildOfClass("PlayerGui")
+if pg then
+for _, gui in ipairs(pg:GetChildren()) do
+if gui:IsA("ScreenGui") then
+local gName = gui.Name:lower()
+if
+not gName:find("survivor")
+and (
+string.find(gName, "killer")
+or string.find(gName, "slasher")
+or string.find(gName, "stalker")
+or string.find(gName, "hidden")
+or string.find(gName, "abyss")
+or string.find(gName, "cure")
+or string.find(gName, "veil")
+)
+then
+cachedIsKiller = true
+return true
+end
+end
+end
+end
+cachedIsKiller = false
+return false
+end
+local kConfigPatched = false
+local function applyBreakPalletSpeed(forceScan)
+local myChar = LocalPlayer and LocalPlayer.Character
+local isKiller = isPlayerActiveKiller()
+local pbEnabled = (Crown.Settings["Break Pallet/Generator Speed_Enabled"] == true)
+local pbMult = tonumber(Crown.Settings["Break Pallet/Generator Speed_Speed Multiplier"]) or 2.0
+pbMult = math.clamp(pbMult, 1.0, 10.0)
+if isKiller and myChar then
+if pbEnabled then
+if myChar:GetAttribute("breakspeed") ~= pbMult then
+pcall(function()
+myChar:SetAttribute("breakspeed", pbMult)
+end)
+end
+else
+if myChar:GetAttribute("breakspeed") and myChar:GetAttribute("breakspeed") > 1 then
+pcall(function()
+myChar:SetAttribute("breakspeed", 1)
+end)
+end
+end
+if pbEnabled or kConfigPatched then
+pcall(function()
+local RS = game:GetService("ReplicatedStorage")
+local killersMod = RS:FindFirstChild("Modules") and RS.Modules:FindFirstChild("Killers")
+local kConfigMod = killersMod and killersMod:FindFirstChild("KillerConfig")
+if kConfigMod then
+local kConfig = require(kConfigMod)
+if kConfig then
+if rawget(kConfig, "_origPalletBreakDur") == nil then
+rawset(kConfig, "_origPalletBreakDur", kConfig.PALLET_BREAK_DURATION or 2.16)
+end
+local origDur = rawget(kConfig, "_origPalletBreakDur") or 2.16
+if pbEnabled then
+kConfig.PALLET_BREAK_DURATION = math.max(0.1, origDur / pbMult)
+kConfigPatched = true
+else
+kConfig.PALLET_BREAK_DURATION = origDur
+kConfigPatched = false
+end
+end
+end
+end)
+end
+end
+if not pbEnabled or not isKiller then
+if activeKillerController and type(activeKillerController.palletBreak) == "table" then
+local pb = activeKillerController.palletBreak
+local origAnim = rawget(pb, "_origAnimMult") or 1
+local origDur = rawget(pb, "_origDurMult") or 1
+pb.animationSpeedMultiplier = origAnim
+pb.durationSpeedMultiplier = origDur
+end
+return
+end
+if
+activeKillerController
+and activeKillerController.character == myChar
+and type(activeKillerController.palletBreak) == "table"
+then
+local pb = activeKillerController.palletBreak
+if rawget(pb, "_origAnimMult") == nil then
+rawset(pb, "_origAnimMult", pb.animationSpeedMultiplier or 1)
+rawset(pb, "_origDurMult", pb.durationSpeedMultiplier or 1)
+end
+local origAnim = rawget(pb, "_origAnimMult") or 1
+local origDur = rawget(pb, "_origDurMult") or 1
+pb.animationSpeedMultiplier = origAnim * pbMult
+pb.durationSpeedMultiplier = origDur * pbMult
+return
+end
+local now = tick()
+if isScanningGc or (not forceScan and (now - lastGcScanTime < 2.5)) then
+return
+end
+lastGcScanTime = now
+isScanningGc = true
+if getgc and myChar then
+pcall(function()
+local gcList = getgc(true)
+if not gcList then
+return
+end
+local gcCap42 = 0
+for _, obj in ipairs(gcList) do
+gcCap42 = gcCap42 + 1
+if gcCap42 > 30000 then break end
+if type(obj) == "table" then
+if
+rawget(obj, "character") == myChar
+and rawget(obj, "state") ~= nil
+and rawget(obj, "humanoid") ~= nil
+and (rawget(obj, "playAnimation") ~= nil or rawget(obj, "playAnimationNoStop") ~= nil)
+then
+activeKillerController = obj
+if obj.humanoid and obj.humanoid.JumpPower ~= 0 then
+obj.humanoid.JumpPower = 0
+end
+if type(obj.palletBreak) == "table" then
+local pb = obj.palletBreak
+if rawget(pb, "_origAnimMult") == nil then
+rawset(pb, "_origAnimMult", pb.animationSpeedMultiplier or 1)
+rawset(pb, "_origDurMult", pb.durationSpeedMultiplier or 1)
+end
+local origAnim = rawget(pb, "_origAnimMult") or 1
+local origDur = rawget(pb, "_origDurMult") or 1
+if pbEnabled then
+pb.animationSpeedMultiplier = origAnim * pbMult
+pb.durationSpeedMultiplier = origDur * pbMult
+else
+pb.animationSpeedMultiplier = origAnim
+pb.durationSpeedMultiplier = origDur
+end
+end
+break
+end
+end
+end
+table.clear(gcList)
+end)
+end
+isScanningGc = false
+end
+local charAddedConn = LocalPlayer.CharacterAdded:Connect(function(newChar)
+activeKillerController = nil
+cachedIsKiller = false
+lastKillerChar = nil
+gcScanCountForChar = 0
+lastGcScanChar = newChar
+for _, delayTime in ipairs({ 1.2, 3.0 }) do
+task.delay(delayTime, function()
+if LocalPlayer and LocalPlayer.Character == newChar and isPlayerActiveKiller() then
+pcall(applyBreakPalletSpeed, true)
+end
+end)
+end
+end)
+table.insert(Crown.Connections, charAddedConn)
+task.spawn(function()
+while not Crown._Unloaded and not Crown._Teleporting do
+task.wait(2.5)
+if Crown._Unloaded or Crown._Teleporting then
+break
+end
+local isEnabled = (Crown.Settings["Break Pallet/Generator Speed_Enabled"] == true)
+if isEnabled and LocalPlayer and LocalPlayer.Character then
+local char = LocalPlayer.Character
+if char ~= lastGcScanChar then
+lastGcScanChar = char
+gcScanCountForChar = 0
+end
+local needsScan = false
+if
+not activeKillerController
+or activeKillerController.character ~= char
+or not activeKillerController.state
+then
+needsScan = true
+elseif activeKillerController and type(activeKillerController.palletBreak) == "table" then
+local pb = activeKillerController.palletBreak
+local mult = tonumber(Crown.Settings["Break Pallet/Generator Speed_Speed Multiplier"]) or 2.0
+mult = math.clamp(mult, 1.0, 10.0)
+if pb.durationSpeedMultiplier ~= mult then
+needsScan = true
+end
+end
+if needsScan and gcScanCountForChar < 3 and isPlayerActiveKiller() then
+gcScanCountForChar = gcScanCountForChar + 1
+pcall(applyBreakPalletSpeed, true)
+end
+end
+end
+end)
+if LocalPlayer.Character and isPlayerActiveKiller() then
+pcall(applyBreakPalletSpeed, true)
+end
+function Crown.ToggleBreakSpeed(state)
+setOpt("Break Pallet/Generator Speed_Enabled", state)
+pcall(applyBreakPalletSpeed, true)
+end
+function Crown.UpdateBreakSpeedMultiplier(val)
+setOpt("Break Pallet/Generator Speed_Speed Multiplier", val)
+pcall(applyBreakPalletSpeed, false)
+end
+end

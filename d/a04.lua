@@ -1,15 +1,664 @@
--- chunk a04 (v32) | 18271 bytes
-local __s = "À|Mƒ¤\x12&ñ€>\x09¤4Wñ¤?\x04¥¨?\x1b›4\x1f£„5\x08¢Íy\x0c¤™>@¢=\x04¥Ä[\x01¾0\x01ñ¨qPñÃ\x7fCÛ>\x0e°q.°€4\x1f°ÍlM”Ã\x12\x0c¼ˆ#\x0cñ‚#M¦‚#\x06¢0\x0e´Ã\x12\x18£Ÿ4\x03¥®0\x00´Ÿ0g½‚2\x0c½Í\x12\x1f¾š?MìÍ\x14C’Ÿ>\x1a¿ç=\x02²Œ=M„6\x05¥„?\x0añĞq(ÿ¡8\x0a¹™8\x03¶ç=\x02²Œ=M‚2\x0c½½=\x0c¨ˆ#MìÍ\x14C‚2\x0c½½=\x0c¨ˆ#g½‚2\x0c½Í8\x1e‚ˆ%\x19¸ƒ6,²™8\x1b´ÍlM”Ã8\x1e‚ˆ%\x19¸ƒ6,²™8\x1b´ç!\x0e°=E·˜?\x0e¥„>\x03ùÄq\x1a¾Ÿ:\x1e¡Œ2\x08ëª4\x19Ÿ>\x1d´Ÿ%\x14’…0\x03¶ˆ5>¸Š?\x0c½Ås.¤Ÿ#\x08¿™\x12\x0c¼ˆ#\x0cóÄk.¾ƒ?\x08²™y\x0b¤ƒ2\x19¸‚?EøÍ\x12\x0c¼ˆ#\x0cñĞq\x1a¾Ÿ:\x1e¡Œ2\x08ÿ®$\x1f£ˆ?\x19’Œ<\x08£Œq\x02£Í\x12\x0c¼ˆ#\x0cñˆ?\x09øÍ4\x03µÄ[\x1f´™$\x1f¿Í7\x18¿%\x04¾ƒyDÛ>\x0e°q!¸Š9\x19¸ƒ6MìÍ6\x0c¼ˆk*´™\x02\x08£›8\x0e´Ås!¸Š9\x19¸ƒ6Oøç=\x02²Œ=M¸\x10\x1d¡(\x04¿Š\x14\x03§¡8\x0a¹™8\x03¶ÍlM·Œ=\x1e´ç=\x02²Œ=M¸\x10\x1d¡(\x04¿Š\x17\x02§ÍlM·Œ=\x1e´ç=\x02²Œ=M¾Ÿ8\x0a’Œ<\x08£Œ\x17\x02§ÍlMùš>\x1fº!\x0c²ˆ\x7f.¤Ÿ#\x08¿™\x12\x0c¼ˆ#\x0cñŒ?\x09ñš>\x1fº!\x0c²ˆ\x7f.¤Ÿ#\x08¿™\x12\x0c¼ˆ#\x0cÿ«8\x08½‰\x1e\x0b‡„4\x1aøÍ>\x1fñÚag½‚2\x0c½Í>\x1f¸Š\x1d\x04¶…%\x04¿ŠqPñ–[,¼8\x08¿™qPñ¡8\x0a¹™8\x03¶Ã\x10\x00³„4\x03¥Á[\x22¤™5\x02¾Ÿ\x10\x00³„4\x03¥ÍlM„6\x05¥„?\x0aÿ¢$\x19µ‚>\x1f€3\x04´ƒ%AÛ¯#\x04¶…%\x03´\x22MìÍ\x1d\x04¶…%\x04¿Š\x7f/£„6\x05¥ƒ4\x1e¢Á[.½‚2\x06…„<\x08ñĞq!¸Š9\x19¸ƒ6C’>\x0eº¹8\x00´Á[+¾Š\x14\x03µÍlM„6\x05¥„?\x0aÿ«>\x0a”ƒ5AÛ«>\x0a‚™0\x1f¥ÍlM„6\x05¥„?\x0aÿ«>\x0a‚™0\x1f¥Á[+¾Š\x12\x02½‚#MìÍ\x1d\x04¶…%\x04¿Š\x7f+¾Š\x12\x02½‚#AÛª=\x02³Œ=>¹Œ5\x02¦qPñ¡8\x0a¹™8\x03¶Ã\x16\x01¾0\x01‚…0\x09¾š\x22AÛ¨)\x1d¾$\x1f´®>\x00¡ˆ?\x1e°™8\x02¿ÍlM„6\x05¥„?\x0aÿ¨)\x1d¾$\x1f´®>\x00¡ˆ?\x1e°™8\x02¿Á[(¿›8\x1f¾ƒ<\x08¿™\x15\x04·‹$\x1e´¾2\x0c½ˆqPñ¡8\x0a¹™8\x03¶Ã\x14\x03§„#\x02¿€4\x03¥©8\x0b·˜\x22\x08‚0\x01´Á[(¿›8\x1f¾ƒ<\x08¿™\x02\x1d´$\x01°Ÿ\x02\x0e°4MìÍ\x1d\x04¶…%\x04¿Š\x7f(¿›8\x1f¾ƒ<\x08¿™\x02\x1d´$\x01°Ÿ\x02\x0e°4AÛ[\x01¾0\x01ñ‚#\x04¶¬%\x00¾!\x05´Ÿ4MìÍ*\x10Û>\x0e°q\x0b¤ƒ2\x19¸‚?M£ˆ6\x04¢™4\x1f™<\x02¢9\x08£ˆy\x02³‡xg¸‹q\x02³‡q\x0c¿‰q\x02³‡k$¢¬yO™<\x02¢9\x08£ˆsDñŒ?\x09ñƒ>\x19ñ‚#\x04¶¬%\x00¾!\x05´Ÿ46¾;0ñ™9\x08¿ç>\x1f¸Š\x10\x19¼‚\x22\x1d¹ˆ#\x08Š‚3\x07ŒÍlMªç\x15\x08¿8\x19¨ÍlM¾;C•ˆ?\x1e¸™(AÛ¢7\x0b¢ˆ%MìÍ>\x0f»Ã\x1e\x0b·4\x19ıç\x19\x0c«ˆqPñ‚3\x07ÿ¥0\x17´Á[*½Œ#\x08ñĞq\x02³‡\x7f*½Œ#\x08ıç\x12\x02½‚#MìÍ>\x0f»Ã\x12\x02½‚#AÛ©4\x0e°”qPñ‚3\x07ÿ©4\x0e°”}g¬ç4\x03µç4\x03µç=\x02²Œ=M¾Ÿ8\x0a–Œ<\x08’®qPñ–,g¡0\x01½Å7\x18¿%\x04¾ƒyDÛ>\x0e°q\x02½‰\x12.ñĞq!¸Š9\x19¸ƒ6W—„?\x09—„#\x1e¥®9\x04½‰yOœ„?\x04¼Œ=\x04¢™\x04$®\x12Oøç8\x0bñ‚=\x09’®q\x19¹ˆ?g¾5.’×\x15\x08¢™#\x02¨Åxg´ƒ5g´ƒ5DÛ>\x0e°q\x0b¤ƒ2\x19¸‚?M£ˆ6\x04¢™4\x1f–Œ<\x08’®y\x02³‡xg¸‹q\x02³‡q\x0c¿‰q\x02³‡k$¢¬yO’‚=\x02£®>\x1f£ˆ2\x19¸‚?(·‹4\x0e¥ÏxM°ƒ5M¿‚%M¾Ÿ8\x0a–Œ<\x08’®\x0a\x02³‡\x0cM¥…4\x03Û‚#\x04¶ª0\x00´®\x126¾;0ñĞq\x16Û¯#\x04¶…%\x03´\x22MìÍ>\x0f»Ã\x13\x1f¸Š9\x19¿ˆ\x22\x1eıç\x12\x02¿™#\x0c¢™qPñ‚3\x07ÿ®>\x03¥Ÿ0\x1e¥Á[>°™$\x1f°™8\x02¿ÍlM¾;C‚Œ%\x18£Œ%\x04¾ƒ}g…„?\x19’‚=\x02£ÍlM¾;C…„?\x19’‚=\x02£Á[(¿Œ3\x01´‰qPñ‚3\x07ÿ¨?\x0c³4\x09ıç,g´ƒ5g´ƒ5g½‚2\x0c½Í>\x1f¸Š\x15\x02·ÍlMª[\x01¾0\x01ñ‹$\x03²™8\x02¿Í#\x08¶„\x22\x19´Ÿ\x15\x02·Å>\x0f»Ä[\x04·Í>\x0f»Í0\x03µÍ>\x0f»×\x18\x1eÅs)´%\x05‹\x17\x04´5(·‹4\x0e¥ÏxM°ƒ5M¿‚%M¾Ÿ8\x0a•‚76¾;0ñ™9\x08¿ç>\x1f¸Š\x15\x02·¶>\x0f»°qPñ–[(¿Œ3\x01´‰qPñ‚3\x07ÿ¨?\x0c³4\x09ıç\x17\x0c£¤?\x19´ƒ\x22\x04¥”qPñ‚3\x07ÿ«0\x1f˜ƒ%\x08¿8\x19¨Á[#´Œ#$¿™4\x03¢„%\x14ñĞq\x02³‡\x7f#´Œ#$¿™4\x03¢„%\x14ıç\x18\x03—‚2\x18¢¿0\x09¸˜\x22MìÍ>\x0f»Ã\x18\x03—‚2\x18¢¿0\x09¸˜\x22AÛ«>\x0e¤\x15\x04¢™0\x03²ˆqPñ‚3\x07ÿ«>\x0e¤\x15\x04¢™0\x03²ˆ}g¬ç4\x03µç4\x03µç=\x02²Œ=M·˜?\x0e¥„>\x03ñ2\x0c¿¡8\x0a¹™8\x03¶¬?\x09’Œ<\x08£ŒyDÛ‹>\x1fñ²}Mµˆ\x22\x0eñ„?M¸0\x04£y!¸Š9\x19¸ƒ6W–ˆ%)´2\x08¿‰0\x03¥yDøÍ5\x02ÛŸ4\x0a¸%\x08£¬%\x00¾!\x05´Ÿ4Eµˆ\x22\x0eøç#\x08¶„\x22\x19´Ÿ\x16\x0c¼ˆ\x12.ù‰4\x1e²Ä[\x1f´Š8\x1e¥ˆ#)¾‹y\x09´2DÛˆ?\x09Û>\x0e°q\x0e°€qPñš>\x1fº!\x0c²ˆ\x7f.¤Ÿ#\x08¿™\x12\x0c¼ˆ#\x0cñ‚#M’Œ<\x08£Œ[\x04·Í2\x0c¼Í%\x05´ƒ[\x0b¾Ÿq2ıÍ5\x08¢q\x04¿Í8\x1d°„#\x1eù0\x00ëª4\x19•ˆ\x22\x0e´ƒ5\x0c¿™\x22EøÄq\x09¾ç#\x08¶„\x22\x19´Ÿ\x16\x0c¼ˆ\x12.ù‰4\x1e²Ä[\x1f´Š8\x1e¥ˆ#)¾‹y\x09´2DÛˆ?\x09Ûˆ?\x09Ûˆ?\x09Û2\x0c¿¡8\x0a¹™8\x03¶¬?\x09’Œ<\x08£ŒyDÛ>\x0e°q\x02£„6 °•\x0b\x02¾€qPñ¡>\x0e°\x01\x01°”4\x1fñŒ?\x09ñ¡>\x0e°\x01\x01°”4\x1fÿ®0\x00´Ÿ0 °•\x0b\x02¾€\x15\x04¢™0\x03²ˆq\x02£Í`_éç=\x02²Œ=M¾Ÿ8\x0aœ„?7¾‚<MìÍ\x1d\x02²Œ==½Œ(\x08£Í0\x03µÍ\x1d\x02²Œ==½Œ(\x08£Ã\x12\x0c¼ˆ#\x0cœ„?7¾‚<)¸%\x0c¿4M¾Ÿq]ÿØ[\x01¾0\x01ñ‹$\x03²™8\x02¿Í8\x1e—˜=\x01“Ÿ8\x0a¹™\x10\x0e¥„'\x08ùÄ[\x1f´™$\x1f¿Íy.£‚&\x03ÿ¾4\x19¥„?\x0a¢¶s(¿›8\x1f¾ƒ<\x08¿™q\x22§ˆ#\x1f¸‰4\x1e¨?\x0c³4\x09ó°qPìÍ%\x1f¤ˆxg°ƒ5Mùç\x12\x1f¾š?C‚ˆ%\x19¸ƒ6\x1eŠÏ\x14\x03§„#\x02¿€4\x03¥Í\x1e\x1b´Ÿ#\x04µˆ\x222—˜=\x01ñ¯#\x04¶…%OŒÍlPñ™#\x18´ç>\x1fñ®#\x02¦ƒ\x7f>´™%\x04¿Š\x226ó«$\x01½Í\x13\x1f¸Š9\x19ó°qPìÍ%\x1f¤ˆ[DÛˆ?\x09Û>\x0e°q\x0b¤ƒ2\x19¸‚?M¸\x1f\x02—‚6,²™8\x1b´Åxg£ˆ%\x18£ƒqE’Ÿ>\x1a¿Ã\x02\x08¥™8\x03¶\x0aO”ƒ'\x04£‚?\x00´ƒ%M›4\x1f£„5\x08¢²\x14\x03°=\x08µÏ\x0cMìĞq\x19£˜4DÛŒ?\x09ñÅ\x12\x1f¾š?C‚ˆ%\x19¸ƒ6\x1eŠÏ\x14\x03§„#\x02¿€4\x03¥Í\x1e\x1b´Ÿ#\x04µˆ\x222Ÿ‚q+¾Šs0ñĞlM¥Ÿ$\x08ñ‚#M’Ÿ>\x1a¿Ã\x02\x08¥™8\x03¶\x0aOŸ‚q+¾Šs0ñĞlM¥Ÿ$\x08øç4\x03µç=\x02²Œ=M·˜?\x0e¥„>\x03ñ„\x22#¾©>\x0b%\x04§ˆyDÛŸ4\x19¤Ÿ?Mù®#\x02¦ƒ\x7f>´™%\x04¿Š\x226ó¨?\x1b¸Ÿ>\x03¼ˆ?\x19ñ¢'\x08£Ÿ8\x09´\x0e(¿Œ3\x01´‰s0ñĞlM¥Ÿ$\x08øç0\x03µÍyg’Ÿ>\x1a¿Ã\x02\x08¥™8\x03¶\x0aO”ƒ'\x04£‚?\x00´ƒ%M›4\x1f£„5\x08¢²\x1f\x02ñ©4\x1d¥…q\x02·Í\x17\x04´5Mù©\x1e+øÏ\x0cMìĞq\x19£˜4g¾Ÿq.£‚&\x03ÿ¾4\x19¥„?\x0a¢¶s#¾Í\x15\x08¡™9M¾‹q+¸ˆ=\x09ñÅ\x15\x22—Äs0ñĞlM¥Ÿ$\x08ÛÄ[\x08¿‰[\x01¾0\x01ñ‹$\x03²™8\x02¿Í8\x1e”ƒ'+¾›\x10\x0e¥„'\x08ùÄ[\x04·Í\x12\x1f¾š?C‚ˆ%\x19¸ƒ6\x1eŠÏ\x14\x03§„#\x02¿€4\x03¥Í\x1e\x1b´Ÿ#\x04µˆ\x222”ƒ0\x0f½ˆ5OŒÍ/Pñ™#\x18´Í%\x05´ƒ[\x1f´™$\x1f¿Í7\x0c½4g´ƒ5g¸‹q.£‚&\x03ÿ¾4\x19¥„?\x0a¢¶s(¿›8\x1f¾ƒ<\x08¿™q\x22§ˆ#\x1f¸‰4\x1e«\x1e;¨?\x0c³4\x09ó°qPìÍ7\x0c½4M¥…4\x03ÛŸ4\x19¤Ÿ?M·Œ=\x1e´ç4\x03µç#\x08¥˜#\x03ñ™#\x18´ç4\x03µç\x12\x1f¾š?C˜\x14\x03§«>\x1b%\x04§ˆqPñ„\x22(¿›\x17\x02§¬2\x19¸›4g½‚2\x0c½Í7\x18¿%\x04¾ƒq\x0a´™\x05\x0c£Š4\x19—‚'Eøç=\x02²Œ=M·‚';°qPñ®#\x02¦ƒ\x7f>´™%\x04¿Š\x226ó¨?\x1b¸Ÿ>\x03¼ˆ?\x19ñ¢'\x08£Ÿ8\x09´\x0e+¸ˆ=\x09ñ‚7M‡„4\x1aó°[\x04·Í7\x02§»0\x01ñĞlM¿„=M¥…4\x03Û‹>\x1b‡Œ=MìÍ\x12\x1f¾š?C‚ˆ%\x19¸ƒ6\x1eŠÏ\x17\x04´5M¾‹q;¸ˆ&OŒç4\x03µç8\x0bñ‹>\x1b‡Œ=MìĞq\x03¸q\x19¹ˆ?g·‚';°qPñÔgg´ƒ5g£ˆ%\x18£ƒq\x00°™9C²0\x00¡Å%\x02¿˜<\x0f´Ÿy\x0b¾›\x07\x0c½Äq\x02£Íh[ıÍe]ıÍ`_áÄ[\x08¿‰[\x01¾0\x01ñ8\x0a¹™\x12\x05°ƒ6\x08µ®>\x03¿ÍlM„6\x05¥„?\x0aÿ®9\x0c¿Š4\x09ë®>\x03¿ˆ2\x19ù‹$\x03²™8\x02¿Å!\x1f¾xg¸‹q\x04¢¬!\x1d½”8\x03¶¨?\x1b„6\x05¥„?\x0añ‚#M’Ÿ>\x1a¿Ã\x0e8¿>\x0cµˆ5M¾Ÿq.£‚&\x03ÿ²\x05\x08½ˆ!\x02£™8\x03¶Í%\x05´ƒ[\x1f´™$\x1f¿ç4\x03µç=\x02²Œ=M·qPñ„\x22+¤=/£„6\x05¥¬2\x19¸›4Eøç=\x02²Œ=M¿‹qPñ„\x22#¾«>\x0a%\x04§ˆyDÛ„7g¡Ÿ>\x1dñĞlMó¬<\x0f¸ˆ?\x19óç>\x1fñ#\x02¡ÍlPñÏ\x1e\x18¥‰>\x02£¬<\x0f¸ˆ?\x19óç>\x1fñ#\x02¡ÍlPñÏ\x13\x1f¸Š9\x19¿ˆ\x22\x1eóç>\x1fñ#\x02¡ÍlPñÏ\x12\x01¾:9¸€4OÛ‚#M¡Ÿ>\x1dñĞlMóª=\x02³Œ=>¹Œ5\x02¦sg¾Ÿq\x1d£‚!MìĞqO”•!\x02¢˜#\x08’‚<\x1d´ƒ\x22\x0c¥„>\x03óç>\x1fñ#\x02¡ÍlPñÏ\x14\x03§„#\x02¿€4\x03¥©8\x0b·˜\x22\x08‚0\x01´Ï[\x02£Í!\x1f¾qPìÍs(¿›8\x1f¾ƒ<\x08¿™\x02\x1d´$\x01°Ÿ\x02\x0e°4OÛ™9\x08¿ç8\x0bñƒ>\x19ñ‹3M¥…4\x03Û2\x0c½y\x0b¤ƒ2\x19¸‚?Eøç>\x1f¸Š\x1d\x04¶…%\x04¿Š\x0a\x1d£‚!0ñĞq!¸Š9\x19¸ƒ66¡Ÿ>\x1dŒç4\x03µÄ[\x08¿‰[\x08½4\x04·Í!\x1f¾qPìÍs+¾Š\x14\x03µÏq\x02£Í!\x1f¾qPìÍs+¾Š\x02\x19°Ÿ%Oñ™9\x08¿ç8\x0bñƒ>\x19ñ‹3M°ƒ5M¿‚%M¿‹q\x19¹ˆ?g¡0\x01½Å7\x18¿%\x04¾ƒyDÛ‚#\x04¶¡8\x0a¹™8\x03¶¶!\x1f¾\x0cMìÍ\x1d\x04¶…%\x04¿Š\x0a\x1d£‚!0Ûˆ?\x09øç4\x03µç4\x03µç4\x03µÄ[\x19°=\x08ÿ„?\x1e´Ÿ%E’Ÿ>\x1a¿Ã\x12\x02¿ƒ4\x0e¥„>\x03¢Áq\x01¸Š9\x19’…0\x03¶ˆ5.¾ƒ?DÛ>\x0e°q\x01¸Š9\x19•ˆ\x22\x0e’‚?\x03ñĞq!¸Š9\x19¸ƒ6C•ˆ\x22\x0e´ƒ5\x0c¿™\x10\x09µˆ5W’‚?\x03´%E·˜?\x0e¥„>\x03ù‰4\x1e²Ä[\x04·Í\x12\x1f¾š?C¸?\x01¾Œ5\x08µÍ>\x1fñ®#\x02¦ƒ\x7f2…ˆ=\x08¡‚#\x19¸ƒ6M¥…4\x03ÛŸ4\x19¤Ÿ?g´ƒ5g£ˆ6\x04¢™4\x1f™<\x02¢9\x08£ˆy\x09´2DÛŸ4\x0a¸%\x08£ª0\x00´®\x12Eµˆ\x22\x0eøç#\x08¶„\x22\x19´Ÿ\x15\x02·Å5\x08¢xg´ƒ5DÛ™0\x0f½ˆ\x7f\x04¿4\x1f¥Å\x12\x1f¾š?C’‚?\x03´%\x04¾ƒ\x22Añ8\x0a¹™\x15\x08¢\x12\x02¿ƒxg½‚2\x0c½Í%\x1f°:\x08µ«>\x0e¤qPñƒ8\x01Û>\x0e°q\x19£Œ2\x06´‰\x07\x08½‚2\x04¥”qPñ»4\x0e¥‚#^ÿ—4\x1f¾ç=\x02²Œ=M§„\x22\x18°\x02\x05¸‹%MìÍ\x07\x08²™>\x1fâÃ+\x08£‚[\x01¾0\x01ñ0\x1e¥¹0\x1f¶ˆ%+¾$\x1eñĞq\x03¸[\x01¾0\x01ñ0\x1e¥¹0\x1f¶ˆ%9¸€4MìÍ>\x1eÿ=\x02²†yDÛ>\x0e°q\x0b¤ƒ2\x19¸‚?M£ˆ\x22\x19¾Ÿ4.½ˆ0\x03’Œ<\x08£Œ\x1c\x0c¥Ÿ8\x15ù0\x00øç8\x0bñƒ>\x19ñ0\x00ñ™9\x08¿ç#\x08¥˜#\x03Ûˆ?\x09Û>\x0e°q\x0e·ÍlM²Œ<C’«#\x0c¼ˆ[\x04·Í2\x0bÿµqPìÍ2\x0bÿµq\x0c¿‰q\x0e·Ã\x08MìĞq\x0e·Ã\x08M°ƒ5M²‹\x7f7ñĞlM²‹\x7f7ñ™9\x08¿ç=\x02²Œ=M£ÍlM²‹\x7f?¸Š9\x19‡ˆ2\x19¾Ÿ[\x01¾0\x01ñ˜qPñ7C„\x07\x08²™>\x1fÛ„7M£Ã\x1c\x0c¶ƒ8\x19¤‰4MïÍaCáÜq\x0c¿‰q\x18ÿ 0\x0a¿„%\x18µˆqSñİ\x7f]àÍ%\x05´ƒ[\x0e°€\x7f.—Ÿ0\x00´ÍlM’«#\x0c¼ˆ\x7f\x0b£‚< °™#\x04©Å2\x0bÿ½>\x1e¸™8\x02¿Áq\x1fÿ¸?\x04¥Áq\x18ÿ¸?\x04¥Ä[\x08¿‰[\x08¿‰[\x08¿‰[\x01¾0\x01ñ‹$\x03²™8\x02¿Í#\x08¢™>\x1f´¡8\x0a¹™8\x03¶½#\x02¡ˆ#\x19¸ˆ\x22E£ˆ\x22\x19¾Ÿ4+³Áq\x1f´%\x02£ˆ\x17\x02¶Áq\x1f´%\x02£ˆ\x15\x02·Ä[\x04¢¬!\x1d½”8\x03¶¨?\x1b„6\x05¥„?\x0añĞq\x19£˜4g¡0\x01½Å7\x18¿%\x04¾ƒyDÛ„7M£ˆ\x22\x19¾Ÿ4+³Í%\x05´ƒ[!¸Š9\x19¸ƒ6C€3\x04´ƒ%MìÍ>\x1f¸Š\x1d\x04¶…%\x04¿Š\x7f,¼8\x08¿™[!¸Š9\x19¸ƒ6C˜%\x09¾‚#,¼8\x08¿™qPñ‚#\x04¶¡8\x0a¹™8\x03¶Ã\x1e\x18¥‰>\x02£¬<\x0f¸ˆ?\x19Û¡8\x0a¹™8\x03¶Ã\x13\x1f¸Š9\x19¿ˆ\x22\x1eñĞq\x02£„6!¸Š9\x19¸ƒ6C“Ÿ8\x0a¹™?\x08¢[!¸Š9\x19¸ƒ6C’>\x0eº¹8\x00´ÍlM¾Ÿ8\x0a„6\x05¥„?\x0aÿ®=\x02²†\x05\x04¼ˆ[!¸Š9\x19¸ƒ6C–>\x0f°\x02\x05°‰>\x1a¢ÍlM¾Ÿ8\x0a„6\x05¥„?\x0aÿª=\x02³Œ=>¹Œ5\x02¦[!¸Š9\x19¸ƒ6C”•!\x02¢˜#\x08’‚<\x1d´ƒ\x22\x0c¥„>\x03ñĞq\x02£„6!¸Š9\x19¸ƒ6C”•!\x02¢˜#\x08’‚<\x1d´ƒ\x22\x0c¥„>\x03Û¡8\x0a¹™8\x03¶Ã\x14\x03§„#\x02¿€4\x03¥©8\x0b·˜\x22\x08‚0\x01´ÍlM¾Ÿ8\x0a„6\x05¥„?\x0aÿ¨?\x1b¸Ÿ>\x03¼ˆ?\x19•„7\x0b¤4>²Œ=\x08Û¡8\x0a¹™8\x03¶Ã\x14\x03§„#\x02¿€4\x03¥¾!\x08²˜=\x0c£¾2\x0c½ˆqPñ‚#\x04¶¡8\x0a¹™8\x03¶Ã\x14\x03§„#\x02¿€4\x03¥¾!\x08²˜=\x0c£¾2\x0c½ˆ[\x0b¾Ÿq\x0e²Áq\x1d£‚!\x1eñ„?M¡Œ8\x1f¢Å>\x1f¸Š\x16\x0c¼ˆ\x12.øÍ5\x02Û„7M²q\x0c¿‰q\x0e²Ã\x01\x0c£ˆ?\x19ñ™9\x08¿ç2\x0eÿ¯#\x04¶…%\x03´\x22MìÍ!\x1f¾\x22C“Ÿ8\x0a¹™?\x08¢[\x0e²Ã\x12\x02¿™#\x0c¢™qPñ#\x02¡\x7f.¾ƒ%\x1f°%g²\x7f>°™$\x1f°™8\x02¿ÍlM¡Ÿ>\x1d¢Ã\x02\x0c¥˜#\x0c¥„>\x03Û2C…„?\x19’‚=\x02£ÍlM¡Ÿ>\x1d¢Ã\x05\x04¿™\x12\x02½‚#g²\x7f(¿Œ3\x01´‰qPñ#\x02¡\x7f(¿Œ3\x01´‰[\x08¿‰[\x08¿‰[\x08¿‰[\x04·Í#\x08¢™>\x1f´«>\x0añ™9\x08¿ç\x1d\x04¶…%\x04¿Š\x7f+¾Š\x14\x03µÍlM¾Ÿ8\x0a„6\x05¥„?\x0aÿ«>\x0a”ƒ5g„6\x05¥„?\x0aÿ«>\x0a‚™0\x1f¥ÍlM¾Ÿ8\x0a„6\x05¥„?\x0aÿ«>\x0a‚™0\x1f¥ç4\x03µç8\x0bÛÅ#\x08¢™>\x1f´«3M¾Ÿq\x1f´%\x02£ˆ\x17\x02¶Ä[\x0c¿‰q\x03¾™q\x04¢«$\x01½¯#\x04¶…%,²™8\x1b´Åxg°ƒ5M¿‚%M¸\x1f\x02—‚6,²™8\x1b´Åxg¥…4\x03Û‹>\x1fñ9\x04½‰}M¡Ÿ>\x1d¢Í8\x03ñ0\x04£y\x02£„6,¥€>\x1e¡…4\x1f´Äq\x09¾ç8\x0bñ9\x04½‰q\x0c¿‰q\x0e¹„=\x09ÿ½0\x1f´ƒ%M¥…4\x03Û9\x04½‰\x7f)´ƒ\x22\x04¥”qPñ#\x02¡\x7f)´ƒ\x22\x04¥”[\x0e¹„=\x09ÿ¢7\x0b¢ˆ%MìÍ!\x1f¾\x22C‹7\x1e´™[\x0e¹„=\x09ÿ¥0\x17´ÍlM¡Ÿ>\x1d¢Ã\x19\x0c«ˆ[\x0e¹„=\x09ÿª=\x0c£ˆqPñ#\x02¡\x7f*½Œ#\x08Û9\x04½‰\x7f.¾>\x1fñĞq\x1d£‚!\x1eÿ®>\x01¾Ÿ[\x0e¹„=\x09ÿ©4\x0e°”qPñ#\x02¡\x7f)´0\x14Ûˆ?\x09Ûˆ?\x09Ûˆ?\x09Û„7M£ˆ\x22\x19¾Ÿ4)¾‹q\x19¹ˆ?g·‚#Mµ‚7Añ#\x02¡q\x04¿Í!\x0c¸Ÿ\x22E¾Ÿ8\x0a•‚7Dñ‰>g¸‹q\x09¾‹q\x0c¿‰q\x09¾‹\x7f=°Ÿ4\x03¥Í%\x05´ƒ[\x09¾‹\x7f(¿Œ3\x01´‰qPñ#\x02¡\x7f(¿Œ3\x01´‰[\x09¾‹\x7f+°Ÿ\x18\x03¥ˆ?\x1e¸™(MìÍ!\x1f¾\x22C—Œ#$¿™4\x03¢„%\x14Û‰>\x0bÿ£4\x0c£¤?\x19´ƒ\x22\x04¥”qPñ#\x02¡\x7f#´Œ#$¿™4\x03¢„%\x14Û‰>\x0bÿ¤?+¾$\x1eƒŒ5\x04¤qPñ#\x02¡\x7f$¿«>\x0e¤\x03\x0cµ„$\x1eÛ‰>\x0bÿ«>\x0e¤\x15\x04¢™0\x03²ˆqPñ#\x02¡\x7f+¾$\x1e•„\x22\x19°ƒ2\x08Ûˆ?\x09Ûˆ?\x09Ûˆ?\x09Ûˆ?\x09øç8\x1e!\x01¨„?\x0a”ƒ'!¸Š9\x19¸ƒ6MìÍ7\x0c½4g´ƒ5g½‚2\x0c½Í=\x0c¢™\x14\x03§¾%\x0c¥ˆqPñ‹0\x01¢ˆ[\x01¾0\x01ñ0\x1e¥«$\x01½¯#\x04¶…%MìÍ7\x0c½4g½‚2\x0c½Í=\x0c¢™\x1f\x02—‚6MìÍ7\x0c½4g½‚2\x0c½Í=\x0c¢™\x18\x03··>\x02¼ÍlM·Œ=\x1e´ç=\x02²Œ=M½Œ\x22\x19Ÿ‚\x15\x02·ÍlM·Œ=\x1e´ç=\x02²Œ=M½Œ\x22\x19—‚',²™8\x1b´ÍlM·Œ=\x1e´ç=\x02²Œ=M½Œ\x22\x19!\x08²™\x10\x0e¥„'\x08ñĞq\x0b°\x22\x08Û>\x0e°q\x17¾‚</°4\x01¸ƒ4.°%\x18£ˆ5MìÍ7\x0c½4g’Ÿ>\x1a¿Ã\x03\x08¢™>\x1f´¨?\x1b¸Ÿ>\x03¼ˆ?\x19ñĞq\x0b¤ƒ2\x19¸‚?Eøç=\x02²Œ=M²Œ<MìÍ&\x02£†\x22\x1d°4C’˜#\x1f´ƒ%.°€4\x1f°Í>\x1fñ®0\x00´Ÿ0g¸‹q\x0e°€q\x19¹ˆ?g¸‹q\x01°%+¾›\x10\x0e¥„'\x08ñ™9\x08¿ç8\x1e!\x01¨„?\x0a—‚'MìÍ%\x1f¤ˆ[\x1d²Œ=\x01ù‹$\x03²™8\x02¿Åxg²Œ<C—„4\x01µ¢7;¸ˆ&MìÍ>\x1f¸Š\x12\x0c¼ˆ#\x0c—‚'M¾ŸqZáç4\x03µÄ[\x04¢¬!\x1d½”8\x03¶«>\x1bñĞq\x0b°\x22\x08Û0\x1e¥«>\x1b%\x04§ˆqPñ‹0\x01¢ˆ[\x08¿‰[\x04·Í=\x0c¢™\x10\x1e¡ˆ2\x19%\x04§ˆq\x19¹ˆ?g£ˆ\x22\x19¾Ÿ4.½ˆ0\x03’Œ<\x08£Œ\x1c\x0c¥Ÿ8\x15ù0\x00øç=\x0c¢™\x10\x1e¡ˆ2\x19%\x04§ˆqPñ‹0\x01¢ˆ[\x08¿‰[\x08¿‰[\x1f´%\x02£ˆ\x1d\x04¶…%\x04¿Š\x01\x1f¾4\x1f¥„4\x1eù™#\x18´Áq\x19£˜4Añ™#\x18´Ä[\x04·Í=\x0c¢™\x18\x03··>\x02¼Í0\x03µÍ\x1d\x02²Œ==½Œ(\x08£Í%\x05´ƒ[\x1d²Œ=\x01ù‹$\x03²™8\x02¿Åxg‚2\x0c½½=\x0c¨ˆ#C’Œ<\x08£Œ\x1c\x0c©·>\x02¼©8\x1e¥Œ?\x0e´ÍlM¾Ÿ8\x0aœŒ)7¾‚<g‚2\x0c½½=\x0c¨ˆ#C’Œ<\x08£Œ\x1c\x04¿·>\x02¼©8\x1e¥Œ?\x0e´ÍlM¾Ÿ8\x0aœ„?7¾‚<g´ƒ5DÛ0\x1e¥¤?\x0b‹‚>\x00ñĞq\x0b°\x22\x08Û—>\x02¼¯0\x1e´8\x03´®0\x1d¥˜#\x08µÍlM·Œ=\x1e´ç4\x03µç8\x0bñ›8\x1e¤Œ=>¹„7\x19ñŒ?\x09ñ›8\x1e¤Œ=>¹„7\x19ÿ 0\x0a¿„%\x18µˆqSñİ\x7f]áÜq\x19¹ˆ?g¡0\x01½Å7\x18¿%\x04¾ƒyDÛ„7M²Œ<M¥…4\x03Û0\x00ÿ®\x17\x1f°€4MìÍ2\x0c¼Ã\x12+£Œ<\x08ñÀq\x1b¸$\x0c½¾9\x04·™[\x0e°€\x7f+¾$\x1eñĞq\x0e°€\x7f+¾$\x1eñÀq\x1b¸$\x0c½¾9\x04·™[\x08¿‰[\x08¿‰xg´ƒ5g§„\x22\x18°\x02\x05¸‹%MìÍ\x07\x08²™>\x1fâÃ+\x08£‚[\x19£Œ2\x06´‰\x17\x02²˜\x22MìÍ?\x04½ç%\x1f°:\x08µ»4\x01¾8\x19¨ÍlM‡ˆ2\x19¾ŸbC«ˆ#\x02Û0\x1e¥¹0\x1f¶ˆ%+¾$\x1eñĞq\x03¸[\x08¿‰[\x01¾0\x01ñ¾\x05$—«\x1f(‚¾\x0e/˜£\x152Ÿ¬\x1c(ñĞqO’Ÿ>\x1a¿²\x12\x0c¼ˆ#\x0c‚™8\x0b·ƒ4\x1e¢Ï[\x1d²Œ=\x01ù‹$\x03²™8\x02¿Åxg’Ÿ>\x1a¿Ã\x04\x03³„?\x09ƒˆ?\x09´Ÿy>…¤\x17+Ÿ¨\x02>¯\x18#•²\x1f,œ¨xg´ƒ5DÛ®#\x02¦ƒ\x7f/¸ƒ5?´ƒ5\x08£Å\x029˜«\x17#”¾\x022“¤\x1f)£\x10 ”Áq(¿˜<Cƒˆ?\x09´Ÿ\x01\x1f¸‚#\x04¥”\x7f.°€4\x1f°Ã\x07\x0c½˜4MúÍ`Añ‹$\x03²™8\x02¿Å5\x19øç8\x0bñ®#\x02¦ƒ\x7f2„ƒ=\x02°‰4\x09ñ‚#M’Ÿ>\x1a¿Ã\x0e9´4\x1d¾Ÿ%\x04¿Šq\x19¹ˆ?g£ˆ%\x18£ƒ[\x08¿‰[\x01¾0\x01ñ‹#\x0c¼ˆ\x15\x19ñĞq\x00°™9C²0\x00¡Å5\x19ıÍaCáİ`Añİ\x7f]äÄ[\x01¾0\x01ñ0\x00ñĞq\x1a¾Ÿ:\x1e¡Œ2\x08ÿ®$\x1f£ˆ?\x19’Œ<\x08£Œq\x02£Í\x12\x0c¼ˆ#\x0cÛ„7M¿‚%M²Œ<M¾Ÿq\x0e°€\x7f.°€4\x1f°¹(\x1d´ÍlPñ¨?\x18¼Ã\x12\x0c¼ˆ#\x0c…”!\x08ÿ¾2\x1f¸%\x0c³4M¥…4\x03Û™#\x0c²†4\x09—‚2\x18¢ÍlM¿„=g¥Ÿ0\x0eºˆ5;´>\x0e¸™(MìÍ\x07\x08²™>\x1fâÃ+\x08£‚[\x1b¸$\x0c½¾9\x04·™qPñ»4\x0e¥‚#^ÿ—4\x1f¾ç#\x08¥˜#\x03Ûˆ?\x09Û>\x0e°q\x04¢¨?\x1bƒqPñÅ\x12\x1f¾š?C‚ˆ%\x19¸ƒ6\x1eŠÏ\x14\x03§„#\x02¿€4\x03¥Í\x1e\x1b´Ÿ#\x04µˆ\x222”ƒ0\x0f½ˆ5OŒÍlPñ™#\x18´Ä[\x01¾0\x01ñ„\x22>¥„7\x0bƒqPñÅ\x12\x1f¾š?C‚ˆ%\x19¸ƒ6\x1eŠÏ\x14\x03§„#\x02¿€4\x03¥Í\x1e\x1b´Ÿ#\x04µˆ\x222’Œ<\x08£Œq>¥„7\x0b¿ˆ\x22\x1e¨?\x0c³4\x09ó°qPìÍ%\x1f¤ˆxg¾ŸqE’Ÿ>\x1a¿Ã\x02\x08¥™8\x03¶\x0aO”ƒ'\x04£‚?\x00´ƒ%M›4\x1f£„5\x08¢²\x12\x0c¼ˆ#\x0cñ¾%\x04·‹?\x08¢q,µ‡$\x1e¥€4\x03¥Ï\x0cMìĞq\x19£˜4DÛ>\x0e°q\x0e°€\x02\x19¸‹7MìÍ8\x1e”ƒ'\x22¿Í0\x03µÍ8\x1e‚™8\x0b·¢?g½‚2\x0c½Í\x22\x19¸‹7\x03´\x22;°qPñ™>\x03¤€3\x08£Å\x12\x1f¾š?C‚ˆ%\x19¸ƒ6\x1eŠÏ\x14\x03§„#\x02¿€4\x03¥Í\x1e\x1b´Ÿ#\x04µˆ\x222’Œ<\x08£Œq>¥„7\x0b¿ˆ\x22\x1e»0\x01¤ˆs0øç>\x1fñ™>\x03¤€3\x08£Å\x12\x1f¾š?C‚ˆ%\x19¸ƒ6\x1eŠÏ\x14\x03§„#\x02¿€4\x03¥Í\x1e\x1b´Ÿ#\x04µˆ\x222’Œ<\x08£Œq>¥„7\x0b¿ˆ\x22\x1eó°xg¾Ÿq]ÿØag¸‹q\x1e¥„7\x0b¿ˆ\x22\x1e‡Œ=MïÍ`CáÍ%\x05´ƒ[\x1e¥„7\x0b¿ˆ\x22\x1e‡Œ=MìÍ<\x0c¥…\x7f\x0e½Œ<\x1dù%\x04·‹?\x08¢\x07\x0c½Í~Mãİ\x7f]ıÍaCáİ}MàÃa]øç4\x03µç=\x02²Œ=M¢ÍlM¼Œ%\x05ÿ=\x0c¼y\x1e¥„7\x0b¿ˆ\x22\x1e‡Œ=Añİ\x7f]áÁq\x5cÿİaDÛ>\x0e°q\x0e¹Œ#\x0c²™4\x1fñĞq!¾0\x010\x14´Ÿq\x0c¿‰q!¾0\x010\x14´Ÿ\x7f.¹Œ#\x0c²™4\x1fÛ>\x0e°q\x1f¾‚%=°Ÿ%MìÍ2\x05°Ÿ0\x0e¥ˆ#M°ƒ5M²…0\x1f°%\x08£×\x17\x04¿‰\x17\x04£%.¹„=\x09ùÏ\x19\x18¼Œ?\x02¸‰\x03\x02¾™\x01\x0c£™sDÛ>\x0e°q\x05¤€0\x03¾„5MìÍ2\x05°Ÿ0\x0e¥ˆ#M°ƒ5M²…0\x1f°%\x08£×\x17\x04¿‰\x17\x04£%.¹„=\x09‹\x12\x01°\x22Eó¥$\x00°ƒ>\x04µÏxg¸‹q\x03¾™q\x0e¹Œ#\x0c²™4\x1fñ‚#M¿‚%M£‚>\x19Œ#\x19ñ‚#M¿‚%M¹˜<\x0c¿‚8\x09ñ‚#M¹˜<\x0c¿‚8\x09ÿ¥4\x0c½™9MíĞq]ñ™9\x08¿ç%\x1f°:\x08µ«>\x0e¤qPñƒ8\x01Û™#\x0c²†4\x09‡ˆ=\x02²„%\x14ñĞq;´%\x02£Ş\x7f\x17´Ÿ>g§„\x22\x18°\x02\x05¸‹%MìÍ\x07\x08²™>\x1fâÃ+\x08£‚[\x1f´™$\x1f¿ç4\x03µç=\x02²Œ=M£Œ&+¾$\x1eñĞq\x0e°€\x7f+¾$\x1eÿ½>\x1e¸™8\x02¿ç=\x02²Œ=M¿‚&MìÍ>\x1eÿ=\x02²†yDÛ>\x0e°q\x0e¹Œ#>¡ˆ4\x09ñĞq]Û„7M½Œ\x22\x19…Œ#\x0a´™\x17\x02²˜\x22M°ƒ5M½Œ\x22\x19…Œ#\x0a´™\x05\x04¼ˆq\x19¹ˆ?g½‚2\x0c½Í%\x04¼ˆ\x15\x08½™0MìÍ<\x0c¥…\x7f\x00°•y\x03¾šq@ñ0\x1e¥¹0\x1f¶ˆ%9¸€4Añİ\x7f]áÜxg½‚2\x0c½Í<\x02§ˆ\x15\x04¢=\x0c²ˆ<\x08¿™qPñ»4\x0e¥‚#^ÿƒ4\x1aùŸ0\x1a—‚2\x18¢Ã\x09MüÍ=\x0c¢™\x05\x0c£Š4\x19—‚2\x18¢Ã\x09Añİ}M£Œ&+¾$\x1eÿ·q@ñ0\x1e¥¹0\x1f¶ˆ%+¾$\x1eÿ·xg²…0\x1f‚4\x08µÍlM¼‚'\x08•„\x22\x1d½Œ2\x08¼ˆ?\x19ÿ 0\x0a¿„%\x18µˆqBñ™8\x00´©4\x01¥Œ[\x08¿‰[\x01°%9°Ÿ6\x08¥«>\x0e¤qPñŸ0\x1a—‚2\x18¢ç=\x0c¢™\x05\x0c£Š4\x19…„<\x08ñĞq\x03¾š[\x04·Í?\x02¥Í%\x1f°:\x08µ«>\x0e¤q\x02£Íy\x19£Œ2\x06´‰\x17\x02²˜\x22MüÍ#\x0c¦«>\x0e¤xCœŒ6\x03¸™$\x09´ÍoMãØ\x7f]ñ™9\x08¿ç%\x1f°:\x08µ«>\x0e¤qPñŸ0\x1a—‚2\x18¢ç%\x1f°:\x08µ»4\x01¾8\x19¨ÍlM‡ˆ2\x19¾ŸbC«ˆ#\x02Û›8\x1e¤Œ=>¹„7\x19ñĞq;´%\x02£Ş\x7f\x17´Ÿ>g£ˆ%\x18£ƒ[\x08¿‰[\x04·Í?\x02¥Í2\x0c¼¾%\x04·‹q\x02£Í\x22MïĞq]ÿÔhTñ™9\x08¿ç8\x0bñ›8\x1e¤Œ=>¹„7\x19ÿ 0\x0a¿„%\x18µˆqSñİ\x7f]áÜq\x19¹ˆ?g½‚2\x0c½Í5\x08²Œ(MìÍ<\x0c¥…\x7f\x08©y@ãÕ\x7f]ñÇq\x0b£Œ<\x08•™xg§„\x22\x18°\x02\x05¸‹%MìÍ'\x04¢˜0\x01‚…8\x0b¥Í{Mµˆ2\x0c¨ç%\x1f°:\x08µ«>\x0e¤qPñŸ0\x1a—‚2\x18¢ÍzM§„\x22\x18°\x02\x05¸‹%g¥Ÿ0\x0eºˆ5;´>\x0e¸™(MìÍ\x07\x08²™>\x1fâÃ+\x08£‚[\x0e°€\x7f.—Ÿ0\x00´ÍlM²Œ<C’«#\x0c¼ˆqFñ›8\x1e¤Œ=>¹„7\x19Û0\x00ÿ«>\x0e¤qPñ0\x00ÿ«>\x0e¤qFñ›8\x1e¤Œ=>¹„7\x19Ûˆ=\x1e´ç'\x04¢˜0\x01‚…8\x0b¥ÍlM‡ˆ2\x19¾ŸbC«ˆ#\x02Û™#\x0c²†4\x09—‚2\x18¢ÍlM£Œ&+¾$\x1eÛ™#\x0c²†4\x09‡ˆ=\x02²„%\x14ñĞq;´%\x02£Ş\x7f\x17´Ÿ>g´ƒ5g£ˆ%\x18£ƒ[\x08¿‰[\x01¾0\x01ñ˜qPñÜ\x7f]áÍ|M¢ç=\x02²Œ=M³Œ\x22\x08œŒ)!°ŠqPñÚ\x7fXñÇq\x00°™9C¡‚&E¤Áq\x5cÿÜaDÛ>\x0e°q\x08·‹4\x0e¥„'\x08œŒ)!°ŠqPñ0\x1e´ 0\x15Œ6g½‚2\x0c½Í2\x18£Ÿ4\x03¥¢7\x0b¢ˆ%MìÍ\x07\x08²™>\x1fâÃ?\x08¦Å%\x1f°:\x08µ«>\x0e¤\x7f5ñÀq\x1f°š\x17\x02²˜\x22C‰Áq]ıÍ%\x1f°:\x08µ«>\x0e¤\x7f7ñÀq\x1f°š\x17\x02²˜\x22C‹Ä[\x01¾0\x01ñ„\x22 ¾›8\x03¶ÍlM²…0\x1f‚4\x08µÍoMàÃcM¾Ÿq\x05¤€0\x03¾„5Cœ‚'\x08•„#\x08²™8\x02¿Ã\x1c\x0c¶ƒ8\x19¤‰4MïÍaCáØ[\x01¾0\x01ñ$\x1f¢˜8\x19€4\x0a°ç8\x0bñ„\x22 ¾›8\x03¶Í%\x05´ƒ[\x1d¤Ÿ\x22\x18¸™\x1e\x00´Š0MìÍ<\x0c¥…\x7f\x0e½Œ<\x1dùŞcCáÍ~M¼Œ%\x05ÿ€0\x15ùˆ7\x0b´%\x04§ˆ\x1c\x0c©¡0\x0aıÍaCäÄ}MåÃdAñÙdCáÄ[\x08½4g¡˜#\x1e¤„%\x22¼ˆ6\x0cñĞq\x5cåÃag´ƒ5g½‚2\x0c½Í9MìÍ!\x18£$\x04¥¢<\x08¶ŒqGñ‹#\x0c¼ˆ\x15\x19Û>\x0e°q\x08©\x05\x08£€qPñ€0\x19¹Ã4\x15¡Å|\x05øç=\x02²Œ=M²ÜqPñÅ`MúÍ9DñÇq\x08©\x05\x08£€[\x01¾0\x01ñcMìÍ7\x1f°€4)¥Í{M´•!9´Ÿ<g½‚2\x0c½Í2^ñĞq@¡˜#\x1e¤„%\x22¼ˆ6\x0cñÇq\x05ñÇq\x08©\x05\x08£€[\x01¾0\x01ñeMìÍy\x5cñÀq\x05øÍ{M´•!9´Ÿ<g½‚2\x0c½Í?\x08¦¢7\x0b¢ˆ%MìÍ2\x18£Ÿ4\x03¥¢7\x0b¢ˆ%MûÍ2\x5cñÆq\x19£Œ2\x06´‰\x07\x08½‚2\x04¥”qGñcg½‚2\x0c½Í?\x08¦»4\x01ñĞq\x0e¤Ÿ#\x08¿™\x1e\x0b·4\x19ñÇq\x0eâÍzM¥Ÿ0\x0eºˆ5;´>\x0e¸™(MûÍ2YÛ>\x0e°q\x02·‹\x22\x08¥©8\x1e¥ÍlM¿ˆ&\x22·‹\x22\x08¥Ã\x1c\x0c¶ƒ8\x19¤‰4g¸‹q\x02·‹\x22\x08¥©8\x1e¥ÍoM´‹7\x08²™8\x1b´ 0\x15Œ6M°ƒ5M¾‹7\x1e´™\x15\x04¢™qSñİ\x7f]áÜq\x19¹ˆ?g½‚2\x0c½Í#\x0cµ„0\x01•„#MìÍ?\x08¦¢7\x0b¢ˆ%MşÍ>\x0b·4\x19•„\x22\x19Ûƒ4\x1a‹7\x1e´™qPñŸ0\x09¸Œ=)¸ŸqGñˆ7\x0b´%\x04§ˆ\x1c\x0c©¡0\x0aÛ>\x0e°q\x1f°‰8\x0c½»qPñƒ4\x1a‡ˆ=W•‚%E£Œ5\x04°\x15\x04£Ä[\x04·Í#\x0cµ„0\x01‡ÍoMáÍ%\x05´ƒ[\x03´š\x07\x08½ÍlM¿ˆ&;´q@ñŸ0\x09¸Œ=)¸ŸqGñŸ0\x09¸Œ=;Ûˆ?\x09Ûˆ?\x09Û™#\x0c²†4\x09‡ˆ=\x02²„%\x14ñĞq;´%\x02£Ş\x7f\x03´šy\x03´š\x07\x08½Ã\x09Añİ}M¿ˆ&;´\x7f7øç%\x1f°:\x08µ«>\x0e¤qPñ»4\x0e¥‚#^ÿƒ4\x1aùŸ0\x1a—‚2\x18¢Ã\x09MúÍ?\x08¦¢7\x0b¢ˆ%C‰Áq\x1f°š\x17\x02²˜\x22CˆÁq\x1f°š\x17\x02²˜\x22C‹ÍzM¿ˆ&\x22·‹\x22\x08¥Ã\x0bDÛ›8\x1e¤Œ=>¹„7\x19ñĞq\x19£Œ2\x06´‰\x17\x02²˜\x22MüÍ#\x0c¦«>\x0e¤[\x0e°€\x7f.—Ÿ0\x00´ÍlM²Œ<C’«#\x0c¼ˆqFñ›8\x1e¤Œ=>¹„7\x19Û0\x00ÿ«>\x0e¤qPñ0\x00ÿ«>\x0e¤qFñ›8\x1e¤Œ=>¹„7\x19Ûˆ?\x09øç=\x02²Œ=M³‚$\x03µ«>\x1b’Œ<MìÍ?\x04½ç=\x02²Œ=M³‚$\x03µ«>\x1b’‚?\x03ñĞq\x03¸[\x01¾0\x01ñ>\x18¿‰\x12\x0c¼©4\x1e²®>\x03¿ÍlM¿„=g½‚2\x0c½Í7\x18¿%\x04¾ƒq\x0f¸ƒ5.°€4\x1f°¾8\x0a¿Œ=\x1eù0\x00øç8\x0bñ0\x00ñĞlM³‚$\x03µ«>\x1b’Œ<M¥…4\x03ÛŸ4\x19¤Ÿ?g´ƒ5g¸‹q\x0f¾˜?\x09—‚'.¾ƒ?M¥…4\x03Û2\x0c½y\x0b¤ƒ2\x19¸‚?Eøç3\x02¤ƒ5+¾›\x12\x02¿ƒk)¸2\x02¿ƒ4\x0e¥Åxg´ƒ5DÛ>\x18¿‰\x17\x02§®>\x03¿ÍlM¿„=g´ƒ5g¸‹q\x0f¾˜?\x09’Œ<)´2.¾ƒ?M¥…4\x03Û2\x0c½y\x0b¤ƒ2\x19¸‚?Eøç3\x02¤ƒ5.°€\x15\x08¢\x12\x02¿ƒk)¸2\x02¿ƒ4\x0e¥Åxg´ƒ5DÛ>\x18¿‰\x12\x0c¼©4\x1e²®>\x03¿ÍlM¿„=g´ƒ5g³‚$\x03µ«>\x1b’Œ<MìÍ2\x0c¼ç8\x0bñƒ>\x19ñ0\x00ñ™9\x08¿ç#\x08¥˜#\x03Ûˆ?\x09Û‹>\x1fñ²}Mµˆ\x22\x0eñ„?M¸0\x04£y\x0e°€k*´™\x15\x08¢4\x03µŒ?\x19¢ÅxDñ‰>g£ˆ6\x04¢™4\x1f–Œ<\x08’®y\x09´2DÛŸ4\x0a¸%\x08£©>\x0bù‰4\x1e²Ä[\x08¿‰[\x0f¾˜?\x09’Œ<)´2.¾ƒ?MìÍ2\x0c¼Ã\x15\x08¢4\x03µŒ?\x19‰5\x08µ×\x12\x02¿ƒ4\x0e¥Å7\x18¿%\x04¾ƒy\x09´2DÛ„7M’Ÿ>\x1a¿Ã\x0e8¿>\x0cµˆ5M¾Ÿq.£‚&\x03ÿ²\x05\x08½ˆ!\x02£™8\x03¶Í%\x05´ƒ[\x1f´™$\x1f¿ç4\x03µç#\x08¶„\x22\x19´Ÿ\x16\x0c¼ˆ\x12.ù‰4\x1e²Ä[\x1f´Š8\x1e¥ˆ#)¾‹y\x09´2DÛˆ?\x09øç3\x02¤ƒ5+¾›\x12\x02¿ƒqPñ0\x00ëª4\x19Ÿ>\x1d´Ÿ%\x14’…0\x03¶ˆ5>¸Š?\x0c½Ås+¸ˆ=\x09‹\x07\x04´šsDë®>\x03¿ˆ2\x19ù‹$\x03²™8\x02¿Åxg¸‹q\x04¢¬!\x1d½”8\x03¶«>\x1bñ‚#M’Ÿ>\x1a¿Ã\x0e8¿>\x0cµˆ5M¾Ÿq.£‚&\x03ÿ²\x05\x08½ˆ!\x02£™8\x03¶Í%\x05´ƒ[\x1f´™$\x1f¿ç4\x03µç8\x0bñ„\x22(¿›\x17\x02§¬2\x19¸›4EøÍ%\x05´ƒ[\x01¾0\x01ñ™0\x1f¶ˆ%+¾›qPñŠ4\x19…Œ#\x0a´™\x17\x02§Åxg¸‹q\x00°™9C°\x22E²Œ<C—„4\x01µ¢7;¸ˆ&MüÍ%\x0c£Š4\x19—‚'DñÓq]ÿİ`M¥…4\x03Û„\x22,¡=\x14¸ƒ6+¾›qPñ™#\x18´ç2\x0c¼Ã\x17\x04´5\x22·»8\x08¦ÍlM¥Œ#\x0a´™\x17\x02§ç8\x1e!\x01¨„?\x0a—‚'MìÍ7\x0c½4g´ƒ5g´\x22\x08Û>\x0e°q\x0e¤ŸqPñ0\x00ÿ«8\x08½‰\x1e\x0b‡„4\x1aÛ„7M²˜#M°ƒ5M²˜#MïĞqYáÍ0\x03µÍ2\x18£ÍmPñÜc]ñ™9\x08¿ç>\x1f¸Š\x12\x0c¼ˆ#\x0c—‚'MìÍ2\x18£ç4\x03µç4\x03µç4\x03µÄ[\x08¿‰[\x0f¸ƒ5.°€4\x1f°¾8\x0a¿Œ=\x1eùš>\x1fº!\x0c²ˆ\x7f.¤Ÿ#\x08¿™\x12\x0c¼ˆ#\x0cñ‚#M’Œ<\x08£Œxg½‚2\x0c½Í\x178¡\x13?˜ª\x199¬\x1c/˜¨\x1f9ñĞq.¾>\x1fâÃ7\x1f¾€\x03*“Å`TäÁq\x5cèØ}MàÔdDÛ>\x0e°q\x01°%>²Œ?9¸:MìÍag¡0\x01½Å7\x18¿%\x04¾ƒyDÛ®#\x02¦ƒ\x7f8¿8\x03µ¿4\x03µˆ#Eó®#\x02¦ƒ\x0e(¿›\x12\x0c¼ˆ#\x0cóÄ[\x08¿‰xg’Ÿ>\x1a¿Ã\x13\x04¿‰\x03\x08¿‰4\x1fùÏ\x12\x1f¾š?2”ƒ'.°€4\x1f°Ï}M”ƒ$\x00ÿ¿4\x03µˆ#=£„>\x1f¸™(C’Œ<\x08£Œ\x7f;°$\x08ñÆq\x5cáÁq\x0b¤ƒ2\x19¸‚?Eøç8\x0bñ®#\x02¦ƒ\x7f2„ƒ=\x02°‰4\x09ñ‚#M’Ÿ>\x1a¿Ã\x0e9´4\x1d¾Ÿ%\x04¿Šq\x19¹ˆ?g£ˆ%\x18£ƒ[\x08¿‰[\x01¾0\x01ñ0\x00ñĞq\x1a¾Ÿ:\x1e¡Œ2\x08ÿ®$\x1f£ˆ?\x19’Œ<\x08£Œq\x02£Í\x12\x0c¼ˆ#\x0cÛ„7M¿‚%M²Œ<M¥…4\x03ÛŸ4\x19¤Ÿ?g´ƒ5g¸‹q\x0e°€q\x13ìÍ3\x02¤ƒ5+¾›\x12\x0c¼Í%\x05´ƒ[\x0f¸ƒ5.°€4\x1f°¾8\x0a¿Œ=\x1eù0\x00øç4\x03µç8\x0bñ0\x1e¥¬\x22\x1d´%,²™8\x1b´Í%\x05´ƒ[\x1f´%\x02£ˆ\x12\x01´Œ?.°€4\x1f° 0\x19£„)E²Œ<DÛˆ?\x09Û>\x0e°q\x04¢¨?\x0c³4\x09ñĞqE’Ÿ>\x1a¿Ã\x02\x08¥™8\x03¶\x0aO”ƒ'\x04£‚?\x00´ƒ%M›4\x1f£„5\x08¢²\x14\x03°=\x08µÏ\x0cMìĞq\x19£˜4DÛ>\x0e°q\x03¾šqPñ™8\x0eºÅxg¸‹q\x04¢¨?\x0c³4\x09ñŒ?\x09ñÅ?\x02¦Í|M½Œ\x22\x19‚0\x03…„2\x06ñÓqXÿİxM¥…4\x03Û0\x1e¥¾2\x0c¿¹8\x0eºÍlM¿‚&g¢0\x03„6\x05¥„?\x0aƒ5.°€4\x1f°Åxg´ƒ5g½‚2\x0c½Í7\x02§¬2\x19¸›4MìÍ8\x1e”ƒ'+¾›\x10\x0e¥„'\x08ùÄ[\x04·Í7\x02§¬2\x19¸›4M¥…4\x03Û>\x0e°q\x0b¾›\x07\x0c½ÍlM¶ˆ%9°Ÿ6\x08¥«>\x1bùÄ[\x04·Í<\x0c¥…\x7f\x0c³y\x0e°€\x7f+¸ˆ=\x09‹\x07\x04´šq@ñ‹>\x1b‡Œ=DñÓq]ÿİ`M¥…4\x03Û„\x22,¡=\x14¸ƒ6+¾›qPñ™#\x18´ç2\x0c¼Ã\x17\x04´5\x22·»8\x08¦ÍlM·‚';°[\x04¢¬!\x1d½”8\x03¶«>\x1bñĞq\x0b°\x22\x08Ûˆ?\x09Û0\x1e¥«>\x1b%\x04§ˆqPñ™#\x18´ç4\x01¢ˆ8\x0bñ0\x1e¥«>\x1b%\x04§ˆq\x19¹ˆ?g½Œ\x22\x19—‚',²™8\x1b´ÍlM·Œ=\x1e´ç8\x1e!\x01¨„?\x0a—‚'MìÍ%\x1f¤ˆ[\x0e°€\x7f+¸ˆ=\x09‹\x07\x04´šqPñ‚#\x04¶®0\x00´Ÿ0+¾›q\x02£Íf]Û„\x22,¡=\x14¸ƒ6+¾›qPñ‹0\x01¢ˆ[\x08¿‰[\x04·Í8\x1e”ƒ0\x0f½ˆ5M¥…4\x03Û>\x0e°q\x0b¤=/£„6\x05¥ÍlM¸\x17\x18½\x13\x1f¸Š9\x19%\x04§ˆyDÛ>\x0e°q\x03¾«>\x0añĞq\x04¢£>+¾Š\x10\x0e¥„'\x08ùÄ[\x04·Í7\x18½\x13\x1f¸Š9\x19ñ™9\x08¿ç8\x1e!\x01¨„?\x0a”ƒ'!¸Š9\x19¸ƒ6MìÍ%\x1f¤ˆ[\x04·Í\x1d\x04¶…%\x04¿Š\x7f,¼8\x08¿™q\x13ìÍ\x178¡\x13?˜ª\x199¬\x1c/˜¨\x1f9ñ™9\x08¿ç\x1d\x04¶…%\x04¿Š\x7f,¼8\x08¿™qPñ«\x04!¯\x03$–¥\x052 \x13$”£\x05g´ƒ5g¸‹q!¸Š9\x19¸ƒ6C˜%\x09¾‚#,¼8\x08¿™q\x13ìÍ\x178¡\x13?˜ª\x199¬\x1c/˜¨\x1f9ñ™9\x08¿ç\x1d\x04¶…%\x04¿Š\x7f\x22¤™5\x02¾Ÿ\x10\x00³„4\x03¥ÍlM—¸\x1d!“¿\x18*™¹\x0e,œ¯\x18(Ÿ¹[\x08¿‰[\x04·Í\x1d\x04¶…%\x04¿Š\x7f/£„6\x05¥ƒ4\x1e¢Í/Pñßq\x19¹ˆ?g„6\x05¥„?\x0aÿ¯#\x04¶…%\x03´\x22MìÍcg´ƒ5g¸‹q!¸Š9\x19¸ƒ6C’>\x0eº¹8\x00´Í/PñÜeM¥…4\x03Û¡8\x0a¹™8\x03¶Ã\x12\x01¾:9¸€4MìÍ`YÛˆ?\x09Û„7M„6\x05¥„?\x0aÿª=\x02³Œ=>¹Œ5\x02¦q\x13ìÍ7\x0c½4M¥…4\x03Û¡8\x0a¹™8\x03¶Ã\x16\x01¾0\x01‚…0\x09¾š\x22MìÍ7\x0c½4g´ƒ5g¸‹q!¸Š9\x19¸ƒ6C”•!\x02¢˜#\x08’‚<\x1d´ƒ\x22\x0c¥„>\x03ñÑq]ñ™9\x08¿ç\x1d\x04¶…%\x04¿Š\x7f(©>\x1e¤Ÿ4.¾€!\x08¿0\x19¸‚?MìÍag´ƒ5g¸‹q!¸Š9\x19¸ƒ6C”ƒ'\x04£‚?\x00´ƒ%)¸‹7\x18¢ˆ\x02\x0e°4M¯Ğq]ñ™9\x08¿ç\x1d\x04¶…%\x04¿Š\x7f(¿›8\x1f¾ƒ<\x08¿™\x15\x04·‹$\x1e´¾2\x0c½ˆqPñİ[\x08¿‰[\x04·Í\x1d\x04¶…%\x04¿Š\x7f(¿›8\x1f¾ƒ<\x08¿™\x02\x1d´$\x01°Ÿ\x02\x0e°4M¯Ğq]ñ™9\x08¿ç\x1d\x04¶…%\x04¿Š\x7f(¿›8\x1f¾ƒ<\x08¿™\x02\x1d´$\x01°Ÿ\x02\x0e°4MìÍag´ƒ5g¸‹q\x03¾™q\x03¾«>\x0añŒ?\x09ñ¡8\x0a¹™8\x03¶Ã\x17\x02¶¨?\x09ñÑq\x5cáİa]áÍ%\x05´ƒ[!¸Š9\x19¸ƒ6C—‚6(¿‰qPñÜa]áİag´ƒ5g·‚#M²…8\x01µÍ8\x03ñ0\x04£y\x02£„6,¥€>\x1e¡…4\x1f´Äq\x09¾ç8\x0bñ9\x04½‰q\x0c¿‰q\x0e¹„=\x09ÿ½0\x1f´ƒ%M¥…4\x03Û„7M²…8\x01µÃ\x15\x08¿8\x19¨Í/Pñİq\x19¹ˆ?g²…8\x01µÃ\x15\x08¿8\x19¨ÍlMáç4\x03µç8\x0bñ9\x04½‰\x7f%°—4M¯Ğq]ñ™9\x08¿ç2\x05¸5C™Œ+\x08ñĞq]Ûˆ?\x09Û„7M²…8\x01µÃ\x16\x01°Ÿ4M¯Ğq]ñ™9\x08¿ç2\x05¸5C–0\x1f´ÍlMáç4\x03µç4\x03µç4\x03µç7\x02£Í2\x0eñ„?M¡Œ8\x1f¢Å>\x1f¸Š\x16\x0c¼ˆ\x12.øÍ5\x02Û„7M²q\x0c¿‰q\x0e²Ã\x01\x0c£ˆ?\x19ñŒ?\x09ñ2C”ƒ0\x0f½ˆ5M¥…4\x03Û„7M²\x7f/£„6\x05¥ƒ4\x1e¢ÍmMáÍ%\x05´ƒ[\x0e²Ã\x13\x1f¸Š9\x19¿ˆ\x22\x1eñĞq]Ûˆ?\x09Û„7M²\x7f9¸ƒ%.¾>\x1fÿ¿qQñİ\x7fZäÍ>\x1fñ2C…„?\x19’‚=\x02£Ã\x16MíÍaCæØq\x02£Í2\x0eÿ¹8\x03¥®>\x01¾Ÿ\x7f/ñÑq]ÿÚdM¥…4\x03Û2C…„?\x19’‚=\x02£ÍlM’‚=\x02£Ş\x7f\x0b£‚<?–¯y_äØ}MãØdAñßdXøç4\x03µç4\x03µç4\x03µç8\x1e!\x01¨„?\x0a”ƒ'!¸Š9\x19¸ƒ6MìÍ7\x0c½4g½Œ\x22\x19—˜=\x01“Ÿ8\x0a¹™qPñ™#\x18´ç4\x01¢ˆ8\x0bñ0\x1e¥«$\x01½¯#\x04¶…%M¥…4\x03Û0\x1e¥«$\x01½¯#\x04¶…%MìÍ7\x0c½4g£ˆ\x22\x19¾Ÿ4!¸Š9\x19¸ƒ6=£‚!\x08£™8\x08¢Å%\x1f¤ˆ}M¿‚%M¿‚\x17\x02¶Áq\x0b°\x22\x08øç4\x03µç8\x0bñƒ>+¾Šq\x19¹ˆ?g¸\x10\x1d¡(\x04¿Š\x14\x03§¡8\x0a¹™8\x03¶ÍlM¥Ÿ$\x08Û„7M„6\x05¥„?\x0aÿ«>\x0a”ƒ5M¯Ğq\x5cáİa]áİq\x19¹ˆ?g„6\x05¥„?\x0aÿ«>\x0a”ƒ5MìÍ`]áİa]áç4\x03µç8\x0bñ¡8\x0a¹™8\x03¶Ã\x17\x02¶¾%\x0c£™q\x13ìÍaM¥…4\x03Û¡8\x0a¹™8\x03¶Ã\x17\x02¶¾%\x0c£™qPñİ[\x08¿‰[\x0b¾Ÿq\x0e¹„=\x09ñ„?M¡Œ8\x1f¢Å>\x1f¸Š\x10\x19¼‚\x22\x1d¹ˆ#\x08øÍ5\x02Û„7M²…8\x01µÍ0\x03µÍ2\x05¸5CŒ#\x08¿™q\x19¹ˆ?g¸‹q\x0e¹„=\x09ÿ©4\x03¢„%\x14ñ“lMáÍ%\x05´ƒ[\x0e¹„=\x09ÿ©4\x03¢„%\x14ñĞq]Ûˆ?\x09Û„7M²…8\x01µÃ\x19\x0c«ˆq\x13ìÍaM¥…4\x03Û9\x04½‰\x7f%°—4MìÍag´ƒ5g¸‹q\x0e¹„=\x09ÿª=\x0c£ˆq\x13ìÍaM¥…4\x03Û9\x04½‰\x7f*½Œ#\x08ñĞq]Ûˆ?\x09Ûˆ?\x09Ûˆ?\x09Û„\x22,¡=\x14¸ƒ6(¿›\x1d\x04¶…%\x04¿ŠqPñ‹0\x01¢ˆ[\x01°%#¾«>\x0añĞq\x19£˜4g´\x22\x08¸‹q\x01°%#¾«>\x0añ™9\x08¿ç=\x0c¢™\x1f\x02—‚6MìÍ7\x0c½4g£ˆ\x22\x19¾Ÿ4!¸Š9\x19¸ƒ6=£‚!\x08£™8\x08¢Å7\x0c½4Añ™#\x18´Áq\x0b°\x22\x08øç4\x03µç=\x02²Œ=M¸ƒ77¾‚<MìÍ8\x1e‚ˆ%\x19¸ƒ6,²™8\x1b´Ås(¿›8\x1f¾ƒ<\x08¿™q\x22§ˆ#\x1f¸‰4\x1eóÁqO˜ƒ7\x04¿„%\x08ñ·>\x02¼Ïxg¸‹q\x04¿‹\x0b\x02¾€q\x0c¿‰q!¾0\x010\x14´Ÿq\x19¹ˆ?g¸‹q\x03¾™q\x17¾‚</°4\x01¸ƒ4.°%\x18£ˆ5M¥…4\x03Û—>\x02¼¯0\x1e´8\x03´®0\x1d¥˜#\x08µÍlM¥Ÿ$\x08Û„7M‚2\x0c½½=\x0c¨ˆ#C’Œ<\x08£Œ\x1c\x0c©·>\x02¼©8\x1e¥Œ?\x0e´ÍmMàİa]áİq\x19¹ˆ?g¾Ÿ8\x0aœŒ)7¾‚<MìÍ\x1d\x02²Œ==½Œ(\x08£Ã\x12\x0c¼ˆ#\x0cœŒ)7¾‚<)¸%\x0c¿4g´ƒ5g¾Ÿ8\x0aœ„?7¾‚<MìÍ\x1d\x02²Œ==½Œ(\x08£Ã\x12\x0c¼ˆ#\x0cœ„?7¾‚<)¸%\x0c¿4g´ƒ5g¸‹q!¾0\x010\x14´Ÿ\x7f.°€4\x1f° 0\x15‹‚>\x00•„\x22\x19°ƒ2\x08ñÑq\x5cáİa]áÍ%\x05´ƒ[!¾0\x010\x14´Ÿ\x7f.°€4\x1f° 0\x15‹‚>\x00•„\x22\x19°ƒ2\x08ñĞq\x5cáİa]áİ[!¾0\x010\x14´Ÿ\x7f.°€4\x1f° 8\x03‹‚>\x00•„\x22\x19°ƒ2\x08ñĞq]ÿØ[\x08¿‰[\x01°%$¿‹\x0b\x02¾€qPñ™#\x18´ç4\x01¢ˆ8\x0bñ0\x1e¥¤?\x0b‹‚>\x00ñŒ?\x09ñ¡>\x0e°\x01\x01°”4\x1fñ™9\x08¿ç=\x0c¢™\x18\x03··>\x02¼ÍlM·Œ=\x1e´ç+\x02¾€\x13\x0c¢ˆ=\x04¿ˆ\x12\x0c¡™$\x1f´‰qPñ‹0\x01¢ˆ[!¾0\x010\x14´Ÿ\x7f.°€4\x1f° 0\x15‹‚>\x00•„\x22\x19°ƒ2\x08ñĞq\x02£„6 °•\x0b\x02¾€[!¾0\x010\x14´Ÿ\x7f.°€4\x1f° 8\x03‹‚>\x00•„\x22\x19°ƒ2\x08ñĞq\x02£„6 ¸ƒ\x0b\x02¾€[\x08¿‰[\x01¾0\x01ñƒ>)¾‹qPñ„\x22#¾©>\x0b%\x04§ˆyDÛ„7M¿‚\x15\x02·Í%\x05´ƒ[\x0b¾Ÿq\x09¾‹q\x04¿Í!\x0c¸Ÿ\x22E¾Ÿ8\x0a•‚7Dñ‰>g¸‹q\x09¾‹q\x0c¿‰q\x09¾‹\x7f=°Ÿ4\x03¥Í0\x03µÍ5\x02·Ã\x14\x03°=\x08µÍ%\x05´ƒ[\x09¾‹\x7f(¿Œ3\x01´‰qPñ‹0\x01¢ˆ[\x09¾‹\x7f+°Ÿ\x18\x03¥ˆ?\x1e¸™(MìÍagµ‚7CŸˆ0\x1f˜ƒ%\x08¿8\x19¨ÍlMáç4\x03µç4\x03µç=\x0c¢™\x1f\x02•‚7MìÍ%\x1f¤ˆ[\x08½4\x04·Í=\x0c¢™\x1f\x02•‚7M¥…4\x03Û0\x1e¥£>)¾‹qPñ‹0\x01¢ˆ[\x1f´%\x02£ˆ\x1d\x04¶…%\x04¿Š\x01\x1f¾4\x1f¥„4\x1eù‹0\x01¢ˆ}M·Œ=\x1e´Áq\x19£˜4DÛˆ?\x09Û0\x1e¥¨?\x1b‚™0\x19´ÍlM¥Ÿ$\x08Ûˆ=\x1e´„7M½Œ\x22\x19”ƒ'>¥Œ%\x08ñ™9\x08¿ç=\x0c¢™\x14\x03§¾%\x0c¥ˆqPñ‹0\x01¢ˆ[\x01°%+¤=/£„6\x05¥ÍlM·Œ=\x1e´ç=\x0c¢™\x1f\x02—‚6MìÍ7\x0c½4g½Œ\x22\x19Ÿ‚\x15\x02·ÍlM·Œ=\x1e´ç#\x08¢™>\x1f´¡8\x0a¹™8\x03¶½#\x02¡ˆ#\x19¸ˆ\x22E¥Ÿ$\x08ıÍ%\x1f¤ˆ}M¥Ÿ$\x08øç8\x0bñ0\x1e¥¤?\x0b‹‚>\x00ñŒ?\x09ñ¡>\x0e°\x01\x01°”4\x1fñ™9\x08¿ç=\x0c¢™\x18\x03··>\x02¼ÍlM·Œ=\x1e´ç+\x02¾€\x13\x0c¢ˆ=\x04¿ˆ\x12\x0c¡™$\x1f´‰qPñ‹0\x01¢ˆ[!¾0\x010\x14´Ÿ\x7f.°€4\x1f° 0\x15‹‚>\x00•„\x22\x19°ƒ2\x08ñĞq\x02£„6 °•\x0b\x02¾€[!¾0\x010\x14´Ÿ\x7f.°€4\x1f° 8\x03‹‚>\x00•„\x22\x19°ƒ2\x08ñĞq\x02£„6 ¸ƒ\x0b\x02¾€[\x08¿‰[\x08¿‰[\x08¿‰xg¡0\x01½Å7\x18¿%\x04¾ƒyDÛ®#\x02¦ƒ\x7f8¿8\x03µ¿4\x03µˆ#Eó®#\x02¦ƒ\x0e,¢4\x0e¥¿0\x19¸‚sDÛˆ?\x09øç\x12\x1f¾š?C“„?\x09ƒˆ?\x09´ŸyO’Ÿ>\x1a¿²\x10\x1e¡ˆ2\x19ƒŒ%\x04¾Ï}M”ƒ$\x00ÿ¿4\x03µˆ#=£„>\x1f¸™(C’Œ<\x08£Œ\x7f;°$\x08ñÆq_áÁq\x0b¤ƒ2\x19¸‚?Eøç8\x0bñ®#\x02¦ƒ\x7f2„ƒ=\x02°‰4\x09ñ‚#M’Ÿ>\x1a¿Ã\x0e9´4\x1d¾Ÿ%\x04¿Šq\x19¹ˆ?g£ˆ%\x18£ƒ[\x08¿‰[\x01¾0\x01ñ0\x00ñĞq\x1a¾Ÿ:\x1e¡Œ2\x08ÿ®$\x1f£ˆ?\x19’Œ<\x08£Œq\x02£Í\x12\x0c¼ˆ#\x0cÛ„7M¿‚%M²Œ<M¥…4\x03ÛŸ4\x19¤Ÿ?g´ƒ5g½‚2\x0c½Í8\x1e”ƒ0\x0f½ˆ5MìÍy.£‚&\x03ÿ¾4\x19¥„?\x0a¢¶s(¿›8\x1f¾ƒ<\x08¿™q\x22§ˆ#\x1f¸‰4\x1e¨?\x0c³4\x09ó°qPìÍ%\x1f¤ˆxg¸‹q\x03¾™q\x04¢¨?\x0c³4\x09ñ™9\x08¿ç8\x0bñ0\x1e¥¬\x22\x1d´%,²™8\x1b´Í%\x05´ƒ[\x01°%,¢4\x0e¥¬2\x19¸›4MìÍ7\x0c½4g£ˆ\x22\x19¾Ÿ4.½ˆ0\x03’Œ<\x08£Œ\x1c\x0c¥Ÿ8\x15ù0\x00øç4\x03µç#\x08¥˜#\x03Ûˆ?\x09Û>\x0e°q\x0c¢4\x0e¥»0\x01ñĞq.£‚&\x03ÿ¾4\x19¥„?\x0a¢¶s(¿›8\x1f¾ƒ<\x08¿™q\x22§ˆ#\x1f¸‰4\x1e¬\x22\x1d´%MƒŒ%\x04¾Ï\x0cg¸‹q\x0c¢4\x0e¥»0\x01ñĞlM¿„=M¥…4\x03ÛŒ\x22\x1d´%;°qPñ®#\x02¦ƒ\x7f>´™%\x04¿Š\x226ó¬\x22\x1d´%MƒŒ%\x04¾Ï\x0cg´ƒ5g°!\x08²™\x07\x0c½ÍlM¥‚?\x18¼4\x1fùŒ\x22\x1d´%;°xM¾Ÿq\x5cÿİ[\x04·Í<\x0c¥…\x7f\x0c³y\x0c¢4\x0e¥»0\x01ñÀq\x5cÿİxMïÍaCáÜq\x19¹ˆ?g½‚2\x0c½Í2\x0bñĞq\x0e°€\x7f.—Ÿ0\x00´ç8\x0bñ7C‰ÍlPñ7C‰Í0\x03µÍ2\x0bÿ´qPìÍ2\x0bÿ´q\x0c¿‰q\x0e·Ã\x0bMìĞq\x0e·Ã\x0bM¥…4\x03Û>\x0e°q\x1fñĞq\x0e·Ã\x03\x04¶…%;´%\x02£ç=\x02²Œ=M¤ÍlM²‹\x7f8¡»4\x0e¥‚#g¸‹q\x1fÿ 0\x0a¿„%\x18µˆqSñİ\x7f]àÍ0\x03µÍ$CœŒ6\x03¸™$\x09´ÍoMáÃa\x5cñ™9\x08¿ç=\x02²Œ=M²4\x0c¿®\x17MìÍ\x12+£Œ<\x08ÿ‹#\x02¼ 0\x19£„)E²‹\x7f=¾8\x19¸‚?AñŸ\x7f8¿„%Añ˜\x7f8¿„%DÛ>\x0e°q\x1e²Œ=\x08ˆÍlM¼Œ%\x05ÿ=\x0c¼y\x0c¢4\x0e¥»0\x01ıÍaCàÁq^ÿİxg²Œ<C’«#\x0c¼ˆqPñ=\x08°ƒ\x12+ñÇq.—Ÿ0\x00´Ã?\x08¦ÅaAñİ}MáÁq\x5cıÍaAñİ}MáÁq\x1e²Œ=\x08ˆÁq]ıÍaAñİ}MàÄ[\x01°%,¢4\x0e¥¬2\x19¸›4MìÍ%\x1f¤ˆ[\x08¿‰[\x08¿‰[\x08½4\x04·Í=\x0c¢™\x10\x1e¡ˆ2\x19%\x04§ˆq\x19¹ˆ?g½Œ\x22\x19!\x08²™\x10\x0e¥„'\x08ñĞq\x0b°\x22\x08ÛŸ4\x1e¥‚#\x08’4\x0c¿®0\x00´Ÿ0 °™#\x04©Å2\x0c¼Ä[\x08¿‰[\x08¿‰xg’Ÿ>\x1a¿Ã\x03\x08·Ÿ4\x1e¹¨\x22\x1d†‚#\x01µÍlM·˜?\x0e¥„>\x03ùÄ[.£‚&\x03ÿ²2\x0c²…4\x09œŒ!MìÍ?\x04½ç=\x0c¢™\x1c\x0c¡®9\x08²†qPñİ[\x04·Í<\x0c£†\x13\x02¥©8\x1f¥”q\x19¹ˆ?g¡0\x01½Å<\x0c£†\x13\x02¥©8\x1f¥”xg´ƒ5g´ƒ5g´ƒ5g"
-local __k = 237
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitEnvOverrides (auto-split)
+local E = ...
+local Camera = E.Camera or workspace.CurrentCamera
+local Crown = E.Crown
+local Lighting = E.Lighting
+local LocalPlayer = E.LocalPlayer
+local isSettingActive = E.isSettingActive
+pcall(function() workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(function() Camera = workspace.CurrentCamera or Camera end) end)
+return function()
+local Lighting = game:GetService("Lighting")
+local isApplyingEnvLighting = false
+local isApplyingFov = false
+local origCameraFov = (workspace.CurrentCamera and workspace.CurrentCamera.FieldOfView) or 70
+local origLighting = {
+Ambient = Lighting.Ambient,
+OutdoorAmbient = Lighting.OutdoorAmbient,
+Brightness = Lighting.Brightness,
+ClockTime = Lighting.ClockTime,
+FogEnd = Lighting.FogEnd,
+FogStart = Lighting.FogStart,
+FogColor = Lighting.FogColor,
+GlobalShadows = Lighting.GlobalShadows,
+ExposureCompensation = Lighting.ExposureCompensation,
+EnvironmentDiffuseScale = Lighting.EnvironmentDiffuseScale,
+EnvironmentSpecularScale = Lighting.EnvironmentSpecularScale,
+}
+local origAtmosphere = {}
+local function registerAtmosphere(obj)
+if obj and obj:IsA("Atmosphere") and not origAtmosphere[obj] then
+origAtmosphere[obj] = {
+Density = obj.Density,
+Offset = obj.Offset,
+Haze = obj.Haze,
+Glare = obj.Glare,
+Color = obj.Color,
+Decay = obj.Decay,
+}
 end
-local __f, __e = loadstring(table.concat(__t), "=ca04")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+end
+local origGameCC = {}
+pcall(function()
+local oldCC = Lighting:FindFirstChild("MinimalistUI_CC")
+if oldCC then
+oldCC:Destroy()
+end
+end)
+local function registerGameCC(obj)
+if obj and obj:IsA("ColorCorrectionEffect") and not origGameCC[obj] then
+origGameCC[obj] = {
+Brightness = obj.Brightness,
+Contrast = obj.Contrast,
+Saturation = obj.Saturation,
+TintColor = obj.TintColor,
+Enabled = obj.Enabled,
+}
+end
+end
+local origDof = {}
+local function registerDof(obj)
+if obj and obj:IsA("DepthOfFieldEffect") and not origDof[obj] then
+origDof[obj] = {
+Enabled = obj.Enabled,
+FarIntensity = obj.FarIntensity,
+NearIntensity = obj.NearIntensity,
+InFocusRadius = obj.InFocusRadius,
+FocusDistance = obj.FocusDistance,
+}
+end
+end
+local function scanLightingAndCamera()
+for _, desc in ipairs(Lighting:GetDescendants()) do
+registerAtmosphere(desc)
+registerGameCC(desc)
+registerDof(desc)
+end
+local cam = workspace.CurrentCamera or Camera
+if cam then
+for _, desc in ipairs(cam:GetDescendants()) do
+registerGameCC(desc)
+registerDof(desc)
+end
+end
+end
+scanLightingAndCamera()
+local origMaxZoom = LocalPlayer and LocalPlayer.CameraMaxZoomDistance or 128
+local origMinZoom = LocalPlayer and LocalPlayer.CameraMinZoomDistance or 0.5
+local function isFullBrightActive()
+return (Crown.Settings["Environment Overrides_Enabled"] == true)
+and (
+Crown.Settings["Environment Overrides_Full Bright"] == true
+or Crown.Settings["Full Bright"] == true
+)
+end
+local function isNoFogActive()
+return (Crown.Settings["Environment Overrides_Enabled"] == true)
+and (Crown.Settings["Environment Overrides_No Fog"] == true or Crown.Settings["No Fog"] == true)
+end
+local function isNoDofActive()
+return (Crown.Settings["Environment Overrides_Enabled"] == true)
+and (
+Crown.Settings["Environment Overrides_No Depth of Field (DOF)"] == true
+or Crown.Settings["No Depth of Field (DOF)"] == true
+)
+end
+local function isEnvFovActive()
+if Crown.Settings["Environment Overrides_Enabled"] ~= true then
+return false
+end
+if Crown.Settings["Environment Overrides_FOV_Enabled"] == false then
+return false
+end
+return true
+end
+Crown.IsEnvFovActive = isEnvFovActive
+local function getTargetFov()
+local fovVal = Crown.Settings["Environment Overrides_Field of View"]
+if fovVal == nil then
+fovVal = Crown.Settings["Field of View"]
+end
+if fovVal == nil then
+fovVal = 96
+end
+return math.clamp(tonumber(fovVal) or 96, 40, 120)
+end
+local lightChangedConn = Lighting.Changed:Connect(function(prop)
+if isApplyingEnvLighting or Crown._Unloaded or Crown._Teleporting then
+return
+end
+local fb = isFullBrightActive()
+local nf = isNoFogActive()
+if
+prop == "Ambient"
+or prop == "OutdoorAmbient"
+or prop == "Brightness"
+or prop == "ClockTime"
+or prop == "GlobalShadows"
+or prop == "ExposureCompensation"
+or prop == "EnvironmentDiffuseScale"
+or prop == "EnvironmentSpecularScale"
+then
+if not fb then
+pcall(function()
+origLighting[prop] = Lighting[prop]
+end)
+end
+elseif prop == "FogEnd" or prop == "FogStart" then
+if not fb and not nf then
+pcall(function()
+origLighting[prop] = Lighting[prop]
+end)
+end
+end
+end)
+table.insert(Crown.Connections, lightChangedConn)
+local lightDescConn = Lighting.DescendantAdded:Connect(function(desc)
+if Crown._Unloaded or Crown._Teleporting then
+return
+end
+registerAtmosphere(desc)
+registerGameCC(desc)
+registerDof(desc)
+end)
+table.insert(Crown.Connections, lightDescConn)
+local trackedFocus = nil
+local trackedVelocity = Vector3.zero
+local visualShift = Vector3.zero
+local lastTargetFocus = nil
+local lastTargetTime = os.clock()
+local function restoreCleanCameraMatrix(cam)
+if not cam then
+return
+end
+local cf = cam.CFrame
+if cf.X == cf.X and cf.Y == cf.Y and cf.Z == cf.Z then
+local r = cf.RightVector
+local u = cf.UpVector
+if r.Magnitude > 0.01 and u.Magnitude > 0.01 then
+cam.CFrame = CFrame.fromMatrix(cf.Position, r.Unit, u.Unit)
+end
+end
+end
+local function restoreLightingProperties(restoreFb, restoreFog, restoreDof)
+isApplyingEnvLighting = true
+pcall(function()
+if restoreFb then
+Lighting.Ambient = origLighting.Ambient
+Lighting.OutdoorAmbient = origLighting.OutdoorAmbient
+Lighting.Brightness = origLighting.Brightness
+Lighting.ClockTime = origLighting.ClockTime
+Lighting.GlobalShadows = origLighting.GlobalShadows
+Lighting.ExposureCompensation = origLighting.ExposureCompensation
+Lighting.EnvironmentDiffuseScale = origLighting.EnvironmentDiffuseScale
+Lighting.EnvironmentSpecularScale = origLighting.EnvironmentSpecularScale
+for cc, props in pairs(origGameCC) do
+if cc and cc.Parent then
+cc.Brightness = props.Brightness
+cc.Contrast = props.Contrast
+cc.Saturation = props.Saturation
+cc.TintColor = props.TintColor
+cc.Enabled = props.Enabled
+end
+end
+end
+if restoreFog then
+Lighting.FogEnd = origLighting.FogEnd
+Lighting.FogStart = origLighting.FogStart
+end
+if
+(restoreFb or restoreFog)
+and not isFullBrightActive()
+and not isNoFogActive()
+then
+for child, props in pairs(origAtmosphere) do
+if child and child.Parent then
+child.Density = props.Density
+child.Offset = props.Offset
+child.Haze = props.Haze
+child.Glare = props.Glare
+child.Color = props.Color
+child.Decay = props.Decay
+end
+end
+end
+if restoreDof then
+for dof, props in pairs(origDof) do
+if dof and dof.Parent then
+dof.Enabled = props.Enabled
+dof.FarIntensity = props.FarIntensity
+dof.NearIntensity = props.NearIntensity
+dof.InFocusRadius = props.InFocusRadius
+dof.FocusDistance = props.FocusDistance
+end
+end
+end
+end)
+isApplyingEnvLighting = false
+end
+local lastEnvState = false
+local lastFullBright = false
+local lastNoFog = false
+local lastInfZoom = false
+local lastNoDof = false
+local lastFovActive = false
+local lastAspectActive = false
+local zoomBaselineCaptured = false
+Crown.RestoreEnvironment = function()
+local cam = workspace.CurrentCamera or Camera
+if cam then
+if lastFovActive then
+isApplyingFov = true
+pcall(function()
+cam.FieldOfView = origCameraFov or 70
+end)
+isApplyingFov = false
+lastFovActive = false
+end
+if lastAspectActive then
+restoreCleanCameraMatrix(cam)
+lastAspectActive = false
+end
+end
+restoreLightingProperties(true, true, true)
+if lastInfZoom and LocalPlayer then
+pcall(function()
+LocalPlayer.CameraMaxZoomDistance = origMaxZoom
+LocalPlayer.CameraMinZoomDistance = origMinZoom
+end)
+lastInfZoom = false
+zoomBaselineCaptured = false
+end
+if visualShift and visualShift.Magnitude > 0.001 then
+pcall(function()
+if cam then
+cam.CFrame = cam.CFrame - visualShift
+cam.Focus = cam.Focus - visualShift
+end
+end)
+end
+visualShift = Vector3.zero
+trackedFocus = nil
+trackedVelocity = Vector3.zero
+lastTargetFocus = nil
+end
+local STIFFNESS_BIND_NAME = "Crown_CameraStiffness"
+pcall(function()
+Crown.UnbindRender(STIFFNESS_BIND_NAME)
+end)
+Crown.BindRender(STIFFNESS_BIND_NAME, Enum.RenderPriority.Camera.Value + 1, function(dt)
+if Crown._Unloaded or Crown._Teleporting then
+return
+end
+local frameDt = math.clamp(dt, 0.001, 0.05)
+local cam = workspace.CurrentCamera or Camera
+if not cam or cam.CameraType == Enum.CameraType.Scriptable then
+trackedFocus = nil
+trackedVelocity = Vector3.zero
+visualShift = Vector3.zero
+return
+end
+local isEnvOn = (Crown.Settings["Environment Overrides_Enabled"] == true)
+local isStiffOn = (Crown.Settings["Environment Overrides_Camera Stiffness_Enabled"] == true)
+or (Crown.Settings["Environment Overrides_Camera Stiffness Adjustment"] == true)
+local camStiff = isEnvOn and isStiffOn
+local stiffnessVal = tonumber(Crown.Settings["Environment Overrides_Camera Stiffness_Value"])
+or tonumber(Crown.Settings["Environment Overrides_Camera Stiffness"])
+or 0.50
+if stiffnessVal > 1.0 then
+stiffnessVal = math.clamp(stiffnessVal / 20.0, 0.00, 1.00)
+end
+local s = math.clamp(stiffnessVal, 0.00, 1.00)
+local character = LocalPlayer and LocalPlayer.Character
+local rootPart = character and character:FindFirstChild("HumanoidRootPart")
+local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+if not character or not rootPart or not humanoid or humanoid.Health <= 0 then
+trackedFocus = nil
+trackedVelocity = Vector3.zero
+visualShift = Vector3.zero
+return
+end
+local rawFocus = cam.Focus.Position
+local now = os.clock()
+local charSpeed = 0
+if lastTargetFocus and lastTargetTime then
+local timeDelta = math.max(now - lastTargetTime, 0.001)
+local moveDisplacement = Vector3.new(rawFocus.X - lastTargetFocus.X, 0, rawFocus.Z - lastTargetFocus.Z)
+charSpeed = moveDisplacement.Magnitude / timeDelta
+end
+lastTargetFocus = rawFocus
+lastTargetTime = now
+if not trackedFocus or (trackedFocus - rawFocus).Magnitude > 25.0 then
+trackedFocus = rawFocus
+trackedVelocity = Vector3.zero
+visualShift = Vector3.zero
+return
+end
+if not camStiff or s >= 0.999 then
+if visualShift.Magnitude > 0.001 then
+local decay = math.exp(-28.0 * frameDt)
+visualShift = visualShift * decay
+trackedFocus = rawFocus + visualShift
+trackedVelocity = Vector3.zero
+cam.CFrame = cam.CFrame + visualShift
+cam.Focus = cam.Focus + visualShift
+else
+visualShift = Vector3.zero
+trackedFocus = rawFocus
+trackedVelocity = Vector3.zero
+end
+return
+end
+local u = 1.00 - s
+local baseMaxLag = 7.5 * math.pow(u, 1.10)
+local effectiveMaxLag = baseMaxLag
+local currentOffset = Vector3.new(trackedFocus.X - rawFocus.X, 0, trackedFocus.Z - rawFocus.Z)
+local isMoving = charSpeed > 1.2 or humanoid.MoveDirection.Magnitude > 0.05
+local pursuitOmega
+if isMoving then
+pursuitOmega = math.clamp(32.0 / math.max(effectiveMaxLag, 0.5), 4.5, 45.0)
+else
+pursuitOmega = 14.0
+end
+local h = pursuitOmega * frameDt
+local expTerm = math.exp(-h)
+local c1 = (1 + h) * expTerm
+local c2 = frameDt * expTerm
+local c3 = -pursuitOmega * h * expTerm
+local c4 = (1 - h) * expTerm
+local newOffset = currentOffset * c1 + trackedVelocity * c2
+local newVel = currentOffset * c3 + trackedVelocity * c4
+local offsetDist = newOffset.Magnitude
+if offsetDist > effectiveMaxLag and offsetDist > 0.001 then
+local radialDir = newOffset / offsetDist
+newOffset = radialDir * effectiveMaxLag
+local radialV = newVel:Dot(radialDir)
+if radialV > 0 then
+newVel = newVel - radialDir * radialV
+end
+end
+trackedVelocity = Vector3.new(newVel.X, 0, newVel.Z)
+trackedFocus = Vector3.new(rawFocus.X + newOffset.X, rawFocus.Y, rawFocus.Z + newOffset.Z)
+visualShift = trackedFocus - rawFocus
+cam.CFrame = cam.CFrame + visualShift
+cam.Focus = cam.Focus + visualShift
+end)
+local boundFovCam = nil
+local boundFovConn = nil
+local boundCamDescConn = nil
+local function bindCameraSignals(cam)
+if cam == boundFovCam then
+return
+end
+if boundFovConn then
+pcall(function()
+boundFovConn:Disconnect()
+end)
+boundFovConn = nil
+end
+if boundCamDescConn then
+pcall(function()
+boundCamDescConn:Disconnect()
+end)
+boundCamDescConn = nil
+end
+boundFovCam = cam
+if not cam then
+return
+end
+for _, desc in ipairs(cam:GetDescendants()) do
+registerGameCC(desc)
+registerDof(desc)
+end
+boundCamDescConn = cam.DescendantAdded:Connect(function(desc)
+if Crown._Unloaded or Crown._Teleporting then
+return
+end
+registerGameCC(desc)
+registerDof(desc)
+end)
+boundFovConn = cam:GetPropertyChangedSignal("FieldOfView"):Connect(function()
+if isApplyingFov or Crown._Unloaded or Crown._Teleporting then
+return
+end
+if isEnvFovActive() then
+local targetFov = getTargetFov()
+if math.abs(cam.FieldOfView - targetFov) > 0.01 then
+isApplyingFov = true
+cam.FieldOfView = targetFov
+isApplyingFov = false
+end
+else
+local cur = cam.FieldOfView
+if cur and cur >= 40 and cur <= 120 then
+origCameraFov = cur
+end
+end
+end)
+end
+bindCameraSignals(workspace.CurrentCamera or Camera)
+local FULLBRIGHT_AMBIENT = Color3.fromRGB(195, 195, 195)
+local lastScanTick = 0
+pcall(function()
+Crown.UnbindRender("Crown_EnvCamera")
+end)
+Crown.BindRender("Crown_EnvCamera", Enum.RenderPriority.Camera.Value + 10, function()
+if Crown._Unloaded or Crown._Teleporting then
+return
+end
+local cam = workspace.CurrentCamera or Camera
+if not cam then
+return
+end
+if cam ~= boundFovCam then
+bindCameraSignals(cam)
+end
+if lastAspectActive then
+restoreCleanCameraMatrix(cam)
+end
+local isEnabled = (Crown.Settings["Environment Overrides_Enabled"] == true)
+local now = tick()
+if isEnabled and (now - lastScanTick > 5.0) then
+lastScanTick = now
+scanLightingAndCamera()
+end
+local fovActive = isEnvFovActive()
+if fovActive then
+local fovVal = getTargetFov()
+if math.abs(cam.FieldOfView - fovVal) > 0.01 then
+isApplyingFov = true
+cam.FieldOfView = fovVal
+isApplyingFov = false
+end
+lastFovActive = true
+elseif lastFovActive then
+lastFovActive = false
+isApplyingFov = true
+cam.FieldOfView = origCameraFov or 70
+isApplyingFov = false
+end
+if isEnabled then
+local fullBright = isFullBrightActive()
+local noFog = isNoFogActive()
+if fullBright then
+isApplyingEnvLighting = true
+if Lighting.Ambient ~= FULLBRIGHT_AMBIENT then
+Lighting.Ambient = FULLBRIGHT_AMBIENT
+end
+if Lighting.OutdoorAmbient ~= FULLBRIGHT_AMBIENT then
+Lighting.OutdoorAmbient = FULLBRIGHT_AMBIENT
+end
+if Lighting.Brightness ~= 2 then
+Lighting.Brightness = 2
+end
+if Lighting.ClockTime ~= 14 then
+Lighting.ClockTime = 14
+end
+if Lighting.GlobalShadows ~= false then
+Lighting.GlobalShadows = false
+end
+if Lighting.ExposureCompensation < 0 then
+Lighting.ExposureCompensation = 0
+end
+if Lighting.EnvironmentDiffuseScale ~= 0 then
+Lighting.EnvironmentDiffuseScale = 0
+end
+if Lighting.EnvironmentSpecularScale ~= 0 then
+Lighting.EnvironmentSpecularScale = 0
+end
+if not noFog and Lighting.FogEnd < 100000 then
+Lighting.FogEnd = 100000
+end
+for child in pairs(origAtmosphere) do
+if child and child.Parent then
+if child.Density ~= 0 then
+child.Density = 0
+end
+if child.Haze ~= 0 then
+child.Haze = 0
+end
+if child.Glare ~= 0 then
+child.Glare = 0
+end
+end
+end
+for cc in pairs(origGameCC) do
+if cc and cc.Parent and cc.Enabled then
+if cc.Brightness < 0 then
+cc.Brightness = 0
+end
+if cc.TintColor.R < 0.75 or cc.TintColor.G < 0.75 or cc.TintColor.B < 0.75 then
+cc.TintColor = Color3.fromRGB(255, 255, 255)
+end
+end
+end
+isApplyingEnvLighting = false
+lastFullBright = true
+elseif lastFullBright then
+lastFullBright = false
+restoreLightingProperties(true, not noFog, false)
+end
+if noFog then
+isApplyingEnvLighting = true
+if Lighting.FogEnd ~= 1000000 then
+Lighting.FogEnd = 1000000
+end
+if Lighting.FogStart ~= 0 then
+Lighting.FogStart = 0
+end
+for child in pairs(origAtmosphere) do
+if child and child.Parent then
+if child.Density ~= 0 then
+child.Density = 0
+end
+if child.Haze ~= 0 then
+child.Haze = 0
+end
+if child.Glare ~= 0 then
+child.Glare = 0
+end
+end
+end
+isApplyingEnvLighting = false
+lastNoFog = true
+elseif lastNoFog then
+lastNoFog = false
+restoreLightingProperties(false, true, false)
+end
+local infZoom = isSettingActive("Environment Overrides", "Infinite Zoom")
+if infZoom and LocalPlayer then
+if not zoomBaselineCaptured then
+zoomBaselineCaptured = true
+if LocalPlayer.CameraMaxZoomDistance < 100000 then
+origMaxZoom = LocalPlayer.CameraMaxZoomDistance
+end
+origMinZoom = LocalPlayer.CameraMinZoomDistance
+end
+if LocalPlayer.CameraMaxZoomDistance < 100000 then
+LocalPlayer.CameraMaxZoomDistance = 1000000
+LocalPlayer.CameraMinZoomDistance = 0.5
+end
+lastInfZoom = true
+elseif lastInfZoom and LocalPlayer then
+lastInfZoom = false
+zoomBaselineCaptured = false
+LocalPlayer.CameraMaxZoomDistance = origMaxZoom
+LocalPlayer.CameraMinZoomDistance = origMinZoom
+end
+local noDof = isNoDofActive()
+if noDof then
+for dof in pairs(origDof) do
+if dof and dof.Parent and dof.Enabled then
+dof.Enabled = false
+dof.FarIntensity = 0
+dof.NearIntensity = 0
+end
+end
+lastNoDof = true
+elseif lastNoDof then
+lastNoDof = false
+restoreLightingProperties(false, false, true)
+end
+lastEnvState = true
+elseif lastEnvState then
+lastEnvState = false
+lastFullBright = false
+lastNoFog = false
+lastNoDof = false
+restoreLightingProperties(true, true, true)
+if lastInfZoom and LocalPlayer then
+lastInfZoom = false
+zoomBaselineCaptured = false
+LocalPlayer.CameraMaxZoomDistance = origMaxZoom
+LocalPlayer.CameraMinZoomDistance = origMinZoom
+end
+end
+end)
+pcall(function()
+Crown.UnbindRender("Crown_AspectRatio")
+end)
+Crown.BindRender("Crown_AspectRatio", Enum.RenderPriority.Camera.Value + 20, function()
+if Crown._Unloaded or Crown._Teleporting then
+return
+end
+local cam = workspace.CurrentCamera or Camera
+if not cam then
+return
+end
+local isEnabled = (Crown.Settings["Environment Overrides_Enabled"] == true)
+if not isEnabled then
+if lastAspectActive then
+lastAspectActive = false
+restoreCleanCameraMatrix(cam)
+end
+return
+end
+local aspectVal = Crown.Settings["Environment Overrides_Aspect Ratio"]
+if aspectVal == nil then
+aspectVal = Crown.Settings["Aspect Ratio"]
+end
+aspectVal = tonumber(aspectVal) or 1.0
+if math.abs(aspectVal - 1.0) > 0.01 then
+local cf = cam.CFrame
+if cf.X == cf.X and cf.Y == cf.Y and cf.Z == cf.Z then
+local r = cf.RightVector
+local u = cf.UpVector
+if r.Magnitude > 0.01 and u.Magnitude > 0.01 then
+local cleanCF = CFrame.fromMatrix(cf.Position, r.Unit, u.Unit)
+local scaleY = math.clamp(aspectVal, 0.1, 3.0)
+cam.CFrame = cleanCF * CFrame.new(0, 0, 0, 1, 0, 0, 0, scaleY, 0, 0, 0, 1)
+lastAspectActive = true
+end
+end
+elseif lastAspectActive then
+lastAspectActive = false
+restoreCleanCameraMatrix(cam)
+end
+end)
+Crown.RefreshEspWorld = function()
+Crown._cachedMap = nil
+lastMapCheck = 0
+if markBotDirty then
+pcall(markBotDirty)
+end
+end
+end

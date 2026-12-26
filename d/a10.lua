@@ -1,15 +1,343 @@
--- chunk a10 (v32) | 9683 bytes
-local __s = "\x16\x0bÙE–Ä\x7f„GD”\x0aÔîVË\x19\x05Ö\x04¹–UÓ\x14D‡\x04¿ÊyÖ\x15\x13Ô.–‹YÅ\x16DöK™…Vô\x16\x05ÃAˆÄ\x07„?JöK™…Vô\x16\x05ÃAˆîVË\x19\x05Ö\x04ªˆ[İ\x1f\x16É\x04ÇÄ\x7fŠ*\x08Û]Ÿ–I®\x16\x0bÙE–ÄhÁ\x0a\x08ÓG›_À)\x10ÕV›ƒ_„GDÿ\x0a¨JÈ\x13\x07ÛPŸ€iĞ\x15\x16ÛCŸîVË\x19\x05Ö\x04“—qÍ\x16\x08ßVÚÙ\x1aáT\x0dÉo“ˆVÁ\x08nÖK™…V„\x0e\x0bÛW©IÃZYšaÔUÅ\x09\x10÷WîHÁ\x0e\x11ÈJÚ‚OÊ\x19\x10ÓK”Ì\x13®ZDÓBÚ§HË\x0d\x0a”{¼ˆ[×\x11%ÓI³ŠIĞ\x1b\x08ÖAÄNÌ\x1f\x0a°\x04ÚÄ\x1aÖ\x1f\x10ÏV”î\x1a„\x1f\x0aŞ.ğÄ\x1aÈ\x15\x07ÛHÚ¯\x7fıZYš\x06®Œ_„9\x11ÈA¥Æ0„Z\x08ÕG›ˆ\x1a×\x0eD‡\x04î\x1a„ZDÊVŸ”{ĞZYš\x14Öî\x1a„ZDÎLˆ‹Må\x0eD‡\x04ÊÈ0„ZDšW•ˆLÁ\x1eD‡\x04”VˆpDš\x04Ú¢n„GDÔM–È0„ZDšB°HÍ\x1f\x00š\x19Ú‚[È\x09\x01–.ÚÄ\x1a„\x0e\x0bÛW^„GDÜE–—_ˆpDš\x04ÚˆUÃ\x1d\x01Şj•²_ÇZYš_‡È0„Z\x19°.ÚÄVË\x19\x05Ö\x04œ‘TÇ\x0e\x0dÕJÚ—_Ğ\x0e\x0dÔCÒŠ[É\x1fHš@Ÿ‚[Ñ\x16\x10“.ÚÄ\x1a„\x16\x0bÙE–ÄL„GDùV•“TŠ)\x01ÎP“Š]×!/ÿ}ÚÊ\x14„\x14\x05×A§î\x1a„ZDÓBÚ’\x1a™GDÔM–ÄNÌ\x1f\x0a°\x04ÚÄ\x1a„Z\x16ßP–T„\x1e\x01ÜEˆN®ZDš\x04ŸŠ^®ZDš\x04ˆNÑ\x08\x0ašRğÄ\x1aÁ\x14\x00°.ÚÄVË\x19\x05Ö\x04œ‘TÇ\x0e\x0dÕJÚTÅ\x18\x08ß@ÒÍ0„ZDšVŸOÖ\x14DÉASÊ\x1dL˜b–…IÏZ7ÓHŸŠN„;\x0d×\x06ÖÄ\x5cÅ\x16\x17ß\x0dÚÙ\x07„\x0e\x16ÏAğÄ\x1aÁ\x14\x00°.ÚÄVË\x19\x05Ö\x04œ‘TÇ\x0e\x0dÕJÚ€VË\x1dL”\x0aÔÍ0„ZDšMœÄIÁ\x0e\x10ÓJÌ\x18â\x16\x05ÉOÚ _Æ\x0f\x03šh•ƒ\x18ˆZ\x02ÛH‰\x13„GYšPˆ‘_„\x0e\x0cßJğÄ\x1a„ZDšTˆTĞRFáv³§q„<\x08ÛW‘¹\x18ˆZJ”\x0aÓî\x1a„ZDßJî\x1a„\x1f\x0aŞ.ğÄ\x1aÈ\x15\x07ÛHÚ‚OÊ\x19\x10ÓK”Ä]Á\x0e\x22î\x0cÓî\x1a„ZDÓBÚ—NŠ<0šP’T®ZDš\x04ÚÄHÁ\x0e\x11ÈJÚ—NŠ<0°\x04ÚÄ\x1aÁ\x14\x00°\x04ÚÄ\x1aÍ\x1cDÉPÔ‚Nğ\x08\x0dß@ÚRÁ\x14nš\x04ÚÄ\x1a„\x08\x01ÎQˆŠ\x1aÊ\x13\x08°\x04ÚÄ\x1aÁ\x14\x00°\x04ÚÄ\x1a×\x0eJÜP®–SÁ\x1eD‡\x04–OÁpDš\x04Ú”YÅ\x16\x08’BŠYĞ\x13\x0bÔ\x0cÓî\x1a„ZDš\x04‰\x14â.D‡\x04ˆKÑ\x13\x16ß\x0c¨JÈ\x13\x07ÛPŸ€iĞ\x15\x16ÛCŸÊwË\x1e\x11ÖA‰ÊqÍ\x16\x08ßV‰ÊyÑ\x08\x01”b–…IÏ.\x16ÛNŸ‡NË\x08\x1d“.ÚÄ\x1a„\x1f\x0aŞ\x0dğÄ\x1a„Z\x16ßP–T„\x09\x10”b®î\x1a„\x1f\x0aŞ.ğÄ\x1aÈ\x15\x07ÛHÚ‚OÊ\x19\x10ÓK”ÄMÍ\x14\x00ÕS»‡NÍ\x0c\x01’\x0dğÄ\x1a„Z\x08ÕG›ˆ\x1aÊ\x15\x13š\x19Ú‹IŠ\x19\x08ÕG‘Ì\x13®ZDš\x04“‚\x1a×\x0eJÊVŸ”{ĞZZšWÊNÌ\x08\x0bÍeÄ[Ê\x1eD’J•“\x1a‰Z\x17Î\x0aŠ–_Ô;\x10“\x04ÆÄ\x08”Z\x10ÒA”î\x1a„ZDš\x04ˆNÑ\x08\x0ašPˆ‘_®ZDš\x04ŸŠ^®ZDš\x04ˆNÑ\x08\x0aš\x0c”‹M„WDÉPÔRÖ\x15\x13ûPÓÄ\x06„JJ\x11ğÄ\x1aÁ\x14\x00°.ÚÄVË\x19\x05Ö\x04œ‘TÇ\x0e\x0dÕJÚ‰Cç\x12\x05È\x0cÓî\x1a„ZDÈA‘HÊZ(ÕG›ˆjÈ\x1b\x1dßVÔ§RÅ\x08\x05ÙPŸ–0„Z\x01Ô@ğî\x1a„\x16\x0bÙE–Ä\x5cÑ\x14\x07ÎM•Š\x1aÇ\x1b\x09öK•\x12Ç\x1b\x09“.ÚÄ\x1a„\x08\x01ÎQˆŠ\x1aÇ\x1b\x09”g¼–[É\x1fJöK•lÁ\x19\x10ÕVğÄ\x1aÁ\x14\x00°.ÚÄVË\x19\x05Ö\x04œ‘TÇ\x0e\x0dÕJÚ”SÇ\x110ÛVNŒ\x15\x16ÓC“Š\x16„\x16\x0bÕOÓî\x1a„ZDÖK™…V„\x17\x05Âv›Š]ÁZYšP•ŠOÉ\x18\x01È\x0c‰NĞ\x13\x0aİ\x0cØ¢VÅ\x09\x0fši›œ\x1aö\x1b\x0aİAØÈ\x1a–HT“\x0dÚ‹H„HVŠ.ÚÄ\x1a„\x16\x0bÙE–ÄXÁ\x09\x10–\x04˜IĞ;\x0aİ\x04ÇÄTÍ\x16HšI›RŠ\x12\x11İAğÄ\x1a„Z\x02ÕVÚ»\x16„\x0a\x08šM”ÄSÔ\x1b\x0dÈWÒ´VÅ\x03\x01ÈWÀ£_Ğ*\x08Û]Ÿ–IŒSMš@•î\x1a„ZDš\x04“‚\x1aÔ\x16DÄ\x19Ú¨UÇ\x1b\x08êH›_ÖZ\x10ÒA”î\x1a„ZDš\x04ÚÄVË\x19\x05Ö\x04™Œ\x1a™Z\x14Ö\x0a¹Œ[Ö\x1b\x07ÎAˆî\x1a„ZDš\x04ÚÄVË\x19\x05Ö\x04’‘W„GDÙLÚ…TÀZ\x07Ò\x1e¼TÀ<\x0dÈW§RÍ\x16\x00õB¹ˆ[×\x09L˜l‰[Ê\x15\x0dŞ\x06Óî\x1a„ZDš\x04ÚÄVË\x19\x05Ö\x04’–J„GDÙLÚ…TÀZLÙLÀ¢SÊ\x1e\x22ÓV‰yÌ\x13\x08Ş\x0cØ¬OÉ\x1b\x0aÕM¶UË\x0e4ÛVÆ\x13„\x15\x16šG’Ş|Í\x14\x00üMˆ—Nç\x12\x0dÖ@ÒÆnË\x08\x17Õ\x06ÓÍ0„ZDš\x04ÚÄ\x1aÈ\x15\x07ÛHÚ—QÍ\x0aD‡\x04œ…V×\x1fnš\x04ÚÄ\x1a„ZDÓBÚŠUĞZLÒQ—Ä[Ê\x1eDÒVŠÍ\x1aË\x08DÒQ—ÊrÁ\x1b\x08ÎLÚØ\x07„JDÎLŸŠ0„ZDš\x04ÚÄ\x1a„Z\x17ÑMŠÄ\x07„\x0e\x16ÏAğÄ\x1a„ZDš\x04ÚV×\x1f\x0dÜ\x04“—qÍ\x16\x08ßVÒ”VZ\x10ÒA”î\x1a„ZDš\x04ÚÄ\x1a„\x09\x0fÓTÚÙ\x1aĞ\x08\x11ß.ÚÄ\x1a„ZDš\x04ŸˆIÁ\x13\x02šgˆ‹MÊT-Éh•†Xİ.\x05ÈCŸjÈ\x1b\x1dßVÚRÁ\x14nš\x04ÚÄ\x1a„ZDš\x04–‹YÅ\x16DÕO¶È\x1aÈ\x15\x06š\x19Ú”YÅ\x16\x08’gˆ‹MÊT-Éh•†Xİ.\x05ÈCŸjÈ\x1b\x1dßVÖÄJÈVDÙLÓî\x1a„ZDš\x04ÚÄ\x1a„\x13\x02šK‘¨\x1aÅ\x14\x00šH•†\x1aĞ\x12\x01Ô.ÚÄ\x1a„ZDš\x04ÚÄ\x1a„\x09\x0fÓTÚÙ\x1aĞ\x08\x11ß.ÚÄ\x1a„ZDš\x04ÚÄ_Ê\x1enš\x04ÚÄ\x1a„ZDßJî\x1a„ZDš\x04ÚÄSÂZ\x0aÕPÚ—QÍ\x0aDÎLŸŠ0„ZDš\x04ÚÄ\x1a„Z\x08ÕG›ˆ\x1aĞ\x15D‡\x04’–JŠ*\x0bÉMUÊZIšKˆ]Í\x14nš\x04ÚÄ\x1a„ZDš\x04–‹YÅ\x16DŞM‰\x1a™Z\x10Õ\x0a·…]Ê\x13\x10Ï@Ÿî\x1a„ZDš\x04ÚÄ\x1a„\x13\x02š@“—N„DD‹\x04›Š^„\x1e\x0dÉPÚØ\x07„\x17\x05Âv›Š]ÁZ\x10ÒA”î\x1a„ZDš\x04ÚÄ\x1a„ZDÖK™…V„\x19\x0bÉeÚÙ\x1aÉ\x1b\x10Ò\x0a™ˆ[É\x0aLÖK•\x00à\x15\x10’P•ÊoÊ\x13\x10“\x08ÚÉ\x0bˆZU“.ÚÄ\x1a„ZDš\x04ÚÄ\x1a„\x16\x0bÙE–Ä[Ê\x1dD‡\x04—…NÌT\x00ßCÒ‰[Ğ\x12JÛG•—\x12Ç\x15\x17û\x0dÓî\x1a„ZDš\x04ÚÄ\x1a„ZDÓBÚ‡U×;D„\x04ÊÄ[Ê\x1eDÛJÄ\x06„\x18\x01ÉP»Š]„\x0e\x0cßJğÄ\x1a„ZDš\x04ÚÄ\x1a„ZDšFŸ—NˆZ\x06ßW¥TÃZYš_Ú‡RÅ\x08D‡\x04™Œ\x16„\x12\x16Ê\x04ÇÄRÖ\x0aHš@“—N„GDŞM‰\x1aÙVDÛJî\x1a„ZDš\x04ÚÄ\x1a„ZDßJî\x1a„ZDš\x04ÚÄ\x1a„\x1f\x0aŞ.ÚÄ\x1a„ZDš\x04ŸŠ^®ZDš\x04ÚÄ_Ê\x1enš\x04ÚÄ_Ê\x1enš\x04ÚÄHÁ\x0e\x11ÈJÚ†_×\x0enš\x04ŸŠ^®pDšH•‡[ÈZ\x02ÏJ™SË\x14DÊVŸ€SÇ\x0e\x01Şt•—\x12Ğ\x1d\x10“.ÚÄ\x1a„\x16\x0bÙE–ÄJË\x09D‡\x04ƒNŠ\x12\x16Ê\x0aª‹IÍ\x0e\x0dÕJÚÏ\x1aò\x1f\x07ÎKˆ×\x14Ê\x1f\x13’\x14ÖÄ\x0aŠOHš\x14Óî\x1a„ZDÓBÚ—_Ğ\x0e\x0dÔCÒÆ|È\x1b\x17Ñ\x04ª–_À\x13\x07Î\x04·‹LÁXHšPˆ‘_ZY‡\x04–OÁZ\x10ÒA”î\x1a„ZDš\x04–‹YÅ\x16DÌA–Ä\x07„\x0e\x03Î\x0a’–JŠ;\x17ÉA—†Vİ6\x0dÔA›–lÁ\x16\x0bÙM\x1aË\x08DìA™UÖIJÀAˆ‹0„ZDš\x04ÚˆUÇ\x1b\x08šB–]Ì\x0eD‡\x04—…NÌT\x07ÖE—”\x12Ğ\x1d\x10”@“—N„UD\x14ÖÄ\x0aŠKQ–\x04ËÊ\x09pDš\x04ÚÄ\x1aÔ\x15\x17š\x19Ú”U×ZOšrŸ‡NË\x08W”JŸ“\x12Ò\x1f\x08”|ÖÄ\x0aˆZ\x12ßHÔ¾\x13„PDÜH“ƒRĞpDš\x04ÚTÀpDš\x04Ú–_Ğ\x0f\x16Ô\x04Š‹I®ZDßJî0„Z\x08ÕG›ˆ\x1aÂ\x0f\x0aÙP“‹T„\x09\x0bÖRŸ´SĞ\x19\x0c’Kˆ]Í\x14HšB–…NˆZ\x05ÓIª‹IˆZ\x10ÈE™|ÊSnš\x04ÚÄVË\x19\x05Ö\x04œ‘TÇ\x0e\x0dÕJÚˆ[Ê\x1e\x0dÔCÒ”SĞ\x19\x0cşAÍ0„ZDš\x04ÚˆUÇ\x1b\x08šTÚÙ\x1aÉ\x1b\x10Ò\x0aˆ…^Œ\x0a\x0dÎG’ _ÃSnš\x04ÚÄ\x1a„\x16\x0bÙE–Ä^Í\x08D‡\x04¬YĞ\x15\x16‰\x0a”MŒ\x1c\x08ÛPÔ¼\x1aZ\x09ÛP’ÊYË\x09LÊ\x0dÖÄWÅ\x0e\x0c”W“Š\x12ÔSHšB–…NŠ D\x04—…NÌT\x07ÕWÒ”\x13T1ÔMî\x1a„ZDš\x04–‹YÅ\x16DÊP‰Ä\x07„\x0e\x16ÛGŸ¢TŒ\x15\x16ÓC“Š\x16„\x1e\x0dÈ\x0dğÄ\x1a„ZDšH•‡[ÈZ\x08ÛWÄ\x07„\x0a\x10É\x04›Š^„\x0a\x10É\x7fÙ”N×'nš\x04ÚÄ\x1a„\x13\x02šJ•\x1aÈ\x1b\x17Î\x04Œ_ÊpDš\x04ÚÄ\x1a„Z\x16ßP–T„\x17\x05ÎLÔŒOÃ\x1fHš@“–0„ZDš\x04ÚTÀpDš\x04ÚÄ\x1aÖ\x1f\x10ÏV”Ä\x12È\x1b\x17Î\x04×Ä[Í\x174ÕWÓÊwÅ\x1d\x0aÓP€_ˆZ\x00ÓVğÄ\x1a„Z\x01Ô@ğÄ\x1a„Z\x08ÕG›ˆ\x1aÆ\x1f\x17Îaˆ–\x16„\x18\x01ÉPªNÇ\x12HšFŸ—Nà\x13\x16š\x19Ú‰[Ğ\x12JÒQ\x16„JHšJ“ˆ0„ZDšH•‡[ÈZ\x14š\x19ÚÉ\x08”pDš\x04Ú“RÍ\x16\x01šTÚØ\x07„MTš@•î\x1a„ZDš\x04–‹YÅ\x16DßVˆÈ\x1aÀ\x13\x16š\x19Úˆ[Ê\x1e\x0dÔCÒ”\x13®ZDš\x04ÚÄSÂZ\x01ÈVÚØ\x1aÆ\x1f\x17Îaˆ–\x1aĞ\x12\x01Ô.ÚÄ\x1a„ZDš\x04˜IĞ?\x16È\x08Ú†_×\x0e4ÓP™Œ\x16„\x18\x01ÉP¾H„GDßVˆÈ\x1aÔVDŞMˆî\x1a„ZDš\x04ŸŠ^®ZDš\x04ÚÄJ„GDÊ\x04ÑÄ\x0c®ZDš\x04ŸŠ^®ZDš\x04“‚\x1aÊ\x15\x10šFŸ—Nà\x13\x16šP’T®ZDš\x04ÚÄHÁ\x0e\x11ÈJÚŠSÈVD×EŒ\x14Ì\x0f\x03ß.ÚÄ\x1a„\x1f\x0aŞ.ÚÄ\x1a„\x16\x0bÙE–ÄVËVDÒMÚÙ\x1aÆ\x1f\x17Ît“YÌZIš\x12ÖÄXÁ\x09\x10êM‡R„QDŒ.ÚÄ\x1a„\x1c\x0bÈ\x04¥Ä\x07„KHš\x12Ú€U®ZDš\x04ÚÄVË\x19\x05Ö\x04—Õ\x1a™Z\x08Õ\x04ÑÄ\x12Ì\x13D—\x04–‹\x13„UD‰.ÚÄ\x1a„ZDÖK™…V„\x17Vš\x19ÚŒS„WD’L“Ä\x17„\x16\x0b“\x04ÕÄ\x09®ZDš\x04ÚÄVË\x19\x05Ö\x04ŸÕ\x1a™Z\x08ÛJTÃR\x09‹\x0dğÄ\x1a„ZDšH•‡[ÈZ\x01ˆ\x04ÇÄVÅ\x14\x00ÓJÌW–Snš\x04ÚÄ\x1a„\x13\x02šAËÄ\x06„\x1fVšP’T®ZDš\x04ÚÄ\x1a„\x12\x0dš\x19Ú‰\x08®ZDš\x04ÚÄ_È\x09\x01°\x04ÚÄ\x1a„ZDšH•Ä\x07„\x17U°\x04ÚÄ\x1a„Z\x01Ô@ğÄ\x1a„Z\x01Ô@ğÄ\x1a„Z\x08ÕG›ˆ\x1aÁ\x08\x16–\x04H„GDÖE”€SÊ\x1dL’H•Ä\x11„\x12\x0d“\x04ÕÄ\x08pDš\x04Ú\x5c„\x1f\x16È\x04ÆÄXÁ\x09\x10ÿVˆÄNÌ\x1f\x0a°\x04ÚÄ\x1a„Z\x16ßP–T„\x1e\x0dÈ\x08ÚHÖpDš\x04ÚTÀpDš\x04Ú–_Ğ\x0f\x16Ô\x04˜IĞ>\x0dÈ\x08Ú†_×\x0e!ÈVğÄ\x1aÁ\x14\x00°.ÚÄVË\x19\x05Ö\x04œ‘TÇ\x0e\x0dÕJÚ—UÈ\x0c\x01ûM—Ì\x13®ZDš\x04–‹YÅ\x16DÔKÄ\x07„\x15\x17”G–‹YÏRM°\x04ÚÄ\x1aÍ\x1cDÉPÔ—UÈ\x0c\x01Ş\x04›Š^„R\x0aÕSÚÉ\x1a×\x0eJÉK–’_ÀT\x10“\x04ÆÄ\x0aŠHQšP’T®ZDš\x04ÚÄHÁ\x0e\x11ÈJÚ—NŠ\x09\x0bÖRŸ€0„ZDšA”€0„ZDšH•‡[ÈZ\x07Ò\x04ÇÄWİ9\x0cÛVÒÍ0„ZDšH•‡[ÈZ\x07ÛIÚÙ\x1aÓ\x15\x16ÑWŠ…YÁT'ÏVˆTĞ9\x05×Aˆ…0„ZDšMœÄTË\x0eDÙLÚ‹H„\x14\x0bÎ\x04™…W„\x0e\x0cßJğÄ\x1a„ZDšVŸOÖ\x14DÔM–î\x1a„ZDßJî\x1a„ZDÖK™…V„\x15\x16ÓC“Š\x1a™Z\x07Ò\x1e½Nå\x0e\x10ÈM˜‘NÁRFùE—´U×XM°\x04ÚÄ\x1aÍ\x1cDÎ]ŠUÂR\x0bÈMTZ\x1a‡\x04Ø²_Ç\x0e\x0bÈ\x17ØÄNÌ\x1f\x0a°\x04ÚÄ\x1a„Z\x0bÈMT„GDÙE—Êyâ\x08\x05×AÔ´U×\x13\x10ÓK”î\x1a„ZDßJî\x1a„ZDÖK™…V„\x16\x0bÕOÚÙ\x1aÇ\x12^ıA¥NĞ\x08\x0dØQ\x12†9\x05×h•‹Q†Snš\x04ÚÄSÂZ\x10ÃTŸ‹\x5cŒ\x16\x0bÕOÓÄD™ZFìA™UÖIFšKˆÄVË\x15\x0f”i›ƒTÍ\x0e\x11ŞAÚØ\x1a”TUšP’T®ZDš\x04ÚÄVË\x15\x0fš\x19Ú‡[É6\x0bÕOÒ‡[ÉSnš\x04ÚÄ_Ê\x1enš\x04ÚÄVË\x15\x0fš\x19ÚˆUË\x11JïJ“0„ZDšH•‡[ÈZ\x10İPÚÙ\x1aÔ\x13\x07Ñp›–]Á\x0eLÕV“ƒSÊVDÖK•\x13®ZDš\x04“‚\x1aÊ\x15\x10šP\x1aĞ\x12\x01Ô.ÚÄ\x1a„ZDÈA‘HÊZ\x0aÓHğÄ\x1a„Z\x01Ô@ğÄ\x1a„Z\x08ÕG›ˆ\x1aÅ\x13\x09êK‰Ä\x07„\x0a\x16ß@“‡NÁ\x1e4ÕWÒ]ĞSnš\x04ÚÄVË\x19\x05Ö\x04œˆ[Ğ,D‡\x04¬YĞ\x15\x16‰\x0a”MŒ\x1b\x0d×t•—\x14üZIšKˆ]Í\x14Jâ\x08ÚÔ\x16„\x1b\x0d×t•—\x14şZIšKˆ]Í\x14Jà\x0dğÄ\x1a„Z\x0dÜ\x04œˆ[Ğ,J÷EŠSĞ\x0f\x00ß\x04ÆÄ\x0aŠODÎLŸŠ0„ZDš\x04Ú–_Ğ\x0f\x16Ô\x04”V®ZDš\x04ŸŠ^®ZDš\x04–‹YÅ\x16DÜH›\x1a™Z\x02ÖE²\x14ñ\x14\x0dÎ.ÚÄ\x1a„\x16\x0bÙE–ÄWÅ\x02)ÓW‰Ä\x07„\x0e\x0bÔQ—†_ÖR\x17ßPTÃRFüH›—Q„7\x05Â\x04·I×ZLÉP€\x13†VDƒ\x0dÓÄUÖZ]°\x04ÚÄ\x1aÈ\x15\x07ÛHÚ€SÖVDßVˆî\x1a„ZDÖK™…V„<0š\x19Úƒ_Ğ<0’\x0dğÄ\x1a„Z\x0dÜ\x04¼°\x1aĞ\x12\x01Ô.ÚÄ\x1a„ZDÖK™…V„\x0e\x16ÛGŸ¢T„GDÜQ”‡NÍ\x15\x0a’KÖÄ^pDš\x04ÚÄ\x1a„Z\x08ÕG›ˆ\x1aÖ\x1f\x17š\x19Ú¢nŠ\x0e\x16ÛGŸÌUˆZ\x00–\x04œ‘TÇ\x0e\x0dÕJÒ”JˆZ\x00Ş\x0dğÄ\x1a„ZDš\x04ÚÄ\x1aÖ\x1f\x10ÏV”Ä|ğT\x07ÛWÌMË\x08\x0fÉT›‡_ˆZ\x14Ê\x08Ú€^ˆZ\x1fšG’ÄGpDš\x04ÚÄ\x1a„Z\x01Ô@Óî\x1a„ZDš\x04ÚÄHÁ\x0e\x11ÈJÚ–_×Z\x05Ô@Ú–_×T4ÕM”I®ZDš\x04ÚÄ_Ê\x1enš\x04ÚÄ\x1a„\x16\x0bÙE–ÄUÏ)Hš@ÖÄ_„GDÊG›ˆVŒ\x09\x0bÖRŸ´SĞ\x19\x0c–\x04•–SÃ\x13\x0a–\x04œˆ[ĞVDÛM—´U×VDÎV›‡_â\x14M°\x04ÚÄ\x1a„Z\x0dÜ\x04•i„\x0e\x0cßJğÄ\x1a„ZDš\x04Ú€SÖVDßVˆÄ\x07„\x1eHšAğÄ\x1a„ZDšA”€0„ZDšA”€0„ZDšMœÄTË\x0eDŞMˆÄNÌ\x1f\x0a°\x04ÚÄ\x1a„Z\x08ÕG›ˆ\x1aÀ\x13\x17Î\x04ÇÄ\x5cÈ\x1b\x10ì\x0a·…]Ê\x13\x10Ï@Ÿî\x1a„ZDš\x04–‹YÅ\x16DÊM‡R„GD×EŒ\x14Ç\x16\x05×TÒ€S×\x0eD\x04ÊÊ\x0a”IQ–\x04ÊÊ\x0a–VDŠ\x0aÃÍ\x1aZ\x09ÛP’Ê[Ğ\x1b\x0aˆ\x0c›Wô\x15\x17”}ÚÉ\x1aË\x08\x0dİM”ÊcˆZ\x00ÓWÍ0„ZDš\x04Ú€SÖZYšrŸ‡NË\x08W”JŸ“\x12Â\x16\x05Î\x0a¢Ä\x10„\x17\x05ÎLÔ‡U×R\x14ÓP™Œ\x13ˆZ\x09ÛP’ÊIÍ\x14LÊM‡RVDÜH›\x14şZNšI›RŠ\x19\x0bÉ\x0cŠNÇ\x12M“\x0a¯ŠSĞpDš\x04ÚÄ\x1aÁ\x08\x16š\x19ÚÔ0„ZDšA”€0„ZDšMœÄ_Ö\x08D„\x04—…Bé\x13\x17É\x04Œ_ÊpDš\x04ÚÄ\x1aÀ\x16\x0bİ\x0cØ[Ö\x1d\x01Î\x04œ‹OÊ\x1eDØQÄNÖ\x1b\x0eßG‹HİZ\x02ÛH–—\x1a×\x12\x0bÈPÚÌWÍ\x09\x17š\x06ÚÊ\x14„\x09\x10ÈM”ƒ\x14Â\x15\x16×EÌ\x18TUÜ\x06ÖÄ_Ö\x08Mš\x0aÔÄ\x18„\x09\x10Ï@ÓÆ\x13®ZDš\x04ÚÄHÁ\x0e\x11ÈJÚŠSÈpDš\x04ÚTÀpDš\x04Ú—NŠ\x09\x0bÖRŸ€\x1a™Z\x1fšPÚÙ\x1aÊ\x15\x13–\x04H„GDŞMˆÈ\x1aË\x08\x0dİM”Ä\x07„\x15\x16ÓC“Š\x16„\x0e\x05ÈCŸ\x1a™Z\x05ÓIª‹IˆZ\x07ÒEˆÄ\x07„\x0e\x03Î\x0a™Œ[ÖZ\x19°\x04ÚÄ\x1aÀ\x16\x0bİ\x0cØˆUÇ\x11F–\x04ƒNŠ\x19\x0cÛVÔª[É\x1fHš\x06—I×XHšW–SÊ\x1dJÜKˆ‰[ĞRFŸ\x0aË‚\x18ˆZ\x01ÈVÓÍ0„ZDšVŸOÖ\x14DÉPÔ—UÈ\x0c\x01Ş.ÚÄ_Ê\x1en°\x04ÚˆUÇ\x1b\x08šBŠYĞ\x13\x0bÔ\x04ˆMÖ\x13\x10ßeˆƒIŒ\x1b\x16İWÖÄMÌ\x03M°\x04ÚÄ\x1aÈ\x15\x07ÛHÚ—UÈZYšW•ˆLÁ;\x0d×\x0cÓî\x1a„ZDÓBÚŠUĞZ\x17ÕHÚRÁ\x14nš\x04ÚÄ\x1a„\x08\x01ÎQˆŠ\x1aÂ\x1b\x08ÉAğÄ\x1a„Z\x01Ô@ğÄ\x1a„Z\x08ÕG›ˆ\x1aÇ\x12\x05ÔCŸ€\x1a™Z\x02ÛH‰0„ZDšB•–\x1aÍZYš\x15ÖÄ[Ö\x1d\x17”JÚ€U®ZDš\x04ÚÄVË\x19\x05Ö\x04›Ä\x07„\x1b\x16İW¡g®ZDš\x04ÚÄSÂZ\x10ÃTŸ‹\x5cŒ\x1bMš\x19ÇÄ\x18ò\x1f\x07ÎKˆ×\x18„\x0e\x0cßJğÄ\x1a„ZDš\x04ÚˆUÇ\x1b\x08šIÚÙ\x1aÅT)ÛC”NÑ\x1e\x01°\x04ÚÄ\x1a„ZDšMœÄW„DDŠ\x0aÏÄ[Ê\x1eD×\x04ÆÄ\x0bŠODÎLŸŠ0„ZDš\x04ÚÄ\x1a„Z\x05ÈC‰¿SùZYšW•ˆ\x14À\x13\x16°\x04ÚÄ\x1a„ZDš\x04Ú‡RÅ\x14\x03ß@ÚÙ\x1aĞ\x08\x11ß.ÚÄ\x1a„ZDš\x04ŸŠ^®ZDš\x04ÚÄ_È\x09\x01ÓBÚCÔ\x1f\x0bÜ\x0c›Í\x1a™GD˜g¼–[É\x1fFšP’T®ZDš\x04ÚÄ\x1a„\x1b\x16İW¡g„GDùbˆ…WÁT\x08ÕK‘¥NŒ\x1bJêK‰NÍ\x15\x0a–\x04›ÊjË\x09\x0dÎM•Š\x1aZ\x17ÕHÔ€SÖSnš\x04ÚÄ\x1a„ZDÙL›Š]Á\x1eD‡\x04–OÁpDš\x04ÚÄ\x1aÁ\x14\x00°\x04ÚÄ\x1aÁ\x14\x00°\x04ÚÄ\x1aÍ\x1cDÙL›Š]Á\x1eDÎLŸŠ0„ZDš\x04Ú\x5c„\x14\x0bÎ\x04‰\x14Ğ\x15\x05ÉPŸ€\x1aĞ\x12\x01Ô.ÚÄ\x1a„ZDš\x04‰\x14Ğ\x15\x05ÉPŸ€\x1a™Z\x10ÈQŸî\x1a„ZDš\x04ÚÄJÇ\x1b\x08Ö\x0cğÄ\x1a„ZDš\x04ÚÄ\x1aĞ\x15\x05ÉP·—]ˆpDš\x04ÚÄ\x1a„ZDš\x06®Œ_„9\x11ÈAØÈ0„ZDš\x04ÚÄ\x1a„ZFüH›—Q„)\x0dÖA”\x1aå\x13\x09šH•‡QÁ\x1e^š\x06ÚÊ\x14„\x0e\x0bÉPˆTÃR\x17ÕHÔ‡RÅ\x08DÛJÄIË\x16JÙL›–\x14ê\x1b\x09ß\x04•–\x1a†\x0e\x05ÈCŸ\x18Vnš\x04ÚÄ\x1a„ZDš\x04Ø—OÇ\x19\x01ÉWØî\x1a„ZDš\x04ÚÄ\x13®ZDš\x04ÚÄ_Ê\x1enš\x04ÚÄ\x1a„\x1e\x08ÕCÒÆHÁ\x0d\x16ÓPŸÆ\x16„\x0d\x0cÃ\x0dğÄ\x1a„Z\x01ÖWŸ\x5c„\x14\x0bÎ\x04‰\x14È\x15\x03İAªUò\x1f\x07áS’g„\x0e\x0cßJğÄ\x1a„ZDšWÊVË\x1d\x03ß@´‹lÁ\x19?ÍLƒ¹\x1a™Z\x10ÈQŸî\x1a„ZDš\x04–‹YÅ\x16DÎ]ŠI„GDÁYğÄ\x1a„ZDšB•–\x1aÍZYš\x15ÖÄ[Ö\x1d\x17”JÚ€U®ZDš\x04ÚÄ\x1a„\x0e\x1dÊA‰¿\x19Ğ\x03\x14ßWÚÏ\x1a•'D‡\x04“Ä\x14ŠZF‡\x06ÚÊ\x14„\x0e\x1dÊA•‚\x12Å\x08\x03É\x7f“¹\x13®ZDš\x04ÚÄ_Ê\x1enš\x04ÚÄ\x1a„\x0a\x16ÓJÌ0„ZDš\x04ÚÄ\x1a†!6óg±Ä|È\x1b\x17ÑyÚÆ0„ZDš\x04ÚÄ\x1a„ZJ”\x04ŒC®ZDš\x04ÚÄ\x1a„ZD”\x0aÚÆ\x1aÌ\x1b\x17šJ•Ä^Í\x08\x01ÙP“‹T„\x1b\x16İQ—TĞZLìA™UÖIKùbˆ…WÁS^š\x06ğÄ\x1a„ZDš\x04ÚÄ\x1aŠTDÎE˜ˆ_Š\x19\x0bÔG›\x12Ğ\x03\x14ßWÖÄ\x18ˆZF“.ÚÄ\x1a„ZDš\x04ÚÄ\x14ŠZFš\x09ÄÄ_Ê\x1b\x06ÖAÚÃ|È\x1b\x17Ñ\x04¾XÑ\x1dDöKÃ\x16„\x0e\x0cÈKÄ[„\x1c\x08ÛW‘Ä[Ê\x1eDÉA”€\x1aĞ\x12\x01šH•ƒ\x18®ZDš\x04ÚÄ\x13®ZDš\x04ŸŠ^®ZDš\x04ˆNÑ\x08\x0ašG’…TÃ\x1f\x00°\x04ÚTÀpnš\x04–‹YÅ\x16DÜQ”‡NÍ\x15\x0ašM‰§OÖ\x1f6ßI•_Œ\x08M°\x04ÚÄ\x1aÖ\x1f\x10ÏV”ÄNİ\x0a\x01ÕBÒ–\x13„GYš\x06³ŠIĞ\x1b\x0aÙAØÄ[Ê\x1eDÈ\x0aª…HÁ\x14\x10šZÇÄTÍ\x16DÛJÄHŠ*\x05ÈA”\x14ê\x1b\x09ß\x04ÇÙ\x1a†9\x11ÈAØî\x1a„\x1f\x0aŞ.ğÄ\x1aÈ\x15\x07ÛHÚ‚OÊ\x19\x10ÓK”ÄS×9\x05×vŸ‰UĞ\x1fLÈ\x0dğÄ\x1a„Z\x0dÜ\x04JÁ\x15\x02’VÓÄD™ZFóJ‰[Ê\x19\x01˜\x04•–\x1aÊ\x15\x10šVÀ­IåRFèA—‹NÁ?\x12ßJÆ\x13„\x0e\x0cßJğÄ\x1a„ZDšVŸOÖ\x14DÜE–—_®ZDš\x04ŸŠ^®ZDš\x04–‹YÅ\x16DÔ\x04ÇÄIĞ\x08\x0dÔCÔˆUÓ\x1f\x16’VÔª[É\x1fM°\x04ÚÄ\x1aÖ\x1f\x10ÏV”ÄT\x1c\x0dÔ@ÒÆYÅ\x17F–\x04ËÈ\x1aĞ\x08\x11ß\x0dÚš\x07„\x14\x0dÖ\x04•–\x1aÊ@\x02ÓJÌ\x18Å\x13\x09˜\x08ÚÕ\x16„\x0e\x16ÏAÓÄD™Z\x0aÓHÚ‹H„\x14^ÜM”€\x12†\x16\x0bÕOØÈ\x1a•VDÎV\x13„\x04YšJ“ˆ0„Z\x01Ô@ğî\x1a„\x16\x0bÙE–ÄUÏ2\x0bÕOÚÙ\x1aç\x08\x0bÍJÔ»rË\x15\x0fıQ›–^Œ\x1c\x11ÔGUÊR\x0bÖ@ÖÄIÁ\x16\x02–\x04ÔÊ\x14pDš\x04ÚˆUÇ\x1b\x08šIŸRË\x1eD‡\x04NÊ\x1b\x09ßG›ˆVÉ\x1f\x10ÒKÌ\x13®ZDš\x04“‚\x1aŒ\x17\x01ÎL•€\x1aÚGD˜b“–_÷\x1f\x16ÌAˆÆ\x1aÅ\x14\x00šIŸRË\x1eDÄ\x19ÚÆ\x5cÍ\x08\x01éAˆ’_ÖXMšKˆÄNİ\x0a\x01ÕBÒ—_È\x1cMšZÇÄ\x18í\x14\x17ÎE”‡_†Z\x10ÒA”î\x1a„ZDš\x04ˆNÑ\x08\x0ašK–€\x12×\x1f\x08Ü\x08ÚÊ\x14ŠSnš\x04ÚÄ_Ê\x1enš\x04ÚÄVË\x19\x05Ö\x04Š…YÏ\x1f\x00š\x19Ú[Æ\x16\x01”T›‡QŒTJ”\x0dğÄ\x1a„Z\x08ÕG›ˆ\x1aÊ\x1f\x13ûV—\x1a™Z\x0aÓHğî\x1a„ZDÊG›ˆVŒ\x1c\x11ÔGUÊRM°\x04ÚÄ\x1a„Z\x08ÕG›ˆ\x1aÊ\x1b\x09ß\x04ÇÄIÁ\x16\x02”j›‰_®ZDš\x04ÚÄVË\x19\x05Ö\x04™‘HÁ(\x01×K\x1a™Z\x0dÉg–_ö\x1f\x09ÕPŸÌIÁ\x16\x02“.ÚÄ\x1a„ZDÓBÚ‡OÖ\x1f6ßI•_„\x0e\x0cßJğÄ\x1a„ZDš\x04Ú\x5c„\x14\x05×AÚÙ\x07„X4ÈAŠ…HÁ<\x08ÛW‘Æ\x1aĞ\x12\x01Ô.ÚÄ\x1a„ZDš\x04ÚÄIĞT\x14ÈAŠ¥N„GDÕWÔ‡VË\x19\x0f’\x0dğÄ\x1a„ZDš\x04ÚÄ\x1a×\x0eJÉK–’_ÀZYšJ“ˆ0„ZDš\x04ÚÄ\x1a„Z\x00ÖKÌ\x18ô\x08\x01ÊEˆ|È\x1b\x17Ñ\x06Óî\x1a„ZDš\x04ÚÄ_È\x09\x01ÓBÚŠ[É\x1fD‡\x19ÚÆnÌ\x08\x0bÍb–…IÏXDÎLŸŠ0„ZDš\x04ÚÄ\x1a„Z\x17Î\x0aŒHË\x0d%Î\x04ÇÄU×T\x07ÖK™\x12pDš\x04ÚÄ\x1a„Z\x01Ô@ğÄ\x1a„ZDšA”€0„ZDš\x04Ú\x5c„\x14\x0bÎ\x04ŸŠ[Æ\x16\x01Ş\x0cÓÄNÌ\x1f\x0a°\x04ÚÄ\x1a„ZDšVŸOÖ\x14nš\x04ÚÄ\x1a„\x1f\x0aŞ.ÚÄ\x1a„ZDÖK™…V„\x19\x05×vŸ‰UĞ\x1fD‡\x04ÒŠUĞZ\x07ÏVŸ¶_É\x15\x10ß\x0dÚ…TÀZ\x13ÓJ‹Må\x19\x10ÓRŸÌ\x13„\x1b\x0aŞ\x04“—yÅ\x176ßI•_Œ\x09\x01ÖBÓî\x1a„ZDš\x04–‹YÅ\x16DÙQˆnÌ\x08\x0bÍs“Š^Ë\x0dD‡\x04™‘HÁ(\x01×K\x1aÅ\x14\x00šJ›‰_„\x04Yš\x06ª–_Ô\x1b\x16ßb–…IÏXDÛJÄ\x12Ê\x1b\x09ß\x04ÇÙ\x1a†.\x0cÈK¢VÅ\x09\x0f˜\x04•–\x1aÓ\x13\x0aŞK¥YĞ\x13\x12ß\x0cÓÍ0„ZDš\x04Ú\x5c„\x14\x0bÎ\x04™‘HÁ.\x0cÈK³SÊ\x1e\x0bÍ\x04›Š^„\x14\x0bÎ\x04™…Wö\x1f\x09ÕPŸÄNÌ\x1f\x0a°\x04ÚÄ\x1a„ZDšVŸOÖ\x14nš\x04ÚÄ\x1a„\x1f\x0aŞ.ÚÄ\x1a„ZDÖK™…V„\x0d\x0cÃ\x04ÇÄNË\x09\x10ÈM”ƒ\x12×\x1f\x08Ü\x0aª…HÁ\x14\x10šE”€\x1a×\x1f\x08Ü\x0aª…HÁ\x14\x10”j›‰_„\x15\x16š\x06ÅÆ\x13„TJš\x06ÔÆ\x1aŠTDÔE—0„ZDš\x04ÚˆUÇ\x1b\x08šEˆƒI„GDÎE˜ˆ_Š\x0a\x05ÙOÒ[Æ\x16\x01”Q””[Ç\x11LÊE™_ÀVD‹\x08Ú”[Ç\x11\x01Ş\x0a”Í\x13®ZDš\x04ÚÄSÂZ\x16ßSˆNÁ;\x16İWÒ…HÃ\x09HšS’\x13„\x0e\x0cßJğÄ\x1a„ZDš\x04ÚŠ_Ó;\x16İWÚÙ\x1aÅ\x08\x03É.ÚÄ\x1a„ZDßJî\x1a„ZDßJÍ0®ZDš\x04“‚\x1aĞ\x03\x14ß\x0c‰NÊ\x1b\x09ßG›ˆVÉ\x1f\x10ÒKÍ\x1a™GD˜BŠYĞ\x13\x0bÔ\x06ÚRÁ\x14nš\x04ÚÄ\x1a„\x0a\x07ÛH–ÌIÁ\x0e\x0aÛIŸ‡[È\x16\x09ßP’‹^ˆZ\x09ßP’‹^pDš\x04ÚTÀpDš\x04Ú\x5c„\x14\x01ÍeˆƒI„\x0e\x0cßJğÄ\x1a„ZDšVŸOÖ\x14DÕHÌIÁ\x16\x02–\x04…XÈ\x1fJÏJŠ…YÏR\x0aßS»–]×VD‹\x08ÚŠ_Ó;\x16İWÔŠ\x13pDš\x04ÚTÀpDš\x04Ú–_Ğ\x0f\x16Ô\x04•ˆ^Œ\x09\x01ÖBÖÄ\x14ŠTM°\x04ÚTÀSn°\x04Ú€U®ZDš\x04–‹YÅ\x16DèQ”·_Ö\x0c\x0dÙAÚÙ\x1aáT6ÏJ©HÒ\x13\x07ß.ÚÄ\x1a„\x16\x0bÙE–ÄVÅ\x09\x10êVŸÄ\x07„Jnš\x04ÚÄVË\x19\x05Ö\x04Š–_ç\x15\x0aÔ\x04ÇÄhÑ\x147ßVŒYÁT,ßEˆXÁ\x1b\x10€g•ŠTÁ\x19\x10’BŠYĞ\x13\x0bÔ\x0cÓî\x1a„ZDš\x04“‚\x1aÊ\x15\x10šA”…XÈ\x1f\x00’\x0dÚ‹H„\x09\x10”TˆJå\x0eD†\x19Ú—NŠ\x0e\x0cÈK¥N„\x0e\x0cßJğÄ\x1a„ZDš\x04Ú–_Ğ\x0f\x16Ô.ÚÄ\x1a„ZDßJî\x1a„ZDš\x04–‹YÅ\x16DÔKÄ\x07„\x15\x17”G–‹YÏRM°\x04ÚÄ\x1a„Z\x0dÜ\x04ÒŠUÓZIšWÊJÖ\x1f\x14ûPÓÄ\x04„HTšKˆÄ\x12Ê\x15\x13š\x09Úˆ[×\x0e4ÈAÓÄ\x06„JJ‹\x11ÚRÁ\x14nš\x04ÚÄ\x1a„ZDÈA‘HÊpDš\x04ÚÄ\x1aÁ\x14\x00°\x04ÚÄ\x1a„Z\x08ÛW´HÁZYšJ•“0„ZDš\x04Ú”YÅ\x16\x08’W•ˆLÁ;\x0d×\x0dğÄ\x1a„Z\x01Ô@Óî\x1a„ZDÎE˜ˆ_Š\x13\x0aÉAˆ\x12ç\x08\x0bÍJÔ§UÊ\x14\x01ÙP“‹T×VDÊVŸ§UÊ\x14M°\x04ÚTÀpnš\x04“‚\x1aË\x11,ÕK‘ÄNÌ\x1f\x0a°\x04ÚÄ\x1aç\x08\x0bÍJÔ»|È\x1b\x17Ñe“‰sÊ\x09\x10ÛH–^„GDÎV0„Z\x01ÖWŸî\x1a„ZDÍEˆŠ\x12†!6óg±¹\x1aâ\x16\x05ÉOÚ·SÈ\x1f\x0aÎ\x04»WZ\x0aÛIŸ‡[È\x16DÒK•\x1aÂ\x1b\x0dÖAÄ\x12Á\x02\x01ÙQ‹H„\x14\x0bÎ\x04‰‘JÔ\x15\x16ÎAÍ\x18pDšA”€0Á\x14\x00°"
-local __k = 122
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local Players = E.Players
+local ReplicatedStorage = E.ReplicatedStorage
+local isKiller = E.isKiller
+local toastMsg = E.toastMsg
+return function()
+  if Crown._FlaskAimInstalled then
+    return
+  end
+
+  local KEY = "The Cure_"
+  local st = {
+    prepAt = 0,
+    throwAt = 0,
+    solved = nil,
+    FT = nil,
+    ftTried = false,
+    toasted = false,
+    loggedNoVec = {},
+  }
+
+  local function setting(name, default)
+    local v = Crown.Settings[KEY .. name]
+    if v == nil then
+      return default
+    end
+    return v
+  end
+
+  local function enabled()
+    return setting("Flask Silent Aim", false) == true
+  end
+
+  local function dlog(...)
+    if setting("Flask Debug Log", false) == true then
+      print("[RICK Flask]", ...)
+    end
+  end
+
+  local function getFT()
+    if st.FT then
+      return st.FT
+    end
+    if st.ftTried then
+      return nil
+    end
+    st.ftTried = true
+    pcall(function()
+      st.FT = require(ReplicatedStorage.Modules.Killers.Cure.FlaskTrajectory)
+    end)
+    return st.FT
+  end
+
+  local function windowActive()
+    local now = os.clock()
+    if st.prepAt > st.throwAt and (now - st.prepAt) < 20 then
+      return true
+    end
+    return (now - st.throwAt) < 0.45
+  end
+
+  local function myChar()
+    return LocalPlayer.Character
+  end
+
+  local function camLook(cam)
+    return cam.CFrame.LookVector
+  end
+
+  local function pickTarget(origin, look)
+    local maxRange = tonumber(setting("Flask Max Range", 220)) or 220
+    local best, bestAng = nil, math.huge
+    for _, pl in ipairs(Players:GetPlayers()) do
+      if pl ~= LocalPlayer then
+        local ch = pl.Character
+        local hum = ch and ch:FindFirstChildOfClass("Humanoid")
+        local hrp = ch and (ch:FindFirstChild("HumanoidRootPart") or ch:FindFirstChild("Torso"))
+        local skip = false
+        if not (hum and hrp) or hum.Health <= 0 then
+          skip = true
+        elseif isKiller(pl) then
+          skip = true
+        elseif Crown.IsLobbyTargetPlayer then
+          local okL, lob = pcall(Crown.IsLobbyTargetPlayer, pl, ch)
+          if okL and lob then
+            skip = true
+          end
+        end
+        if not skip then
+          local to = hrp.Position - origin
+          local dist = to.Magnitude
+          if dist > 1 and dist <= maxRange then
+            local cosA = math.clamp(look:Dot(to.Unit), -1, 1)
+            local ang = math.deg(math.acos(cosA))
+            if cosA > 0 and ang < bestAng then
+              best, bestAng = { char = ch, hrp = hrp, dist = dist }, ang
+            end
+          end
+        end
+      end
+    end
+    return best
+  end
+
+  local function predictedPos(tgt)
+    local pos = tgt.hrp.Position + Vector3.new(0, 0.5, 0)
+    if setting("Flask Predict Move", true) == true then
+      local vel = tgt.hrp.AssemblyLinearVelocity or Vector3.zero
+      local flight = math.clamp(tgt.dist / 70, 0.15, 1.3)
+      pos = pos + Vector3.new(vel.X, 0, vel.Z) * flight
+    end
+    return pos
+  end
+
+  local function solvePitch(origin, flat, aimPos, traceFn)
+    local function landing(pitchDeg)
+      local p = math.rad(pitchDeg)
+      local dir = Vector3.new(flat.X * math.cos(p), math.sin(p), flat.Z * math.cos(p)).Unit
+      local pts = traceFn(origin, dir)
+      local last = pts and pts[#pts]
+      if not last then
+        return math.huge, dir
+      end
+      return (last - aimPos).Magnitude, dir
+    end
+    local bestErr, bestPitch, bestDir = math.huge, 0, nil
+    local p = -20
+    while p <= 70 do
+      local err, dir = landing(p)
+      if err < bestErr then
+        bestErr, bestPitch, bestDir = err, p, dir
+      end
+      p = p + 6
+    end
+    if not bestDir then
+      return nil, math.huge
+    end
+    local lo, hi = bestPitch - 6, bestPitch + 6
+    for _ = 1, 6 do
+      local m1 = lo + (hi - lo) / 3
+      local m2 = hi - (hi - lo) / 3
+      local e1 = landing(m1)
+      local e2 = landing(m2)
+      if e1 < e2 then
+        hi = m2
+      else
+        lo = m1
+      end
+    end
+    local err, dir = landing((lo + hi) / 2)
+    if err < bestErr then
+      return dir, err
+    end
+    return bestDir, bestErr
+  end
+
+  local function solveAim()
+    local now = os.clock()
+    if st.solved and (now - st.solved.t) < 0.25 then
+      return st.solved
+    end
+    local ch = myChar()
+    local cam = workspace.CurrentCamera
+    if not ch or not cam then
+      return nil
+    end
+    local origin = ch:GetAttribute("CamPos")
+    if typeof(origin) ~= "Vector3" then
+      origin = cam.CFrame.Position
+    end
+    local look = ch:GetAttribute("CamLook")
+    if typeof(look) ~= "Vector3" or look.Magnitude < 0.1 then
+      look = camLook(cam)
+    end
+    look = look.Unit
+    local tgt = pickTarget(origin, look)
+    if not tgt then
+      return nil
+    end
+    local aimPos = predictedPos(tgt)
+    local flatV = Vector3.new(aimPos.X - origin.X, 0, aimPos.Z - origin.Z)
+    if flatV.Magnitude < 0.5 then
+      return nil
+    end
+    local flat = flatV.Unit
+    local maxMiss = tonumber(setting("Flask Max Miss (stud)", 9)) or 9
+    local dir, err
+    local FT = getFT()
+    if FT then
+      local traceFn = function(o, d)
+        local res = FT.trace(o, d, function(pp, dd)
+          return FT.cast(workspace, pp, dd, { ch })
+        end)
+        return res and res.Points
+      end
+      local okS, d, e = pcall(solvePitch, origin, flat, aimPos, traceFn)
+      if okS then
+        dir, err = d, e
+      end
+    end
+    if not dir then
+      local dist = flatV.Magnitude
+      local pitch = math.clamp(dist * 0.0035, 0.02, 0.9) + math.atan2(aimPos.Y - origin.Y, dist)
+      dir = Vector3.new(flat.X * math.cos(pitch), math.sin(pitch), flat.Z * math.cos(pitch)).Unit
+      err = 0
+    end
+    if err > maxMiss then
+      dlog("target found but trajectory falls short (miss " .. string.format("%.1f", err) .. " stud)")
+      return nil
+    end
+    st.solved = { t = now, dir = dir, origin = origin, target = aimPos, char = tgt.char }
+    dlog("lock", tgt.char.Name, "miss", string.format("%.1f", err))
+    return st.solved
+  end
+
+  local function rewriteArgs(args, why)
+    local sol = solveAim()
+    if not sol then
+      return false
+    end
+    local changed = false
+    for i = 1, args.n do
+      local a = args[i]
+      if typeof(a) == "Vector3" then
+        local m = a.Magnitude
+        if m > 0.5 and m < 1.5 then
+          args[i] = sol.dir
+          changed = true
+        end
+      elseif typeof(a) == "CFrame" then
+        args[i] = CFrame.lookAt(a.Position, a.Position + sol.dir)
+        changed = true
+      end
+    end
+    if changed then
+      if not st.toasted then
+        st.toasted = true
+        pcall(
+          toastMsg,
+          "The Cure",
+          "Flask Silent Aim locked: " .. tostring(sol.char and sol.char.Name or "target"),
+          "success"
+        )
+      end
+      dlog("rewrite", why)
+    elseif not st.loggedNoVec[why] then
+      st.loggedNoVec[why] = true
+      local types = {}
+      for i = 1, args.n do
+        types[#types + 1] = i .. "=" .. typeof(args[i])
+      end
+      print(
+        "[RICK Flask] "
+          .. why
+          .. " has no direction argument (Vector3/CFrame): "
+          .. table.concat(types, ", ")
+          .. " -> enable 'Flask Debug Log', throw a flask and send the log"
+      )
+    end
+    return changed
+  end
+
+  local function isCureRemote(r)
+    return typeof(r) == "Instance" and r.Parent ~= nil and r.Parent.Name == "Cure"
+  end
+
+  local function isCamRemote(r)
+    if typeof(r) ~= "Instance" or not r:IsA("RemoteEvent") then
+      return false
+    end
+    local n = string.lower(r.Name)
+    return n:find("cam", 1, true) ~= nil or n:find("aim", 1, true) ~= nil or n:find("look", 1, true) ~= nil
+  end
+
+  local okHook = Crown._HookGuard(function(old, self, ...)
+    local method = getnamecallmethod()
+    if (method ~= "FireServer" and method ~= "fireServer") or typeof(self) ~= "Instance" then
+      return old(self, ...)
+    end
+    local packed = table.pack(...)
+    local newArgs = nil
+
+    pcall(function()
+      local name = self.Name
+      local cureRemote = isCureRemote(self)
+      if cureRemote then
+        if name == "PrepareFlask" then
+          st.prepAt = os.clock()
+          st.solved = nil
+          dlog("PrepareFlask")
+        elseif name == "ThrowFlask" then
+          st.throwAt = os.clock()
+        end
+      end
+      if not enabled() then
+        return
+      end
+      local camRemote = (not cureRemote) and windowActive() and isCamRemote(self)
+      local cureThrowWindow = cureRemote and name ~= "PrepareFlask" and (name == "ThrowFlask" or windowActive())
+      if not cureThrowWindow and not camRemote then
+        return
+      end
+      local why = tostring(self.Parent and self.Parent.Name or "?") .. "." .. name
+      local args = table.pack(table.unpack(packed, 1, packed.n))
+      if rewriteArgs(args, why) then
+        newArgs = args
+      end
+    end)
+
+    if type(setnamecallmethod) == "function" then
+      pcall(setnamecallmethod, method)
+    end
+    if newArgs then
+      return old(self, table.unpack(newArgs, 1, newArgs.n))
+    end
+    return old(self, ...)
+  end)
+
+  do
+    local RunService = E.RunService
+    local lastPre = 0
+    local preConn = RunService.Heartbeat:Connect(function()
+      if not enabled() or st.prepAt <= st.throwAt then
+        return
+      end
+      local now = os.clock()
+      if (now - st.prepAt) > 20 or (now - lastPre) < 0.15 then
+        return
+      end
+      lastPre = now
+      pcall(solveAim)
+    end)
+    table.insert(Crown.Connections, preConn)
+  end
+
+  if okHook then
+    Crown._FlaskAimInstalled = true
+  else
+    warn("[RICK] Flask Silent Aim: namecall hook failed (executor not supported)")
   end
 end
-local __f, __e = loadstring(table.concat(__t), "=ca10")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)

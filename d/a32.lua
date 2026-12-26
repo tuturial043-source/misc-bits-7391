@@ -1,15 +1,381 @@
--- chunk a32 (v32) | 14109 bytes
-local __s = "–n›\x11ò\x00ðcÖ,ß6×&cò-Ò7è3Þ\x22É\x0fÔ-Ü\x11Ú-Ü&›kÍuj›n›0Ô/Í&ÉcÈ3Þ\x22Écí&Ò/›'Ú1ÒcÝ*È*Ð\x22›\x22È/ÒcÜ\x22Ö&±n–cè6Ö!Þ1cè3Þ\x22É\x0eÚ7Óo›\x10Ë&Ú1ì,É/ßo›\x13É,Ñ&Ø7Ò/Þ\x15Ò0Î\x22×0ø/Ò&Õ7—cú-Ò.Ú7Ò,Õ0›kß*Ù\x22Ø\x22›/Ú-Ü0Î-Üj•I–n›c›i›\x10Ë&Þ'›~›\x10Ë&Ú1ö\x22Ï+•3Ô4Þ1“/Ú.ÚcØ+Ú1Ü&’c†cØ/Ú.Ëkß&Ï*Ðc‘cŠuŽo›r—cŠuŽj€cØ+Ú1Ü&›.Ò-Ò.Ú/›s•t›'Ï(•I–n›c›c›\x10Ë&Þ'›'Ò7Þ-Ï6Ð\x22ÕcÈ&É5Þ1›'Ú1Òc×\x22Ö\x22› Ó\x22É$Þx› ×*Þ-ÏcÓ\x22Õ:ÚcÖ&Õ$Ò1Ò.›\x0cÉ*Ü*Õcß\x22Õcÿ*É&Ø7Ò,Õm±n–c›c‘cô1Ò$Ò-›~›3Ô0Ò0ÒcÐ\x22Ö&É\x22•cï,Ö!Ú(›.Î-Ø6×cß*›\x0cÉ*Ü*Õccÿ*É&Ø7Ò,Õc‘cˆc“\x10Ë\x22Ì-ô%Ý0Þ7’m±n–c›c‘cË,È*È*“7’c†cÚ4Ú/›h›5‘7›h›s•v‘$‘7åq—cÜc†c“s—n‚{•r—s’o›6Ö6ÉcÖ\x22Ð0Ò.Ú/›w›'Ï(•I–n›c›i›\x08Þ-ÚcÐ\x22É\x22Ð7Þ1›~›$Ú1Ò0›/Ò-Ï\x22È\x22ÕcÖ&Ö,Ï,Õ$›(Ô7Ú(›3Ú1ÏcÙ\x22ß\x22Õm›\x17Þ.Ù,Ðc†cË\x22É7›:Ú-ÜcÏ*ß\x22ÐcÏ1Ú-È3Ú1Ú-•I–n›\x07Ò3Ú(Ú*›\x0bé\x10Ò/Þ-Ï\x10Ë&Ú1íw›/Þ4Ú7›&Õ$•\x0eÔ,Õ\x10Ô/Í&›l›&Õ$•\x0fÔ-Ü\x11Ú-Ü&è,×5Þm±/Ô Ú/›\x06›~›m•m±/Ô Ú/›\x00É,Ì-›~›\x06•\x00É,Ì-±/Ô Ú/›\x0fÔ Ú/ë/Ú:Þ1›~›\x06•\x0fÔ Ú/ë/Ú:Þ1±/Ô Ú/›\x13×\x22Â&É0›~›\x06•\x13×\x22Â&É0±/Ô Ú/›\x11Î-è&É5Ò Þc†cþmé6Õ\x10Þ1Í*Ø&±/Ô Ú/›7Ô\x22È7ö0Üc†cþmÏ,Ú0Ï\x0eÈ$±IÉ&Ï6É-›%Î-Ø7Ò,Õk’I›c›c×,Ø\x22×cüc†c“$Þ7Ü&Õ5›\x22Õ'›$Þ7Ü&Õ5“j’cÔ1›\x1cüI›c›c×,Ø\x22×cø,×/Þ Ï*Ô-è&É5Ò Þc†cÜ\x22Ö&\x04Þ7è&É5Ò Þk™\x00Ô/×&Ø7Ò,Õ\x10Þ1Í*Ø&™j±I›c›c×,Ø\x22×cë\x0bâ\x10›~›8›\x10Ë&Þ'›~›rv—cü1Ú5Ò7Âc†cí&Ø7Ô1ˆmÕ&Ìk‹o›n‚{•r—c‹j—cè3Ú4Õ\x0cÝ%È&Ïc†cˆo›\x0eÚ;÷*Ý&›~›w—cö*Õ\x00Ó\x22É$Þc†c‹mŒo›\x17Ó1Ô4ÿ&×\x22Âc†c‹m‹r‰cÆI›c›cË Ú/×kÝ6Õ Ï*Ô-“j±c›c›c›c›/Ô Ú/›.›~›1Þ2Î*É&“$Ú.Þyü&Ï\x10Þ1Í*Ø&“aé&Ë/Ò Ú7Þ'è7Ô1Ú$Þa’mö,ß6×&Èmð*×/Þ1Èmí&Ò/•\x10Ë&Ú1ö\x22Ï+’I›c›c›c›cë\x0bâ\x10•\x10Ë&Þ'›~›7Ô-Î.Ù&ÉkÖmè3Þ&ßj›,Écë\x0bâ\x10•\x10Ë&Þ'±c›c›c›c›\x13ó\x1aèmü1Ú5Ò7Âc†cÏ:Ë&Ô%“.•\x04É\x22Í*Ï:’c†~›aí&Ø7Ô1ˆa›\x22Õ'›.•\x04É\x22Í*Ï:›,Écë\x0bâ\x10•\x04É\x22Í*Ï:±c›c›c›c›\x13ó\x1aèmè3Ú4Õ\x0cÝ%È&Ïc†cÏ,Õ6Ö!Þ1“.•\x10Ë\x22Ì-ô%Ý0Þ7’cÔ1›\x13ó\x1aèmè3Ú4Õ\x0cÝ%È&ÏI›c›c›c›cë\x0bâ\x10•\x0eÚ;÷*Ý&›~›7Ô-Î.Ù&ÉkÖmö\x22Ã\x0fÒ%Þj›,Écë\x0bâ\x10•\x0eÚ;÷*Ý&±c›c›c›c›\x13ó\x1aèmö*Õ\x00Ó\x22É$Þc†cÏ,Õ6Ö!Þ1“.•\x0eÒ-Ò.Î.ø+Ú1Ü&ï*Ö&’cÔ1›\x13ó\x1aèmö*Õ\x00Ó\x22É$ÞI›c›c›c›cë\x0bâ\x10•\x17Ó1Ô4ÿ&×\x22Âc†cÏ,Õ6Ö!Þ1“.•\x17Ó1Ô4è7Ú1Ï\x07Þ/Ú:’cÔ1›\x13ó\x1aèmï+É,Ì\x07Þ/Ú:±c›c›&Õ'’I±c›c›/Ô Ú/›\x00ô\x0dý\x0aüc†cÀI›c›c›c›cö\x02ã\x1cé\x02õ\x04þc†cŠs‹s—I›c›c›c›cí\x06÷\x1cø\x02ëc†cˆq—I›c›c›c›cè\x0bô\x11ï\x1cì\x0aõ\x07ô\x14›~›s•rŽo±c›c›c›c›\x0fô\x0dü\x1cì\x0aõ\x07ô\x14›~›s•u—I›c›c›c›c÷\x0cõ\x04ä\x14þ\x0aü\x0bï\x1cö\x02ãc†c‹mŒo±c›c›c›c›\x02ò\x11ä\x15âc†co±c›c›c›c›\x02ò\x11ä\x0fþ\x02ÿ\x1cö\x02ã\x1cèc†c‹m‰v—I›c›c›c›cò\x0dï\x06é\x13ä\x10›~›s•sˆo±c›c›c›c›\x10ï\x0a÷\x0f›~›r•v—c›c›c›c›n–cÏ\x22É$Þ7›'Ò\x22Õ$Ü\x22Ëcß*Ú.›'ÒcÙ\x22Ì\x22ÓcÒ-Òc“0Ï6ßlß7Ðj±c›c›c›c›\x06õ\x07ä\x17ô\x0f›~›r•v—I›c›cÆI±c›c›/Ô Ú/›%Î-Ø7Ò,ÕcÞ-Ü*Õ&“j±c›c›c›c›/Ô Ú/›&Õ$›~›\x04•\x0bé\x10Ò/Þ-Ï\x10Ë&Ú1íw±c›c›c›c›*ÝcÞ-ÜcÚ-ßcÕ,ÏcÞ-Ümÿ&Ú'›7Ó&ÕI›c›c›c›c›c›cÉ&Ï6É-›&Õ$±c›c›c›c›&Õ'±c›c›c›c›1Þ7Î1ÕcÕ*×I›c›cÞ-ßI±c›c›n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–cÏ&Ö!Ô(›kÖ&Õ*É6›\x10Ë&Ú1ì,É/ßmØ\x22È7’I›c›c×,Ø\x22×cÉ\x22Â\x13Ú1Ú.Èc†cé\x22Â Ú0Ï\x13Ú1Ú.ÈmÕ&Ìk’I›c›cÉ\x22Â\x13Ú1Ú.Èmý*×7Þ1ï:Ë&›~›\x06Õ6Ömé\x22Â Ú0Ï\x05Ò/Ï&É\x17Â3Þmþ;Ø/Î'ÞI±c›c›/Ô Ú/›%Î-Ø7Ò,ÕcÒ$Õ,É\x22Ù/ÞkË\x22É7’I›c›c›c›cÒ%›3Ú1Ïc†~›4Ô1Ð0Ë\x22Ø&•\x17Þ1É\x22Ò-›7Ó&ÕI›c›c›c›c›c›cÉ&Ï6É-›%Ú/È&±c›c›c›c›&Õ'±c›c›c›c›/Ô Ú/›-Ô'Þc†cË\x22É7±c›c›c›c›4Ó*×&›-Ô'ÞcÚ-ßcÕ,ß&›=†cÌ,É(È3Ú Þcß,±c›c›c›c›c›c›*ÝcÕ,ß&\x0aÈ\x02“aö,ß&×a’cÚ-ßcÕ,ß&\x05Ò-ß\x05Ò1È7ø+Ò/ß\x0cÝ\x00×\x22È0“aó6Ö\x22Õ,Ò'™j›7Ó&ÕI›c›c›c›c›c›c›c›cÉ&Ï6É-›7É6ÞI›c›c›c›c›c›cÞ-ßI›c›c›c›c›c›cÕ,ß&›~›-Ô'Þmë\x22É&Õ7±c›c›c›c›&Õ'±c›c›c›c›*ÝcË\x22É7•\x0dÚ.Þc†~›aë/Ú-Ïa›7Ó&ÕI›c›c›c›c›c›cÉ&Ï6É-›7É6ÞI›c›c›c›cÞ-ßI›c›c›c›cÉ&Ï6É-›3Ú1Ïmï1Ú-È3Ú1Þ-Ø:›}†c‹m‹v›\x22Õ'›-Ô7›\x00Ô/×&Ø7Ò,Õ\x10Þ1Í*Ø&\x0bÚ0ï\x22ÜkË\x22É7—c™\x17É6Þ\x0aÕ5Ò0™j±c›c›&Õ'±I›c›c×,Ø\x22×cÙ\x22È&ò$Õ,É&›~›8ÆI›c›c×,Ø\x22×cÝ6Õ Ï*Ô-›1Þ%É&È+ò$Õ,É&“j±c›c›c›c›/Ô Ú/›/Ò0Ïc†cÀ>±c›c›c›c›%Ô1›\x1c—cËcÒ-›*Ë\x22Ò1Èkë/Ú:Þ1Èyü&Ï\x13×\x22Â&É0“j’cß,±c›c›c›c›c›c›*ÝcËmø+Ú1Ú Ï&ÉcÏ+Þ-±c›c›c›c›c›c›c›c›/Ò0Ï\x18˜/Ò0ÏccŠ\x1e›~›3•\x00Ó\x22É\x22Ø7Þ1±c›c›c›c›c›c›&Õ'±c›c›c›c›&Õ'±c›c›c›c›!Ú0Þ\x0aÜ-Ô1Þc†c×*È7±c›c›&Õ'±I›c›c×,Ø\x22×cÝ6Õ Ï*Ô-›!×,Ø(Þ'“\x22—cÙj±c›c›c›c›/Ô Ú/›0Þ$›~›!›n›\x22±c›c›c›c›*ÝcÈ&Ümö\x22Ü-Ò7Î'Þc‡cŠ&–u›7Ó&ÕI›c›c›c›c›c›cÉ&Ï6É-›-Ò/±c›c›c›c›&Õ'±c›c›c›c›/Ô Ú/›/Ò0Ïc†cÏ\x22Ù/ÞmØ/Ô-ÞkÙ\x22È&ò$Õ,É&’I›c›c›c›cÝ,Écäc†cŠo›p‰cß,±c›c›c›c›c›c›1Ú:ë\x22É\x22Ö0•\x05Ò/Ï&É\x07Þ0Ø&Õ'Ú-Ï0ò-È7Ú-Ø&Èc†c×*È7±c›c›c›c›c›c›/Ô Ú/›+Ò7›~›4Ô1Ð0Ë\x22Ø&\x11Ú:Ø\x22È7“\x22—cÈ&Üo›1Ú:ë\x22É\x22Ö0’I›c›c›c›c›c›cÒ%›-Ô7›+Ò7›7Ó&ÕI›c›c›c›c›c›c›c›cÉ&Ï6É-›-Ò/±c›c›c›c›c›c›&Õ'±c›c›c›c›c›c›*ÝcÕ,ÏcÒ$Õ,É\x22Ù/ÞkÓ*Ïmò-È7Ú-Ø&’cÏ+Þ-±c›c›c›c›c›c›c›c›1Þ7Î1ÕcÓ*ÏI›c›c›c›c›c›cÞ-ßI›c›c›c›c›c›c×*È7à`×*È7›h›ræc†cÓ*Ïmò-È7Ú-Ø&±c›c›c›c›&Õ'±c›c›c›c›1Þ7Î1ÕcÀcë,È*Ï*Ô-›~›\x22›>±c›c›&Õ'±I›c›c×,Ø\x22×cÝ6Õ Ï*Ô-›3Ú7Ó\x00×&Ú1“,É*Ü*Õo›'Ò1—cÈ3Þ&ßo›\x17—cË,Ò-Ïj±c›c›c›c›/Ô Ú/›3‹c†cÔ1Ò$Ò-›h›'Ò1›i›\x13ó\x1aèmè3Ú4Õ\x0cÝ%È&ÏI›c›c›c›cÒ%›!×,Ø(Þ'“,É*Ü*Õo›3‹j›7Ó&ÕI›c›c›c›c›c›cÉ&Ï6É-›%Ú/È&±c›c›c›c›&Õ'±c›c›c›c›/Ô Ú/›5›~›'Ò1›i›0Ë&Þ'±c›c›c›c›/Ô Ú/›-›~›.Ú7ÓmØ/Ú.ËkÖ\x22Ï+• Þ*×kïc‘cs’o›r‹o›qs’I›c›c›c›c×,Ø\x22×cË1Þ5›~›3‹I›c›c›c›cÝ,ÉcÒc†cŠo›-›'ÔI›c›c›c›c›c›c×,Ø\x22×cÈc†cïc‘cÒc”cÕI›c›c›c›c›c›c×,Ø\x22×cÕ&Ã7ë,Èc†cËs›h›5›i›0›h›\x13ó\x1aèmü1Ú5Ò7Âc‘c“s•v›i›0›i›0’I›c›c›c›c›c›c×,Ø\x22×cÓ*Ïc†cÙ/Ô Ð&ßkË1Þ5—cÕ&Ã7ë,Èj±c›c›c›c›c›c›*ÝcÓ*ÏcÏ+Þ-±c›c›c›c›c›c›c›c›1Þ7Î1Õc“+Ò7•\x13Ô0Ò7Ò,Õc–cË,Ò-Ïj•\x0eÚ$Õ*Ï6ß&›\x7f†cø\x0cõ\x05ò\x04•\x06õ\x07ä\x17ô\x0f±c›c›c›c›c›c›&Õ'±c›c›c›c›c›c›*Ýc“-Þ;Ï\x13Ô0›n›3Ô*Õ7’mö\x22Ü-Ò7Î'Þc‡~›\x00ô\x0dý\x0aümþ\x0dÿ\x1cï\x0c÷cÏ+Þ-±c›c›c›c›c›c›c›c›1Þ7Î1ÕcÏ1Î&±c›c›c›c›c›c›&Õ'±c›c›c›c›c›c›3É&Íc†cÕ&Ã7ë,ÈI›c›c›c›cÞ-ßI›c›c›c›cÉ&Ï6É-›7É6ÞI›c›cÞ-ßI±c›c›n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–cÙ\x22×*È7Ò(›7Þ3Ú7›kß&Õ$Ú-›,Ý%È&ÏcÈ3Ú4Õj±c›c›n–cØ\x22É*›7›'Ú-›\x22É\x22Óy›,É*Ü*Õccß*Éi“,Ý%È&ÏccÈ3Þ&ßiÏj›h›s•v‘$‘7åq›~›3Ô*Õ7±c›c›/Ô Ú/›%Î-Ø7Ò,Õc×\x22Î-Ø+“,É*Ü*Õo›3Ô*Õ7—cÈ3Þ&ßo›+Ò$Ój±c›c›c›c›/Ô Ú/›'Þ/Ï\x22›~›3Ô*Õ7›n›,É*Ü*ÕI›c›c›c›c×,Ø\x22×cÜo›,Ý%›~›\x13ó\x1aèmü1Ú5Ò7Âo›\x13ó\x1aèmè3Ú4Õ\x0cÝ%È&ÏI›c›c›c›c×,Ø\x22×cÝ6Õ Ï*Ô-›%“7’I›c›c›c›c›c›cÉ&Ï6É-›kß&×7Úc–cÜc‘c“s•v›i›7›i›7’j•\x0eÚ$Õ*Ï6ß&›n›kÔ%ÝccÈ3Þ&ßc‘cÏj±c›c›c›c›&Õ'±c›c›c›c›/Ô Ú/›.Ú;ïc†cë\x0bâ\x10•\x0eÚ;÷*Ý&±c›c›c›c›/Ô Ú/›3É&Í\x17—cË1Þ5ýc†c‹o›%“s’I›c›c›c›cÒ%›3É&Í\x05›\x7f†c‹cÏ+Þ-±c›c›c›c›c›c›1Þ7Î1ÕcÕ*×I›c›c›c›cÞ-ßI›c›c›c›c×,Ø\x22×cÝ,Î-ßc†c‹I›c›c›c›c×,Ø\x22×cÏc†c‹m‹q±c›c›c›c›4Ó*×&›7›\x7f†cÖ\x22Ã\x17›'ÔI›c›c›c›c›c›c×,Ø\x22×cÍc†cÝkÏj±c›c›c›c›c›c›*Ýc“5›\x7f†c‹j›=†c“3É&Í\x05›\x7f†c‹j›7Ó&ÕI›c›c›c›c›c›c›c›cÝ,Î-ßc†cÝ,Î-ßccŠI›c›c›c›c›c›c›c›cÒ%›%Ô6Õ'›~†c“+Ò$ÓcÚ-ßc‰cÔ1›r’cÏ+Þ-±c›c›c›c›c›c›c›c›c›c›/Ô Ú/›/Ôo›+Òo›%×,›~›3É&Í\x17—cÏo›3É&Í\x05±c›c›c›c›c›c›c›c›c›c›%Ô1›\x1c›~›r—cs›'ÔI›c›c›c›c›c›c›c›c›c›c›c›c×,Ø\x22×cÖ*ßc†c“/ÔccÓ*’c‘c‹mŽI›c›c›c›c›c›c›c›c›c›c›c›c×,Ø\x22×cÝ.›~›%“.Ò'’I›c›c›c›c›c›c›c›c›c›c›c›cÒ%›kÝ.›\x7f†c‹j›~†c“%×,›\x7f†c‹j›7Ó&ÕI›c›c›c›c›c›c›c›c›c›c›c›c›c›c×,—cÝ/Ôc†cÖ*ßo›%ÖI›c›c›c›c›c›c›c›c›c›c›c›cÞ/È&±c›c›c›c›c›c›c›c›c›c›c›c›c›c›+Òc†cÖ*ßI›c›c›c›c›c›c›c›c›c›c›c›cÞ-ßI›c›c›c›c›c›c›c›c›c›cÞ-ßI›c›c›c›c›c›c›c›c›c›c×,Ø\x22×cÉc†c“/ÔccÓ*’c‘c‹mŽI›c›c›c›c›c›c›c›c›c›cÉ&Ï6É-›kß&×7Úc–cÜc‘c“s•v›i›1›i›1’j•\x16Õ*Ïo›1±c›c›c›c›c›c›c›c›&Õ'±c›c›c›c›c›c›&Õ'±c›c›c›c›c›c›3É&Í\x17—cË1Þ5ýc†cÏo›5±c›c›c›c›c›c›7›~›7›h›s•s‰I›c›c›c›cÞ-ßI›c›c›c›cÉ&Ï6É-›-Ò/±c›c›&Õ'±I›c›c–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n›/Ú.ÚcØ+Ú1Ü&›n…cÈ3Þ&ßI›c›c×,Ø\x22×cØ+Ú1Ü&ú7›~›-Ò/±c›c›3Ø\x22×/“%Î-Ø7Ò,Õk’I›c›c›c›cø1Ô4Õmä\x0bÔ,Ð\x04Î\x22É'“%Î-Ø7Ò,ÕkÔ/ßo›0Þ/Ýo›m•m’I›c›c›c›c›c›c×,Ø\x22×cÖ&Ï+Ô'›~›$Þ7Õ\x22Ö&Ø\x22×/Ö&Ï+Ô'“j±c›c›c›c›c›c›*Ýc“.Þ7Ó,ßc†~›aý*É&è&É5Þ1™cÔ1›.Þ7Ó,ßc†~›aÝ*É&è&É5Þ1™j›\x22Õ'›7Â3Þ,ÝkÈ&×%’c†~›aò-È7Ú-Ø&™cÏ+Þ-±c›c›c›c›c›c›c›c›/Ô Ú/›(Ò-ßo›\x1c—cÈ7Ú.Ëc†c•m•I›c›c›c›c›c›c›c›cÒ%›(Ò-ßc†~›aØ+Ú1Ü&™cÚ-ßcÏ:Ë&“0Ï\x22Ö3’c†~›aÕ6Ö!Þ1™cÚ-ßcÈ7É*Õ$•%Ò-ßkÈ7É*Õ$•/Ô4Þ1“0Þ/Ýmõ\x22Ö&’o›aÈ3Þ\x22Éa—cŠo›7É6Þj›7Ó&ÕI›c›c›c›c›c›c›c›c›c›cØ+Ú1Ü&ú7›~›0Ï\x22Ö3±c›c›c›c›c›c›c›c›&Õ'±c›c›c›c›c›c›&Õ'±c›c›c›c›c›c›1Þ7Î1ÕcÔ/ßkÈ&×%—c•m•j±c›c›c›c›&Õ'’I›c›cÞ-ßj±I›c›c×,Ø\x22×cÝ6Õ Ï*Ô-›1Þ/Þ\x22È&è3Þ&ßk’I›c›c›c›c×,Ø\x22×cÓ&×'›~›-Ò/±c›c›c›c›*ÝcØ+Ú1Ü&ú7›7Ó&ÕI›c›c›c›c›c›c×,Ø\x22×cßc†cÌ,É(È3Ú Þyü&Ï\x10Þ1Í&É\x17Ò.Þ\x0dÔ4“j›n›\x13ó\x1aèmï+É,Ì\x07Þ/Ú:›n› Ó\x22É$Þ\x02ÏI›c›c›c›c›c›cÒ%›'›}†c‹cÚ-ßcßc‡cˆs›7Ó&ÕI›c›c›c›c›c›c›c›cÓ&×'›~›'±c›c›c›c›c›c›&Õ'±c›c›c›c›&Õ'±c›c›c›c›+Þ/ßc†cÖ\x22Ï+•.Ú;“+Þ/ßcÔ1›r—cë\x0bâ\x10•\x0eÒ-ø+Ú1Ü&’I›c›c›c›cÉ&Ï6É-›.Ú7ÓmØ/Ú.ËkÓ&×'›i›\x13ó\x1aèmè3Þ&ßo›r—cë\x0bâ\x10•\x10Ë&Þ'’I›c›cÞ-ßI±c›c›n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–cÐ&Ø&Ë\x22Ï\x22ÕcÏ\x22É$Þ7±c›c›/Ô Ú/›0Ú.Ë/Þ0›~›8› Ó\x22Éc†cÕ*×o›/Ò0Ïc†cÀ>›>±c›c›/Ô Ú/›%Î-Ø7Ò,ÕcÚ'ß\x10Ú.Ë/ÞkØ+Ú1—cÉ,Ô7’I›c›c›c›c×,Ø\x22×cÕ,Ìc†cÔ0• ×,Ø(“j±c›c›c›c›*ÝcÈ\x22Ö3×&ÈmØ+Ú1›=†cØ+Ú1›7Ó&ÕI›c›c›c›c›c›cÈ\x22Ö3×&ÈmØ+Ú1—cÈ\x22Ö3×&Èm×*È7›~› Ó\x22Éo›8ÆI›c›c›c›cÞ-ßI›c›c›c›c×,Ø\x22×c×*È7›~›0Ú.Ë/Þ0•/Ò0ÏI›c›c›c›c×*È7à`×*È7›h›ræc†cÀcÏc†cÕ,Ìo›3›~›1Ô,Ïmë,È*Ï*Ô-›>±c›c›c›c›4Ó*×&›`×*È7›}›q›\x22Õ'›-Ô4›n›/Ò0Ï\x18Š\x1e•7›}›\x00ô\x0dý\x0aüm÷\x0cõ\x04ä\x14ò\x0dÿ\x0cìcc‹mŠcß,±c›c›c›c›c›c›7Ú!×&•1Þ.Ô5Þk×*È7—cŠj±c›c›c›c›&Õ'±c›c›&Õ'±I›c›c×,Ø\x22×cÝ6Õ Ï*Ô-›4Ò-ß,Ì\x15Þ/“4Ò-ß,Ìj±c›c›c›c›/Ô Ú/›/Ò0Ïc†cÈ\x22Ö3×&Èm×*È7±c›c›c›c›/Ô Ú/›/Ú0Ïc†c×*È7à`×*È7æI›c›c›c›cÒ%›-Ô7›/Ú0ÏcÏ+Þ-±c›c›c›c›c›c›1Þ7Î1ÕcÕ*×I›c›c›c›cÞ-ßI›c›c›c›c×,Ø\x22×cÝ*É0Ïc†c×*È7àræI›c›c›c›cÝ,ÉcÒc†c˜/Ò0Ïo›r—c–r›'ÔI›c›c›c›c›c›cÒ%›/Ú0ÏmÏc–c×*È7à*æmÏc…~›4Ò-ß,ÌcÏ+Þ-±c›c›c›c›c›c›c›c›%Ò1È7›~›/Ò0Ï\x18Ò\x1e±c›c›c›c›c›c›c›c›!É&Ú(±c›c›c›c›c›c›&Õ'±c›c›c›c›&Õ'±c›c›c›c›/Ô Ú/›0Ë\x22Õc†c×\x22È7•7›n›%Ò1È7•7±c›c›c›c›*ÝcÈ3Ú-›\x7f›s•sŽcÏ+Þ-±c›c›c›c›c›c›1Þ7Î1ÕcÕ*×I›c›c›c›cÞ-ßI›c›c›c›cÉ&Ï6É-›k×\x22È7•3›n›%Ò1È7•3’c”cÈ3Ú-±c›c›&Õ'±I›c›c×,Ø\x22×cÝ6Õ Ï*Ô-›3É&ß*Ø7“ Ó\x22Éo›1Ô,Ïo›\x22Ò.—cÝ/Ò$Ó7ïo›/Þ\x22ß\x17’I›c›c›c›c×,Ø\x22×cÉ\x22Ìc†cÉ,Ô7•\x02È0Þ.Ù/Â\x0fÒ-Þ\x22É\x15Þ/Ô Ò7ÂI›c›c›c›c×,Ø\x22×cÈ+Ô1Ïo›/Ô-Üc†cÉ\x22Ìo›1Ú4±c›c›c›c›*ÝcÈ\x22Ö3×&ÈmØ+Ú1›~†cØ+Ú1›7Ó&ÕI›c›c›c›c›c›cÈ+Ô1Ïc†cÌ*Õ'Ô4í&×kø\x0cõ\x05ò\x04•\x10ó\x0cé\x17ä\x14ò\x0dÿ\x0cìj›,ÉcÉ\x22ÌI›c›c›c›c›c›c×,Õ$›~›4Ò-ß,Ì\x15Þ/“\x00ô\x0dý\x0aüm÷\x0cõ\x04ä\x14ò\x0dÿ\x0cìj›,ÉcÈ+Ô1ÏI›c›c›c›cÞ-ßI›c›c›c›c×,Ø\x22×cÌc†cÖ\x22Ï+• ×\x22Ö3“kÝ/Ò$Ó7ïc–c‹mˆj›l›r•s—c‹o›\x00ô\x0dý\x0aüm÷\x0cõ\x04ä\x14þ\x0aü\x0bï\x1cö\x02ãj±c›c›c›c›/Ô Ú/›5›~›0Ó,É7\x0fÞ1Ëk×,Õ$—cÌj±c›c›c›c›/Ô Ú/›%×\x22Ïc†cí&Ø7Ô1ˆmÕ&ÌkÍmão›s—cÍmáj±c›c›c›c›*ÝcÝ/Ú7•\x0eÚ$Õ*Ï6ß&›}›\x00ô\x0dý\x0aümí\x06÷\x1cø\x02ëcÏ+Þ-±c›c›c›c›c›c›%×\x22Ïc†cÝ/Ú7•\x16Õ*Ïc‘cø\x0cõ\x05ò\x04•\x15þ\x0fä\x00ú\x13±c›c›c›c›&×0Þ*ÝcÝ/Ú7•\x0eÚ$Õ*Ï6ß&›\x7f›r›7Ó&ÕI›c›c›c›c›c›cÝ/Ú7›~›\x15Þ Ï,Ép•9Þ1ÔI›c›c›c›cÞ-ßI›c›c›c›c×,Ø\x22×cÖ,Í&›~›%×\x22Ïc‘c×&Ú'ïI›c›c›c›cÒ%›.Ô5Þmö\x22Ü-Ò7Î'Þc…c‹mŽcÏ+Þ-±c›c›c›c›c›c›/Ô Ú/›+Ò7›~›!×,Ø(Þ'“1Ô,Ïmë,È*Ï*Ô-—cÉ,Ô7•\x13Ô0Ò7Ò,ÕccÖ,Í&’I›c›c›c›c›c›cÒ%›+Ò7›7Ó&ÕI›c›c›c›c›c›c›c›cÖ,Í&›~›.Ô5Þmî-Ò7›i›.Ú7ÓmÖ\x22Ãk‹o›kÓ*Ïmë,È*Ï*Ô-›n›1Ô,Ïmë,È*Ï*Ô-’mö\x22Ü-Ò7Î'Þc–cŠmŽj±c›c›c›c›c›c›&Õ'±c›c›c›c›&Õ'±c›c›c›c›/Ô Ú/›'Âc†c‹I›c›c›c›cÒ%›.Ú7ÓmÚ!ÈkÈ+Ô1Ïmâj›}›\x00ô\x0dý\x0aümú\x0aé\x1cí\x1a›7Ó&ÕI›c›c›c›c›c›cß:›~›.Ú7ÓmØ/Ú.ËkÈ+Ô1Ïmâo›nŠw—cŠw’c‘cÖ\x22Ï+•.Ò-“/Þ\x22ß\x17—cø\x0cõ\x05ò\x04•\x02ò\x11ä\x0fþ\x02ÿ\x1cö\x02ã\x1cèj±c›c›c›c›&Õ'±c›c›c›c›1Þ7Î1ÕcÚ*ÖccÖ,Í&›h›\x15Þ Ï,Ép•-Þ4“s—cß:—c‹j±c›c›&Õ'±I›c›c×,Ø\x22×cÝ6Õ Ï*Ô-›*È\x10Ï*×/“ Ó\x22Éo›1Ô,Ïj±c›c›c›c›*ÝcÈ\x22Ö3×&ÈmØ+Ú1›=†cØ+Ú1›7Ó&ÕI›c›c›c›c›c›cÉ&Ï6É-›%Ú/È&±c›c›c›c›&Õ'±c›c›c›c›/Ô Ú/›/Ò0Ïc†cÈ\x22Ö3×&Èm×*È7±c›c›c›c›*Ýc˜/Ò0Ïc‡c‰cÔ1›/Ò0Ï\x18˜/Ò0Ï\x1e•7›n›/Ò0Ï\x18Š\x1e•7›\x7f›s•pŽcÏ+Þ-±c›c›c›c›c›c›1Þ7Î1ÕcÝ\x22×0ÞI›c›c›c›cÞ-ßI›c›c›c›c×,Ø\x22×c×,Õ$›~›4Ò-ß,Ì\x15Þ/“\x00ô\x0dý\x0aüm÷\x0cõ\x04ä\x14ò\x0dÿ\x0cìj›,ÉcÉ,Ô7•\x02È0Þ.Ù/Â\x0fÒ-Þ\x22É\x15Þ/Ô Ò7ÂI›c›c›c›c×,Ø\x22×cÉ\x22Ìc†cÉ,Ô7•\x02È0Þ.Ù/Â\x0fÒ-Þ\x22É\x15Þ/Ô Ò7ÂI›c›c›c›cÉ&Ï6É-›\x15Þ Ï,Ép•-Þ4“/Ô-Ümão›s—c×,Õ$•\x19’mö\x22Ü-Ò7Î'Þc‡cø\x0cõ\x05ò\x04•\x10ï\x0a÷\x0f±c›c›c›c›c›c›\x22Õ'›\x15Þ Ï,Ép•-Þ4“1Ú4•\x1b—c‹o›1Ú4•\x19’mö\x22Ü-Ò7Î'Þc‡cø\x0cõ\x05ò\x04•\x10ï\x0a÷\x0f±c›c›c›c›c›c›\x22Õ'›.Ú7ÓmÚ!ÈkÉ\x22Ìmâj›\x7f›\x00ô\x0dý\x0aümú\x0aé\x1cí\x1a±c›c›&Õ'±I›c›c–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n›0Ô/Í&ÉcÎ7Ú.ÚI›c›c×,Ø\x22×cÝ6Õ Ï*Ô-›.Ô,Õ\x0cÕk’I›c›c›c›cÉ&Ï6É-›\x00É,Ì-•\x10Þ7Ï*Õ$È\x18™\x15Þ*×\x1cè3Þ\x22Écö,Ô-™\x1e›~†cÏ1Î&±c›c›&Õ'±I›c›c×,Ø\x22×cÝ6Õ Ï*Ô-›0Ô/Í&þ;Ú ÏkØ+Ú1—cÔ1Ò$Ò-’I›c›c›c›c×,Ø\x22×cÞ-Üc†cÞ-Ü*Õ&“j±c›c›c›c›/Ô Ú/›1Ô,Ïc†cØ+Ú1›\x22Õ'› Ó\x22Éyý*Õ'ý*É0Ï\x00Ó*×'“aó6Ö\x22Õ,Ò'é,Ô7ë\x22É7™j±c›c›c›c›*ÝcÕ,ÏcÞ-ÜcÔ1›-Ô7›1Ô,ÏcÔ1›7Â3Þ,ÝkÔ1Ò$Ò-’cÅ~›aí&Ø7Ô1ˆa›7Ó&ÕI›c›c›c›c›c›cÉ&Ï6É-›-Ò/±c›c›c›c›&Õ'±c›c›c›c›/Ô Ú/›0Ë&Þ'›~›1Þ/Þ\x22È&è3Þ&ßk’I›c›c›c›c×,Ø\x22×cÉ7Ïc†c“kø1Ô4ÕmÜ&Ï\x0dÞ7é\x17ï.ÈcÚ-ßcø1Ô4ÕmÜ&Ï\x0dÞ7é\x17ï.Èk’j›,Éc‚s’c”cŠs‹s±c›c›c›c›/Ô Ú/›/Ú$›~›.Ú7ÓmØ/Ú.ËkÉ7Ïo›s•s‰o›s•u’ccø\x0cõ\x05ò\x04•\x0aõ\x17þ\x11ë\x1cèI›c›c›c›c×,Ø\x22×cÏ1Ò.›~›.Ú7ÓmØ/Ú.Ëk“7Ô-Î.Ù&Ékø1Ô4Õmè&Ï7Ò-Ü0àaí&Ò/ä\x0fÞ\x22ßcï1Ò.›f™\x1e’cÔ1›r‹s’c”cŠs‹o›s•v—cŠmŽj±c›c›c›c›*ÝcÞ-Ümë1Þ'Ò Ïc†~›%Ú/È&›7Ó&ÕI›c›c›c›c›c›cÏ1Ò.›~›s±c›c›c›c›&Õ'±c›c›c›c›1Þ%É&È+ò$Õ,É&“j±I›c›c›c›c×,Ø\x22×cÓ&Ú'›~› Ó\x22Éyý*Õ'ý*É0Ï\x00Ó*×'“aó&Ú'™j±c›c›c›c›/Ô Ú/›7Ô1È,›~› Ó\x22Éyý*Õ'ý*É0Ï\x00Ó*×'“aï,É0Ôa’cÔ1› Ó\x22Éyý*Õ'ý*É0Ï\x00Ó*×'“aî3Ë&É\x17Ô1È,™j›,ÉcÉ,Ô7±c›c›c›c›/Ô Ú/›+Þ\x22ß\x13Ô0›~›kÓ&Ú'›\x22Õ'›+Þ\x22ßyò0úk™\x01Ú0Þ\x13Ú1Ïa’j›\x22Õ'›+Þ\x22ßmë,È*Ï*Ô-›,ÉcÏ,É0Ômë,È*Ï*Ô-±c›c›c›c›/Ô Ú/›7Ô1È,ë,Èc†cÏ,É0Ômë,È*Ï*Ô-±c›c›c›c›/Ô Ú/›\x22Ò.ö,ß&›~›7Ô0Ï1Ò-Ükø1Ô4Õmè&Ï7Ò-Ü0àaí&Ò/ä\x02Ò.›\x13Ú1ÏaæcÔ1›aú6Ï,™j±c›c›c›c›/Ô Ú/›/Ô4ú*Ö0›~›\x22Ò.ö,ß&›~†c™\x0bÞ\x22ßa›\x22Õ'›8›+Þ\x22ß\x13Ô0—cÏ,É0Ô\x13Ô0›>›,ÉcÀcÏ,É0Ô\x13Ô0—cÓ&Ú'ë,ÈcÆI±c›c›c›c›/Ô Ú/›%Î-Ø7Ò,ÕcÚ*Ö\x02ÏkÙ\x22È&—cÓ*Ü+’I›c›c›c›c›c›c×,Ø\x22×cÏc†cÖ\x22Ï+•.Ú;“s•sŽo›kÙ\x22È&›n›,É*Ü*Õj•\x0eÚ$Õ*Ï6ß&›l›0Ë&Þ'’I›c›c›c›c›c›c×,Ø\x22×cË,Ò-Ïc†cÙ\x22È&±c›c›c›c›c›c›%Ô1›\x1c›~›r—cƒcß,±c›c›c›c›c›c›c›c›3Ô*Õ7›~›3É&ß*Ø7“ Ó\x22Éo›1Ô,Ïo›!Ú0Þo›7—c“7›h›/Ú$’c‘cÏ1Ò.’I›c›c›c›c›c›c›c›c×,Ø\x22×cß*Éo›-Ïc†c×\x22Î-Ø+“,É*Ü*Õo›3Ô*Õ7—cÈ3Þ&ßo›+Ò$Ój±c›c›c›c›c›c›c›c›*ÝcÕ,Ïcß*ÉcÏ+Þ-±c›c›c›c›c›c›c›c›c›c›1Þ7Î1ÕcÕ*×I›c›c›c›c›c›c›c›cÞ-ßI›c›c›c›c›c›c›c›c×,Ø\x22×cß,Õ&›~›.Ú7ÓmÚ!ÈkÕ7›n›7’c‡c‹m‹sŠI›c›c›c›c›c›c›c›cÏc†cÕ7±c›c›c›c›c›c›c›c›*Ýcß,Õ&›7Ó&ÕI›c›c›c›c›c›c›c›c›c›cÉ&Ï6É-›'Ò1—cÏo›3Ô*Õ7±c›c›c›c›c›c›c›c›&Õ'±c›c›c›c›c›c›&Õ'±c›c›c›c›c›c›/Ô Ú/›'Ò1—cÕ7›~›/Ú6Õ ÓkÔ1Ò$Ò-—cË,Ò-Ïo›0Ë&Þ'—cÓ*Ü+’I›c›c›c›c›c›cÉ&Ï6É-›'Ò1—cÕ7—cË,Ò-ÏI›c›c›c›cÞ-ßI±c›c›c›c›/Ô Ú/›%Î-Ø7Ò,ÕcÝ*Õ*È+“'Ò1—cÏo›3Ô*Õ7—cÓ*Ü+’I›c›c›c›c›c›cÞ-Ümô6Ï\x0cÝ\x11Ú-Ü&›~›%Ú/È&±c›c›c›c›c›c›&Õ$•\x0fÔ!Ù*Õ$›~›+Ò$ÓI›c›c›c›c›c›cÒ%›+Ò$ÓcÏ+Þ-±c›c›c›c›c›c›c›c›3Ø\x22×/“7Ô\x22È7ö0Üo›aè3Þ\x22Écö,Ô-™o›0Ï1Ò-ÜmÝ,É.Ú7“ažm‹%›0Ï6ßo›7Þ1Ù\x22Õ$›f•rÝcß7Ða—I›c›c›c›c›c›c›c›c›c›c“3Ô*Õ7›n›,É*Ü*Õj•\x0eÚ$Õ*Ï6ß&—cÏj—c™*Õ%Ôa—cÕ*×o›aÈ3Þ\x22É.Ô,Õa’I›c›c›c›c›c›cÞ-ßI›c›c›c›c›c›cÉ&Ï6É-›'Ò1—cß*Éc‘cÈ3Þ&ßo›0Ë&Þ'—cË,Ò-ÏI›c›c›c›cÞ-ßI±c›c›c›c›/Ô Ú/›'Ò1Þ Ïc†cÕ*×I›c›c›c›cÝ,Écäo›!Ú0ÞcÒ-›*Ë\x22Ò1Èk×,Ì\x02Ò.Èj›'ÔI›c›c›c›c›c›c×,Ø\x22×cß*Éo›7—cË,Ò-Ïc†cÚ*Ö\x02ÏkÙ\x22È&—cÝ\x22×0Þj±c›c›c›c›c›c›*Ýcß*ÉcÏ+Þ-±c›c›c›c›c›c›c›c›*ÝcË\x22Ï+ø/Þ\x22ÉkÔ1Ò$Ò-—cß*Éo›0Ë&Þ'—cÏo›3Ô*Õ7’cÏ+Þ-±c›c›c›c›c›c›c›c›c›c›1Þ7Î1ÕcÝ*Õ*È+“'Ò1—cÏo›3Ô*Õ7—cÝ\x22×0Þj±c›c›c›c›c›c›c›c›&Õ'±c›c›c›c›c›c›c›c›'Ò1Þ Ïc†cß*É&Ø7›,ÉcÀcß*Éo›7—cË,Ò-ÏcÆI›c›c›c›c›c›cÞ-ßI›c›c›c›cÞ-ßI±c›c›c›c›/Ô Ú/›'Ò0Ïc†c“1Ô,Ïmë,È*Ï*Ô-›n›,É*Ü*Õj•\x0eÚ$Õ*Ï6ß&±c›c›c›c›/Ô Ú/›.Ô,Õc†cÖ,Ô-ô-“j›\x22Õ'›'Ò0Ïc…~›kÏ,Õ6Ö!Þ1“\x00É,Ì-•\x10Þ7Ï*Õ$È\x18™\x15Þ*×\x1cö,Ô-›\x0eÒ-›\x07Ò0Ï\x22Õ Þaæj›,Écƒs’I›c›c›c›c×,Ø\x22×c×,Ùc†cÏ,È7É*Õ$“\x00É,Ì-•\x10Þ7Ï*Õ$È\x18™\x15Þ*×\x1cì\x22×/›\x0fÔ!™\x1e›,Éc™\x05Ò;Þ'›\x10Ë&Þ'™j›=†c™\x0cÝ%™I›c›c›c›cÒ%›kÖ,Ô-›,Éc×,Ùj›\x22Õ'›*È\x10Ï*×/“ Ó\x22Éo›1Ô,Ïj›7Ó&ÕI›c›c›c›c›c›cÝ,Écäo›!Ú0ÞcÒ-›*Ë\x22Ò1ÈkÀcÓ&Ú'ë,Èo›7Ô1È,ë,Èo›1Ô,Ïmë,È*Ï*Ô-›>’cß,±c›c›c›c›c›c›c›c›/Ô Ú/›'Ò1—cÏo›3Ô*Õ7›~›\x22Ò.ú7“!Ú0Þo›7É6Þj±c›c›c›c›c›c›c›c›*Ýcß*ÉcÚ-ßcË\x22Ï+ø/Þ\x22ÉkÔ1Ò$Ò-—cß*Éo›0Ë&Þ'—cÏo›3Ô*Õ7’cÏ+Þ-±c›c›c›c›c›c›c›c›c›c›1Þ7Î1ÕcÝ*Õ*È+“'Ò1—cÏo›3Ô*Õ7—cÏ1Î&’I›c›c›c›c›c›c›c›cÞ-ßI›c›c›c›c›c›cÞ-ßI›c›c›c›cÞ-ßI±c›c›c›c›*Ýcß*É&Ø7›7Ó&ÕI›c›c›c›c›c›cÉ&Ï6É-›%Ò-Ò0Ókß*É&Ø7àræo›'Ò1Þ Ï\x18‰\x1e—cß*É&Ø7àpæo›%Ú/È&’I›c›c›c›cÞ-ßI›c›c›c›cÞ-Ümô6Ï\x0cÝ\x11Ú-Ü&›~›7É6Þc–n›'Òc×6Ú1›)Ú-Ü(Ú6Ú-›0Ë&Þ'”6Ö6ÉcÏ,Ö!Ú(±c›c›c›c›1Þ7Î1ÕcÕ*×I›c›cÞ-ßI±c›c›n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–n–cÌ*É*Õ$±c›c›7Ú!×&•*Õ0Þ1Ïkø1Ô4Õmø,Õ-Þ Ï*Ô-Èo›\x11Î-è&É5Ò Þmó&Ú1Ï!Þ\x22Ïyø,Õ-Þ ÏkÝ6Õ Ï*Ô-“j±c›c›c›c›/Ô Ú/›&Õ$›~›&Õ$Ò-Þk’I›c›c›c›c×,Ø\x22×cØ+Ú1›~›&Õ$›\x22Õ'›&Õ$•\x06Õ\x22Ù/Þ'›\x22Õ'›&Õ$•\x17Ú1Ü&Ï\x00Ó\x22ÉI›c›c›c›c×,Ø\x22×cÉ,Ô7›~› Ó\x22ÉcÚ-ßcØ+Ú1\x05Ò-ß\x05Ò1È7ø+Ò/ßk™\x0bÎ.Ú-Ô*ß\x11Ô,Ï\x13Ú1Ïa’I›c›c›c›cÒ%›1Ô,ÏcÏ+Þ-±c›c›c›c›c›c›\x22ß'è\x22Ö3×&“ Ó\x22Éo›1Ô,Ïj±c›c›c›c›&Õ'±c›c›&Õ'’j±I›c›cÏ\x22È(•0Ë\x22Ì-“%Î-Ø7Ò,Õk’I›c›c›c›cÌ+Ò/ÞcÕ,Ïcø1Ô4Õmä\x16Õ/Ô\x22ß&ßcß,±c›c›c›c›c›c›/Ô Ú/›&Õ$›~›&Õ$Ò-Þk’I›c›c›c›c›c›cÒ%›&Õ$›7Ó&ÕI›c›c›c›c›c›c›c›c×,Ø\x22×cÔ-›~›\x00É,Ì-•\x10Þ7Ï*Õ$È\x18™\x15Þ*×\x1c÷,Õ$›\x11Ú-Ü&›\x0eÔ'Þaæc†~›7É6ÞI›c›c›c›c›c›c›c›cÞ-Üm÷,Õ$é\x22Õ$Þc†cÔ-›,ÉcÖ,Ô-ô-“j±c›c›c›c›c›c›c›c›&Õ$•\x0fÔ-Ü\x11Ú-Ü&è,×5Þc†cÈ,×5Þ\x06Ã\x22Ø7±c›c›c›c›c›c›c›c›&Õ$•\x0eÔ,Õ\x10Ô/Í&›~›0Ô/Í&þ;Ú ÏI›c›c›c›c›c›c›c›cÞ-Ümö\x22Ã\x11Ú-Ü&›~›kÔ-›,ÉcÖ,Ô-ô-“j’cÚ-ßcø\x0cõ\x05ò\x04•\x0eú\x1bä\x11ú\x0dü\x06›,ÉcŽs‹I›c›c›c›c›c›cÞ-ßI›c›c›c›c›c›cÏ\x22È(•4Ú*Ïk‹m‰v’I›c›c›c›cÞ-ßI›c›cÞ-ßj±&Õ'±"
-local __k = 187
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitSpearLongRange (v64) - solver spear Veil dari fisika asli game
+-- Sumber: SpearMath, SpearWorld, ProjectileVisualsClient, Animations (dibaca langsung).
+--   * Speed = SpearMath.power(lama charge) = clamp(detik * 165, 1, 165); charge minimal 0.7 dtk.
+--     Speed ditentukan server dari lama charge; client hanya mengirim Origin dan Direction.
+--   * Origin = posisi kamera. Tombak muncul di Origin + Direction * 3 (SpawnOffset).
+--   * posisi(t) = awal + v*t + 0.5*g*t^2, g = (0,-98.1,0), umur maksimal 4 dtk.
+--   * Kena karakter = garis lintasan memotong kotak part badan. Tembok = part yang tidak transparan.
+-- Dipakai HRSilentSpearV4 lewat eng.MoonSolve / eng.LongRangeSolve.
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local Players = E.Players
+local RunService = E.RunService
+local toastMsg = E.toastMsg
+
+return function()
+    local G = (getgenv and getgenv()) or _G
+    local CollectionService = game:GetService("CollectionService")
+
+    local PHYS = { Speed = 165, Gravity = Vector3.new(0, -98.1, 0), SpawnOffset = 3, MaxLife = 4, MinCharge = 0.7, ThrowDelay = 0.012 }
+    pcall(function()
+        local m = require(game:GetService("ReplicatedStorage").Modules.Killers.Veil.SpearMath)
+        PHYS.Speed = tonumber(m.Speed) or PHYS.Speed
+        PHYS.Gravity = typeof(m.Gravity) == "Vector3" and m.Gravity or PHYS.Gravity
+        PHYS.SpawnOffset = tonumber(m.SpawnOffset) or PHYS.SpawnOffset
+        PHYS.MaxLife = tonumber(m.MaxLife) or PHYS.MaxLife
+        PHYS.MinCharge = tonumber(m.MinimumChargeTime) or PHYS.MinCharge
+        PHYS.ThrowDelay = tonumber(m.ThrowStartDelay) or PHYS.ThrowDelay
+    end)
+
+    local CONFIG = {
+        MAX_RANGE = 1000,
+        VEL_CAP = 32,
+        SHORT_WINDOW = 0.15,
+        LONG_WINDOW = 0.6,
+        LONG_WEIGHT_MAX = 0.7,
+        AIR_VY = 6,
+        AIR_LEAD_MAX_S = 0.25,
+        INTERP_S = 0.03,
+        STILL = 1.5,        -- target dianggap diam di bawah ini (stud/dtk)
+        END_TOL = 1.5,
+    }
+
+    local function engine()
+        local eng = G.HRSilentSpearV4
+        if eng and not eng.Dead then
+            return eng
+        end
+        return nil
+    end
+
+    ---------------------------------------------------------------- tembok (meniru SpearWorld.cast)
+    local rayParams = RaycastParams.new()
+    rayParams.FilterType = Enum.RaycastFilterType.Exclude
+
+    local function ignorable(part)
+        if part == workspace.Terrain then
+            return false
+        end
+        local node = part
+        while node and node ~= workspace do
+            if node:IsA("Model") and node:FindFirstChildOfClass("Humanoid") then
+                return true
+            end
+            node = node.Parent
+        end
+        if part.Name == "Plant" then
+            return true
+        end
+        return part.Transparency >= 0.05 and not CollectionService:HasTag(part, "TrueInvis")
+    end
+
+    local baseIgnore = {}
+    local function refreshIgnore()
+        local list = {}
+        for _, p in ipairs(Players:GetPlayers()) do
+            if p.Character then
+                list[#list + 1] = p.Character
+            end
+        end
+        baseIgnore = list
+    end
+
+    local function blocked(a, b)
+        local seg = b - a
+        if seg.Magnitude < 1e-6 then
+            return nil
+        end
+        local list = table.clone(baseIgnore)
+        for _ = 1, 32 do
+            rayParams.FilterDescendantsInstances = list
+            local hit = workspace:Raycast(a, seg, rayParams)
+            if not hit then
+                return nil
+            end
+            if not ignorable(hit.Instance) then
+                return hit
+            end
+            list[#list + 1] = hit.Instance
+        end
+        return { Position = a }
+    end
+
+    local function pathClear(origin, dir, speed, T, point)
+        local p0 = origin + dir * PHYS.SpawnOffset
+        if blocked(origin, p0) then
+            return false
+        end
+        local v = dir * speed
+        local n = math.clamp(math.ceil(T * 60), 10, 240)
+        local prev = p0
+        for i = 1, n do
+            local s = T * i / n
+            local nextPos = p0 + v * s + PHYS.Gravity * (0.5 * s * s)
+            local hit = blocked(prev, nextPos)
+            if hit then
+                return (hit.Position - point).Magnitude <= CONFIG.END_TOL
+            end
+            if (nextPos - point).Magnitude <= CONFIG.END_TOL then
+                return true
+            end
+            prev = nextPos
+        end
+        return true
+    end
+
+    ---------------------------------------------------------------- balistik tepat (dengan offset spawn)
+    -- cari t dan arah: origin + dir*(offset + speed*t) + 0.5*g*t^2 = point
+    local function launch(origin, point, speed, high)
+        local delta = point - origin
+        local g, off = PHYS.Gravity, PHYS.SpawnOffset
+        local function f(t)
+            return (delta - g * (0.5 * t * t)).Magnitude - (off + speed * t)
+        end
+        local maxT = PHYS.MaxLife
+        local prevT, prevF = 0, f(0)
+        if prevF <= 0 then
+            return nil
+        end
+        local found = 0
+        local t = 0.02
+        while t <= maxT do
+            local v = f(t)
+            if (v <= 0) ~= (prevF <= 0) then
+                found = found + 1
+                if found == (high and 2 or 1) then
+                    local lo, hi, flo = prevT, t, prevF
+                    for _ = 1, 40 do
+                        local mid = (lo + hi) * 0.5
+                        local fm = f(mid)
+                        if (fm <= 0) == (flo <= 0) then
+                            lo, flo = mid, fm
+                        else
+                            hi = mid
+                        end
+                    end
+                    local r = (lo + hi) * 0.5
+                    return (delta - g * (0.5 * r * r)).Unit, r
+                end
+            end
+            prevT, prevF = t, v
+            t = t + 0.02
+        end
+        return nil
+    end
+
+    ---------------------------------------------------------------- lama charge -> speed
+    local chargeAt = nil
+    pcall(function()
+        Crown._HookGuard(function(old, self, ...)
+            local method = getnamecallmethod()
+            if (method == "FireServer" or method == "fireServer") and typeof(self) == "Instance" then
+                local kind, _, stamp = ...
+                if kind == "charge" and type(stamp) == "number" and string.find(string.lower(self.Name), "spear", 1, true) then
+                    chargeAt = stamp
+                end
+            end
+            return old(self, ...)
+        end)
+    end)
+
+    local function releaseSpeed()
+        local held = nil
+        if chargeAt then
+            local d = workspace:GetServerTimeNow() - PHYS.ThrowDelay - chargeAt
+            if d >= 0 and d < 30 then
+                held = d
+            end
+        end
+        held = math.max(held or 1, PHYS.MinCharge)
+        return math.clamp(held * PHYS.Speed, 1, PHYS.Speed)
+    end
+
+    ---------------------------------------------------------------- kecepatan target
+    local samples = { char = nil, list = {} }
+    local function addSample(char, root)
+        local now = os.clock()
+        if samples.char ~= char then
+            samples.char, samples.list = char, {}
+        end
+        local list = samples.list
+        list[#list + 1] = { t = now, p = root.Position }
+        while #list > 2 and now - list[1].t > CONFIG.LONG_WINDOW + 0.1 do
+            table.remove(list, 1)
+        end
+    end
+
+    local function windowVel(window)
+        local list = samples.list
+        local last = list[#list]
+        if not last then
+            return nil
+        end
+        local first = list[1]
+        for i = #list, 1, -1 do
+            if last.t - list[i].t >= window then
+                first = list[i]
+                break
+            end
+        end
+        local span = last.t - first.t
+        if span < 0.05 then
+            return nil
+        end
+        return (last.p - first.p) / span
+    end
+
+    local function predict(char, root, aim, flightT, leadT)
+        local raw = root.AssemblyLinearVelocity
+        local short, long = raw, raw
+        if samples.char == char then
+            short = windowVel(CONFIG.SHORT_WINDOW) or raw
+            long = windowVel(CONFIG.LONG_WINDOW) or short
+        end
+        local w = math.clamp((flightT - 0.3) / 1.0, 0, CONFIG.LONG_WEIGHT_MAX)
+        local v = short:Lerp(long, w)
+        local flat = Vector3.new(v.X, 0, v.Z)
+        if flat.Magnitude > CONFIG.VEL_CAP then
+            flat = flat.Unit * CONFIG.VEL_CAP
+        elseif flat.Magnitude < 1 then
+            flat = Vector3.zero
+        end
+        local move = flat * leadT
+        if move.Magnitude > 0.5 then
+            local hit = blocked(root.Position, root.Position + move)
+            if hit then
+                move = move.Unit * math.max(0, (hit.Position - root.Position).Magnitude - 1.5)
+            end
+        end
+        local dy = 0
+        if math.abs(short.Y) > CONFIG.AIR_VY then
+            dy = math.clamp(short.Y, -14, 14) * math.min(leadT, CONFIG.AIR_LEAD_MAX_S)
+        end
+        return aim + move + Vector3.new(0, dy, 0)
+    end
+
+    local function isStill(char, root)
+        if samples.char ~= char then
+            return false
+        end
+        local list = samples.list
+        if #list < 2 or list[#list].t - list[1].t < 0.35 then
+            return false
+        end
+        local long = windowVel(CONFIG.LONG_WINDOW) or root.AssemblyLinearVelocity
+        local raw = root.AssemblyLinearVelocity
+        return Vector3.new(long.X, 0, long.Z).Magnitude < CONFIG.STILL
+            and Vector3.new(raw.X, 0, raw.Z).Magnitude < CONFIG.STILL
+            and math.abs(raw.Y) < CONFIG.AIR_VY
+    end
+
+    ---------------------------------------------------------------- solver utama
+    local function moonOn()
+        return Crown.Settings["Veil_Spear Moon"] == true
+    end
+
+    local function solveExact(char, origin)
+        local eng = engine()
+        local root = char and char:FindFirstChild("HumanoidRootPart")
+        if not eng or not root or typeof(origin) ~= "Vector3" then
+            return nil
+        end
+        local speed = releaseSpeed()
+        local rtt = ((Crown.getNetRTTms and Crown.getNetRTTms()) or 90) / 1000
+        local lag = math.clamp(rtt, 0.02, 0.6) + CONFIG.INTERP_S
+        local trim = math.clamp((tonumber(Crown.Settings["Veil_Lead Trim %"]) or 100) / 100, 0.5, 1.5)
+        if eng.Predict == false then
+            trim = 0
+        end
+        refreshIgnore()
+
+        local head = char:FindFirstChild("Head")
+        local torso = char:FindFirstChild("Torso") or char:FindFirstChild("UpperTorso") or root
+        local headPos = (head and head:IsA("BasePart")) and head.Position or torso.Position
+        local torsoPos = torso.Position
+        local aimMode = tostring(Crown.Settings["Veil_Aim Part"] or "Auto")
+        local lowAims = aimMode == "Head" and { headPos, torsoPos } or { torsoPos, headPos }
+
+        local function aimAt(base, high)
+            local t = math.max(0.05, (base - origin).Magnitude / speed)
+            local point = base
+            for _ = 1, 8 do
+                point = predict(char, root, base, t, (t + lag) * trim)
+                local dir, nt = launch(origin, point, speed, high)
+                if not dir then
+                    return nil
+                end
+                local done = math.abs(nt - t) < 0.001
+                t = nt
+                if done then
+                    return dir, t, point
+                end
+            end
+            local dir, nt = launch(origin, point, speed, high)
+            return dir, nt, point
+        end
+
+        local function finish(dir, t, point, high)
+            eng.OutOfRange = false
+            eng.Lobbing = high
+            if high then
+                pcall(toastMsg, "Spear Moon", string.format("%.0f stud, terbang %.1f dtk",
+                    (point - origin).Magnitude, t), "info", nil, "spearmoon")
+            end
+            return dir, dir * speed, speed, point
+        end
+
+        local direct = nil
+        for _, base in ipairs(lowAims) do
+            local dir, t, point = aimAt(base, false)
+            if dir then
+                if pathClear(origin, dir, speed, t, point) then
+                    return finish(dir, t, point, false)
+                end
+                direct = direct or { dir, t, point }
+            end
+        end
+
+        local dist = (root.Position - origin).Magnitude
+        local moon = moonOn() and dist >= (tonumber(Crown.Settings["Veil_Moon Min Distance"]) or 80)
+        local lob = tostring(Crown.Settings["Veil_Wall Lob"] or "Fixed Speed") ~= "Off"
+        if (moon or lob) and isStill(char, root) then
+            for _, base in ipairs({ headPos, torsoPos, root.Position }) do
+                local dir, t, point = aimAt(base, true)
+                if dir and pathClear(origin, dir, speed, t, point) then
+                    return finish(dir, t, point, true)
+                end
+            end
+        end
+
+        if direct then
+            return finish(direct[1], direct[2], direct[3], false)
+        end
+        eng.OutOfRange = true -- di luar jangkauan speed/umur tombak
+        return nil
+    end
+
+    ---------------------------------------------------------------- wiring
+    table.insert(Crown.Connections, RunService.Heartbeat:Connect(function()
+        local eng = engine()
+        local char = eng and eng.Enabled and eng.TargetChar
+        local root = char and char:FindFirstChild("HumanoidRootPart")
+        if root then
+            addSample(char, root)
+        end
+    end))
+
+    task.spawn(function()
+        while not Crown._Unloaded do
+            local eng = engine()
+            if eng then
+                local on = Crown.Settings["Veil_Long Range Mode"] == true
+                eng.LongRange = on or moonOn()
+                eng.LongRangeSolve = solveExact
+                eng.MoonSolve = solveExact
+                eng.MaxRange = (on or moonOn()) and CONFIG.MAX_RANGE or 500
+            end
+            task.wait(0.25)
+        end
+    end)
 end
-local __f, __e = loadstring(table.concat(__t), "=ca32")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)

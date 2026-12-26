@@ -1,15 +1,283 @@
--- chunk a23 (v32) | 7885 bytes
-local __s = "\x17┴Z6Сg╠дWк\x1e\x11жAюдsй\x13\x10ШF⌠┬Sп\x03!тC⌠┼_└R\x05оP∙иIт\x16\x0dн\x0dП┬Uг\x1b\x08 aзы\x1a┼TJ╟H∙┤[хZ'хK█┼\x1a≥Z!■g┬▀Mйp\x08уG⌡┬\x1aО3(Жa╗╩~А<7 \x19з║\x14О3(Жa╗╩~А<7╟H∙┤[хZ4жE┐│HвZY aт╢Vе\x03\x01хWП┬Uг\x1b\x08 v▐┼iа\x08\x12сG÷д\x07└?JХQ■╥_ж\x0c\x0dыAП┬Uг\x1b\x08 C÷░qм\x16\x08ъV╩√Yл\x1f\x10цT÷д\x07└?JщA▌╞Sх\x16\x01хe┬┤Rа\x0e\x1dйAП┬Uг\x1b\x08 M┴╞Sх\x16\x01х\x04гд\x7f┼\x13\x17ЯM√┬_жp\x08уG⌡┬\x1aп\x15\x05иP╥≈]└GDЪ\x0a▌▀[в\x0e)иCП√_п\x0f\x16т\x04°▒Tг\x0e\x0dуJрм0х\x15\x07шHз╔Yп\x13\x12ъo⌠┬Vа\x08D┤\x04│дTе\x17\x01 \x19зфoй\x11\x0aуS■дqм\x16\x08ъVьх\x1aи\x15\x16йL╠│C└GD≤o⌠┬Vа\x08F√\x04≥▄[ж\x1b\x07нA┬д\x07└\x14\x0dж\x08з■Vе\x03\x01х\x04гдTм\x16H E≤█Vм\x0e\x0dъWзы\x1aъ\x07Dг.╧√Uс\x14JШG▌█Lа1\x0dжH÷√~е\x0e\x05 \x19з╔Yп\x13\x12ъo⌠┬Vа\x08nжK≥┘V└1-Жh©╤eЮ?\x22И\x04гдyж\x15\x13т\x0a╠█Vх\x1f\x16ЧA°≈\x1aк\x08DЯm╤╗\x7fЖ% Ъb╘НVк\x19\x05ж\x04√┘Iп?\x12ъJ▌╟Sи\x1f\x17 \x19з÷G╝\x16\x0bыE√д\x5cя\x14\x07нM∙┼\x1aг\x1b\x0aЪI⌠░\x12й\x1b\x09ъ\x08з┴Sй>\x01жE┐м0х\x15\x07шHз┼UсZY K┴йYх\x15\x07я\x0cсНVк\x19\x05ж\x04√┘IпZY H⌡≈NА\x0c\x01тP╝█Wа\x09?тE≈│g└\x15\x16 \x14П█\x5c└\x14\x0bм\x04вдVе\x09\x10 \x1aгд\x12и\x13\x0aЧA√┘C└\x15\x16 \x14тр\x13└\x0e\x0cъJП┬[в\x0e!лA■░nм\x17\x01и\x7f■┘Wа'D┤\x04■▀M╝\x08\x01нQ┬┼\x1aп\x08\x11ъ.÷┼^╝\x08\x01нQ┬┼\x1aб\x1b\x08иAП│Tюp\x08уG⌡┬\x1aф\x15\x11т@╧▄[ж\x1b\x07нA┬≈\x1a≥Z\x1fг.√▀Yе\x16DэQ■┤Nм\x15\x0a W÷░Oт1\x0dжH÷√nж\x1b\x07яM■┐\x12г\x12\x05х\x08з■\x16└\x17\x0bхT▓╞_щSnсBз┼UпZ\x07рE┬дNл\x1f\x0a╟V÷░Oж\x14nъJ·НSбZ\x06уQ■─yл\x1b\x16шG▌│Hв!\x07рE┬╧\x1aе\x14\x00 e≥░Sр\x1f/сH√│H┼\x19\x0cшV⌡┤Nа\x08D┤\x19з┤Rе\x08DшJ·д{г\x0e\x0dлA╠█Vх\x1f\x16■I∙√Jл1\x01ц\x04гы\x1aи\x15\x16йL╠│C└\x0e\x0cъJП√_п\x0f\x16т.÷┼^╝\x18\x0bоJ·╖Rе\x08\x05ыP÷√IЪ\x19\x0cшV╖д\x07└\x0e\x16оAП├Uя\x14\x00ЫL⌡√[г\x0e\x01хW║┤Rе\x089 \x19з░Hя\x1fnжK≥┘V└\x1e\x01э\x04гдqМ6(Ъv╔═\x7fБ)?вK┬■RО\x1f\x1dГ.⌠┌\x1aй\x15\x10 @÷┌\x1aе\x14\x00 I∙√Jл1\x01ц\x04▌▄_йp\x02уVз▐\x16└\x0cDсJз■[м\x08\x17▓oЁ╗vА(;Чa╪╥\x13└\x1e\x0b╟M°дIп\x08\x0dтCт┬Uс\x1f\x16▓Oсд\x07≥Z\x17нV⌠┼]┼\x16\x0bмA┬лNк\x09\x10хM■┐\x12и\x15\x16йL╠│C█SDнL÷┼0ю\x1f\x02 \x19з▓0и\x15\x16йL╠│C└GDя.≤√_е\x11nъJ·Н_й\x1enъJ·Н^а\x1cD┤\x04·│\x5c└\x15\x16 oЁ╗vА(;Чa╪╥\x14О\x13\x08жA┬Н{г\x0e\x0dлA╠█Vх\x1f\x16■J⌡┴_└GDчA°йTе\x17\x01╟e≥░Sр\x1f/сH√│H┼\x17\x0bхT▓╞_щZY I∙√Jл1\x01ц.╩┤Nм\x0c\x01ЯM√┬_жT\x07рE┬┘Yп\x1f\x16 \x19з┤Rе\x08nШG▌█Lа1\x0dжH÷√\x14т\x16\x05цA┬д\x07└\x0anШG▌█Lа1\x0dжH÷√\x14е\x18\x0dжM▌█_вZY _┤Н\x5cк\x08DшFЁ─\x16└\x1b\x06ЧE▌┘\x1aм\x14DйE⌠√I▄\x1e\x01э\x0a⌡├Sх\x13\x10сA┴м\x1aю\x15nШG▌█Lа1\x0dжH÷√\x14е\x18\x0dжM▌█_в!\x05ьm·╧\x1a≥Z\x1f╟J⌡┴_└GDшF╬┘NеT\x0aшI÷х0ф\x1b\x17ъg∙▀Vю\x15\x13т\x04гд[ф>\x05нEт├[в\x1f'уK√─Uс\x14DуVзт\x16╝\x1e\x11хE▌█UйZY E≤═[п\x1bJчQ┬┘Nм\x15\x0a K┬д\x0a┬p\x02шP⌠┐OаZY E≤═[п\x1bJэE▌█]я\x1fDуVзт\x16╝\x17\x05бg▓┘Hц\x1f\x17 \x19з┘XЮ\x1b\x10ш\x0a≈┘BГ\x12\x05хC÷≈\x1aк\x08D▀\x08П┤Oж\x08\x01тP╧▄[ж\x1d\x01и\x04гд[ф>\x05нEт┤Oж\x08\x01тP╧▄[ж\x1d\x01и\x04∙√\x1a∙VnиP⌡░_└GD≤v©╔~ЩXH╟G·║TюZY \x14жН[г\x0e\x0dлA©┼^└GD┼\x08П┌[п\x13\x03оA©┼^└GD┼\x08П┼_э\x0e'рE┬┐_П\x13\x09ъ\x04гд\x0a┬p\x17ъG∙┼^Г\x12\x05хC÷╟Sи\x1fD┤\x04йх0ыp\x01т@П┬Uг\x1b\x08 O╝█Nх\x1fD┤\x04·│\x5c┼\x14\x05вAзй\x14└R\x14 E■─\x1a▄XD▓\x06зй\x14└\x0aJЧM┴■Vе\x03*шI÷д\x14┼ZF⌠\x06сдUжZF≤\x0dП┬Uг\x1b\x08 B┬│Tч\x03'уJ■д\x07└\x19\x0cшVюё_п;\x10нV⌠├Oп\x1f'рE■┐_ю)\x0dщJ⌡┬\x12├<\x16ъJ─²\x18█@'уJ■│YпR\x02оJ≥░Sк\x14L⌠.√▀Yе\x16DсW╪√_й\x00\x1d \x19з┤Rе\x08^ЩA▌╔Nп\x08\x0dьQ▌│\x12├<\x16ъJ─²\x18█ZY┤\x04▌√Oаp\x08уG⌡┬\x1aе\x18D┤\x04╩┤Nм\x0c\x01ЯM√┬_жT\x05ьM√█Nм\x1f\x17А\x06╪√_й\x00\x1d≤yП█\x5c└\x13\x17ЭV÷┼@щZ\x10рA■НSбZ\x07шJ©┴SпRFЭV÷┼@щ;\x07нM▄│\x18┬ZT■\x12сдNл\x1f\x0a╟M°д[фZ\x10рA■Н[фT\x17нE▌│\x1a≥ZFШg╝╜lАXnшFт┘Yп\x13\x12ъa■─\x1a≥Z\x0bи\x0a≥┬Uг\x11L⌠\x04яд\x12е\x18JчQ┬┘Nм\x15\x0a K┬д\x0b≈TT⌠.÷┼^╝\x1f\x0aч.÷┬Iаp\x0dэ\x04⌡├\x1aе\x14\x00 E≤йIп\x1b\x10ъ\x04гы\x1a├;'Нm╛║\x18└\x0e\x0cъJП█\x5c└\x19\x05тa≈█N▄X\x22хA■·CБ\x1b\x10сC▐│\x18┬ZT■\x12сдNл\x1f\x0a╟E≤йIп\x1b\x10ъ\x04гд\x18Б;0Сc╞║\x18╝\x1b\x06■B⌡░Sц\x0f\x01ЪJ·д\x07└\x15\x17■G√▀YоRM \x0fзл[фT\x02шP⌠┐OаZ\x0bх\x04хй\x0f█p\x10шW▒й^а\x16\x05ц\x0c⌡├\x14б\x1b\x10сC▐│\x1aк\x08D┬\x0aох\x1aб\x0f\x0aыP⌠▀T▄SnсBз┘X┼\x09\x10шP÷д\x07≥ZFЭe╝╜}Я?F P▓│T╝\x1b\x06■W▌┘NаZY \x06╧╚uХ>+МjьН[фT\x07чa■─\x1a≥Z\x0bи\x0a≥┬Uг\x11L⌠\x04яд\x12е\x18JьE┴│yк\x15\x08чK█┼\x1aк\x08D▀\x11тт\x13╝\x1f\x0aч.÷┼^█p\x01т@П│Tюp\x01т@П│TюSnнE≤┬_┼\x13\x0aиA┬░\x12Г\x08\x0bмJт╖Uй\x14\x01ыP⌠▀TвVDэV÷┼@щ9\x0bтJсНSбZ\x09уV┼▄qа\x03D┤\x19зфlа\x13\x08≤\x04▌▄_йp\x08уG⌡┬\x1aв\x0a\x01шV┴╖Uй\x14D┤\x04≥▄[ж@#ъP╩░Nж\x13\x06оP÷╖Rе\x14\x03ъ@╘█]й\x1b\x08▓\x06╘■_е\x08\x17≤\x0dю╖Uй\x14\x01ыPр┌Oй\x19\x10сK■л\x13╝\x16\x0bыE√дIт\x1f\x05хWзы\x1aг\x12\x05х\x1e╫│NЕ\x0e\x10хM≤▒NаRFИT÷┘HвXM╟H∙┤[хZ\x05ь\x04гд{г\x0e\x0dлA╠█Vх\x1f\x16■E≤█Vм\x0e\x0dъW║фjм\x1f\x16ыA╜┘VхX9╟M°дIт\x1f\x05хWз \x07└\x14\x0dж\x04⌡┼^└\x1b\x06 P▓│T╝\x1b\x06■G▐√Hа\x14\x10ЫL⌡√]а\x09D┤\x04┴■_е\x08\x17╟H∙┤[хZ\x0aуSзы\x1aк\x09JыH∙┤Q▄SnжK≥┘V└\x08\x01ыq■░SхZY G▓┘H·=\x01нe▌░Hм\x18\x11нAрфlа\x13\x08ИT÷┘HЖ\x1f\x07уR÷√oй\x0e\x0dж\x06сдUжZT╟H∙┤[хZ\x17ТK█д\x07└\x0d\x0bхO┴■[г\x1f^ЩA▌╥_ж\x0c\x01хp⌠┴_Й\x15\x13▓\x0dП┬Uг\x1b\x08 V÷┴\x1a≥Z\x09шP▓йWе\x02L┼\x08з√_г/\x0aнM√д\x17└\x09*уSсНSбZ\x17йA⌡√I└GY \x16з░Rа\x14nшFт≈Nе\x0e\x01 \x19зфhА; Ц\x06П┘X┼\x19\x00ЪJ·д\x07└JnшFт┼_э\x0e'рE┬┐_П\x13\x09ъ\x04гд\x0a╝\x1b\x06■W÷┤Uй\x1e'рE┬┐_П\x13\x09ъ\x04гд\x0a╝\x1f\x08иA⌠┌\x1aв\x0a\x01шV┴д\x07≥ZU P▓│T╝\x1b\x06■W▌┘NаZY \x06╧╚uХ>+МjьНVк\x19\x05ж\x04≥─\x1a≥ZLхA≈д\x04└JM E■─\x1aж\x1f\x09 K┬д\x0b▒TT╟E≤йTа\x02\x10ЫL⌡√]а.\x0dвAзы\x1aй\x15\x13 \x0fз┤^╝\x1b\x06■G·║TюZY E≤йTа\x02\x10ЫL⌡√]а.\x0dвAП│Vв\x1f\x0dэ\x04┴■_е\x08\x17 \x19гд\x0a└\x0e\x0cъJП┘X┼\x09\x10шP÷д\x07└X'Уk╤═uС4F╟H∙┤[хZ\x07ч\x04гд\x12ж\x1f\x09 \x1aзт\x13└\x1b\x0aч\x04┬│W└\x15\x16 \x15ой\x0a╝\x1b\x06■J÷°NГ\x12\x05хC÷╟Sи\x1fD┤\x04■▀M└QDы@П┘X┼\x09\x01ыK■─yл\x1b\x16щA╝█WаZY E≤йTа\x02\x10ЫL⌡√]а.\x0dвAзо\x1a∙OJ┼.⌡├\x14г\x1e!т@зы\x1aе\x18JтA┌░yл\x1b\x16щA╝█Wаp\x01т@П│Tюp\x01т@сНNе\x18\x08ъ\x0a⌠┼Iа\x08\x10▓g┬▀MйT'уJ■│Yп\x13\x0bтWждIт\x1f\x05хW╧▀TйSnъJ·НSбZ\x09уV┼▄qа\x03D┤\x19зфiх\x1b\x17рA┬ф\x1aп\x12\x01т.√▀Yе\x16DвM┴░yк\x14\x0a \x19з┤Rе\x08^ЩA▌╔Nп\x08\x0dьQ▌│yл\x1b\x0aщA·╥Sц\x14\x05ж\x0cь╗[о\x1f)сW▌ф\x13·9\x0bтJ÷┤N▄\x1c\x11тG▌█UйRM╟H∙┤[хZ\x0dиi⌠≈N└GDыL⌡√\x00Ц\x1f\x10ШP▌√Sф\x0f\x10ъ\x0cь╗[о\x1f)сW▌ф\x13└GY P┬▒_╝\x16\x0bыE√д[фZY e≥░Sр\x1f/сH√│H┼\x1b\x06сH⌠░Sа\x09?≤h⌡▐_И\x13\x17н\x06╖НSбZ\x0dиi⌠≈N└\x0e\x0cъJП█\x5c└\x19\x05тa≈█N▄X(шO÷╘Sв\x0e%ыP⌠▓_├VD┼\x0aом\x1aп\x12\x01т.⌠┌\x1aе\x18DнL÷┼0е\x18JиP⌡░_└GD≤e╧╟sР?F╟E≤й[г\x0e\x0dлA©┼^└GDуWт┤Vк\x19\x0f▓\x0dзо\x1a∙IJ┼.÷┼^╝\x1f\x0aч.÷┬Iаp\x0dэ\x04⌡├\x1aе\x14\x00 E≤йIп\x1b\x10ъ\x04гы\x1a├;'Нm╛║\x18└\x1b\x0aч\x04≥┘TА\x17\x0dн\x0cь╗[о\x1f)сW▌║TюXH \x14тя\x13└\x0e\x0cъJП┘X┼\x09\x10шP÷д\x07└X'Уk╤═uС4F╟E≤йYю?\x0aч\x04гдUвT\x07жK≥▐\x12█ZO \x0c⌡├\x14ф\x1b\x17ъg∙▀Vю\x15\x13т\x04∙√\x1a≈JJ┼\x0dП│Tюp\x01т@П│TюSnнE≤┬_┼\x13\x0aиA┬░\x12Г\x08\x0bмJт╖Uй\x14\x01ыP⌠▀TвVDвM┴░yк\x14\x0a⌠.√▀Yе\x16DйQ┬≈Oм\x0e'уJ■д\x07└\x19\x0cшVюё_п;\x10нV⌠├Oп\x1f'рE■┐_ю)\x0dщJ⌡┬\x12├*\x11хW▐█N├S^ЫK■┼_г\x0eLэQ■┤Nм\x15\x0a▓\x0dП█\x5c└\x19\x0cшVюё_п;\x10нV⌠├Oп\x1fL≤t▐√Iя\x13\x10≤\x0dзы\x07└\x0e\x16оAз┘TюZ\x07шJ©┴SпRFЙQ┬≈Oм\x0e%ыP⌠▓_├VD┼\x0aбм\x1aп\x12\x01т.√▀Yе\x16DшFзы\x1aЕ\x19\x10сR÷╞Sх\x16\x01х\x0a⌡├Sх\x13\x10сA┴©\x18Т\x0f\x16иQ⌠░\x18Ыp\x0dэ\x04⌡├\x1aп\x12\x01т.⌡├\x14в\x0e\x05нAзы\x1a├;'Нm╛║\x18╝\x1b\x06■E≥░Sр\x1f!т@зы\x1aк\x09JыH∙┤Q▄SD▒\x04хж\x14■p\x10шW▒й^а\x16\x05ц\x0cхж\x14■VDэQ■┤Nм\x15\x0a▓\x0dП█\x5c└\x1b\x06■W▌┘NаZY┤\x04ь╔yП32Ъ\x06з░Rа\x14nшFт≈Nе\x0e\x01 \x19зфyК5(Чk╜╙\x18╝\x1b\x06■G·║TюZY K┴йYх\x15\x07я\x0cсд\x11└R\x05ь\x0a≤┘Iа9\x0bуH·▀MйZ\x0bх\x04лт\x14■SnъJ·Н_й\x1eM╟A■─0а\x14\x00╟A■─\x13╝\x0e\x05ьH÷йSй\x09\x01хPр╖Hк\x0d\x0a■g∙┼Tа\x19\x10сK■≈\x16└\x0a\x11хW▐█NГ\x15\x0aт\x0dП│Tюp\x0dэ\x04≈▀Hт\x12/ъ]зы\x07└X'оV÷ф\x1aп\x12\x01т.√▀Yе\x16DжE┴░vе\x14\x00 \x19зт0х\x15\x07шHз┌Vе\x09\x0fЫK■┼\x1a≥Z\x07рE┬ч}а\x0e%нP┬█Xя\x0e\x01ЫL⌡┼]а\x1e7сC■┘V▄X\x22жE┴▐vе\x14\x00ШPьм\x00Г\x15\x0aтA≥░\x12б\x0f\x0aыP⌠▀T▄SnжK≥┘V└\x16\x05т@╩░\x1a≥Z\x07рE┬ч}а\x0e%нP┬█Xя\x0e\x01▓\x06╪┬[в\x11(шJ·╔N├SnсBз░Cт\x1fLжE■─{пSD┤\x19зфTя\x17\x06ъVьд[й\x1eDжE■─{пZZ \x14з┘TюZ\x08шJ·╔N└\x04Y H⌡≈NХ\x1b\x0aч\x04▌▄_йp\x08шW▌╗[й\x1eD┤\x04√┘Tю;\x10╟H∙┤[хZ\x05ь\x04гд{г\x0e\x0dлA╠█Vх\x1f\x16■E≤█Vм\x0e\x0dъW║ф\x7fх\x0f\x07с@⌡░Sк\x14FГ.⌠┌\x1aе\x18DшJ·дYе\x14!вM▌л\x18Г\x0f\x16ъb√┘IоXH \x14тэ\x13└\x0e\x0cъJП┘X┼\x09\x10шP÷д\x07└X'Уk╤═uС4F╟E≤йYю?\x0aч\x04гдUвT\x07жK≥▐\x12█ZO \x15ой\x0a╝\x1f\x0aч.÷┼^╝\x1f\x0aч\x0dП░[ф\x16\x01■M■≈_ж\x0eLЫV∙⌠T┼9\x0bтJ÷┤Nм\x15\x0aи\x08з┌Vе\x09\x0fЫK■┼\x13╝\x16\x0bыE√дYк\x08\x14иA╧▀TйZY G▓┘H·=\x01нe▌░Hм\x18\x11нA╧▄[й\x1d\x01чw⌠┐Tе\x16L≤G∙√Jв\x1f\x07рE┬┐_├S^ЫK■┼_г\x0eLэQ■┤Nм\x15\x0a▓\x0dП┬Uг\x1b\x08 G▓┘Hц\x1f\x17 \x19з┤Rе\x08^ЩA▌╔Nп\x08\x0dьQ▌│\x12├\x19\x0bхT┴│Yл\x1b\x16щAьм\x1aк\x08D┼.√▀Yе\x16DшFзы\x1aЕ\x19\x10сR÷╞Sх\x16\x01х\x0a⌡├Sх\x13\x10сA┴©\x18В\x03\x16сJ²│\x18Ыp\x0dэ\x04⌡├\x1aп\x12\x01т.√▀Yе\x16DйV÷▓\x1a≥Z\x05ь\x0a≥▒Hж\x1f\x0aнg▓┘Hц\x1f\x17 K┬д\x0a╝\x1b\x06■G▐√Hа\x14\x10ЫL⌡√]а\x09D┤\x04≥▄[ж\x1d\x01и.⌠┌\x1aг\x12\x05хC÷≈\x1a Z\x14хA▄дNл\x1f\x0a╟A√≈_м\x1cDыL⌡√]а\x09D├\x04┼√_рZ\x10рA■Н_й\x1enъJ·Н_й\x1eM╟P⌡├VаT\x0dтW÷√N▄9\x16уS■йyк\x14\x0aъG▌█Uй\x09H G∙√Jв\x1f'уJ■м0а\x14\x00╟M°дWк\x08\x14рo÷²\x1a≥GD≤f▐░Yл\x1f\x16≤\x04▌▄_йp\x08уG⌡┬\x1aп\x08\x05йg∙┼T└GDыL⌡√\x00Ц\x1f\x10ШP▌√Sф\x0f\x10ъg▓┘Tц\x1f\x00ИM²┼[хRFЙH⌡┤Sй\x1d0хE┼ф\x13·9\x0bтJ÷┤N▄\x1c\x11тG▌█UйRM╟H∙┤[хZ\x14жE≥█TцZY G▓┘H·=\x01нe▌░Hм\x18\x11нAрфjх\x1b\x07сJ²╟Hе\x0aF⌠\x04гы\x1aп\x08\x11ъ.⌠┌\x1aт\x16\x05ыM■┐\x1aе\x14\x00 G⌡┼\x7fи\x13\x10▓\x06╦▒Nг\x12\x01хp┬┘J├VD▀\x0aйм\x1aп\x12\x01т.√▀Yе\x16DшFзы\x1aЕ\x19\x10сR÷╞Sх\x16\x01х\x0a⌡├Sх\x13\x10сA┴©\x18Т\x16\x05ыA╝√[тX9╟M°д[фZ\x10рA■Н[фT\x07оV┬│Tп9\x0cшV²│I└GDвE▌▄\x14и\x1b\x1c▓\x14жд\x12е\x18JыQ┬√_й\x0e'рE┬┐_вZ\x0bх\x04хм\x1a┴ZU⌠.⌡├\x14в\x0e\x05нAзы\x1a├9+Уh╬╚mЙXnшFт┼_э\x0e'рE┬┐_П\x13\x09ъ\x04гдUвT\x07жK≥▐\x12█ZO \x10ой\x0a╝\x1b\x06■G·║TюZY E≤йTа\x02\x10ЫL⌡√]а.\x0dвAП│Tюp\x01т@П│TюSnнE≤┬_┼\x13\x0aиA┬░\x12Г\x08\x0bмJт╖Uй\x14\x01ыP⌠▀TвVDнV⌡■yк\x14\x0a⌠.÷┼^╝\x13\x02 I∙√Jл1\x01ц\x04гы\x1a├7\x05иO÷─\x18└\x0e\x0cъJП┬Uг\x1b\x08 I⌡≈QГ\x15\x0aт\x04гдYл\x1b\x16─c÷░{п\x0e\x16сF▐░_Г\x12\x05тC÷─iм\x1d\x0aшHрфwе\x09\x0f≤\x0dю╖Uй\x14\x01ыPр┌Oй\x19\x10сK■л\x13╝\x16\x0bыE√дWе\x09\x0f \x19з┤Rе\x08^ЩA▌╔Nп\x08\x0dьQ▌│\x12├7\x05иOьм0х\x15\x07шHз┘X└GDШG▌█Lа1\x0dжH÷√\x14е\x18\x0dжM▌█_в!FВE┴▐oтX9╟M°дNщ\x0a\x01▓I⌡≈Q█ZY┤\x04ь≈Nж\x13\x0aщ\x06з┘TюZ\x09шW▒дD≥ZF≤\x04⌡┼^└\x17\x05иOз \x07└X6сG▓┘HюXDшJ·дYе\x14!вM▌л\x18И\x1b\x17яa▀▒SтXH \x15тт\x13└\x0e\x0cъJП█\x5c└\x1b\x06 P▓│T╝\x1b\x06■W▌┘NаZY \x06╩╖nМ,!≤.⌡├\x14е\x19\x10сR÷║TюZY K┴йYх\x15\x07я\x0cсд\x11└LP■\x14П│Tюp\x01жW÷█\x5c└\x17\x05иOзы\x07└X6сG▓┘HюXDшJ·дYе\x14!вM▌л\x18И\x1b\x17яv÷┴Uр\x1fF√\x04кй\x0a█Z\x10рA■НSбZ\x05ь\x04▌▄_йp\x05ь\x0a┴░[п\x1fD┤\x04ь╖uК6 Уs╢ф0е\x18Jы@©┼^└GDуWт┤Vк\x19\x0f▓\x0dзо\x1a≈JJ┼.÷┼^╝\x1f\x0aч.÷┼^█p\x10шF√│\x14м\x14\x17ъV▌лyж\x15\x13т\x0a╧▀Tй\x1f\x07нM∙┼I┬Z\x09шW▒╖Uй\x14M╟A■─0м\x1cDвK┬■RО\x1f\x1d \x19гд\x18В\x0e\x05жO÷√\x18└\x0e\x0cъJП┬Uг\x1b\x08 W▌┘]а9\x0bтJзы\x1aг\x12\x05х\x1e╫│NЕ\x0e\x10хM≤▒Nа9\x0cшJ²│^В\x13\x03тE√л\x18В\x0e\x05щAьм\x00Г\x15\x0aтA≥░\x12б\x0f\x0aыP⌠▀T▄SnжK≥┘V└\x09\x10 \x19з┤Rе\x08^ЩA▌╔Nп\x08\x0dьQ▌│\x12├)\x10шC÷ф\x13╝\x13\x02 W▌д\x07≥ZV E■─\x1aг\x1b\x0aЪI⌠░\x12├)\x10шH▒│HВ\x0e\x05щAхф\x16└KJ┼\x0dз░Rа\x14nжK≥┘V└\x1b\x06 \x19з╔Yп\x13\x12ъo⌠┬Vа\x08JшF⌠┬Sп\x13\x01и\x7fь╥Nе\x16\x0fъV╥▀^аX9╟M°д[фZ\x10рA■Н[фT\x17нE▌│\x1a≥ZFЫk╣╗~К-*≤.⌡├\x14г\x1e!т@зы\x1aк\x09JыH∙┤Q▄SD▒\x04мт\x14■p\x01т@П│Tюp\x01т@сНNе\x18\x08ъ\x0a⌠┼Iа\x08\x10▓g┬▀MйT'уJ■│Yп\x13\x0bтWждIп\x1b\x03ъg∙┼T█p\x01т@П│Tюp\x08уG⌡┬\x1aб\x0f\x0aыP⌠▀T└\x09\x07шJ╪▀HО\x13\x08жA┬л\x13╝\x1c\x0bх\x04╔х\x1aтZ\x0dт\x04⌠■[м\x08\x17▓t√┘Cа\x08\x17─c÷░jх\x1b\x1dъV┴л\x13█Z\x00у.√▀Yе\x16DыL⌡√\x1a≥Z\x14■g▓┘Hе\x19\x10ъVз▀H└R\x13уV▒≈Jе\x19\x01 E■─\x1aс\x15\x16яW┼┘Yа@\x22сJ·╒Sж\x09\x10ЫL⌠┬^▄\x0aJТE≈│\x13█p\x0dэ\x04≥▄[жZ\x05т@з█IО\x13\x08жA┬лJ█Z\x10рA■НVк\x19\x05ж\x04⌡√YлZY C÷░qм\x16\x08ъV╩√Yл\x1f\x10цT÷лYл\x1b\x16⌠.┴│Nя\x0a/сH√│HП\x08\x05ыO⌠┼]▄\x19\x0cшVждJ┬Z\x05хG▓м0ж\x1f\x10оV■Н_й\x1enъJ·Н\x5cк\x08DЕ\x08з▀XнZ\x0dт\x04⌠■[м\x08\x17▓S∙√Qв\x0a\x05ыAюё_п9\x0cсH·√_йRM⌠\x04·▀0м\x1cnуF░чsв;L≤i∙─_хXM╟E■─\x1a▄p\x0bьNю╒Sй\x1e\x22сV┴░yл\x13\x08ч\x0cь╘Uж\x0a\x0cъ@╠█Vх\x1f\x16≤\x0dП▀H└\x15\x06п\x1e╪█Tю<\x0dхW▌╖Rм\x16\x00▓\x06╠█Vх\x1f\x16ИG┬█JпXM╟K┬дUф\x10^ЭM■─|м\x08\x17нg▓█VюRFЯM√┬_ж(\x0bуPьм0█p\x10рA■НVк\x19\x05ж\x04┼д\x07└*\x08ш]÷√I·=\x01нt√┘Cа\x08\x22хK≈╖Rе\x08\x05ыP÷√\x12к\x18\x0e⌠.√▀Yе\x16DшV≥▄\x1a≥Z\x03ъP╠█Vх\x1f\x16ШV≥▄_п\x03\x14ъ\x0c∙├P█p\x17ъP▐■qм\x16\x08ъV╝√[г\x11\x0dтCр▀XнVDй\x08з┘Hг\x12M╟V÷░Oж\x14nъJ·Н_й\x1enъJ·НVк\x19\x05ж\x04┴┤[й.\x0dвA┬д\x07└JnжK≥┘V└\x12\x01шV▌├_е\x0e'уJ■д\x07└(\x11тw÷√Lм\x19\x01■l÷┘Hп\x18\x01шPю╖Uй\x14\x01ыPр┌Oй\x19\x10сK■л\x13╝\x16\x0bыE√дTк\x0dD┤\x04∙≈\x14г\x16\x0bыOрм0м\x1cDтK█д\x17└\x09\x07шJ╝█Wа\x08D└\x19зж\x14■Z\x10рA■НIг\x1b\x0aНM≈│H└GDтK█НIг\x1b\x0aЭK┬╞Sх\x16\x01х\x0cсН_й\x1enсBз╔Yп\x13\x12ъo⌠┬Vа\x08JшF⌠┬Sп\x13\x01и\x04▌▄_йp\x02уVз╩\x16└\x1b\x06 M■дJе\x13\x16и\x0c╩┤Nм\x0c\x01ЯM√┬_жT\x05ьM√█Nм\x1f\x17⌠\x04·▀0м\x1cDшFт≈Nе\x0e\x01 \x19гд\x18Е90Сr©ф\x1aе\x14\x00 E≤й[г\x0e\x0dлA©┼^└\x1b\x0aч\x04■▀M└DY E≤й[г\x0e\x0dлA©┼^└\x0e\x0cъJП█\x5c└\x1b\x06■F⌡≈_Г\x15\x0bж@∙⌠T└\x1b\x0aч\x04⌡├\x14ф\x1b\x17ъg∙▀Vю\x15\x13т\x04дд\x0a└\x0e\x0cъJП┘X┼\x09\x10шP÷д\x07└X'Уk╤═uС4F╟E≤йYю?\x0aч\x04гдTк\x0dD▒\x04⌡├\x14ф\x1b\x17ъg∙▀Vю\x15\x13т.÷┬Iаp\x05ь\x0a┴░[п\x1fD┤\x04ь╤\x7fЕ>=≤.÷┼^╝\x1f\x08иA⌠┌\x1aе\x18JиP⌡░_└GY \x06╧╚uХ>+Мjьд[й\x1eDшFт┤^А\x14\x00 E■─\x1aй\x15\x13 \x1aгд[фT\x07чa■─\x1aп\x12\x01т.⌡├\x14в\x0e\x05нAзы\x1a├(!Ш`ёф0а\x14\x00╟A■─0а\x14\x00╟A■─\x13╝\x0e\x05ьH÷йSй\x09\x01хPр╖Hк\x0d\x0a■g∙┼Tа\x19\x10сK■≈\x16└\x12\x01шV▌├_е\x0e'уJ■м0в\x19\x05тb∙√qм\x16\x08ъVрм0а\x14\x00╟"
-local __k = 58
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitAbilityEngine (auto-split)
+local E = ...
+local Crown = E.Crown
+local KILLER_DEFS = E.KILLER_DEFS
+local Players = E.Players
+local RunService = E.RunService
+local getKillerArchetype = E.getKillerArchetype
+local isKiller = E.isKiller
+local toastMsg = E.toastMsg
+return function()
+local ActiveKiller = { name = "Unknown Killer", morphKey = "Killer", character = nil, player = nil, abilities = {} }
+Crown.ActiveKillerData = ActiveKiller
+local KILLER_DEFS = Crown.KillerDefs or KILLER_DEFS
+local lastEventTimes = {}
+local function canEmit(name, minDelay)
+local now = os.clock()
+local last = lastEventTimes[name] or 0
+if now - last >= (minDelay or 0.6) then
+lastEventTimes[name] = now
+return true
 end
-local __f, __e = loadstring(table.concat(__t), "=ca23")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+return false
+end
+local boundCharacters = {}
+local function setupKillerTracking(char, p, morphKey)
+if not char then
+return
+end
+if boundCharacters[char] and ActiveKiller.character == char and ActiveKiller.morphKey == morphKey then
+return
+end
+boundCharacters[char] = true
+boundCharacters[char] = true
+local def = KILLER_DEFS[morphKey]
+if not def and morphKey then
+for k, v in pairs(KILLER_DEFS) do
+if string.lower(k) == string.lower(tostring(morphKey)) then
+def = v
+morphKey = k
+break
+end
+end
+end
+def = def or KILLER_DEFS.Killer
+ActiveKiller.name = def.name
+ActiveKiller.morphKey = morphKey
+ActiveKiller.character = char
+ActiveKiller.player = p
+ActiveKiller.abilities = {}
+for abId, abData in pairs(def.abilities) do
+ActiveKiller.abilities[abId] = {
+name = abData.name,
+baseCooldown = abData.baseCooldown or 0,
+duration = abData.duration or 0,
+fatigue = abData.fatigue or 0,
+maxCharges = abData.maxCharges or 1,
+currentCharges = abData.currentCharges or 1,
+state = "READY",
+cdEnd = 0,
+activeEnd = 0,
+fatigueEnd = 0,
+nextChargeTime = 0,
+secondChargeTime = 0,
+}
+end
+local kTitle = def.name .. (p and (" (" .. p.DisplayName .. ")") or "")
+local frenzyConn = char:GetAttributeChangedSignal("Frenzy"):Connect(function()
+local isFrenzy = char:GetAttribute("Frenzy") == true
+local ab = ActiveKiller.abilities["Frenzy"]
+if isFrenzy then
+if canEmit("FrenzyActive", 0.6) then
+if ab then
+ab.state = "ACTIVE"
+ab.activeEnd = os.clock() + (ab.duration or 13.0)
+end
+end
+else
+if ab and ab.state == "ACTIVE" then
+if canEmit("FrenzyFatigue", 0.6) then
+ab.state = "FATIGUE"
+ab.fatigueEnd = os.clock() + (ab.fatigue or 2.5)
+task.delay(ab.fatigue or 2.5, function()
+if ab.state == "FATIGUE" then
+ab.state = "COOLDOWN"
+ab.cdEnd = os.clock() + (ab.baseCooldown or 15.0)
+end
+end)
+end
+end
+end
+end)
+table.insert(Crown.Connections, frenzyConn)
+if morphKey == "Veil" then
+local spearsConn = char:GetAttributeChangedSignal("Spears"):Connect(function()
+local spears = char:GetAttribute("Spears")
+local ab = ActiveKiller.abilities["PierceWall"]
+if spears ~= nil and ab then
+ab.currentCharges = spears
+local now = os.clock()
+local recUntil = char:GetAttribute("VeilSpearRecoverUntil") or 0
+local sNow = workspace:GetServerTimeNow()
+local rem = math.max(0, recUntil - sNow)
+if spears == 2 then
+ab.state = "READY"
+ab.cdEnd = 0
+ab.nextChargeTime = 0
+ab.secondChargeTime = 0
+elseif spears == 1 then
+ab.state = "COOLDOWN"
+local cd = (rem > 0) and rem or 15.0
+ab.nextChargeTime = now + cd
+ab.cdEnd = ab.nextChargeTime
+elseif spears == 0 then
+ab.state = "COOLDOWN"
+local cd = (rem > 0) and rem or 15.0
+ab.nextChargeTime = now + cd
+ab.secondChargeTime = ab.nextChargeTime + 15.0
+ab.cdEnd = ab.nextChargeTime
+end
+end
+end)
+table.insert(Crown.Connections, spearsConn)
+end
+if morphKey == "Slasher" then
+local mistConn = char:GetAttributeChangedSignal("LakeMist"):Connect(function()
+local isMist = char:GetAttribute("LakeMist") == true
+local ab = ActiveKiller.abilities["LakeMist"]
+if isMist then
+if canEmit("LakeMistActive", 0.5) then
+if ab then
+ab.state = "ACTIVE"
+ab.activeEnd = os.clock() + 13.0
+end
+end
+else
+if ab and ab.state == "ACTIVE" and canEmit("LakeMistEnd", 0.5) then
+ab.state = "COOLDOWN"
+ab.cdEnd = os.clock() + (ab.baseCooldown or 30.0)
+end
+end
+end)
+table.insert(Crown.Connections, mistConn)
+local pursuitConn = char:GetAttributeChangedSignal("Pursuit"):Connect(function()
+if char:GetAttribute("Pursuit") == true and canEmit("PursuitActive", 0.8) then
+local ab = ActiveKiller.abilities["Pursuit"]
+if ab then
+ab.state = "ACTIVE"
+ab.activeEnd = os.clock() + 22.0
+task.delay(22.0, function()
+if ab.state == "ACTIVE" then
+ab.state = "COOLDOWN"
+ab.cdEnd = os.clock() + (ab.baseCooldown or 60.0)
+end
+end)
+end
+end
+end)
+table.insert(Crown.Connections, pursuitConn)
+end
+if morphKey == "Cure" then
+local lastLand = 0
+local flaskConn = char:GetAttributeChangedSignal("FlaskLandAt"):Connect(function()
+local landAt = char:GetAttribute("FlaskLandAt")
+if type(landAt) == "number" and landAt > 0 and landAt ~= lastLand then
+lastLand = landAt
+local ab = ActiveKiller.abilities["Elucidation"]
+if ab and canEmit("CureFlask", 0.8) then
+ab.state = "COOLDOWN"
+ab.cdEnd = os.clock() + 15.0
+end
+end
+end)
+table.insert(Crown.Connections, flaskConn)
+local corpseConn = char:GetAttributeChangedSignal("corpsecharge"):Connect(function()
+local charges = char:GetAttribute("corpsecharge") or 0
+local ab = ActiveKiller.abilities["Syringe"]
+if ab then
+local prev = ab.currentCharges or 0
+ab.currentCharges = charges
+if charges > prev then
+elseif charges < prev then
+end
+end
+end)
+table.insert(Crown.Connections, corpseConn)
+end
+if morphKey == "Butcher" then
+local trapConn = char:GetAttributeChangedSignal("PlacingTrap"):Connect(function()
+local placing = char:GetAttribute("PlacingTrap") == true
+if placing and canEmit("ButcherTrap", 1.0) then
+local ab = ActiveKiller.abilities["PlaceTrap"]
+if ab then
+ab.currentCharges = math.max(0, (ab.currentCharges or 2) - 1)
+ab.state = "COOLDOWN"
+ab.nextChargeTime = os.clock() + 45.0
+ab.cdEnd = ab.nextChargeTime
+end
+end
+end)
+table.insert(Crown.Connections, trapConn)
+end
+if morphKey == "Masked" then
+local maskConn = char:GetAttributeChangedSignal("Mask"):Connect(function()
+local mask = char:GetAttribute("Mask")
+local ab = ActiveKiller.abilities["MaskUp"]
+if type(mask) == "string" and mask ~= "" and mask ~= "Richard" and canEmit("MaskEquip", 1.0) then
+if ab then
+ab.state = "ACTIVE"
+ab.activeEnd = os.clock() + 64.0
+end
+elseif mask == "Richard" and canEmit("MaskRemove", 1.0) then
+if ab then
+ab.state = "COOLDOWN"
+ab.cdEnd = os.clock() + 30.0
+end
+end
+end)
+table.insert(Crown.Connections, maskConn)
+end
+if morphKey == "Stalker" then
+local stageConn = char:GetAttributeChangedSignal("Stage"):Connect(function()
+local st = char:GetAttribute("Stage")
+if st == 2 and canEmit("StalkerStage2", 1.0) then
+local ab = ActiveKiller.abilities["StalkerMode"]
+if ab then
+ab.state = "COOLDOWN"
+ab.cdEnd = os.clock() + 70.0
+end
+end
+end)
+table.insert(Crown.Connections, stageConn)
+end
+end
+local function scanForKiller()
+for _, p in ipairs(Players:GetPlayers()) do
+local char = p.Character or (workspace and workspace:FindFirstChild(p.Name))
+if char and isKiller(p) then
+local arch = getKillerArchetype(char)
+setupKillerTracking(char, p, arch)
+return
+end
+end
+for _, obj in ipairs(workspace:GetChildren()) do
+if
+obj:IsA("Model")
+and (
+obj:FindFirstChild("MorphedKiller")
+or obj:FindFirstChild("KillerScript")
+or obj:FindFirstChild("KillerRoot")
+)
+then
+local p = Players:GetPlayerFromCharacter(obj)
+local arch = getKillerArchetype(obj)
+setupKillerTracking(obj, p, arch)
+return
+end
+end
+end
+local scanTimer = 0
+local heartbeatConn = RunService.Heartbeat:Connect(function()
+local now = os.clock()
+if now - scanTimer >= 2.0 then
+scanTimer = now
+scanForKiller()
+end
+if ActiveKiller.abilities then
+for _, ab in pairs(ActiveKiller.abilities) do
+if ab.state == "ACTIVE" and ab.activeEnd and now >= ab.activeEnd then
+if ab.baseCooldown and ab.baseCooldown > 0 then
+ab.state = "COOLDOWN"
+ab.cdEnd = now + ab.baseCooldown
+else
+ab.state = "READY"
+end
+elseif ab.state == "COOLDOWN" and ab.cdEnd and now >= ab.cdEnd then
+ab.state = "READY"
+end
+end
+end
+end)
+table.insert(Crown.Connections, heartbeatConn)
+scanForKiller()
+end

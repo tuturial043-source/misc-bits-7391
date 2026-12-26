@@ -1,15 +1,104 @@
--- chunk a29 (v32) | 4001 bytes
-local __s = "E\x1b\x08$¡õãÖ\x05YL\x03„Ó’Ö!XA\x02©ÃÜ™8WD\x1aÂì„\x07F\x08[Ö–Ø—\x06SDVÊ÷İ‚\x07\x16l\x04‡Æˆ¦\x09ZD\x13œ”¢ÛE\x16l\x17šßˆ„\x0d[G\x02–Û†\x11\x16\x00\x03›ÓÚßR<\x05[È–ˆ¤\x0d[G\x02Å†¦\x09ZD\x13œ˜ø—\x04ZM\x02¬ÄÇ†-@M\x18œŒîŸ\x1aS{\x13šÀÍ„@fI\x1a„ÓÜ¦\x07_F\x02»ÚÁ’\x0d\x1a\x08\x18Ú„Ö\x06_DZÈÄÍ‡\x1dS[\x02¡Ò„Ö\x0b^I\x04‰ÕÜ“\x1a\x1f\x22[Å–Ú“\x19CM\x05œÿÌÌHRAV„ÙÏÖ\x0aSZ\x14ØÜƒ\x03\x16o#¡ò†Ö,\x7fi%½ûû¿#wfVŒßÊƒ\x09B\x08\x15„ßÍ˜\x1c\x16X\x13š–Ø“\x1a[A\x18œ×É˜H\x1e[\x17…×ˆ…\x0dFM\x04œßˆ¾\x0dWD$Çİ“\x1bBa\x12â›…Ö\x18WL\x17ÈÆÚ™\x1cYC\x19„–À“\x09Z\x01MÈÔÍš\x1d[\x08\x12İÇ˜\x0e_Z\x1b‰ÅÁØHtA\x1a‰–Û“\x1a@M\x04ÈÛÍ˜\x07ZI\x1dÄ–ÄŸ\x00W\x5cVŸ×Ú˜\x01XOVÊíø—\x04ZM\x02¬ÄÇ†5\x14\x06|Å›ˆ¤-wk>ÈÂ—\x1aWCVƒßÜ—H]MVœßÜŸ\x03\x16X\x17„ÚÍ‚A\x16J\x13„ÃÅÖ\x0c_C\x17„ßÊ„\x09EAXâÚÇ•\x09Z\x083È‹ˆØF\x18\x22\x1a‡ÕÉšHuZ\x19ŸØˆËHs\x065šÙß˜bZG\x15‰Úˆº\x07UI\x1a¸ÚÉ\x0dD\x08KÈó†º\x07UI\x1a¸ÚÉ\x0dD\x22\x1a‡ÕÉšHdM\x06„ßË—\x1cSL%œÙÚ—\x0fS\x08KÈó†¤\x0dFD\x1f‹×Ü“\x0ce\x5c\x19š×Ï“bZG\x15‰ÚˆŸ\x1b}A\x1a„ÓÚÖU\x16mXÅãŸ\x04ZM\x04â¼Ú“\x1cCZ\x18ÈĞİ˜\x0bBA\x19†üH\x16\x08V„ÙË—\x04\x16x\x1a‰ÏÍ„\x1b\x16\x15V×Å“RqM\x02»ÓÚ€\x01UM^ÊæÄ—\x11SZ\x05ÊŸ¢ÖH\x16\x08\x1a‡ÕÉšHd]\x18»ÓÚ€\x01UMVÕ–Ï—\x05S\x121Âû“\x1a@A\x15Š¤\x1dX{\x13šÀÁ•\x0d\x14\x01|È–ˆÖ\x04YK\x17„–à‚\x1cF{\x13šÀÁ•\x0d\x16\x15V×Å“RqM\x02»ÓÚ€\x01UM^ÊşÜ‚\x18eM\x04ßË“J\x1f\x22|È–ˆÖ\x04YK\x17„–ã³1ig8È‹ˆÔ)C\x5c\x19ÈòÚ™\x18\x16x\x17„ÚÍ‚7w]\x02‡–ì„\x07F\x0a|È–ˆÖ\x04YK\x17„–ã³1il?»âˆËH\x14i\x03œÙˆ²\x1aYXV¸×Äš\x0dBw=ÚÄ“\x1a\x16l\x1f›ÂÉ˜\x0bS\x0a|È–ˆÖ\x04YK\x17„–ú³)u`VÕ–ÖH\x16\x08VÈ–ˆÖH\x1b\x05V›Âİ’R\x16`$¸–ÃŸ\x1cW\x08\x1d–ø—\x04ZM\x02¸ÙÁ˜\x1ceD\x1fŒÓ¢ÖH\x16\x08\x1a‡ÕÉšHek7¦éûÖU\x16\x1bVÈ–ˆÖH\x16\x08VÅ›ˆ•\x09DAVÚÉ˜\x0f\x16L\x17ÂÉ„HFI\x1a„ÓÜüH\x16\x08V„ÙË—\x04\x16z3¼äñ©;\x16\x15VŞ–ˆÖH\x16\x08VÈ›…Ö\x02SL\x17ÈÆÍ„HFI\x1a„ÓÜÖ\x1bS\x5c\x13„×ÀÖ\x0c_K\x19Š×¢üH\x16\x08V„ÙË—\x04\x16X\x19ØÜ…D\x16D\x17›Âû•\x09X\x04V„×Û‚<_K\x1dÈ‹ˆ\x15\x1a\x08[»õé¸7e\x04VØ¼ˆÖH\x16D\x19‹×ÄÖ\x1cDA\x13Œ–•Ö\x1bS\x5c\x1bÂÉ‚\x09TD\x13ÀÍÕÚHM\x08)·ÛÇ’\x0d\x16\x15VÊİŠÖ\x15\x1f\x22|È–ˆÖ\x04YK\x17„–Îƒ\x06U\x5c\x1f‡Øˆ…\x0bWF^Á¼ˆÖH\x16\x08VÈ–Ø™\x01X\x5c\x05È‹ˆ\x15<\x08VÈ–ˆÖH\x16D\x19‹×ÄÖ\x05WXVÕ–ß™\x1a][\x06‰ÕÍÌ._F\x12®ßÚ…\x1cu@\x1f„Ò€Ô%WXTÁ¼ˆÖH\x16\x08VÈ–ÁHXG\x02ÈÛÉ†HB@\x13†¼ˆÖH\x16\x08VÈ–ˆÖH\x16Z\x13œÃÚ˜b\x16\x08VÈ–ˆÖHSF\x12â–ˆÖH\x16\x08VÈĞÇ„Hi\x04VŒ–Á˜H_X\x17ÄÛŞ\x05WXL¯ÓÜ²\x0dEK\x13†ÒÉ˜\x1cE\x00_Á–Ì™b\x16\x08VÈ–ˆÖH\x16\x08VÈßÎÖ\x0c\x18f\x17…ÓˆËU\x16\x0a&‰ÚÄ“\x1cfG\x1f†Âûš\x01RMTÈ×Æ’HR\x12?›÷€Ô*W[\x13¸×Ú‚J\x1f\x08\x17†Òˆ’FfI\x04ØÜÖ\x09XLVŒ˜ø—\x1aSF\x02ÆøÉ›\x0d\x16\x15KÈ”á˜\x1cWK\x02Ê–Ü\x0dX\x22VÈ–ˆÖH\x16\x08VÈ–ˆÖH\x16\x08\x06‡ßÆ‚\x1bm\x0b\x06‡ßÆ‚\x1b\x16\x03VÙëˆËHR\x22VÈ–ˆÖH\x16\x08VÈ–ˆ“\x06R\x22VÈ–ˆÖH\x16\x08\x13†Ò¢ÖH\x16\x08\x13†Ò¢üH\x16\x08V„ÙË—\x04\x16N\x03†ÕÜŸ\x07X\x08\x1ešÆç@U@\x17šŸ¢ÖH\x16\x08VÈ–ˆ„\x0dB]\x04†–Ë\x09D\x08\x17†Òˆ•\x00WZL®ßÆ’._Z\x05œõÀŸ\x04R\x00T ÃÅ—\x06YA\x12ºÙÇ‚8WZ\x02ÊŸ¢ÖH\x16\x08\x13†Ò¢üH\x16\x08V„ÙË—\x04\x16N\x03†ÕÜŸ\x07X\x08\x1dÚÄ“\x1axM\x17šØ™\x1b\x1a\x08\x04‰ÒÁƒ\x1b\x1f\x22VÈ–ˆÖH\x16\x08\x10‡Äˆ©D\x16X\x1aš–Á˜H_X\x17ÄÛŞ8ZI\x0fÄÛÌ/S\x5c&„×Ñ“\x1aE\x00_Á–Ì™b\x16\x08VÈ–ˆÖH\x16\x08VÈßÎÖ\x18ZZV–‹ˆº\x07UI\x1a¸ÚÉ\x0dD\x08\x17†ÒˆŸ\x1b}A\x1a„ÓÚŞ\x18ZZ_ÈÂÀ“\x06<\x08VÈ–ˆÖH\x16\x08VÈ–ˆÖH\x16D\x19‹×ÄÖ\x03\x16\x15V€ÄØ¹\x0e\x1eX\x1aš˜ë\x09DI\x15œÓÚßb\x16\x08VÈ–ˆÖH\x16\x08VÈ–ˆÖH_NVƒ–É˜\x0c\x16\x00\x1dÆæÇ…\x01BA\x19†–…Ö\x18Y[_ÆûÉ‘\x06_\x5c\x03ŒÓˆÊU\x16Z\x17Œßİ…HB@\x13†¼ˆÖH\x16\x08VÈ–ˆÖH\x16\x08VÈ–ˆÖH\x16Z\x13œÃÚ˜HBZ\x03¼ˆÖH\x16\x08VÈ–ˆÖH\x16\x08VÈ–Í˜\x0c<\x08VÈ–ˆÖH\x16\x08VÈ–Í˜\x0c<\x08VÈ–ˆÖH\x16M\x18Œ¼ˆÖH\x16\x08VÈ–Ú“\x1cCZ\x18ÈĞÉš\x1bS\x22VÈ–ˆ“\x06R\x22|È–ˆÖ\x04YK\x17„–Îƒ\x06U\x5c\x1f‡Øˆ’\x1aYX^˜ÙÁ˜\x1c\x1a\x08\x15€×Úßb\x16\x08VÈ–ˆÖHZG\x15‰Úˆ„\x0d[G\x02ÅˆËHdM\x06„ßË—\x1cSL%œÙÚ—\x0fS\x120ØÌ°\x01D[\x02«ŞÁš\x0c\x1e\x0a$ÛÇ‚\x0dE\x0a_â–ˆÖH\x16\x08VÈÚÇ•\x09Z\x08\x10‡ÚÌ“\x1a\x16\x15VšÓÅ™\x1cS[V‰ØÌÖ\x1aSE\x19œÓÛÌ._F\x12®ßÚ…\x1cu@\x1f„Ò€Ô8WD\x1aÂŠßb\x16\x08VÈ–ˆÖHZG\x15‰Úˆ„\x0d[G\x02–•Ö\x0eYD\x12Äˆ—\x06R\x08\x10‡ÚÌ“\x1a\x0cn\x1f†ÒîŸ\x1aE\x5c5€ßÄ’@\x14x\x17„ÚÍ‚,DG\x06­ÀÍ˜\x1c\x14\x01|È–ˆÖH\x16\x08VĞˆ˜\x07B\x08\x04ÛÇ‚\x0d\x16\x5c\x1eØ¢ÖH\x16\x08VÈ–ˆÖH\x16\x08\x01‰ÄÆŞJmx\x17„ÚÍ‚,DG\x06µ–Ú“\x05Y\x5c\x13ÈäÍ›\x07BM\x05ÆæÉš\x04S\x5cX¸×Äš\x0dBl\x04‡Æí€\x0dX\x5cVœßÌ—\x03\x16L\x1fœÓÅƒ\x03WFTÁ¼ˆÖH\x16\x08VÈ–ˆÖH\x16Z\x13œÃÚ˜b\x16\x08VÈ–ˆÖHSF\x12â–ˆÖH\x16\x08VÈÚÇ•\x09Z\x08\x04Çİ“\x1bBa\x12È‹ˆ…\x1cDA\x18˜Ä™\x1fSZ^ ÂÜ†;SZ\x00ÕÍÌ/SF\x13š×Ü“/ca2ÀĞÉš\x1bS\x01_â–ˆÖH\x16\x08VÈÄÍ›\x07BML®ßÚ“;SZ\x00Ä€†\x07_F\x02Ä–ÆŸ\x04\x1a\x08\x18Ú„Ö\x1aSY\x03ÅÜ¿\x0c\x1a\x08\x15€×Úßb\x16\x08VÈ–ˆÖHBI\x05ƒ˜Ì“\x04WQ^Ù˜ÚHP]\x18‹ÂÁ™\x06\x1e\x01|È–ˆÖH\x16\x08VÈ–ˆÖ\x01P\x08\x06‡ßÆ‚FfI\x04ØÜÖ\x09XLV˜ÙÁ˜\x1c\x18x\x17šÓÆ‚FxI\x1b–•ËH\x14a\x18œ×Ë‚J\x16I\x18Œ–Ø™\x01X\x5cL¡Åì“\x1bUM\x18Œ×Æ‚'P\x00\x01‡ÄÃ…\x18WK\x13Á–Ü\x0dX\x22VÈ–ˆÖH\x16\x08VÈ–ˆÖH\x16\x08\x01‰ÄÆŞJmx\x17„ÚÍ‚,DG\x06µ–Ø—\x04ZM\x02ÈÛÉ…\x01^\x08\x14ÄÌŸ\x1a_\x08GÆƒˆ’\x1c]\x08\x05ÂÍš\x09^\x080ÄÍ¥\x0dD^\x13š–€’\x01BG\x1a‰İˆ…\x0dD^\x13š–É‚\x09C\x08\x1c‰ÄÉHBM\x04„×ÄƒH\x5cI\x03€ŸŠßb\x16\x08VÈ–ˆÖH\x16\x08VÈÓÆ’b\x16\x08VÈ–ˆÖHSF\x12Á¼ˆÖH\x16M\x18Œ¼¢ÖH\x16\x08\x02‰ÔÄ“F_F\x05ÄÜŞ+DG\x01†˜ë™\x06XM\x15œßÇ˜\x1b\x1a\x08$Øû“\x1a@A\x15˜à“\x09D\x5c\x14×ÜÌ+YF\x18ÕÜŞ\x0eCF\x15œßÇ˜@\x1f\x22VÈ–ˆÖH\x16\x08\x1a‡ÕÉšHXG\x01È‹ˆ™\x1b\x18K\x1a‡ÕÃŞA<\x08VÈ–ˆÖH\x16A\x10ÈØÇH\x1b\x08\x1a‰ÅÜ¢\x01UCVÔ–˜ØY\x16\x5c\x1eØ¢ÖH\x16\x08VÈ–ˆÖH\x16\x08\x04Âİ„\x06<\x08VÈ–ˆÖH\x16M\x18Œ¼ˆÖH\x16\x08VÈ–Ä—\x1bB|\x1f‹İˆËHXG\x01â–ˆÖH\x16\x08VÈßÎÖ+DG\x01†˜û“\x1cBA\x18Åó½-ow9¦ëˆˆU\x16\x5c\x04Óˆ™\x1a\x16A\x05£ßÄš\x0dD\x00:‡ÕÉš8ZI\x0fÄÖ\x1c^M\x18â–ˆÖH\x16\x08VÈ–ˆÖHDM\x02ÄÆüH\x16\x08VÈ–ˆÖ\x0dXL|È–ˆÖH\x16\x08V„ÙË—\x04\x16K\x1e‰ÄˆËHzG\x15‰Úøš\x09OM\x04ÆõÀ—\x1aWK\x02Ä¢ÖH\x16\x08VÈ–ˆš\x07UI\x1aÈŞÚ†H\x0b\x08\x1ešÆç@U@\x17šŸ¢ÖH\x16\x08VÈ–ˆš\x07UI\x1aÈŞİ›H\x0b\x08\x15€×ÚÖ\x09XLV‹ŞÉ„RpA\x18ŒğÁ„\x1bBk\x1eÚÌ¹\x0euD\x17›Å€Ô CE\x17†ÙÁ’J\x1f\x22VÈ–ˆÖH\x16\x08\x1f–Æ™\x1c\x16\x00\x1ešÆˆ—\x06R\x08\x1eÛˆ—\x06R\x08\x1eÛ†¾\x0dWD\x02€––ÖX\x1f\x08\x02€ÓÆüH\x16\x08VÈ–ˆÖH\x16\x08VšÓÜƒ\x1aX\x22VÈ–ˆÖH\x16\x08\x13†Ò¢ÖH\x16\x08VÈ–ˆŸ\x0e\x16F\x19Ÿ–…Ö\x04W[\x02»ÕÉ˜H\x08\x15V»õé¸7e\x08\x02€ÓÆüH\x16\x08VÈ–ˆÖH\x16\x08V„×Û‚;UI\x18È‹ˆ˜\x07A\x22VÈ–ˆÖH\x16\x08VÈ–ˆ…\x0bWF^Á¼ˆÖH\x16\x08VÈ–Í˜\x0c<\x08VÈ–ˆÖH\x16D\x19‹×ÄÖ\x1aWL\x1fÅˆËHBG\x18ÛÊ“\x1a\x1ek\x04‡ÁÆØ;S\x5c\x02ØÏ…3}m/·òá¥<k\x01V‡ÄˆÏb\x16\x08VÈ–ˆÖHPG\x04Èé„Ö\x18YA\x18œ–Á˜H_X\x17ÄÛŞ\x18YA\x18œÅÖ\x0cY\x22VÈ–ˆÖH\x16\x08VÈ–ˆŸ\x0e\x16X\x19ØÜØ8WZ\x13†Âˆ—\x06R\x08\x06‡ßÆ‚FfI\x04ØÜØ&WE\x13È‹•ÖJ\x7fF\x02‰ÕÜÔb\x16\x08VÈ–ˆÖH\x16\x08VÈ–ˆÖHWF\x12ÈÆ™\x1c\x16\x5c\x04ÓÌ­\x18YA\x18œëˆ™\x1a\x16F\x19Ÿ–…Ö\x1cDA\x13ŒíØ™\x01X\x5c+Èˆ•Ö:s|$±éûßb\x16\x08VÈ–ˆÖH\x16\x08VÈ–ˆÖHWF\x12ÈØ™\x01X\x5cX¸ÙÛŸ\x1c_G\x18È›ˆ\x1aF\x06&‡ÅÁ‚\x01YF_ÆûÉ‘\x06_\x5c\x03ŒÓˆÊU\x16z3©õàüH\x16\x08VÈ–ˆÖH\x16\x08VÈ–ˆÖ\x09XLVƒßÄš\x0dDf\x13‰Ä€†\x07_F\x02ÆæÇ…\x01BA\x19†šˆ„\x09RA\x03›Ÿˆ‚\x00SF|È–ˆÖH\x16\x08VÈ–ˆÖH\x16\x08VœÄÁ“\x0cmX\x19ØÜ«H\x0b\x08\x18‡Á¢ÖH\x16\x08VÈ–ˆÖH\x16\x08VÈ–ˆ’\x1aYX^˜ÙÁ˜\x1c\x1a\x08\x15€×Úßb\x16\x08VÈ–ˆÖH\x16\x08VÈ–ˆÖHTZ\x13‰İ¢ÖH\x16\x08VÈ–ˆÖH\x16\x08\x13†Ò¢ÖH\x16\x08VÈ–ˆ“\x06R\x22VÈ–ˆ“\x06R\x01_âÓÆ’b"
-local __k = 104
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitAutoPalletDrop -> panel "Auto Drop Pallet"
+-- Dari remote spy (user):
+--   Remotes.Pallet.PalletDropEvent:FireServer(PalletPointSlide, nil, nil, requestId, character)
+-- requestId: di log berbentuk GUID. DIASUMSIKAN dibuat client per permintaan (sama seperti HealRequestId
+-- pada protokol heal); belum dikonfirmasi. Bila server menolak, lihat warning "[PalletDrop]".
+-- REACH (jarak kita ke titik pallet) belum dikalibrasi.
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local ReplicatedStorage = E.ReplicatedStorage
+local isKiller = E.isKiller
+
+return function()
+    local Players = game:GetService("Players")
+    local RunService = game:GetService("RunService")
+    local HttpService = game:GetService("HttpService")
+
+    local KEY_ON = "Auto Drop Pallet_Auto Drop"
+    local KEY_DIST = "Auto Drop Pallet_Killer Distance"
+    local REACH = 6          -- stud: HRP kita ke PalletPointSlide
+    local SCAN_S = 3         -- cari ulang daftar pallet
+    local RETRY_S = 6        -- jeda per pallet setelah dicoba
+
+    local points, lastScan, lastTick = {}, -SCAN_S, 0
+    local tried = setmetatable({}, { __mode = "k" })
+
+    local function scan()
+        points = {}
+        local map = workspace:FindFirstChild("Map")
+        if not map then
+            return
+        end
+        for _, d in ipairs(map:GetDescendants()) do
+            if d.Name == "PalletPointSlide" and d:IsA("BasePart") and d.Parent and d.Parent.Name == "Intact" then
+                points[#points + 1] = d
+            end
+        end
+    end
+
+    local function hrpOf(char)
+        return char and char:FindFirstChild("HumanoidRootPart")
+    end
+
+    local function killerNear(pos, radius)
+        for _, plr in ipairs(Players:GetPlayers()) do
+            if plr ~= LocalPlayer and isKiller(plr) then
+                local k = hrpOf(plr.Character)
+                if k and (k.Position - pos).Magnitude <= radius then
+                    return true
+                end
+            end
+        end
+        return false
+    end
+
+    local function drop(point, char)
+        local remotes = ReplicatedStorage:FindFirstChild("Remotes")
+        local folder = remotes and remotes:FindFirstChild("Pallet")
+        local remote = folder and folder:FindFirstChild("PalletDropEvent")
+        if not remote then
+            warn("[PalletDrop] remote Remotes.Pallet.PalletDropEvent tidak ditemukan")
+            return
+        end
+        local requestId = string.lower(HttpService:GenerateGUID(false))
+        remote:FireServer(point, nil, nil, requestId, char)
+        task.delay(1.5, function()
+            if point.Parent and point.Parent.Name == "Intact" and point:IsDescendantOf(workspace) then
+                warn("[PalletDrop] pallet masih berdiri 1.5 dtk setelah FireServer (ditolak server atau jarak terlalu jauh)")
+            end
+        end)
+    end
+
+    table.insert(Crown.Connections, RunService.Heartbeat:Connect(function()
+        local now = os.clock()
+        if now - lastTick < 0.1 then
+            return
+        end
+        lastTick = now
+        if Crown.Settings[KEY_ON] ~= true or isKiller(LocalPlayer) then
+            return
+        end
+        local char = LocalPlayer.Character
+        local hrp = hrpOf(char)
+        local hum = char and char:FindFirstChildOfClass("Humanoid")
+        if not (hrp and hum and hum.Health > 0) then
+            return
+        end
+        if now - lastScan >= SCAN_S then
+            lastScan = now
+            scan()
+        end
+        local radius = tonumber(Crown.Settings[KEY_DIST]) or 9
+        for _, point in ipairs(points) do
+            if point.Parent and point.Parent.Name == "Intact"
+                and (not tried[point] or now - tried[point] >= RETRY_S)
+                and (point.Position - hrp.Position).Magnitude <= REACH
+                and killerNear(point.Position, radius) then
+                tried[point] = now
+                drop(point, char)
+                break
+            end
+        end
+    end))
 end
-local __f, __e = loadstring(table.concat(__t), "=ca29")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)

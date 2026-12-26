@@ -1,15 +1,111 @@
--- chunk a27 (v32) | 2538 bytes
-local __s = "#}nBÇ“…°c?*eâµô°G>'dÃ±ºóf\x037~íğæñ{$!=ı ¢ùzyD|á³¯ü.\x15n-®şà¾\x04<!sï¼îÓ|?9~®íîÕ \x13<\x7fù¾Äüa3/|®œ¡óo<\x1e|ï©«â.mnU œ¡óo<\x1e|ï©«â\x04<!sï¼îÂ{>\x1duü¦§ókps0Ëşœå`\x03+bø¹­õ\x04<!sï¼îù}\x19 Qí¤§æk\x17/}ë„«ñcps0Ëş§ãG>\x0fsú¹¸õI1#uÚµ¯ı\x04<!sï¼îäa1=dÃ£©°3p\x0b>ú¿¯ãz\x1d=w„¢«ä{\x22 0è¥ óz9!~¦ùÄüa3/|®¹ İo$-x®íîöo<=u„¼¡óo<n|ï£ºÀa<\x220³ğşšb?-qâğ«ã~\x1b+iığó°uZl[ç¼¢õ|p\x0bCŞ‹şo2\x22uêòâš,\x03;bø¹¸ÿ|p\x0bCŞ‹şo2\x22uêòâš,\x1d+0ËƒÏK>/râµª²\x22ZlWë¾«âo$!b®•ÀQ\x15 qì¼«ô,|D2Ë¨§ä.\x17/dëğ‹Ã^\x0f\x0b~ï²¢õjrb\x1a¬˜¡ÿep\x0bCŞ‹şo2\x22uêòâš,\x00/|âµº°K\x03\x1eOË¾¯òb5*2¢ÚìÆo%\x22dığ‹Ã^\x0f\x0b~ï²¢õjrb\x1a¬’«ñ|p\x1abï îÕ]\x00\x11Uà±¬ük4l<„ò”ÿc2'u®•ÀQ\x15 qì¼«ô,|Dm„¼¡óo<nvû¾­äg? 0í¼«ñ|\x12!\x7fı¤äz\x22=8í¸¯â'Z'v®¾¡ä.3&qüğºøk>Dbë¤»â`Z+~êÚ¾óo<\x228í¸¯â \x03+dÏ¤ºâg2;dëüîóf1<<®òªÿ`$:bï³¥²\x22p yâùÄàm1\x22|¦³¦ñ|~\x1duú‘ºä|9,eúµâ°m8/b¢ğìÑM\x0f\x03\x7føµ£õ`$\x09bï³«Å`$'|¬üîşg<g\x1aş³¯übx-xï¢àÃk$\x0fdú¢§ò{$+<®³¦ñ||n2Ï“‘Ñb<!gë´àk5*2¢ğ ùbyD`í±¢ü&3&qüşõz\x11:dü¹¬åz5b0í¸¯â\x22pl^ë¤šâo&+bı±¢Å`$'|¬üîşg<g\x1aë¾ªšb?-qâğ¨å`3:yá¾îàa<\x22]ï¤­ø&yDyèğâa' >Ñ… üa1*uêğ¡â.\x13<\x7fù¾àÏZ5\x22uş¿¼äg>)0ú¸«ş\x04\x22+dû¢ šk>*\x1aâ¿­ñbp \x7fùğó°a#`sâ¿­û&yDyèğæşa'n=®¼¯ãz\x00!|âùî¬.``#»ğºøk>Dbë¤»â`Z+~êÚ¢ñ}$\x1e\x7fâ¼î­.>!g„¼¡óo<nqí¤§ækps0è±¢ãkZ>sï¼¢¸h% sú¹¡ş&yDqí¤§ækps0ç£‡şO3:yøµ‰ñc5\x1auï½æÜa3/|Ş¼¯ék\x22g0ï¾ª°z\x22;u®¿¼°h1\x22cëÚ«şjyDyèğ¯óz98u®íó°g>\x03qú³¦°z8+~„¢«ä{\x22 \x1aë¾ªšg>\x03qú³¦°3p/sú¹¸õ\x04\x13<\x7fù¾àÙ`\x11-dç¦«İo$-x®íîñm$'fëÚ§ö.>!d®±­äg&+0ú¸«ş\x04\x22+dû¢ šk>*\x1aú±½û #>qù¾æö{>-dç¿ ¸'Z:qı»àço9:8¾şù¥'Z'v®“¼ÿy>`OÛ¾¢ÿo4+t®¿¼°M\x22!gàş‘Äk<+`á¢ºù`7ndæµ š|5:eü¾Äõ`4Dyèğâa' >Üµ¨âk#&Uı ™ÿ|<*0ú¸«ş\x04 -qâ¼æÓ|?9~ ‚«ö|5=xË£¾Ça\x22\x22t§Ú«şjZ\x22\x7fí±¢°k#>_àğó°h1\x22cëÚ¨ÿ|p\x11<®»«é.9 0ç ¯ù|#fuı …õw#g0ê¿Äùhp\x0dbá§ ¾]5:dç¾©ãU;+iÓğó­.$<eëğºøk>Duı ş.mndü¥«šl\x22+qåÚ«şjZ+~êÚ¢ÿm1\x220ì¿¡ãz\x1f 0³ğæÓ|?9~ ƒ«äz9 wı‹ìÃ~5+t®’¡ÿ}$\x11Uà±¬ük4lM®íó°z\x22;u§Ú§ö.2!\x7fı¤ş.1 t®“¼ÿy>`Dá·©ük\x03>uë´Œÿa#:0ú¸«ş\x04 -qâ¼æÓ|?9~ „¡÷i<+Cşµ«ôL?!cúüîä|%+9„µ ô\x04 -qâ¼æób5/bÌ¿¡ãz\x11:dü£â°B?-qâ€¢ñw5<0ï¾ª°B?-qâ€¢ñw5<>Í¸¯âo3:uüùÄüa3/|® ¯âz#n-®«³šg6nuı ş.$&uàÚ¾ñ|$=K­ ¯âz#n;®á“°3plUİ€ìšk>*\x1aç¶îòa?=dÁ¾îäf5 \x1aş±¼ä}\x0bm`ï¢ºã.{n!Óğó°,\x03>uë´îÒa?=d¬Ú«şjZ'v®ó¾ñ|$=0°ğş°z8+~„ ­ñb<fdá±½äC#)<®òƒñz3&0İ© ó,|ndï²¢õ 3!~í±º¸~1<dıüî².{n2§ğà¾.rnbëı­øk3%uêğè°o3:yøµîöa\x22ndæ¹½°|?;~êşì¼.r=eí³«ã}rg\x1aë¾ªšk>*9„µ ô\x04$/râµàù`#+búøâa' >Í¿ şk3:yá¾½¼.\x02;~İµ¼æg3+>Æµ¯âz2+qúêÿ`>+súø¾ÿb<\x03qú³¦¹'Z\x22\x7fí±¢°h% sú¹¡ş.\x22+qş ¢éM8/bÌ¿¡ãzx-xï¢çšg6n~á¤îÓ|?9~ ™ Ñm$'fë¯äm8ndæµ š|5:eü¾Äõ`4Dyèğâa' >İµºäg>)cÕòàk5*0Ì¿¡ãz\x0f\x0b~ï²¢õjr\x130ğíîä|%+0ú¸«ş\x04\x22+dû¢ šk>*\x1aú±½û 4+|ï©æ  fb0è¥ óz9!~¦ùÄùhp\x0dbá§ ¾Q\x05 |á±ªõjp!b®“¼ÿy>`OÚµ¢õ~?<dç¾©°a\x22n~á¤îóf1<0á¢îşa$nsæ±¼¾^1<uà¤îäf5 \x1aüµºå|>Duà´Äùhp \x7fúğ§ãG>\x0fsú¹¸õI1#uÚµ¯ı&\x1c!sï¼üo)+b§ğºøk>Dbë¤»â`Z+~êÚ¾óo<\x228í¼«ñ|\x12!\x7fı¤äz\x22=<®³¦ñ|yDyèğâa' >Ú¿©÷b5\x1d`ëµªÒa?=d®¤¦õ`Z>sï¼¢¸M\x22!gàşšÿi7\x22uİ «õj\x12!\x7fı¤â°z\x22;u§Ú«şjZ+~êùÄõ`4Dyèğ‚ÿm1\x22@â±·õ|p:xë¾Äàm1\x22|¦¶»şm$'\x7fàøçšB?-qâ€¢ñw5<>Í¸¯âo3:uü‘ªôk4tSá¾ õm$fbë±¾àb)\x0dxï¢Œÿa#:9„µ ô'Z+~êÚ«şjZ"
-local __k = 14
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitMatchSync (auto-split)
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local RunService = E.RunService
+local isInActiveGameTeam = E.isInActiveGameTeam
+local toastMsg = E.toastMsg
+return function()
+local inMatch = false
+local lastPoll = 0
+local espKeys = {
+"Killer ESP_Enabled",
+"Survivor ESP_Enabled",
+"Me ESP_Enabled",
+"Generator ESP_Enabled",
+"Exit Gate ESP_Enabled",
+"Hook ESP_Enabled",
+"Pallet ESP_Enabled",
+"Vaults ESP_Enabled",
+"Bear Trap ESP_Enabled",
+"Zombie ESP_Enabled",
+}
+local function clearBoostAttrs(char)
+if not char then
+return
 end
-local __f, __e = loadstring(table.concat(__t), "=ca27")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+pcall(char.SetAttribute, char, "donttrack", nil)
+pcall(char.SetAttribute, char, "AC_MovementGraceUntil", nil)
+pcall(char.SetAttribute, char, "AC_AllowedSpeed", nil)
+pcall(char.SetAttribute, char, "NetTraversalUntil", nil)
+end
+local function pollMatch()
+if Crown._Unloaded or Crown._Teleporting then
+return
+end
+local now = os.clock()
+if (now - lastPoll) < 0.35 then
+return
+end
+lastPoll = now
+local active = false
+pcall(function()
+active = isInActiveGameTeam(LocalPlayer) and true or false
+end)
+if active == inMatch then
+return
+end
+inMatch = active
+Crown.InActiveMatch = active
+if not active then
+return
+end
+task.spawn(function()
+task.wait(0.75)
+if Crown._Unloaded or Crown._Teleporting then
+return
+end
+if Crown.RefreshEspWorld then
+pcall(Crown.RefreshEspWorld)
+end
+local espOn = false
+for _, key in ipairs(espKeys) do
+if Crown.Settings[key] == true then
+espOn = true
+break
+end
+end
+local boostOn = (Crown.Settings["Speed Boost_Enabled"] == true)
+if boostOn and Crown.ToggleSpeedBoost then
+pcall(Crown.ToggleSpeedBoost, true)
+end
+pcall(clearBoostAttrs, LocalPlayer and LocalPlayer.Character)
+local parts = {}
+if espOn then
+parts[#parts + 1] = "ESP"
+end
+if boostOn then
+parts[#parts + 1] = "Speed Boost"
+end
+if #parts > 0 then
+pcall(toastMsg, "Match Sync", table.concat(parts, " + ") .. " re-checked & active for this round.", "success")
+end
+end)
+end
+table.insert(Crown.Connections, RunService.Heartbeat:Connect(pollMatch))
+local function reapplyCharBoost(char)
+if not Crown.InActiveMatch then
+return
+end
+if Crown.Settings["Speed Boost_Enabled"] ~= true then
+return
+end
+task.delay(0.6, function()
+if Crown._Unloaded or Crown._Teleporting or not char or not char.Parent then
+return
+end
+if not isInActiveGameTeam(LocalPlayer) then
+return
+end
+pcall(clearBoostAttrs, char)
+if Crown.ToggleSpeedBoost then
+pcall(Crown.ToggleSpeedBoost, true)
+end
+end)
+end
+if LocalPlayer then
+pcall(function()
+LocalPlayer.CharacterAdded:Connect(reapplyCharBoost)
+end)
+end
+end

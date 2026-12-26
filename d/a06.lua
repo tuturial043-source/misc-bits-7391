@@ -1,15 +1,174 @@
--- chunk a06 (v32) | 4932 bytes
-local __s = "ÏÑ\x02î+?é\x1c“FÉ\x0e\x19˜\x1c«’KÈ2\x19ĞZ¯“FÙBTÃI–“\x0fÏ\x12\x10ËHËöNÓ\x01\x1dÎ\x1c§Ü\x1fœLRŒ6“Aİ\x0e\x5cáN‹Lœ_\x5cç\x12¡MË\x0cvÎSNœ.\x15ÅT–•LÛBA‚yÌ°KÛ\x0a\x08ËR…öNÓ\x01\x1dÎ\x1c®“Aİ\x0e,Î]›™Pœ_\x5cç\x12®“Aİ\x0e,Î]›™P¶\x0e\x13Á]ÜpÉ\x0c/ÇN”•AÙBA‚yÌ®WÒ1\x19ĞJ‹ŸG¶\x0e\x13Á]ÜKÏ1\x19ÖH‹’Eı\x01\x08ËJ‡Ü\x1fœ'RËO±™VÈ\x0b\x12Å}ˆKÊ\x07vĞY–‰PÒB\x1a×RˆKÓ\x0cT‹6“Aİ\x0e\x5cÍN‹›rÙ\x10\x1añHƒˆGœ_\x5cÙAèMß\x03\x10‚U‘¬GÎ\x04=ÁH‹ŠGœ_\x5cÄ]G¶\x0e\x13Á]ÜNİ\x11\x08äL‘Ü\x1fœ\x0c\x15Î6“Aİ\x0e\x5cÄIŒŸVÕ\x0d\x12‚]’ŒNÅ$\x0cÑ\x7fƒŒ\x0aÚ\x12\x0f‹6“Aİ\x0e\x5cÖ]›GÈBA‚QƒˆJ’\x01\x10ÃQ’ÔVÓ\x0c\x09Ï^‡\x0aÚ\x12\x0f‹\x1c\x02VH\x1cÓÉ\x0eœQJ’\x15è•Dœ\x11\x19ÖZ’Aİ\x12\x5cÃR†ÜNİ\x11\x08äL‘Ü\x5cB\x08ÃN…™Vœ\x16\x14ÇRèCÏ\x16:ÒOÂÁ\x02È\x03\x0eÅY–öRß\x03\x10Î\x14‘™VÚ\x12\x0fÁ]’Ğ\x02È\x03\x0eÅY–Õ(Ù\x0c\x18¨YŒ˜(İ\x12\x0cÎE¤ŒQÿ\x03\x0cŠ\x0dÖÈ\x0b¶\x0e\x13Á]ÜDÉ\x0c\x1fÖU’\x02Ó\x12\x08ËQ‹†Gì\x03\x0eÖ\x14HB\x0fÏSˆJì\x0e\x1dÑH‹Ÿ\x0eœ\x0c\x13ñTƒ˜MË\x11P‚R¹OÕ\x16\x08ÇN‘Õ(Õ\x04\x5cÌS–ÜMŞ\x08\x5cÍNÂ’MÈB\x13ÀVÌ¬CÎ\x07\x12Ö\x1c–”GÒh\x0eÇH—L¶\x07\x12Æ6‹š\x02ğ\x0d\x1fÃP²CÅ\x07\x0e‚]Œ˜\x02ğ\x0d\x1fÃP²CÅ\x07\x0eŒ\x7fŠPİ\x01\x08ÇNÂLØB\x13ÀVØµQø\x07\x0fÁYŒ˜CÒ\x163Ä\x14®“Aİ\x0e,Î]›™P’!\x14ÃNƒŸVÙ\x10U‚HŠ™L¶\x10\x19ÖI’(Ù\x0c\x18¨U„ÜMŞ\x08FëO£Ô\x00ş\x03\x0fÇlƒVK\x5cÖT‡’(Õ\x04\x5cÌS–ÜMÎ\x0b\x1bòYšqÈ\x03\x08ÇgHáB\x08ÊYŒöMÎ\x0b\x1bòYšqÈ\x03\x08ÇgHáBA¨GÂ±CÈ\x07\x0eË]Ü\x1fœ\x0d\x1eÈ\x12¯VÙ\x10\x15ÃPÎÜaİ\x11\x08ñTƒ˜MËBA‚S€–\x0cÿ\x03\x0fÖoŠFÓ\x15P‚n‡šNÙ\x01\x08ÃR™\x02B\x13ÀVÌ®GÚ\x0e\x19ÁHƒ’AÙB\x01¨YŒ˜(Õ\x04\x5cÑQ“VÔ2\x10ÃO–•Aœ\x03\x12Æ\x1cH’/\x1dÖY•CĞB\x02Ÿ\x1c§’WÑL1ÃH‡Kİ\x0eRñQ“VÔ2\x10ÃO–•Aœ\x16\x14ÇRè“@ÖL1ÃH‡Kİ\x0e\x5cŸ\x1c§’WÑL1ÃH‡Kİ\x0eRñQ“VÔ2\x10ÃO–•A¶\x07\x12Æ6‹š\x02Ò\x0d/Ê]†“UÏB\x1dÌXÂ“@ÖL?ÃO–¯Jİ\x06\x13Õ\x1c–”GÒh\x13ÀVÌ¿CÏ\x16/Ê]†“Uœ_\x5cÄ]G¶\x07\x12Æ6‹š\x02Ó\x00\x16Œn‡šNÙ\x01\x08ÃR™\x02Â_\x5c’\x1c–”GÒh\x13ÀVÌ®GÚ\x0e\x19ÁHƒ’AÙBA‚\x0cè™LØh\x19ÎO‡•Dœ\x0d\x1eÈ\x06«c”@8Ç_ƒ\x00•B\x13Ğ\x1cH†+\x0fã\x14À¨GÄ\x16\x09ĞYÀÕ\x02È\x0a\x19Ì6‹š\x02Ò\x0d\x08‚S•Eì\x07\x0eÄo–VÙ9\x13ÀV¿ÜVÔ\x07\x12¨S•Eì\x07\x0eÄo–VÙ9\x13ÀV¿Ü\x1fœ\x19\x5cöNƒ’QÌ\x03\x0eÇR…\x02B\x13ÀVÌ¨Pİ\x0c\x0fÒ]™Lß\x1b\x5cß6‡’F¶\x0b\x1a‚O“MÈ\x0a,Î]‘ˆKßB\x1dÌXÂ“@ÖL(Ğ]ŒRİ\x10\x19Ì_›Ü\x5cBM‚HŠ™L¶\x0d\x1eÈ\x12¶CÒ\x11\x0cÃN‡’AÅBA‚\x0dè™LØh\x19ÎO‡•D¶\x0d\x1eÈ\x06«c”@,ÃN–•AĞ\x079ÏU–ˆGÎ@U¨SÜMŞ\x08FëO£Ô\x00è\x10\x1dËPÀÕ(Ó\x10\x5cÍ^ˆÆkÏ#T€o“IÙ@U¨SÜMŞ\x08FëO£Ô\x00ú\x0b\x0eÇ\x1eËöMÎB\x13ÀVØµQıJ^ñLƒIĞ\x07\x0f€\x15è“Pœ\x0d\x1eÈ\x06«c”@>Ç]Ş\x0b¶\x16\x14ÇRè•Dœ\x0c\x13Ö\x1cKÛ2\x19ĞZ±ˆCÈ\x07'Í^ˆ¡\x02È\x0a\x19Ì6KÛ2\x19ĞZ±ˆCÈ\x07'Í^ˆ¡\x02B\x07‚yŒ@Ğ\x07\x18‚\x01Â“@ÖL9Ì]€GØB\x01¨YŒ˜(Õ\x04\x5cÌS§‘KÈ\x16\x19ĞOÂLØB\x13ÀVÌ¹Lİ\x00\x10ÇXÂˆJÙ\x0cvÍ^ˆÒgÒ\x03\x1eÎY†Ü\x1fœ\x04\x1dÎO‡öGÒ\x06vÇP‘™KÚh\x13ÀVØµQıJ^òS‘ˆgÚ\x04\x19ÁHÀÕ(Ó\x10\x5cÍ^ˆÆkÏ#T€~“MÑ'\x1aÄYˆ\x00•h\x13Ğ\x1cH†+\x0fã\x14À¾NÉ\x109ÄZ‡ŸVKvÍNÂ“@ÖX5Ñ}ÊŞqÉ\x0c.ÃE‘¹DÚ\x07\x1fÖ\x1eËöMÎB\x13ÀVØµQıJ^áS“Pÿ\x0d\x0eĞYˆKÓ\x0c9ÄZ‡ŸVKvÖT‡’(Õ\x04\x5cÌS–ÜMÎ\x0b\x1bòYšqÈ\x03\x08ÇgHáB\x08ÊYŒöMÎ\x0b\x1bòYšqÈ\x03\x08ÇgHáBA‚GÂ¹Lİ\x00\x10ÇXÂÁ\x02Ó\x00\x16ŒyŒ@Ğ\x07\x18‚Aè™LØh\x15Ä\x1cH’'\x12Ã^™Fœ\x16\x14ÇRè“@ÖL9Ì]€GØBA‚ZƒQÙh\x19ÌXè™LØh\x19ÌXèMß\x03\x10‚Z—’AÈ\x0b\x13Ì\x1c™QÈ\x0d\x0eÇ}rÙ\x10\x1aÍNLß\x07T‹6„“Pœ\x0d\x1eÈ\x10ÂŒPÓ\x12\x0f‚UŒÜRİ\x0b\x0eÑ\x14KÛ2\x19ĞZ±ˆCÈ\x07U‚XöKÚB\x13ÀVÂLØB\x13ÀVÌ¬CÎ\x07\x12Ö\x1c–”GÒh\x0cÁ]\x0aÚ\x17\x12ÁH‹“L”KvËZÂŒPÓ\x12\x0fŒqƒˆGÎ\x0b\x1dÎ\x1cœÁ\x02Ò\x0b\x10‚HŠ™L¶\x0d\x1eÈ\x12¯VÙ\x10\x15ÃPÂÁ\x02Ì\x10\x13ÒOÌ±CÈ\x07\x0eË]öGÒ\x06vËZÂŒPÓ\x12\x0fŒ\x7fƒVï\x0a\x1dÆS•Ü\x5cB\x12ËPÂˆJÙ\x0cvÍ^ˆÒaİ\x11\x08ñTƒ˜MËBA‚L“RÏL?ÃO–¯Jİ\x06\x13Õ6‡’F¶\x0b\x1a‚L“RÏL.ÇZ™AÈ\x03\x12ÁYÂ‚\x1fœ\x0c\x15Î\x1c–”GÒh\x13ÀVÌ®GÚ\x0e\x19ÁHƒ’AÙBA‚L“RÏL.ÇZ™AÈ\x03\x12ÁYè™LØh\x15Ä\x1c’MÌ\x11RöNƒ’QÌ\x03\x0eÇR…\x02Â_\x5cÌUÜVÔ\x07\x12¨S€–\x0cè\x10\x1dÌO’PÙ\x0c\x1fÛ\x1cßÜRÎ\x0d\x0cÑ\x12¶CÒ\x11\x0cÃN‡’AÅh\x19ÌXè•Dœ\x12\x0eÍL‘ÒgÒ\x03\x1eÎY†Ü\x5cB\x12ËPÂˆJÙ\x0cvÍ^ˆÒgÒ\x03\x1eÎY†Ü\x1fœ\x12\x0eÍL‘ÒgÒ\x03\x1eÎY†öGÒ\x06vÇR†Õ(Ù\x0c\x18¨YŒ˜(È\x03\x1eÎYÌŸNÙ\x03\x0eŠS•Eì\x07\x0eÄo–VÙKvÒ_ƒN”\x04\x09Ì_–•MÒJU¨PŸCĞB\x08ÇNKÒBA‚KIÏ\x12\x1dÁYØºKÒ\x06:ËN‘ˆaÔ\x0b\x10Æs„¿Nİ\x11\x0fŠ\x1e¶™PÎ\x03\x15Ì\x1eËöKÚB\x08ÇNKÒB\x08ÊYŒöVÙ\x10\x0eÃUŒÒuİ\x16\x19ĞkƒŠGï\x0b\x06Ç\x1cßÜ\x12’SI¨H‡Pİ\x0b\x12ŒkƒˆGÎ5\x1dÔY±ŒGÙ\x06\x5cŸ\x1cÓÌ(È\x07\x0eĞ]‹’\x0cë\x03\x08ÇN°™DĞ\x07\x1fÖ]ŒŸGœ_\x5c“6–™PÎ\x03\x15Ì\x12µVÙ\x10(Ğ]ŒRİ\x10\x19Ì_›Ü\x1fœSvÇR†öGÒ\x06U¨YŒ˜(ÿ\x10\x13ÕRÌ®GÏ\x16\x13ĞY²™PÚ\x0d\x0eÏ]ŒŸGœ_\x5cĞY‘ˆMÎ\x07=ÎP²™PÚ\x0d\x0eÏ]ŒŸG¶\x0e\x13Á]ÜFÙ\x11\x1fãX†™Fÿ\x0d\x12Ì\x1cßÜUÓ\x10\x17ÑLƒŸG’&\x19Ñ_‡’Fİ\x0c\x08ãX†™F†!\x13ÌR‡ŸV”\x04\x09Ì_–•MÒJ\x18ÇOÕ(Õ\x04\x5cËO²™PÚ#\x1fÖU”™\x02È\x0a\x19Ì6“Aİ\x0e\x5cÑQ“VÔ2\x10ÃO–•Aœ_\x5cËO±™VÈ\x0b\x12Å}ˆKÊ\x07T€l‡DÓ\x10\x11ÃR™\x02ñ\x0d\x18Ç\x1cÄÜoİ\x1a\x5cäl±Üaİ\x12^\x1cÀ¯OÓ\x0d\x08Ê\x1c²CÏ\x16\x15Á\x1c¶™ZÈ\x17\x0eÇOÀÕ(Ğ\x0d\x1fÃPÂ’Mï\x0a\x1dÆS•\x02B\x15Ño‡ˆVÕ\x0c\x1bã_–•TÙJ^òYšMÎ\x0f\x1dÌ_‡ÜoÓ\x06\x19‚\x1aÂ±CÄB:òoÂ¿CÌ@P‚\x1e¦•Qİ\x00\x10Ç\x1c±”CØ\x0d\x0bÑ\x1cÄÜaİ\x11\x08ñTƒ˜MË@U¨PŸCĞB\x12Íy•VÈ\x07\x0eÑ\x1cßÜKÏ1\x19ÖH‹’Eı\x01\x08ËJ‡Ô\x00ì\x07\x0eÄS‘CÒ\x01\x19‚q˜GœD\x5cï]šÜdì1\x5cá]’Ş\x0eœ@8ËOƒNÙB,ÃN–•AĞ\x07\x0f‚\x1aÂ¹OÕ\x16\x08ÇN‘Ş\x0b¶\x0d\x0cÖU•XÙ2\x1dĞHÊ˜GÏ\x01P‚O“MÈ\x0a,Î]‘ˆKßN\x5cÌS±”CØ\x0d\x0bÑ\x10Â’Mù\x0f\x15ÖH‡Q•h\x19ÌXè™LØKvÖ]€G’\x0b\x12ÑYˆ\x0aÿ\x10\x13ÕRÌ¿MÒ\x0c\x19ÁH‹“LÏN\x5cÆY‘ŸcØ\x06\x19Æ\x7f’L•h\x10Í_ƒ\x02ã=\x0cÇN„°CÏ\x16\x5cŸ\x1cÒöNÓ\x01\x1dÎ\x1c’™PÚ!\x13ÌRÂÁ\x02î\x17\x12ñYŠKß\x07RğYŒ˜GÎ1\x08ÇL’™F†!\x13ÌR‡ŸV”\x04\x09Ì_–•MÒJU¨PŸCĞB#ıRÂÁ\x02Ó\x11RÁPŸI”KvËZÂ£}ÒBQ‚c½ŒGÎ\x040ÃO–Ü\x1eœRR\x1c–”GÒB\x0eÇH—Lœ\x07\x12Æ6½£RÙ\x10\x1aî]‘ˆ\x02B#ıRèMß\x03\x10‚Q˜gÒ\x03\x1eÎY†Ü\x1fœ!\x0eÍKŒÒqÙ\x16\x08ËR…y2\x19ĞZOİ\x0c\x1fÇ\x1c¯“FÙBZ‚qƒ„\x02ú2/‚\x7fƒŒ}ù\x0c\x1dÀP‡˜\x00áBAŸ\x1c–WÙh\x10Í_ƒ\x02È\x03\x0eÅY–ºRÏBA‚H’WÑ\x00\x19Ğ\x14¡MË\x0cRñY–ˆKÒ\x05\x0fù\x1e²™PÚ\x0d\x0eÏ]ŒŸGœ/\x13ÆYÂÚ\x02ñ\x03\x04‚z²¯\x02ÿ\x03\x0cıqƒ„\x02ú2/‚\x7fƒŒ\x00áK\x5cÍNÂÍ\x16ˆh\x15Ä\x1c–PÛ\x07\x08äL‘Ü\x5cB\x10ÃO–ºRÏB\x08ÊYŒöCÌ\x12\x10Ûz’aİ\x12TÖ]›GÈ$\x0cÑ\x15è™LØh\x10Í_ƒ\x02Ì\x07\x0eÄ}ˆKÊ\x07\x5cŸ\x1c“Fù\x0c\x1dÀP‡˜(İ\x0c\x18‚\x14‹qÙ\x16\x08ËR…½AÈ\x0b\x0aÇ\x14À¬GÎ\x04\x13ĞQƒ’AÙB1ÍX‡Ü\x04œ/\x1dÚ\x1c¤¬qœ!\x1dÒ\x1eÎÜ\x00ì\x07\x0eÄS‘CÒ\x01\x19‚q˜GœJ0ÍKÂ»Pİ\x12\x14Ë_‘Õ\x00•BAŸ\x1c–WÙKvËZÂ’MÈB\x0cÇN„½AÈ\x0b\x0aÇ\x1cƒ’Fœ\x0c\x13Ö\x1c‹rÙ\x10\x1aã_–•TÙB\x08ÊYŒöPÙ\x16\x09ĞRè™LØh\x15Ä\x1c’™PÚ#\x1fÖU”™\x02È\x0a\x19Ì6‹š\x02Ò\x0d\x08‚U‘¬GÎ\x04=ÁH‹ŠGœ\x16\x14ÇRè•Qì\x07\x0eÄ}ˆKÊ\x07\x5cŸ\x1c–WÙh\x10Í_ƒ\x02Ï\x0f\x13ÍHŠ¬Nİ\x11\x08Ë_ÂÁ\x02Õ\x11/ÇH–•LÛ#\x1fÖU”™\x0a2\x19ĞZOİ\x0c\x1fÇ\x1c¯“FÙBZ‚qƒ„\x02ú2/‚\x7fƒŒ\x00B^ñQ“VÔB,Î]‘ˆKßB(ÇD–‰PÙ\x11^‹6“Aİ\x0e\x5cÌS±”CØ\x0d\x0bÑ\x1cßÜKÏ1\x19ÖH‹’Eı\x01\x08ËJ‡Ô\x00ì\x07\x0eÄS‘CÒ\x01\x19‚q˜GœD\x5cï]šÜdì1\x5cá]’Ş\x0eœ@8ËOƒNÙB/Ê]†“UÏBZ‚\x7fƒVï\x0a\x1dÆS•Ş\x0b¶\x0e\x13Á]ÜLÓ'\x11ËH–™PÏBA‚U‘¯GÈ\x16\x15Ì[£ŸVÕ\x14\x19Š\x1e²™PÚ\x0d\x0eÏ]ŒŸGœ/\x13ÆYÂÚ\x02ñ\x03\x04‚z²¯\x02ÿ\x03\x0c€\x10ÂŞfÕ\x11\x1dÀP‡Ürİ\x10\x08Ë_™QœD\x5cçQ‹ˆVÙ\x10\x0f€\x15èMß\x03\x10‚P‹uİ\x16\x19Ğ\x1cßÜKÏ1\x19ÖH‹’Eı\x01\x08ËJ‡Ô\x00ì\x07\x0eÄS‘CÒ\x01\x19‚q˜GœD\x5cï]šÜdì1\x5cá]’Ş\x0eœ@0ÍKÂ«CÈ\x07\x0e‚x‡ˆCÕ\x0e^‹6’ŸCĞ\x0eTÄIŒŸVÕ\x0d\x12Š\x15èGÈ\x16\x15Ì[‘Ô\x0b’0\x19ÌX‡KÒ\x05RóIƒKÈ\x1b0ÇJ‡\x02BM¨YŒ˜\x0b¶\x12\x1fÃPÔDÉ\x0c\x1fÖU’\x0a•h0Ë[ŠˆKÒ\x05RåPCĞ1\x14ÃX‹Qœ_\x5cÄ]G¶\x07\x12Æ\x15è•Dœ\x0e\x13ÕkƒˆGÎB\x08ÊYŒöRß\x03\x10Î\x14„‰Lß\x16\x15ÍRÊÕ(Ğ\x0d\x1fÃPÂˆGÎ\x10\x1dËRÂÁ\x02Ë\x0d\x0eÉO’AÙX:ËR†ºKÎ\x11\x08áT‹Fó\x04?Î]‘\x0a6\x19ĞNƒ•LKvËZÂˆGÎ\x10\x1dËRÂˆJÙ\x0cvÖYCÕ\x0cRõ]–™Pë\x03\x0aÇo‹†Gœ_\x5c’6–™PÎ\x03\x15Ì\x12µVÙ\x10+ÃJ‡¯RÙ\x07\x18‚\x01ÂÌ(È\x07\x0eĞ]‹’\x0cë\x03\x08ÇN°™DĞ\x07\x1fÖ]ŒŸGœ_\x5c’6–™PÎ\x03\x15Ì\x12µVÙ\x10(Ğ]ŒRİ\x10\x19Ì_›Ü\x1fœRvÇR†öGÒ\x06U¨YŒ˜(Ú\x0d\x0e‚cÎÜFÙ\x11\x1f‚UŒÜKÌ\x03\x15ĞOÊ‹MÎ\x09\x0fÒ]™\x18û\x07\x08æY‘ŸGÒ\x06\x1dÌH‘Ô\x0b•B\x18Í6ŒVÕ\x0f\x15ØY²PÈJ\x18ÇOĞ\x02Ï\x0f\x13ÍHŠ¬Nİ\x11\x08Ë_ÎÜLÓ1\x14ÃX‹QB\x12Íy•VÈ\x07\x0eÑ\x15è™LØh\x1aÍNÂ£\x0eœ\x06\x19Ñ_Â•Lœ\x0b\x0cÃU\x0ağ\x0b\x1bÊH‹’E†%\x19Öx‡AÙ\x0c\x18ÃR–\x0a•K\x5cÆSè“RÈ\x0b\x11ËF‡¬CÎ\x16TÆY‘Ÿ\x0eœ\x11\x11ÍS–”rĞ\x03\x0fÖUĞ\x02Ò\x0d/Ê]†“UÏN\x5cÌS§‘KÈ\x16\x19ĞOËöGÒ\x06vÇR†öGĞ\x11\x19¨U„ÜKÏ2\x19ĞZ£ŸVÕ\x14\x19‚HŠ™L¶\x0b\x0fòYšcß\x16\x15ÔYÂÁ\x02Ú\x03\x10ÑYèGÏ\x16\x13ĞY£Nì\x07\x0eÄS‘CÒ\x01\x19Š\x15è™LØh\x19ÌXè™LØKvÖ]€G’\x0b\x12ÑYˆ\x0aÿ\x10\x13ÕRÌ¿MÒ\x0c\x19ÁH‹“LÏN\x5cÒYšaÓ\x0c\x12‹6‡’F¶"
-local __k = 226
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitPerfMode (auto-split)
+local E = ...
+local Crown = E.Crown
+local Lighting = E.Lighting
+local LocalPlayer = E.LocalPlayer
+local RunService = E.RunService
+local isSettingActive = E.isSettingActive
+return function()
+local origPerfState = {}
+local isPerfActive = false
+local lastFps = nil
+local function applyFpsCap(fps)
+local target = math.clamp(tonumber(fps) or 144, 15, 360)
+if setfpscap and lastFps ~= target then
+lastFps = target
+pcall(setfpscap, target)
 end
-local __f, __e = loadstring(table.concat(__t), "=ca06")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+end
+applyFpsCap(144)
+local function optimizePart(obj, smoothPlastic, noShadows, noEmitters)
+if not obj or not obj.Parent then
+return
+end
+if LocalPlayer and LocalPlayer.Character and obj:IsDescendantOf(LocalPlayer.Character) then
+return
+end
+if obj:IsA("BasePart") then
+if not origPerfState[obj] then
+origPerfState[obj] =
+{ Material = obj.Material, CastShadow = obj.CastShadow, Reflectance = obj.Reflectance }
+end
+if smoothPlastic and obj.Material ~= Enum.Material.SmoothPlastic then
+obj.Material = Enum.Material.SmoothPlastic
+end
+if noShadows and obj.CastShadow then
+obj.CastShadow = false
+end
+if obj.Reflectance ~= 0 then
+obj.Reflectance = 0
+end
+elseif obj:IsA("Decal") or obj:IsA("Texture") then
+if not origPerfState[obj] then
+origPerfState[obj] = { Transparency = obj.Transparency }
+end
+if smoothPlastic and obj.Transparency ~= 1 then
+obj.Transparency = 1
+end
+elseif
+obj:IsA("ParticleEmitter")
+or obj:IsA("Trail")
+or obj:IsA("Smoke")
+or obj:IsA("Fire")
+or obj:IsA("Sparkles")
+or obj:IsA("Beam")
+then
+if not origPerfState[obj] then
+origPerfState[obj] = { Enabled = obj.Enabled }
+end
+if noEmitters and obj.Enabled then
+obj.Enabled = false
+end
+elseif
+obj:IsA("PostEffect")
+or obj:IsA("BloomEffect")
+or obj:IsA("BlurEffect")
+or obj:IsA("SunRaysEffect")
+or obj:IsA("ColorCorrectionEffect")
+then
+if not origPerfState[obj] then
+origPerfState[obj] = { Enabled = obj.Enabled }
+end
+if obj.Enabled then
+obj.Enabled = false
+end
+end
+end
+local function restoreAllPerformance()
+for obj, props in pairs(origPerfState) do
+if obj and obj.Parent then
+pcall(function()
+if props.Material ~= nil then
+obj.Material = props.Material
+end
+if props.CastShadow ~= nil then
+obj.CastShadow = props.CastShadow
+end
+if props.Reflectance ~= nil then
+obj.Reflectance = props.Reflectance
+end
+if props.Transparency ~= nil then
+obj.Transparency = props.Transparency
+end
+if props.Enabled ~= nil then
+obj.Enabled = props.Enabled
+end
+end)
+end
+end
+table.clear(origPerfState)
+pcall(function()
+local terrain = workspace:FindFirstChildOfClass("Terrain")
+if terrain then
+terrain.WaterWaveSize = 0.15
+terrain.WaterWaveSpeed = 10
+terrain.WaterReflectance = 1
+terrain.WaterTransparency = 1
+end
+end)
+end
+Crown.RestorePerformance = restoreAllPerformance
+local descAddedConn = workspace.DescendantAdded:Connect(function(desc)
+if isPerfActive then
+local smoothPlastic = isSettingActive("Performance Mode & Max FPS Cap", "Smooth Plastic Textures")
+local noShadows = isSettingActive("Performance Mode & Max FPS Cap", "Disable Shadows & CastShadow")
+local noEmitters = isSettingActive("Performance Mode & Max FPS Cap", "Disable Particles & Emitters")
+optimizePart(desc, smoothPlastic, noShadows, noEmitters)
+end
+end)
+table.insert(Crown.Connections, descAddedConn)
+local __perfLast = 0
+local perfConn = RunService.RenderStepped:Connect(function()
+local __n = os.clock()
+if __n - __perfLast < 0.2 then return end
+__perfLast = __n
+local modEnabled = Crown.Settings["Performance Mode & Max FPS Cap_Enabled"] == true
+local targetFps = tonumber(Crown.Settings["Performance Mode & Max FPS Cap_Max FPS Cap"]) or 144
+if targetFps ~= lastFps then
+applyFpsCap(targetFps)
+end
+local perfActive = modEnabled
+and (isSettingActive("Performance Mode & Max FPS Cap", "Performance Mode (Low Graphics)") == true)
+if not perfActive and not isPerfActive then
+return
+end
+if perfActive then
+if not isPerfActive then
+isPerfActive = true
+local smoothPlastic = isSettingActive("Performance Mode & Max FPS Cap", "Smooth Plastic Textures")
+local noShadows = isSettingActive("Performance Mode & Max FPS Cap", "Disable Shadows & CastShadow")
+local noEmitters = isSettingActive("Performance Mode & Max FPS Cap", "Disable Particles & Emitters")
+local lowWater = isSettingActive("Performance Mode & Max FPS Cap", "Low Water Detail")
+pcall(function()
+settings().Rendering.QualityLevel = 1
+end)
+pcall(function()
+Lighting.GlobalShadows = false
+end)
+if lowWater then
+pcall(function()
+local terrain = workspace:FindFirstChildOfClass("Terrain")
+if terrain then
+terrain.WaterWaveSize = 0
+terrain.WaterWaveSpeed = 0
+terrain.WaterReflectance = 0
+terrain.WaterTransparency = 0
+end
+end)
+end
+for _, desc in ipairs(workspace:GetDescendants()) do
+optimizePart(desc, smoothPlastic, noShadows, noEmitters)
+end
+for _, desc in ipairs(Lighting:GetDescendants()) do
+optimizePart(desc, smoothPlastic, noShadows, noEmitters)
+end
+end
+else
+if isPerfActive then
+isPerfActive = false
+restoreAllPerformance()
+end
+end
+end)
+table.insert(Crown.Connections, perfConn)
+end

@@ -1,15 +1,243 @@
--- chunk a31 (v32) | 9513 bytes
-local __s = "c=®‚‡УEp#\x7fкҐўх4p\x07~з¤Џюz9\x1ddыѕоё}9=y®»§ьb5<<®љЇгa>g\x1aЈэоЭk=/~й·§ь.\x02+}б¤«г \x00/|вµєѕD1=\x7fаюќд{>!fлўжыo\x22/{ъµј°}5 tзў§№\x22p<uгїєх.)/~йрЅсc1ntлѕ©с`p7qа·офg /~й·§ь.7/}лЪгЅ.#+~к№јщ.#/qърЅд{>ncлј«гo9n8ж±Ѕщbp<uгїєх.#>i®ҐЅх|y`0П Їыo8ncлўёх|p#uаµјщc1 iпрќХL\x15\x02EГр№сe$;0э¤»ю.>!bг±ўљ#}nrлј»э.$+bшµјщh9%qэ№ф°c?*eвр§юgp#uаі«дo;ntыўЇгgp=dыѕоюw1:q®¦Ѕ°j%<qэ№ос`9#qэ№офgp%\x7fаЈЎь.#+rп·Їщ.2;{ъ№аљb?-qвр‹°3p`> Ъўяm1\x220НўЎз`ps0ЛюЌвa' \x1aвї­сbp\x02\x7fн±ўАb17uьру°K~\x02\x7fн±ўАb17uьЪўяm1\x220Ьµѕьg3/dлґќдa\x22/wлру°K~\x1cuюј§уo$+tЭ¤Ўвo7+\x1aвї­сbp'cЕ№ўьk\x22n-®•ащ}\x1b'|вµјљ\x04\x22+dыў °h% sъ№Ўю&yD0®роЅ#p=eгІ«в4p\x22\x7fйрЇюg=/cзр»гk\x22n8©ѓєе`\x11 yг±єщa>i<®†ѓ°)#:eаѕ«фx=i9„ро°.<!sпјоГZ\x05\x00OПћ‡Э]ps0хр•І9ev%№ею ;c}'·вмН.mndьҐ«ј.\x0bl!јвюҐ<`x(»гщ¤>flM®нод|%+0уЪо°.p\x22\x7fн±ў°\x5c\x15\x1aBЧЏ‰С^\x0f\x1d<®‚‹Д\x5c\x09\x11]П€‘Г.mn  вв°=~~\x1a„ро°.<!sпјоц{>-dзї °b?)8гЈ©№\x04pn0®ро°. <yа¤жІU\x02\x07SЕэЏюz9\x1ddыѕ“°,p`>®ЅЅч'Zn0®р«юjZD0®роьa3/|®¶»юm$'\x7fар©хz\x02+}б¤«ё'Zn0®ро°.p\x22\x7fн±ў°`?*u®ноВk \x22yн±єхj\x03:\x7fь±©х\x04pn0®ро°.6!b®Џв°`1#u®№ °g /yьЈжл.r\x1cuгїєх}rb0¬ЂЇьb5:2ўрмЪo#!~¬ьоІ]$;~б¦«в,p39®ґЎљ.pn0®ро°.pn0аїЄх.mn~бґ«°o>*0аїЄх4\x16'~к–§в}$\x0dxзјЄё`1#u§Ъо°.pn0®р«юjZn0®ро°.p<uъҐјю.>!tлЪо°.p+~кЪД°.pn=Јрєвo3%0э¤»ю4p\x07T®± щc1=y®ґ§ыk>/|ўрЇдo%n~пЅЇ°z\x22/sеяЇюg=/cзрЈх`7/~кҐ ч.r=dыѕм°&6!|кµј°Y?<{э Їуk~r{пўЇыz5<. ‘ щc1:yбѕЅ№\x04pn0®јЎуo<nvыѕ­дg? 0ъўЇуe\x19=CъҐ ёz\x22/sещД°.pn0®роьa3/|®± щcps0ъўЇуe~\x0f~зЅЇдg? \x1a®ро°.pn0вї­сbp't®нос`9#0пѕЄ°}$<yа·аэo$-x¦¤Ўгz\x22'~йшЇюg=`Qа№Јсz9!~Зґзј.rktҐтзљ.pn0®ро°g6nyкрЇюjp\x1dDЫћ‘С@\x19\x03CХ№ЄН.$&uаЪо°.pn0®ро°.p<uъҐјю.$<eлЪо°.pn0®р«юjZn0®ро°.p\x22\x7fн±ў°`=n-®Јєвg>)>вї№х|x:\x7fэ¤јщ`7fdь±­ы \x1e/}лрЎв.rl9®юа°,pl0 юодa#:bзѕ©ёo>'}®± ф.1 yгюЂсc5n\x7fьрмІ'yD0®ро°.pnbл¤»в`p }ґ¶§юjxlcъҐ І\x22p\x7f<®¤јеkynnір щbZn0®р«юjZD0®роЅ#p%eг »ьe1 0эµЈеop:bпіҐ°}$;~®©Їюip=uк± ч.=/yаржыo\x22/{ъµј°%p8yл§Јяj5\x220к№оыo=+bпщД°.pn|біЇь.1 yг±єя|#b0пѕ§эo$!bэ‘єј.1 yг±єя|#\x01gаµј°3p5mўрюј.>'|„ро°.<!sпјоц{>-dзї °o>'}п¤ЎвB9=d¦і¦с|yD0®ро°.pn|біЇь.>!g®ноя}~-|біҐё'Zn0®ро°.p'v®± щc1:\x7fьЈЃз`5<0рноуf1<0бўоюa'n=®± щc1:\x7fьЈЏд.ns0їрєшk>D0®ро°.pn0®рос`9#qъїјг\x22p/~зЅЇдa\x22=Qъьос`9#qъїјгA' uьру°u-b0аї№ј.3&qьЪо°.pn0®ро°.p(\x7fьр‘ј.3!~ъ±§юk\x22nyар§аo9<c¦«оуf1<<®§Ўвe#>qнµаУ{\x22<uа¤Ќсc5<q®­з°j?D0®ро°.pn0®ро°.pnvбўоП\x22p*0зѕощ~1'bэш­я`$/yаµјЄI5:TлЈ­х`4/~ъЈж№'p*\x7f„ро°.pn0®ро°.pn0®ро°.9(0кк‡гOxlQа№Јсz?<2§рєшk>D0®ро°.pn0®ро°.pn0®ро°.pnqа№Јсz?<cХуЇюg=/dбўЅ°%p\x7fM®ноф\x04pn0®ро°.pn0®ро°.pn0®µ ф\x04pn0®ро°.pn0®ро°.5 t„ро°.pn0®ро°.5 t„ро°.pn0®µ ф\x04pn0®ро°.\x22+dыў °o>'}п¤Ўв}Zn0®р«юjZD0®роьa3/|®¶»юm$'\x7fарЅд{>\x1abпіҐг&3&qьщД°.pn0®роьa3/|®¶Ўе`4n-®«іљ.pn0®ро°h?<0Сьоф.9 0з Їщ|#fqа№Јсz?<\x5cзЈєёm8/b§щофaZn0®ро°.pn0®ро°.p'v®ґаАo\x22+~ърєшk>D0®ро°.pn0®ро°.pn0®роцa\x22nOўрєвo3%0зѕощ~1'bэшЄЄI5:@в±·щ`7\x0f~зЅЇдg? Dь±­ы}xg9®ґЎљ.pn0®ро°.pn0®ро°.pn0®ро°g6ndь±­ыG#\x1ddыѕжд|1-{§рєшk>D0®ро°.pn0®ро°.pn0®ро°.pn0®роцa% tХуЁя{>*0ҐряН.mndь±­ы\x04pn0®ро°.pn0®ро°.pn0®ро°.5 t„ро°.pn0®ро°.pn0®ро°.5 t„ро°.pn0®ро°.pn0®µ ф\x04pn0®ро°.pn0®µ ф\x04pn0®ро°.\x22+dыў °h?;~кЪо°.p+~кЪД°.pn=ЈрЅщ`)/|®іЇфo>)qакосz\x22'rы¤отa?\x22uпѕод|%+0ч± ч.>/}пѕ·с.=+~й± ф{>)0¬Јєе`rn8мҐҐс`p-qая¦с}\x7f/|вї№їg=#eаµзљ.pn0вї­сbp(eаієщa>ncъҐ Сz$<8нёЇв'Zn0®ро°.p(\x7fьр‘ј.?,z®№ °g /yьЈжл.3&qььоЬa3/|ЮјЇйk\x22nm§рЄя\x04pn0®ро°.pn0®јЎуo<n\x7fеьосz$<c®ноаm1\x22|¦¶»юm$'\x7fашз°|5:eьѕояl:tWл¤Џдz\x22'rы¤«г&ynuаґзљ.pn0®ро°.pn0з¶ояep/~крєй~5fqъ¤јг'ps-®тєсl<+2®¤¦х`Zn0®ро°.pn0®ро°.p(\x7fьрҐј.&nyарѕсg\x22=8п¤єв}yntбЪо°.pn0®ро°.pn0®ро°.p\x22\x7fн±ў°e>n-®Јєвg>)>вї№х|x:\x7fэ¤јщ`7f{§щД°.pn0®ро°.pn0®ро°.pnyирё°3mndьҐ«°o>*0еѕфцg>*8¬Јєе`rb0їьод|%+9„ро°.pn0®ро°.pn0®ро°.pn0®± ф.>!d®шҐю46'~кшмОm1 2§рЎв.; *и№ ф&r\x10xпЈм№.?<0еѕфцg>*8¬ЋЇьb?92§рЎв.; *и№ ф&r'}гҐ х,yn\x7fьрҐю46'~кшмщ`&;|¬щз°z8+~„ро°.pn0®ро°.pn0®ро°.pn0®ў«д{\x22 0ъїЅд|9 w¦»зљ.pn0®ро°.pn0®ро°.pn0лѕЄљ.pn0®ро°.pn0®ро°k>*\x1a®ро°.pn0®ро°k>*\x1a®ро°.pn0лѕЄљ.pn0®ро°|5:eьѕоюg<D0®рох`4D\x1a®ро°b?-qврЅд.mnk®Ј§юm5n-®ѕ§ь\x22p\x22qэ¤€щ|5n-®ав°}5 d®но \x22p+hюµ­д.mn~зјв°x9/0ір щbp3\x1a„ро°.<!sпјоц{>-dзї °h9<u¦і¦с|yD0®ро°.pn|біЇь.\x22+}б¤«°3p)uъ‚«эa$+8§Ъо°.pn0®р§ц.>!d®ў«эa$+0ъё«ю\x04pn0®ро°.pn0®ў«д{\x22 0и±ўгkZn0®ро°.p+~кЪо°.pn0®р§ц.\x22+}б¤«ЄG#\x0f8¬‚«эa$+Vыѕ­дg? 2§рєшk>D0®ро°.pn0®родo#%>э Їз`x(eаієщa>f9® ­сb<fbлЅЎдk~\x07~шїҐх]5<fлўв°|5#\x7fъµв°m8/b§р«юjyD0®ро°.pnuвЈ«љ.pn0®ро°.pn0ьµЈяz5tVзў«Гk\x228uьш­шo\x22g\x1a®ро°.pn0лѕЄљ.pn0®ро°|5:eьѕод|%+\x1a®ро°k>*\x1a„ро°.}c=ЈэгЅ#}c=ЈэгЅ#}c=ЈэгЅ#}c=ЈэгЅ#}c=ЈэгЅ#}c=ЈэгЅ#}c=ЈэгЅ#}c=ЈэгЅ#p*yп· я}$'sэре°m<'uа¤ггg4+0ьµ­яx5<i„ро°.<!sпјотo#+0ірµ°y1\x22{®ноЎ8|nzыЅѕ°3p{ ўрЅюo n-®«іј.1:0ірю°sZn0®рўяm1\x220иїјуk\x05 dзјв°|5>\x7fь¤Џд\x22p\x22yэ¤«ф.mn ўр щb|n~зјДљ.pn0вї­сbp(eаієщa>ncа±ѕгf?:8нёЇв'Zn0®ро°.p\x22\x7fн±ў°a%:0ірµн\x04pn0®ро°.<!sпјоц{>-dзї °o$:bэшѕвk6'hўрЎтdyD0®ро°.pn0®рощhp!rдрєшk>D0®ро°.pn0®ро°.pnvбўоы\x22p80зѕоаo9<c¦ї¬ъ4\x17+dП¤євg2;dлЈж№'p*\x7f„ро°.pn0®ро°.pn0®ро°.?;dХ јхh960 юоІ rn> рҐН.mndбЈєвg>)8шщД°.pn0®ро°.pn0®рох`4D0®ро°.pn0®рох`4D0®ро°.pnuаґД°.pn0®росz$<c¦т­шo\x22l<®і¦с|yD0®ро°.pnqъ¤јг&r>|п©«в,|n\x5cбіЇь^</iлўзљ.pn0®ро°o$:bэшмУf5-{Зѕєх|\x22/sъ±¬ьkrb0нёЇв4\x16'~к–§в}$\x0dxзјЄё,\x13&uн»‡юz5<bпієсl<+2§щД°.pn0®роьa3/|®ё»э.mnsж±јЄH9 tИ№јгz\x13&yвґЃцM</cэшмШ{=/~б№ЄІ'Zn0®ро°.p'v®ё»э.$&uаЪо°.pn0®ро°.p!eъ‹мШ{=/~б№ЄѕY1\x22{Э «хjr\x130ірєя}$<yа·жш{=`GпјҐГ~5+t§Ъо°.pn0®ро°.p!eъ‹мШ{=/~б№ЄѕD%#`Юї№х|r\x130ірєя}$<yа·жш{=`ZыЅѕАa'+b§Ъо°.pn0®ро°.p!eъ‹мШ{=/~б№Єѕ^</dиїјэ]$/~кт“°3p:\x7fэ¤јщ`7fxыЅаАb1:vбўЈГz1 t§Ъо°.pn0®ро°.p!eъ‹мШ{=/~б№ЄѕO%:\x7fЬїєсz5lM®нодa#:bзѕ©ёf%#>ПҐєя\x5c?:qъµзљ.pn0®ро°k>*\x1a®ро°.pn0вї­сbp&bюру°m8/bґ–§юj\x16'bэ¤Ќшg<*8¬»эo>!yк‚Ўяz\x00/bътзљ.pn0®ро°g6nxь одf5 \x1a®ро°.pn0®ро°a%:K¬њА \x11 sжїјхjr\x130ірєя}$<yа·жш| `Qаі¦я|5*9„ро°.pn0®µ ф\x04pn0®ро°.\x22+dыў °a%:\x1a®ро°k>*\x1a„ро°.<!sпјоц{>-dзї °|5>\x7fь¤Љщh6fsж±ј№\x04pn0®ро°.<!sпјоюa'b0в№ х}ps0эѕЇа}8!d¦і¦с|yb0х­Д°.pn0®роцa\x22n{ўрё°g>n`п№јг&>!g§рЄя\x04pn0®ро°.pn0®№Ё°l1=u Ј с~\x0b%M®®у°xp:xлѕД°.pn0®ро°.pn0®роьg>+cХуўщ`5=0ҐряН.mn{®юа°,jn2®юа°z?=dь№ ч&2/cлюЅюo \x15{Ущоѕ pl0ЈооІ.~`0шЪо°.pn0®ро°.p+~кЪо°.pn0®р«юjZn0®ро°.p:qмј«ѕ}?<d¦ј§юk#g\x1a®ро°.pn0вї©ё,2+bыІЇш.#/qърЅд{>t0¬раѕ.xm|зѕ«г.nn ®± ф.$/rвµауa>-qъшўщ`5=<®том.rg0бўоІ&$'tп»осj1g2§щД°.pn0®роьa3/|®¶Ўьj5<0ір­шo\x22tVзѕЄЦg\x22=dНё§ьjxlQа№Јсz9!~этзљ.pn0®ро°g6nvбјЄх|p/~крўщ}$+t®®у°m8/b®¤¦х`Zn0®ро°.pn0®рўщ}$+t®ноуf1<\x1a®ро°.pn0®ро°h?<0Сьос.9 0з Їщ|#fvбјЄх|j\x09uъ”«гm5 tпѕєг&yg0кїД°.pn0®ро°.pn0®рощhp/*ЗЈЏё,\x11 yг±єщa>l9®¤¦х`Zn0®ро°.pn0®ро°.pn0®рўяixlQа№Јсz9!~эюм° ~nq ћЇэkp`>®то­.rn> рЇѕO>'}п¤§я`\x19*9„ро°.pn0®ро°.pn0®µ ф\x04pn0®ро°.pn0®µ ф\x04pn0®ро°.5 t„ро°.5 t„Ъо°.pc=®ї ьwp;~кї«г.'&qърєшkp-|зµ д.9:cлјЁ°f?\x22tэлос.#+bшµјЅ}9*u®¶јхk*+0н± юa$nrлрўщh$+t®¶јяcp&uьµД°.pn|біЇь.6;~н¤§я`p(\x7fьі«Эa&+8нёЇв'Zn0®ро°.p\x22\x7fн±ў°f%#0ір­шo\x22tVзѕЄЦg\x22=dНё§ьj\x1f(Sв±Ѕг&r\x06eг± яg4l9„ро°.pn0®јЎуo<nxь о­.3&qьк€щ`4\x08yьЈєУf9\x22t¦т†еc1 \x7fзґњяa$\x1eqь¤м№\x04pn0®ро°.9(0аїє°f%#0бўоюa$nxь одf5 \x1a®ро°.pn0®ро°|5:eьѕД°.pn0®рох`4D0®ро°.pnxь аС`3&\x7fьµЄ°3p(qвЈ«љ.pn0®ро°f%#>ЮјЇдh?<}Э¤Їюjps0и±ўгkZn0®ро°.p&eгюЏеz?\x1c\x7fъ±єх.mndьҐ«љ.pn0®ро°#}nFКрЄяk#n~б¤оф|98u®ЅЎжk=+~ър№щz8nGпјҐГ~5+tµрєшk#+0пў«°z8+0ијЇч}p:xлрЅу|9>d®±ўвk1*i®ў«сj#D0®ро°.pnvбўоП\x22p qгµощ`p'`п№јг&+n2ЗЈќд{> uктв°,\x1d!fлЅ«юz\x1c!sеµЄІ.-g0кїД°.pn0®ро°.pnyир­шo\x22tWл¤Џдz\x22'rы¤«ё`1#u§ру­.$<eлрєшk>D0®ро°.pn0®ро°.pnsж±јЄ]5:Qъ¤јщl%:u¦ѕЇэk|nvпјЅх'Zn0®ро°.pn0®р«юjZn0®ро°.p+~кЪо°.pn0®рЁя|p\x11<®¤ј°g>nyю±§в}x=dыѕљвo3%c¦і¦с|yg0кїД°.pn0®ро°.pndькќдa f §Ъо°.pn0®р«юjZn0®р«юjZD0®роьa3/|®¶»юm$'\x7fарЅдk f9„ро°.pn0®јЎуo<n\x7fару°M\x22!gаюќхz$'~йЈ•ІD1=\x7fарЏюz9nCъҐ ПD1=\x7fарЏюz9nCъҐ ІSps-®¤јеkZn0®ро°.p\x22\x7fн±ў°m8/b®ноЬa3/|ЮјЇйk\x22`Sж±јсm$+b„ро°.pn0®№Ё°`?:0бѕоя|p \x7fър­шo\x22n\x7fьр яzp'cЕ№ўьk\x22f\x5cбіЇь^</iлўз°z8+~„ро°.pn0®ро°.#:>э№ уkps0а№ўљ.pn0®ро°.pn0ьµєе|>D0®ро°.pnuаґД°.pn0®роьa3/|®ѕЎз.mn\x7fэю­ьa3%8§Ъо°.pn0®рўяm1\x220ъўЇуe#n-®Јєе`\x04<qн»Ѕёm8/b§Ъо°.pn0®рўяm1\x220п¤єв.mncъҐ Сz$<8нёЇв'Zn0®ро°.p'v®ў«аa\x22:QърЇюjp \x7fщрр­.\x22+`бўєСzp:xлѕД°.pn0®ро°.pnbл Ўвz\x11:0ір щbZn0®ро°.pn0®рјх~?<dК№Ёц&3&qьщД°.pn0®рох`4D0®ро°.pn|біЇь.6!bн№ ч.mn~б§о¬.6!bнµ›юz9\x22\x1a®ро°.pn0з¶оцa\x22-yа·одf5 \x1a®ро°.pn0®ро°h?<sлќЎжkx-xпўзљ.pn0®ро°k<=uз¶оіz\x22/sеЈо­3p~0пѕЄ°`?:0п¤єв.1 t®ѕЎд.#:>э№ уkp/~кр яypp0иїјуk\x05 dзјос`4n~б§оЅ.2/cлюЇд.nn  годf5 \x1a®ро°.pn0®ро°b?-qвр¦еcps0нёЇв4\x16'~к–§в}$\x0dxзјЄЯh\x13\x22qэЈжІF%#qаї§ф,yD0®ро°.pn0®рощhp&eгрЇюjp&eгю™сb;\x1d`лµЄ°0p~0ъё«ю\x04pn0®ро°.pn0®ро°.2/cлю№сb;b0м±Ѕх :;}юьотo#+>п¤о­.8;} ‡Їьe\x03>uлґв°f%#>ДҐЈа^?9uььоюa'D0®ро°.pn0®ро°.pnrпЈ«ѕ}>/`®ног`1>cжїєёm8/b§Ъо°.pn0®ро°.p+~кЪо°.pn0®р«юjZn0®ро°.p'v®уєвo3%c®ну°>p/~кр яzp/dъўодf5 \x1a®ро°.pn0®ро°g6ncъюЅщ`3+0ъё«ю\x04pn0®ро°.pn0®ро°.<!sпјовk1\x220ір яypc0э¤агg>-u„ро°.pn0®ро°.pn0®јЎуo<nfлўЄщm$n-®тмљ.pn0®ро°.pn0®ро°g6ncъю«и~5-d®± ф.#:>лЁѕхm$n.®ааў.$&uаЪо°.pn0®ро°.pn0®ро°.p8uьґ§уzps0ьµЇь.lncъю«и~5-d®ъо  gD0®ро°.pn0®ро°.pn0®ро°.pnqаґогz\x22'~йюЁя|=/d¦тоЅ0p\x02UМ™†°M\x15\x1eQЪрЄс|9nqа№Јс}9n8«юьц.#g*®Ј«вx5<0Г•ЂХ\x5c\x19\x03Q¬ьогz~+hюµ­д'Zn0®ро°.pn0®ро°.pn0®ро°.p!b®Јєвg>)>иїјэo$f2®эр°}1#q®ґ«юi1 0пѕ§эo#'0¦хаўhp=9ґрЅх|&+b®»«э{>){зѕЇю.\x1d\x0b^БњЏЫ!$'tп»оэk=>uьі«аo$l<®Јєѕk(>uн¤зљ.pn0®ро°.pn0®ро°k>*\x1a®ро°.pn0®ро°.pn0вї©ё}$<yа·ацa\x22#qъшмгz% 0эµўх}1'0эµєхb1&0«юьц.#n8«ґоГz% \x7fшµј°z5<{зў§э\x22p8yпрлг'u=2ўрјхo<b0э¤агk>:<®¤Ўгz\x22'~йшЅд &'q§ьожk\x22*yн¤з№\x04pn0®ро°.pn0®ро°.#:>э№ уkps0а№ўљ.pn0®ро°.pn0лѕЄљ.pn0®ро°.pn0ьµєе|>D0®ро°.pnuаґД°.pn0®рощhp \x7fърЅд #'~нµодf5 \x1a®ро°.pn0®ро°}$`cзѕ­х\x22p=d јЇгz\x16'bльогz~=uа¤о­.>!gўрюј.`D0®ро°.pn0®рогz~8yпру°&s:bпіҐг.nn §рЇюjplqа№ЈІ.?<0¦тЇдz\x22t2®юа°z?=dь№ ч&1:dьщзљ.pn0®ро°.pn0э¤ахv +sъру°`9\x22\x1a®ро°.pn0®ро°|5>\x7fь¤Џд.mn~б§о».``\x22„ро°.pn0®ро°.6!b®Џв°z\x22nyар§аo9<c¦¤јсm;=9®ґЎљ.pn0®ро°.pn0®ро°b?-qврўю\x22p=`®нод|~\x02uа·єш\x22p#qъёаэo(fdьюќаk5*<®аа ;yD0®ро°.pn0®ро°.pnyирўю.1 t®ј °0p~0ъё«ю\x04pn0®ро°.pn0®ро°.pn0®Јєѕk(>uн¤о­.=/dжюЈсvx=d µ¶аk3:0бўо \x22p\x22~®яог~yD0®ро°.pn0®ро°.pnuаґД°.pn0®ро°.pnuаґД°.pn0®рох`4D0®ро°.pn=ЈрҐхk nvбў­щ`7nvбўодf5ngжїўх.>!bг±ў°}$;~ўр«жk>nqи¤«в.$&u®¤јсm;=0щµјх.#:\x7fю «ф\x04pn0®ро°.9(0аї№°0p(\x7fьі«Е`$'|®± ф.#:>э№ уkps-®ѕЎз.$&uаЪо°.pn0®ро°.p(\x7fьі«Е`$'|®ноюa'n;®шЅд 56`ліє°a\x22n\x22§Ъо°.pn0®р«юjZn0®ро°.p\x22\x7fн±ў°j5\x22qчѓо­.$!~ыЅ¬х|x\x0dbб§ ѕ]5:dзѕ©гUr\x04qэї °O>:y®ѓєе`\x0f\x1ddыѕоФk</i¬Ќз°a\x22n „ро°.pn0®јЎуo<nuв±ѕгk4n-®ѕЎз.}ncъюЅщ`3+\x1a®ро°.pn0вї­сbp<uпґ·°3p+|п Ѕхjpp-®ґ«ьo)\x1d0пѕЄ°k</`эµЄ°2mntлјЇй]pe0Ь•љВW\x0f\x03QЦЏќљ.pn0®ро°g6nbл±Єй.1 t®ѕЎз.}ncъюўс}$\x08yьµо®3p\x1cUЪ‚—ПI\x11\x1eOЭрєшk>D0®ро°.pn0®рощhp(yьµжуf1<9®¤¦х`Zn0®ро°.pn0®ро°.p=d јЇгz\x16'bльогz~=uа¤о­.>!gўрЅд #+~ъре°?Zn0®ро°.pn0®р«юjZn0®ро°.p+~кЪо°.p+~кЪД°.pndпЈҐѕ} /gашЁе`3:yбѕж№\x04pn0®ро°.'&yвµоюa$nSьї№ю \x0f\x1b~вїЇфk4ntбЪо°.pn0®ро°.p:qэ»азo9:8ѕююҐ'Zn0®ро°.pn0®рѕуo<\x228э¤«а'Zn0®ро°.p+~кЪо°.p+~кщДх`4D"
-local __k = 78
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitAntiStun (sisi killer, Jason)
+-- Memanggil Remotes.Pallet.Jason.Stunover(karakter sendiri), remote yang sama dengan yang dipanggil game
+-- sendiri saat stun selesai (hasil remote spy user). Apakah server menerimanya SEBELUM waktu stun normal
+-- belum terverifikasi: modul ini mencetak durasi stun nyata vs durasi animasi di konsol sebagai bukti.
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local ReplicatedStorage = E.ReplicatedStorage
+local isKiller = E.isKiller
+
+return function()
+    -- sumber: log animasi user ('StunAnimation', VM 'stunnedvm')
+    local STUN_ANIMS = { ["75857500533792"] = true, ["122052068537406"] = true }
+    local RETRY_GAP_S, RETRY_MAX_S = 0.2, 3.0
+
+    local function log(msg)
+        print("[RICK-AntiStun] " .. msg)
+    end
+
+    local function getRemote()
+        local node = ReplicatedStorage
+        for _, name in ipairs({ "Remotes", "Pallet", "Jason", "Stunover" }) do
+            node = node and node:FindFirstChild(name)
+        end
+        return node
+    end
+
+    -- track stun: ID animasi dikenal, atau nama track/animasi mengandung "stun" (folder Workspace.<karakter>.Animations)
+    local function trackIsStun(track)
+        local anim = track.Animation
+        local id = anim and string.match(tostring(anim.AnimationId), "%d+")
+        if id and STUN_ANIMS[id] then
+            return true
+        end
+        local nm = string.lower(tostring(track.Name or "") .. " " .. tostring(anim and anim.Name or ""))
+        return nm:find("stun", 1, true) ~= nil
+    end
+
+    -- kumpulkan semua track stun yang sedang main (karakter + viewmodel di kamera)
+    local animators, animatorsAt, animatorsOwner = {}, 0, nil
+    local function animatorList(char)
+        local now = os.clock()
+        if animatorsOwner ~= char or now - animatorsAt >= 1 then
+            animators, animatorsAt, animatorsOwner = {}, now, char
+            for _, container in ipairs({ char, workspace.CurrentCamera }) do
+                for _, d in ipairs(container:GetDescendants()) do
+                    if d:IsA("Animator") then
+                        animators[#animators + 1] = d
+                    end
+                end
+            end
+        end
+        return animators
+    end
+
+    local function stunTracks(char)
+        local found = {}
+        for _, d in ipairs(animatorList(char)) do
+                if d.Parent then
+                    for _, track in ipairs(d:GetPlayingAnimationTracks()) do
+                        if trackIsStun(track) then
+                            found[#found + 1] = track
+                        end
+                    end
+                end
+            end
+        return found
+    end
+
+    -- sinyal cadangan: atribut boolean true yang namanya mengandung "stun" (bukan can/has/allow/immune)
+    local function stunAttr(char)
+        for _, obj in ipairs({ char, LocalPlayer }) do
+            local ok, attrs = pcall(function() return obj:GetAttributes() end)
+            if ok and type(attrs) == "table" then
+                for k, v in pairs(attrs) do
+                    local kn = string.lower(tostring(k))
+                    if v == true and kn:find("stun", 1, true)
+                        and not (kn:find("^can") or kn:find("^has") or kn:find("^allow") or kn:find("immune") or kn:find("invul")) then
+                        return tostring(k)
+                    end
+                end
+            end
+        end
+        return nil
+    end
+
+    local st = { since = nil, lastFire = 0, sent = 0, expect = nil, via = nil }
+
+    local function fire(char)
+        local remote = getRemote()
+        if not remote then
+            return false
+        end
+        if remote:IsA("RemoteFunction") then
+            task.spawn(function() pcall(remote.InvokeServer, remote, char) end)
+        else
+            remote:FireServer(char)
+        end
+        return true
+    end
+
+    ---------------------------------------------------------------- diagnostics + client-side recovery
+    local base = { walk = 16, jump = 50, snap = {}, at = 0 }
+    local forceUntil, reportAt, listed = 0, nil, nil
+
+    local function snapshot(char)
+        local out = {}
+        local function attrs(prefix, obj)
+            if obj then
+                for k, v in pairs(obj:GetAttributes()) do
+                    out[prefix .. "." .. k] = tostring(v)
+                end
+            end
+        end
+        attrs("char", char)
+        attrs("player", LocalPlayer)
+        attrs("CheckInterractable", char:FindFirstChild("CheckInterractable"))
+        local hum = char:FindFirstChildOfClass("Humanoid")
+        if hum then
+            out["Humanoid.WalkSpeed"] = tostring(hum.WalkSpeed)
+            out["Humanoid.JumpPower"] = tostring(hum.JumpPower)
+            out["Humanoid.PlatformStand"] = tostring(hum.PlatformStand)
+            out["Humanoid.AutoRotate"] = tostring(hum.AutoRotate)
+        end
+        local hrp = char:FindFirstChild("HumanoidRootPart")
+        if hrp then
+            out["HRP.Anchored"] = tostring(hrp.Anchored)
+        end
+        return out
+    end
+
+    local function reportDiff(char)
+        local now, lines = snapshot(char), {}
+        for k, v in pairs(now) do
+            if base.snap[k] ~= v then
+                lines[#lines + 1] = k .. ": " .. tostring(base.snap[k]) .. " -> " .. v
+            end
+        end
+        table.sort(lines)
+        log("berubah saat stun: " .. (#lines > 0 and table.concat(lines, " | ") or "(tidak ada)"))
+        local folder = char:FindFirstChild("Animations")
+        if folder and listed ~= char then
+            listed = char
+            for _, a in ipairs(folder:GetDescendants()) do
+                if a:IsA("Animation") then
+                    log("Animations." .. a.Name .. " = " .. a.AnimationId)
+                end
+            end
+        end
+    end
+
+    -- only undoes what the client itself holds; a server-side freeze cannot be lifted from here
+    local function forceMove(char)
+        local hum = char:FindFirstChildOfClass("Humanoid")
+        local hrp = char:FindFirstChild("HumanoidRootPart")
+        if not hum or not hrp then
+            return
+        end
+        hrp.Anchored = false
+        hum.PlatformStand = false
+        hum.AutoRotate = true
+        -- VD does not drive movement with WalkSpeed; these are the flags the script already reads
+        for _, name in ipairs({ "IsStunned", "MovementLocked" }) do
+            if char:GetAttribute(name) == true then
+                char:SetAttribute(name, false)
+            end
+        end
+        for _, tr in ipairs(stunTracks(char)) do
+            tr:Stop(0)
+        end
+    end
+
+    local function step()
+        local on = Crown.Settings["Jason Anti Stun_Jason Anti Stun"] == true
+        local char = LocalPlayer.Character
+        if not on or not char or not isKiller(LocalPlayer) then
+            st.since = nil
+            return
+        end
+        local now = os.clock()
+        local tracks = stunTracks(char)
+        local attr = stunAttr(char)
+        if reportAt and now >= reportAt then
+            reportAt = nil
+            reportDiff(char)
+        end
+        local forcing = now < forceUntil
+        if forcing then
+            forceMove(char)
+        elseif #tracks == 0 and not attr and not st.since and now > forceUntil and now - base.at > 0.3 then
+            local hum = char:FindFirstChildOfClass("Humanoid")
+            if hum and hum.WalkSpeed > 0 then
+                base.walk, base.jump, base.at = hum.WalkSpeed, hum.JumpPower, now
+                base.snap = snapshot(char)
+            end
+        end
+        if #tracks == 0 and not attr then
+            if st.since then
+                local real = now - st.since
+                local verdict = ""
+                if st.expect and st.expect > 0.2 then
+                    verdict = real < st.expect * 0.7
+                        and string.format(" -> LEBIH CEPAT dari animasi (%.2f s): server MENERIMA", st.expect)
+                        or string.format(" -> sama dengan animasi (%.2f s): server kemungkinan MENOLAK/tidak mempercepat", st.expect)
+                end
+                log(string.format("stun selesai setelah %.2f s (%d Stunover terkirim, via %s)%s", real, st.sent, tostring(st.via), verdict))
+                st.since = nil
+            end
+            return
+        end
+        if not st.since then
+            st.since, st.lastFire, st.sent = now, 0, 0
+            st.via = (#tracks > 0) and "anim" or ("attr:" .. tostring(attr))
+            st.expect = nil
+            reportAt = now + 0.2
+            for _, tr in ipairs(tracks) do
+                local ln, sp = tr.Length, math.max(tr.Speed, 0.05)
+                if ln and ln > 0 then
+                    st.expect = math.max(st.expect or 0, ln / sp)
+                end
+            end
+        end
+        -- keep forcing for the whole normal stun, even after the tracks were stopped
+        if now > forceUntil and st.since == now then
+            forceUntil = now + (st.expect or 2)
+        end
+        local delayS = tonumber(Crown.Settings["Jason Anti Stun_Stun Delay"]) or 0
+        local elapsed = now - st.since
+        local ready = elapsed >= delayS and elapsed <= delayS + RETRY_MAX_S
+        if ready and now - st.lastFire >= RETRY_GAP_S then
+            if fire(char) then
+                st.lastFire, st.sent = now, st.sent + 1
+            end
+        end
+    end
+
+    task.spawn(function()
+        while not Crown._Unloaded do
+            task.wait(0.05)
+            pcall(step)
+        end
+    end)
 end
-local __f, __e = loadstring(table.concat(__t), "=ca31")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)

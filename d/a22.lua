@@ -1,15 +1,363 @@
--- chunk a22 (v32) | 9693 bytes
-local __s = "¤\x18)çÀvB•äZmÀåP3•À[`ÁİGhßìV}ÚûLEÜçP)è@}Ú¤FyÙàA ¿åZjÔå\x15L•´\x15'›§?eÚêTe•ÊGfÂç\x154•Ì\x1bJÇæBg¿ûP}Àû[)Óü[jÁàZg ?eÚêTe•ûF<•´\x15nÔäP3òìAZĞûC`Öì\x1d+çü[ZĞûC`Öì\x17 ¿åZjÔå\x15yÙ¼\x154•îTdĞ³rlÁÚP{ÃàVl«eeÔğP{Æ«\x1c\x03ÙæVhÙ©a[üÖqLåİ})ˆ©\x0d'€ƒYfÖèY)áÛ|VıÈyOêŞ\x154•¼\x1b>€ƒYfÖèY)áÛ|Vâ©\x08)…§\x07;¿åZjÔå\x15]çÀjMôÚ})ˆ©\x05'ŒƒYfÖèY)áÛ|VòÈe)ˆ©\x05'€¼?eÚêTe•İg@êÍtZıÌf)ˆ©Nt¿íZ\x03•©\x15)•©\x15)ÙæVhÙ©EHÅìM)ˆ©clÖıZ{†§[lÂ¡\x05%•¹\x19)… ?)•©\x15)•©\x15eÚêTe•ùylÓı\x154•ßPjÁæG:›çP~¤a[üÖ}HùÏj^™©\x05%•¤a[üÖqLåİ} ¿©\x15)•©\x15)•åZjÔå\x15yçàRaÁ©\x08)ãìV}Úû\x06'ÛìB!áÛ|VıÈyOêŞ\x19)…¥\x15$áÛ|VñÌe]ı ?)•©\x15)•©\x15eÚêTe•ï@gÖı\x5cfÛ©TmÑÚ\x5cmĞ¡Eh™©Ekœƒ\x15)•©\x15)•©\x15)•©\x15)•©YfÖèY)Ùì[)ˆ©\x1dy×©\x18)Åè\x1c'øèRgÜı@mĞƒ\x15)•©\x15)•©\x15)•©\x15)•©YfÖèY)Û©\x08)ØèAa›äTqº\x19)ØèAa›ïYfÚû\x1deĞç\x15&•¡a[üÖqHæÁ\x15\x22•İg@êÎtYœ©\x1e)…§\x00 œƒ\x15)•©\x15)•©\x15)•©\x15)•©YfÖèY)ÖìYe•´\x15eĞç\x15&•ç?)•©\x15)•©\x15)•©\x15)•©\x15eÚêTe•íY)ˆ©VlÙå\x15#•¡a[üÖqHæÁ\x15&•¡a[üÖqHæÁ\x15\x22•İg@êÎtYœ ?)•©\x15)•©\x15)•©\x15)•©\x15eÚêTe•í\x5c{•´\x15!Åë\x15$•ùT ›Ü[`Áƒ\x15)•©\x15)•©\x15)•©\x15)•©SfÇ©\x5c)ˆ©\x04%•ç\x15mÚƒ\x15)•©\x15)•©\x15)•©\x15)•©\x15)•©\x15)•©YfÖèY)Æ©\x08)à\x15$•¸\x1c)Ÿ©VlÙå\x15\x22•¡VlÙå\x15$•íY •¦\x15;¿©\x15)•©\x15)•©\x15)•©\x15)•©\x15)•©\x15)•İg@êÍtZıÌfR–İg@êÍtZıÌf)©\x04T•´\x15r•ùT)©Q`Ç©\x1f)Æ¥\x15yÔ©\x1e)ÑàG)Ÿ©\x1dz•¢\x15mÙ \x15t¿©\x15)•©\x15)•©\x15)•©\x15)•ì[m¿©\x15)•©\x15)•ì[m¿©\x15)•©\x15)•èQmæàQlùtyĞñ\x19)ÅÅPoÁ ?)•©\x15)•©\x15hÑíf`Ñì\x1dyôùPq™©E[Üî]}œƒ\x15)•©\x15)•©TmÑÚ\x5cmĞ¡EEĞïA%•ùg`ÒáA ¿ì[m¿åZjÔå\x15[üÇrVæÌrZ•´\x15;ƒYfÖèY)çÀ{NêÈv]üßp)ˆ©\x05\x03ÙæVhÙ©a[ôÃj[ğÈvA•´\x15=›¼?eÚêTe•İgHÿÖxHçÎ|G•´\x158›º\x00\x03ÙæVhÙ©vFùÖ}@á©\x08)öæYfÇº\x1boÇæX[òË\x1d;€¼\x19)‚¹\x19)‚¹\x1c\x03ÙæVhÙ©vFùÖfHóÌ\x154•ÊZeÚû\x06'ÓûZdçÎw!‚¹\x19)‡º\x00%•¸\x079œƒYfÖèY)öÆyVüÍyL•´\x15JÚåZ{†§S{ÚägN÷¡\x07:€¥\x15;†±\x19)‡½\x00 ¿åZjÔå\x15JúÅj[üÇr)ˆ©vfÙæG:›ïGfØÛrK»\x00<™©\x039™©\x039œƒYfÖèY)ÁûTcóæYmĞû\x154•ç\x5ce¿åZjÔå\x15}Çè_HÛê]fÇ©\x08)ÛàY\x03ÙæVhÙ©A{ÔãwlÔäflÁ©\x08)ÛàY\x03ÙæVhÙ©A{Ôãz~ÛìG)ˆ©[`ÙƒYfÖèY)Çà[nóæYmĞû\x154•ç\x5ce¿åZjÔå\x15{ÜçRHÛê]fÇ©\x08)ÛàY\x03ÙæVhÙ©G`ÛîwlÔäflÁ©\x08)ÛàY\x03ÙæVhÙ©G`Ûîz~ÛìG)ˆ©[`ÙƒYfÖèY)ÁûTcùìTm•´\x159›±?eÚêTe•ıGhßÎLFÓï\x154•¤\x06\x03ÙæVhÙ©G`ÛîrpúïS)ˆ©\x18:¿åZjÔå\x15}Çè_ZÖè[HÖê\x19)ÁûTc÷ìF}öáT{™©A{ÔãwlÆıq)ˆ©\x05%•ç\x5ce™©XhÁá\x1baÀîP\x03ÙæVhÙ©A{Ôãa`ØìG)ˆ©\x05\x03ÙæVhÙ©S|ÛêA`Úç\x15}Çè_JÙìT{ ?`Ó©A{ÔãsfÙíP{•è[m•ıGhßÏZeÑìG'åèGlÛı\x15}İì[\x03ÅêTeÙ¡S|ÛêA`Úç\x1d ¿ıGhßÏZeÑìG3ñìF}ÇæL!œƒPgÑ ?lÛí?`Ó©A{ÔãtgÖáZ{•ı]lÛƒSfÇ©j%•è\x15`Û©\x5cyÔàGzıGhßÈ[jİæG •íZ\x03ÅêTeÙ¡S|ÛêA`Úç\x1d ¿è\x0fMĞúA{Úğ\x1d ¿ì[mœƒPgÑƒPgÑƒ\x5co•û\x5cgÒÏZeÑìG)ÔçQ)Çà[nóæYmĞû\x1bYÔûPgÁ©AaĞç?yÖèYeï@gÖı\x5cfÛ¡\x1c\x03Çà[nóæYmĞû\x0fMĞúA{Úğ\x1d ¿ì[mœƒPgÑƒ\x5co•û\x5cgÒÈ[jİæG)ÁáPg¿ïZ{•Ö\x19)Ô©\x5cg•àEhÜûF!Çà[nôçVaÚû\x1c)Ñæ?yÖèYeï@gÖı\x5cfÛ¡\x1c\x03Ô³qlÆıGfÌ¡\x1c\x03ĞçQ ¿ì[m¿ì[m¿ıGhßÏZeÑìG)ˆ©[`ÙƒA{ÔãtgÖáZ{•´\x15gÜå?}Çè_KĞèXZĞı\x154•ç\x5ce¿ıGhßÆBgĞû\x154•ç\x5ce¿û\x5cgÒÏZeÑìG)ˆ©[`ÙƒG`ÛîtgÖáZ{•´\x15gÜå?{ÜçRKĞèXZĞı\x154•ç\x5ce¿û\x5cgÒÆBgĞû\x154•ç\x5ce¿ì[m¿åZjÔå\x15oÀçV}Üæ[)ÁûTcåàVbäLAÇù\x19)ŞÁGyœƒYfÖèY)ÛæB]•´\x15fÆ§VeÚê^!œƒYfÖèY)Ğù\x154•Ör'ıÛ\x02VıÌtMêÙgLñƒ\x5co•ìE)ÔçQ)Ğù\x1b}•è[m•¡[fÂİ\x15$•ìE'Á \x155•¹\x1b;€©AaĞç?`Ó©Py›êZgÓ©\x084•ıG|Ğ©TgÑ©Py›ş\x5ceÙÁ\x5c}•´\x08)ÓèYzĞ©AaĞç?{Ğı@{Û©vFùÖfHóÌ?lÛí?`Ó©Py›ş\x5ceÙÁ\x5c}•´\x08)Áû@l•è[m•ìE'Áı\x5c)ÔçQ)Ğù\x1b}Áà\x155ˆ©A{ÔãylÔí\x15\x22•¹\x1b=•ı]lÛƒGlÁüGg•ÊzEêÁ|]¿ì[m¿ûP}Àû[)öÆyVüÍyL¿ì[m¿åZjÔå\x15bÃ©\x08)ŞÁGy›ÈFzĞäWeÌÅ\x5cgĞèG_ĞåZjÜıL\x03ÙæVhÙ©X\x7f•´\x15dÌÁGy›ÈFzĞäWeÌÅ\x5cgĞèG_ĞåZjÜıL\x03ÙæVhÙ©GlÙÙM)ˆ©^AÇù\x1bYÚú\x5c}Üæ['í©\x18)Øğ}{Å§efÆàA`Úç\x1bQ¿åZjÔå\x15{Ğåes•´\x15bıûE'åæF`ÁàZg›Ó\x15$•äLAÇù\x1bYÚú\x5c}Üæ['ïƒYfÖèY)ÇìY_Í©\x08)Şÿ\x1bQ•¤\x15dÃ§m\x03ÙæVhÙ©GlÙßO)ˆ©^\x7f›Ó\x15$•äC'ïƒYfÖèY)Ãÿ\x154•ûPeãñ\x15#•ûPeãñ\x15\x22•ûPeãó\x15#•ûPeãó?eÚêTe•ùE)ˆ©GlÙÙM)Ÿ©GlÙÙM)©GlÙÙO)Ÿ©GlÙÙO\x03Üï\x15\x7fÃ©\x09)†¿\x15fÇ©Ey•µ\x159›¹\x04)ÁáPg¿ûP}Àû[)öÆyVüÍyL¿ì[m¿åZjÔå\x15}æıT{•´\x15$ûPeåñ\x15#•ûPeãñ\x15\x22•ûPeåó\x15#•ûPeãó\x1c)š©C\x7f¿åZjÔå\x15dÜúFMÜúA\x03Üï\x15}æıT{•µ\x159•ı]lÛƒX`Æúq`Æı\x154•äT}İ§FxÇı\x1d{Ğåeq•£\x15{Ğåeq•¢\x15{Ğåes•£\x15{ĞåesœƒPeÆì?eÚêTe•êM<•´\x15{Ğåeq•¢\x15{Ğåcq•£\x15}æıT{¿åZjÔå\x15jÏ¼\x154•ûPeåó\x15\x22•ûPeãó\x15#•ıf}Ôû?dÜúFMÜúA)ˆ©XhÁá\x1bzÄûA!Öñ\x00)Ÿ©Vq€©\x1e)Öó\x00)Ÿ©Vs€ ?lÛí?`Ó©AZÁèG)‹´\x159•è[m•ıf}Ôû\x155ˆ©A{ÔãylÔí\x15\x22•¹\x1b=•è[m•ä\x5czÆÍ\x5czÁ©\x094•İgHÿÖgLôÊ})ÁáPg¿ûP}Àû[)öÆyVıÀa\x03ĞçQ\x03Üï\x15dÜúFMÜúA)‹´\x15]çÈ\x7fVçÌtJı©\x1f)áÛtCêÄt[òÀ{)ÔçQ)ıf}Ôû\x155•¹\x15fÇ©AZÁèG)‰´\x15}Çè_EĞèQ)©\x05' \x15}İì[\x03ÇìA|Çç\x15JúÅjZôÏp\x03ĞçQ\x03ÇìA|Çç\x15JúÅj@ñÅp\x03ĞçQ\x03ÙæVhÙ©A{ÔãgY•´\x15[ÔğVhÆıehÇèXz›çP~ ?}Çè_[å§s`ÙıP{áğEl•´\x15LÛüX'çèLjÔúAOÜåAlÇİLyĞ§pqÖå@mĞƒYfÖèY)ÁûTcåæFNÌ¥\x15}Çè_JÚåtyÅå\x5clÑ©\x08)ÛàY%•ç\x5ce¿åZjÔå\x15oÀçV}Üæ[)ÁûTcæıPyíA ¿àS)öûZ~Û§flÁı\x5cgÒún+ôüAf•ÙT{ÇğjLÛèWeĞí\x17T•÷\x08)Áû@l•ı]lÛƒA{ÔãveĞèG!œƒGlÁüGg¿ì[m¿åZjÔå\x15dÌÊ]hÇ©\x08)Åå\x00'ùæVhÙÙYhÌìG)ÔçQ)Åå\x00'ùæVhÙÙYhÌìG'öáT{ÔêAlÇƒYfÖèY)Øğ}{Å©\x08)ØğvaÔû\x15hÛí\x15dÌÊ]hÇ³s`Ûís`ÇúAJİàYm«}|Øè[fÜígfÚıehÇı\x17 ¿àS)ÛæA)Øğ}{Å©AaĞç?}Çè_JÙìT{ ?{Ğı@{ÛƒPgÑƒA{ÔãfjÔçtjÖ©\x08)ÁûTcæêTgôêV)©Q}¿àS)ÁûTcæêTgôêV)‹´\x159›»\x00)Úû\x15}Çè_KĞúAJİèG)ˆ´\x15gÜå\x15}İì[\x03ÁûTcæêTgôêV)ˆ©\x05\x03ÙæVhÙ©WlÆıvaÔû\x19)×ìF}ñ©\x08)ÛàY%•äT}İ§]|Òì?oÚû\x15V™©E)Üç\x15`Åè\x5c{Æ¡Ee€³rlÁÙYhÌìGz \x1c)Ñæ?`Ó©E)Ë´\x15yÙ¼\x1bEÚêTeååTpĞû\x15}İì[\x03ÙæVhÙ©\x5czş©\x08)ÓèYzĞƒ\x5co•ù\x0fNĞıt}Áû\x5ckÀıP!—ÛZeĞ«\x1c)ˆ´\x15+şàYeĞû\x17)Úû\x15yÎP}ôıA{Üë@}Ğ¡\x17@ÆÂ\x5ceÙìG+œ©\x084•ıG|Ğ©AaĞç?`ÆÂ\x154•ıG|ĞƒPgÑƒYfÖèY)Öá\x154•ù\x1bJİèGhÖıP{¿àS)Öá\x15hÛí\x15gÚı\x15`ÆÂ\x15hÛí\x15!Öá\x0fNĞıt}Áû\x5ckÀıP!—ÛZeĞ«\x1c)ˆ´\x15+şàYeĞû\x17\x03Úû\x15jİ³rlÁÈA}ÇàW|Áì\x1d+üú~`ÙåP{— \x154ˆ©A{Àì?fÇ©VaÎP}ôıA{Üë@}Ğ¡\x17DÚûEaĞí~`ÙåP{— \x15wˆ©[`ÙƒZ{•ê]3óà[móàGzÁÊ]`Ùí\x1d+øæGyİìQBÜåYlÇ«\x1c\x03Úû\x15jİ³s`Ûís`ÇúAJİàYm«yfÚâFjÇàE}ŞàYeĞû\x17%•ıG|Ğ \x1c)ÁáPg¿àFB•´\x15}ÇüP\x03ĞçQ\x03Üï\x15gÚı\x15`ÆÂ\x15hÛí\x15y›İPhØ©AaĞç?eÚêTe•ı[)ˆ©E'áìTd›ÇTdĞ³YfÂìG!œƒ\x5co•ı[3Óà[m«^`ÙåP{— \x15fÇ©Agï\x5cgÑ¡\x17zÙèFaĞû\x17 ¿æG)Áç\x0foÜçQ!—á@gÁìG+œ©Z{•ı[3Óà[m«XfÛúAlÇ«\x1c)ÁáPg¿àFB•´\x15}ÇüP\x03ĞçQ\x03ĞçQ\x03Üï\x15`ÆÂ\x15hÛí\x15jİ©TgÑ©VaÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!—Á@dÔçZ`ÑÛZfÁÙT{Á«\x1c)ÁáPg¿åZjÔå\x15bİü\x154•ê]3óà[móàGzÁÊ]`ÙízoöåTzÆ¡\x17AÀäTgÚàQ+œƒ\x5co•â]|•è[m•â]|›ÁPhÙı])‹©\x05)ÁáPg¿åZjÔå\x15mÑ©\x08)ê]'ıüXhÛæ\x5cmçæZ}åèG}›ÙZzÜı\x5cfÛ©\x18)Øğ}{Å§efÆàA`Úç\x1c'øèRgÜı@mĞƒ\x5co•íQ)‰©WlÆıq)ÁáPg¿ëPzÁÍ\x154•íQ\x03×ìF}öáT{•´\x15jİƒPgÑƒPgÑƒPgÑƒPgÑƒPgÑƒ\x5co•çZ}•ëPzÁÊ]hÇ©AaĞç?eÚêTe•âS)ˆ©BfÇâFyÔêP3óà[móàGzÁÊ]`Ùí\x1d+şàYeĞûF+œƒ\x5co•âS)ÁáPg¿ïZ{•Ö\x19)Öá\x5ceÑ©\x5cg•àEhÜûF!Şï\x0fNĞıvaÜåQ{Ğç\x1d œ©Qf¿àS)Öá\x5ceÑ³|zô¡\x17DÚíPe— \x15hÛí\x15jİàYmÏ\x5cgÑÏ\x5c{ÆıvaÜåQFÓÊYhÆú\x1d+ıüXhÛæ\x5cm— ?hÛí\x15jİàYmÏ\x5cgÑÏ\x5c{ÆıvaÜåQ!—Á@dÔçZ`ÑÛZfÁÙT{Á«\x1c)ÁáPg¿åZjÔå\x15bİü\x154•ê]`Ùí\x0fOÜçQOÜûF}öá\x5ceÑÆSJÙèFz«}|Øè[fÜí\x17 ¿àS)Şá@)ÔçQ)Şá@'ıìTeÁá\x157•¹\x15}İì[\x03ÙæVhÙ©Qm•´\x15!Öá\x5ceÑ§}|Øè[fÜígfÚıehÇı\x1bYÚú\x5c}Üæ[)˜©XpıûE'åæF`ÁàZgœ§xhÒç\x5c}ÀíP\x03Üï\x15mÑ©\x09)×ìF}ñ©AaĞç?kĞúAM•´\x15mÑƒWlÆıvaÔû\x154•ê]`Ùí?lÛí?lÛí?lÛí?lÛí?lÛí?lÛí?}Çè_KĞúAJİèG)ˆ©WlÆıvaÔû?}Çè_KĞúAM•´\x15kĞúAM¿ì[m¿åZjÔå\x15böáT{•´\x15}Çè_KĞúAJİèG\x03Üï\x15gÚı\x15böáT{•æG)ÛæA)ŞÊ]hÇ§ehÇì[}•æG)ıGhßËPzÁÍ\x15fÇ©XhÁá\x1baÀîP •·\x15?…©AaĞç?}Çè_JÙìT{ ?{Ğı@{ÛƒPgÑƒYfÖèY)ŞÁGy•´\x15böáT{Ï\x5cgÑÏ\x5c{ÆıvaÜåQ!—Á@dÔçZ`ÑÛZfÁÙT{Á«\x1c\x03Üï\x15gÚı\x15bıûE)ÁáPg¿ûP}Àû[\x03ĞçQ\x03ÙæVhÙ©^\x7f•´\x15bıûE'ôúFlØëYpùà[lÔûclÙæV`Áğ?}Çè_]ÜäP{•´\x15}Çè_]ÜäP{•¢\x15mÁƒYfÖèY)ÛìPmàùQ)ˆ©\x1d}Çè_FÂçP{•÷\x08)ŞÊ]hÇ ?fÇ©\x1d}Çè_]ÜäP{•·\x08)…§\x04;œƒZ{•¡A{ÔãsfÙíP{•´\x08)ÛàY ¿æG)ıGhßÏZeÑìG'åèGlÛı\x154ˆ©[`Ù ?fÇ©\x1d{ÜçRFÂçP{•÷\x08)ØğvaÔû\x1c\x03Úû\x15!Çà[nóæYmĞû\x154ˆ©[`Ù ?fÇ©\x1d{ÜçROÚåQlÇ§ehÇì[}•´\x08)ÛàY ¿àS)ÛæA)ÛìPmàùQ)ÁáPg¿ûP}Àû[\x03ĞçQ\x03ÁûTcáàXlÇ©\x08)…ƒYfÖèY)ÖæY)ˆ©A{Ôãe`Öâ\x1ddÌÁGy™©^AÇù\x1c\x03ÙæVhÙ©Rp•´\x15bıûE'åæF`ÁàZg›Ğ\x15$•º?}Çè_[å§s`ÙıP{ñìFjĞçQhÛıF@ÛúAhÛêPz•´\x15r•âvaÔû\x19)ØğvaÔû\x15t¿åZjÔå\x15fŞÛ\x19)İàA)ˆ©EjÔåY!ÂæGbÆùTjĞ§ghÌêTzÁ¥\x15~Úû^zÅèVl™©^AÇù\x1bYÚú\x5c}Üæ[%•ßPjÁæG:›çP~¹\x19)˜¸\x03%•¹\x1c%•ıGhßÛe ¿àS)Úâg)ÔçQ)İàA)ÁáPg¿îL)ˆ©]`Á§efÆàA`Úç\x1bP¿ì[m¿ıGhßÎLFÓï\x154•¡Rp•¢\x159›¸\x1c)˜©^AÇù\x1bYÚú\x5c}Üæ['ìƒ\x5co•Û|GòÖtJáÀcL•·\x159•ı]lÛƒYfÖèY)Òğ\x07)ˆ©XpıûE'åæF`ÁàZg›Ğ\x15$•º?eÚêTe•æ^[‡¥\x15aÜı\x07)ˆ©EjÔåY!ÂæGbÆùTjĞ§ghÌêTzÁ¥\x15~Úû^zÅèVl™©XpıûE'åæF`ÁàZg™©clÖıZ{†§[lÂ¡\x05%•¤\x04?™©\x05 ™©A{ÔãgYœƒ\x5co•æ^[‡©TgÑ©]`Á»\x15}İì[\x03Òğ\x07)ˆ©]`Á»\x1bYÚú\x5c}Üæ['ìƒPgÑƒG`ÛîrpúïS)ˆ©\x1dnÌ»\x15\x22•¹\x1b8œ©\x18)Øğ}{Å§efÆàA`Úç\x1bP¿ì[m¿àS)ÁûTcúş[lÇ©K4•âvaÔû\x15fÇ©[fÁ©A{ÔãsfÙíP{•æG)ÛæA)ÁûTcóæYmĞû\x1bYÔûPgÁ©AaĞç?`Ó©A{ÔãsfÙíP{•è[m•ıGhßÏZeÑìG'åèGlÛı\x15}İì[\x03ÅêTeÙ¡S|ÛêA`Úç\x1d ¿ıGhßÏZeÑìG3ñìF}ÇæL!œƒPgÑ ?lÛí?`Ó©A{ÔãtgÖáZ{•ı]lÛƒSfÇ©j%•è\x15`Û©\x5cyÔàGzıGhßÈ[jİæG •íZ\x03ÅêTeÙ¡S|ÛêA`Úç\x1d ¿è\x0fMĞúA{Úğ\x1d ¿ì[mœƒPgÑƒPgÑƒA{ÔãsfÙíP{•´\x15@ÛúAhÛêP'ÛìB!—ÏZeÑìG+œƒA{ÔãsfÙíP{›ÇTdĞ©\x08)—Û|JşÖa{Ôãa{Ü«?}Çè_OÚåQlÇ§ehÇì[}•´\x15~Úû^zÅèVl¿ıGhßÈ[jİæG)ˆ©Nt¿ıGhßËPhØÚP}•´\x15rÈƒSfÇ©^)ˆ©\x04%•ªa[üÖqHæÁpZ•íZ\x03ÙæVhÙ©T9•´\x15@ÛúAhÛêP'ÛìB!—ÈA}Ôê]dĞçA+œƒT9›ÇTdĞ©\x08)—Û|JşÖa{ÔãqhÆá\x17)›§\x15b•§\x1b)—è\x17\x03Ô¹\x1bYÔûPgÁ©\x08)ŞÁGy¿åZjÔå\x15h„©\x08)üçF}ÔçVl›çP~«t}ÁèVaØì[}— ?h„§{hØì\x154•«g@öÂj]Çè_MÔú]+•§\x1b)Ş©\x1b'•«W+¿è\x04'åèGlÛı\x154•â}{ÅƒYfÖèY)×¼\x154•À[zÁè[jĞ§[lÂ¡\x17KĞèX+œƒW<›ÈA}Ôê]dĞçA9•´\x15h…ƒW<›ÈA}Ôê]dĞçA8•´\x15h„ƒW<›ÊZeÚû\x154•ÊZeÚûflÄüPgÖì\x1bgĞş\x1djÚå\x1c\x03×¼\x1bEÜî]}ğä\x5czÆàZg•´\x158¿ë\x00'ùàRaÁÀ[oÙüPgÖì\x154•¹?k€§shÖìvhØìGh•´\x15}ÇüP\x03×¼\x1bZĞîXlÛıF)ˆ©\x04\x03×¼\x1b^ÜíAa…©\x08)áÛ|VâƒW<›Ş\x5cmÁá\x04)ˆ©a[üÖb\x03×¼\x1b]Çè[zÅèGlÛêL)ˆ©{|ØëP{æìD|ĞçVl›çP~¹\x1b8‡ ?k€§ehÇì[}•´\x15}Çè_OÚåQlÇƒA{ÔãwlÔäflÁÒ^T•´\x15k€ƒA{ÔãtgÖáZ{î»\x15#•â\x15$•¸h)ˆ©T9¿ıGhßÈ[jİæGR‡©\x1f)ŞÔ\x154•è\x04\x03ĞçQ\x03ÁûTcåæFNÌ¥\x15}Çè_JÚåtyÅå\x5clÑ©\x08)ÛàY%•ç\x5ce¿ıGhßÆBgĞû\x154•âvaÔû?lÛí?`Ó©A{ÔãefÆÎL)Ë´\x15}Çè_NÌÆSo•ı]lÛƒA{ÔãefÆÎL)ˆ©A{ÔãrpúïS\x03ÓæG)Ş©\x08)„¥\x15*áÛ|VñÈfAğÚ\x15mÚƒYfÖèY)Ñú])ˆ©a[üÖqHæÁpZîâh\x03ÁûTcôçVaÚûn;•£\x15b•¤\x158è§efÆàA`Úç\x154•ßPjÁæG:›çP~íFaî¸h'í¥\x15}Çè_NÌÆSo™©QzİÒ\x04T›Ó\x1c\x03ÁûTcôçVaÚûn;•£\x15bè§efÆàA`Úç\x154•ßPjÁæG:›çP~íFaî»h'í¥\x15}Çè_NÌÆSo™©QzİÒ\x07T›Ó\x1c\x03ĞçQ\x03ĞçQ\x03Üï\x15}Çè_JÚåtyÅå\x5clÑ©K4•êZe•ı]lÛƒA{ÔãvfÙÈEyÙàPm•´\x15jÚå?eÚêTe•êF)ˆ©vfÙæGZĞø@lÛêP'ÛìB!ÖæY ¿ïZ{•Ö\x19)×¼\x15`Û©\x5cyÔàGzıGhßËPhØÚP}œ©Qf¿ë\x00'öæYfÇ©\x08)Öú?lÛí?lÛí?`Ó©G`Ûîz~ÛìG)Ë´\x15dÌÊ]hÇ©Z{•çZ}•û\x5cgÒÏZeÑìG)Úû\x15gÚı\x15{ÜçROÚåQlÇ§ehÇì[}•ı]lÛƒ\x5co•û\x5cgÒÏZeÑìG)ÔçQ)Çà[nóæYmĞû\x1bYÔûPgÁ©AaĞç?yÖèYeï@gÖı\x5cfÛ¡\x1c\x03Çà[nóæYmĞû\x0fMĞúA{Úğ\x1d ¿ì[mœƒPgÑƒ\x5co•û\x5cgÒÈ[jİæG)ÁáPg¿ïZ{•Ö\x19)Ô©\x5cg•àEhÜûF!Çà[nôçVaÚû\x1c)Ñæ?yÖèYeï@gÖı\x5cfÛ¡\x1c\x03Ô³qlÆıGfÌ¡\x1c\x03ĞçQ ¿ì[m¿ì[m¿û\x5cgÒÏZeÑìG)ˆ©|gÆıTgÖì\x1bgĞş\x1d+óæYmĞû\x17 ¿û\x5cgÒÏZeÑìG'ûèXl•´\x15+çÀvBêÙT{Çğg`Ûî\x17\x03Çà[nóæYmĞû\x1bYÔûPgÁ©\x08)ÂæGbÆùTjĞƒG`ÛîtgÖáZ{•´\x15rÈƒG`ÛîwlÔäflÁ©\x08)Îô?oÚû\x15`•´\x158™©g@ûÎjHöİ|_ğ©Qf¿åZjÔå\x15hÛî\x154•¡\x5c)˜©\x04 •¦\x15[üÇrVæÌrZ•£\x15dÔı]'Åà\x15#•»?eÚêTe•è[n‡©\x08)Ü©\x1a)çÀ{NêÚpNæ©\x1f)ØèAa›ù\x5c)Ÿ©\x07\x03ÙæVhÙ©T9•´\x15@ÛúAhÛêP'ÛìB!—ÈA}Ôê]dĞçA+œƒT9›ÇTdĞ©\x08)—Û|JşÖg`Ûî\x17)›§\x15`•§\x1b)—è\x17\x03Ô¹\x1bYÔûPgÁ©\x08)Øğ}{ÅƒYfÖèY)Ô¸\x154•À[zÁè[jĞ§[lÂ¡\x17HÁıTjİäPgÁ«\x1c\x03Ô¸\x1bGÔäP)ˆ©\x17[üÊ~Vçà[n—©\x1b'•à\x15'›©\x17k—ƒT8›ÙT{ĞçA)ˆ©XpıûE\x03ÙæVhÙ©W<•´\x15@ÛúAhÛêP'ÛìB!—ËPhØ«\x1c\x03×¼\x1bHÁıTjİäPgÁ¹\x154•è\x05\x03×¼\x1bHÁıTjİäPgÁ¸\x154•è\x04\x03×¼\x1bJÚåZ{•´\x15JÚåZ{æìD|ĞçVl›çP~ÊzEêÛ|Gò ?k€§y`ÒáALØàFzÜæ[)ˆ©\x04\x03×¼\x1bEÜî]}üçSeÀì[jĞ©\x08)…ƒW<›ÏTjĞÊTdĞûT)ˆ©A{Àì?k€§flÒäPgÁú\x154•¸?k€§b`Ñı]9•´\x159›¼?k€§b`Ñı]8•´\x159›¼?k€§a{ÔçFyÔûPgÖğ\x154•Ç@d×ìGZĞø@lÛêP'ÛìB!…§\x04<œƒW<›ÙT{ĞçA)ˆ©G`ÛîsfÙíP{¿û\x5cgÒÈ[jİæGR‡©\x1f)Ü©\x18)„Ô\x154•è\x05\x03Çà[nôçVaÚûn;•£\x15`è©\x08)Ô¸?{ÜçRKĞèXZĞın`è©\x08)×¼?{ÜçRHÛê]fÇÒ\x07)Ÿ©\x5c)˜©\x04T›ÙZzÜı\x5cfÛ©\x08)ãìV}Úû\x06'ÛìB!ØèAa›ú\x5cgè[nœ©\x1f)áÛtCêÛpHöÁ\x19)Çà[nòğzoÓ¥\x15dÔı]'ÖæF!ÔçR •£\x15]çÈ\x7fVçÌtJı ?{ÜçRHÛê]fÇÒ\x07)Ÿ©\x5cT›ÙZzÜı\x5cfÛ©\x08)ãìV}Úû\x06'ÛìB!ØèAa›ú\x5cgè[n‡ \x15#•İgHÿÖgLôÊ}%•û\x5cgÒÎLFÓï\x19)ØèAa›êZzè[n‡ \x15#•İgHÿÖgLôÊ} ¿ì[m¿û\x5cgÒÆBgĞû\x154•äLJİèG\x03ĞåFl¿ïZ{•à\x154•¸\x19)çÀ{NêÈv]üßp)Ñæ?eÚêTe•è[n•´\x15!Ü©\x18)„ \x15&•Û|GòÖfLòÚ\x15#•äT}İ§E`•£\x15;¿åZjÔå\x15hÛî\x07)ˆ©\x5c)š©g@ûÎjZğÎf)Ÿ©XhÁá\x1byÜ©\x1f)‡ƒG`ÛîtgÖáZ{î»\x15#•à\x15$•¸h'åæF`ÁàZg•´\x15_ĞêAfÇº\x1bgĞş\x1ddÔı]'Æà[!ÔçR •£\x15]çÈ\x7fVçÌtJı¥\x15{ÜçRNÌÆSo™©XhÁá\x1bjÚú\x1dhÛî\x1c)Ÿ©a[ôÃj[ğÈvAœƒG`ÛîtgÖáZ{î»\x15#•àh'åæF`ÁàZg•´\x15_ĞêAfÇº\x1bgĞş\x1ddÔı]'Æà[!ÔçR;œ©\x1f)áÛtCêÛpHöÁ\x19)Çà[nòğzoÓ¥\x15dÔı]'ÖæF!ÔçR;œ©\x1f)áÛtCêÛpHöÁ\x1c\x03ĞçQ\x03ĞçQ\x03ĞçQ\x03ÙæVhÙ©A{ÔãvfÛç?}Çè_JÚç[)ˆ©Gz€§}lÔûAkĞèA3öæ[gĞêA!Óü[jÁàZgíA ¿àS)öûZ~Û§j\x5cÛåZhÑìQ)ÁáPg¿àS)ÁûTcöæ[g•ı]lÛƒA{ÔãvfÛç\x0fMÜúVfÛçPjÁ¡\x1c\x03ĞçQ\x03ÁûTcöåPhÇ¡\x1c\x03ÇìA|Çç?lÛí?yÖèYeıGhßÚAlÅ¥\x15mÁ ?lÛí\x1c\x03ÁèWeĞ§\x5cgÆìG}ÊGfÂç\x1bJÚç[lÖı\x5cfÛú\x19)ÁûTcöæ[gœƒPgÑƒ"
-local __k = 137
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
+-- RICK module: InitTrajectoryLine (auto-split)
+local E = ...
+local Crown = E.Crown
+return function()
+local rs5 = game:GetService("RunService")
+local pl5 = game:GetService("Players")
+local TRI_DEPTH = 8.5
+local TRI_HALF_W = 5.75
+local TRI_W = 0.22
+local TRI_DASH = 0.9
+local TRI_GAP = 0.55
+local TRI_DASHES = {}
 do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+        local pApex = Vector3.new(0, 0, 0)
+        local pLeft = Vector3.new(-TRI_HALF_W, 0, -TRI_DEPTH)
+        local pRight = Vector3.new(TRI_HALF_W, 0, -TRI_DEPTH)
+        local function addSide(pa, pb)
+                local len = (pb - pa).Magnitude
+                local n = math.max(3, math.floor(len / (TRI_DASH + TRI_GAP) + 0.5))
+                local cell = len / n
+                local dl = cell * (TRI_DASH / (TRI_DASH + TRI_GAP))
+                local dir = (pb - pa).Unit
+                for i = 1, n do
+                        local s = (i - 1) * cell + (cell - dl) / 2
+                        TRI_DASHES[#TRI_DASHES + 1] = { pa + dir * s, pa + dir * (s + dl) }
+                end
+        end
+        addSide(pApex, pLeft)
+        addSide(pApex, pRight)
+        addSide(pLeft, pRight)
 end
-local __f, __e = loadstring(table.concat(__t), "=ca22")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+local RING_SEGS = 24
+local RING_ACTIVE = 0
+local TRAJ_REACH = 4.5
+local TRAJ_MARGIN = 1.35
+local COL_HIT = Color3.fromRGB(255, 70, 70)
+local COL_SAFE = Color3.fromRGB(70, 235, 120)
+local COL_IDLE = Color3.fromRGB(235, 238, 245)
+local COL_RING = Color3.fromRGB(255, 60, 60)
+local trajFolder = nil
+local trajAnchor = nil
+local trajBeamSet = nil
+local trajOwner = nil
+local ringFolder = nil
+local ringAnchor = nil
+local ringBeamSet = nil
+local ringOwner = nil
+local trajLead = 0.8
+local trajGyOff = -3
+local ringGyOff = -3
+local trajScanAcc, trajBestChar, trajBestD = 0, nil, math.huge
+local trajTimer = 0
+local function trajClear()
+if trajFolder and trajFolder.Parent then
+pcall(function()
+trajFolder:Destroy()
+end)
+end
+if trajAnchor then
+for _, a in ipairs(trajAnchor) do
+pcall(function()
+a:Destroy()
+end)
+end
+end
+if ringFolder and ringFolder.Parent then
+pcall(function()
+ringFolder:Destroy()
+end)
+end
+if ringAnchor then
+for _, a in ipairs(ringAnchor) do
+pcall(function()
+a:Destroy()
+end)
+end
+end
+trajFolder = nil
+trajAnchor = nil
+trajBeamSet = nil
+trajOwner = nil
+ringFolder = nil
+ringAnchor = nil
+ringBeamSet = nil
+ringOwner = nil
+end
+local function trajPick(myHrp, kHrp)
+local nowT = os.clock()
+local ep = _G.HR7_HEAD_PRED
+if ep and ep.t and (nowT - ep.t) < 0.25 then
+if ep.conf == true and ep.willHit == false then
+return COL_SAFE
+end
+if ep.willHit == true and ep.tti and ep.tti <= trajLead + 0.4 then
+return COL_HIT
+end
+return COL_IDLE
+end
+local kv = kHrp.AssemblyLinearVelocity
+local mv = myHrp.AssemblyLinearVelocity
+local relPx = kHrp.Position.X - myHrp.Position.X
+local relPz = kHrp.Position.Z - myHrp.Position.Z
+local relVx = kv.X - mv.X
+local relVz = kv.Z - mv.Z
+local vv = relVx * relVx + relVz * relVz
+local pp = relPx * relPx + relPz * relPz
+if vv < 36 or pp < 0.01 then
+return COL_IDLE
+end
+local tStar = -(relPx * relVx + relPz * relVz) / vv
+local missDist
+if tStar < 0 then
+missDist = math.sqrt(relPx * relPx + relPz * relPz)
+else
+local cx5 = relPx + relVx * tStar
+local cz5 = relPz + relVz * tStar
+missDist = math.sqrt(cx5 * cx5 + cz5 * cz5)
+end
+if tStar >= 0 and tStar <= trajLead + 0.4 and missDist <= TRAJ_REACH then
+return COL_HIT
+end
+if missDist >= TRAJ_REACH * TRAJ_MARGIN and (tStar < 0 or tStar <= trajLead + 0.4) then
+return COL_SAFE
+end
+return COL_IDLE
+end
+local trajRP = RaycastParams.new()
+trajRP.FilterType = Enum.RaycastFilterType.Exclude
+local trajPosGy, trajColApplied = nil, nil
+local function trajStep(dt)
+if Crown.Settings["Auto Parry_Enabled"] ~= true then
+trajClear()
+return
+end
+local myChar = pl5.LocalPlayer and pl5.LocalPlayer.Character
+local myHrp = myChar and myChar:FindFirstChild("HumanoidRootPart")
+if not myHrp then
+trajClear()
+return
+end
+trajScanAcc = trajScanAcc + dt
+if trajScanAcc >= 0.25 or trajBestChar == nil then
+trajScanAcc = 0
+local bestChar, bestD = nil, math.huge
+for _, p in ipairs(pl5:GetPlayers()) do
+if p ~= pl5.LocalPlayer then
+local isK = false
+if p:GetAttribute("Role") == "Killer" or p:GetAttribute("IsKiller") == true then
+isK = true
+end
+local ch = p.Character
+if ch and not isK and (ch:GetAttribute("Role") == "Killer"
+or ch:GetAttribute("IsKiller") == true
+or ch:GetAttribute("MorphedKiller") ~= nil
+or ch:FindFirstChild("MorphedKiller")
+or ch:FindFirstChild("Lookscriptkiller", true)) then
+isK = true
+end
+if not isK and p.Team then
+local tn = p.Team.Name:lower()
+if tn:find("killer") or tn:find("slasher")
+or tn:find("hunter") or tn:find("monster") then
+isK = true
+end
+end
+if isK and ch and ch:FindFirstChild("HumanoidRootPart") then
+local khu = ch:FindFirstChildOfClass("Humanoid")
+if khu and khu.Health > 0 then
+local dd = (ch.HumanoidRootPart.Position - myHrp.Position).Magnitude
+if dd < bestD then
+bestD = dd
+bestChar = ch
+end
+end
+end
+end
+end
+if not bestChar then
+local kf = workspace:FindFirstChild("Killers")
+if kf then
+for _, child in ipairs(kf:GetChildren()) do
+if child:IsA("Model") and child:FindFirstChildOfClass("Humanoid")
+and child:FindFirstChild("HumanoidRootPart") then
+local khu = child:FindFirstChildOfClass("Humanoid")
+if khu and khu.Health > 0 then
+local dd = (child.HumanoidRootPart.Position - myHrp.Position).Magnitude
+if dd < bestD then
+bestD = dd
+bestChar = child
+end
+end
+end
+end
+end
+end
+trajBestChar = bestChar
+trajBestD = bestD
+end
+local kChar = trajBestChar
+if not kChar or not kChar.Parent or (trajBestD or math.huge) > 60 then
+trajClear()
+return
+end
+local kHrp = kChar:FindFirstChild("HumanoidRootPart")
+if not kHrp then
+return
+end
+local kv = kHrp.AssemblyLinearVelocity
+trajTimer = trajTimer + dt
+local needUpd = (trajOwner ~= kChar)
+or (trajTimer >= 0.12)
+or (trajFolder == nil)
+or (trajFolder.Parent == nil)
+or (ringOwner ~= myChar)
+or (ringFolder == nil)
+or (ringFolder.Parent == nil)
+if not needUpd then
+return
+end
+trajTimer = 0
+local col = trajPick(myHrp, kHrp)
+local gy = kHrp.Position.Y - 3
+trajRP.FilterDescendantsInstances = { kChar, myChar }
+local okR, hit = pcall(workspace.Raycast, workspace, kHrp.Position, Vector3.new(0, -16, 0), trajRP)
+if okR and hit then
+gy = hit.Position.Y
+end
+trajGyOff = (gy + 0.1) - kHrp.Position.Y
+if RING_ACTIVE > 0 then
+local gy2 = myHrp.Position.Y - 3
+local okR2, hit2 = pcall(workspace.Raycast, workspace, myHrp.Position, Vector3.new(0, -16, 0), trajRP)
+if okR2 and hit2 then
+gy2 = hit2.Position.Y
+end
+ringGyOff = (gy2 + 0.1) - myHrp.Position.Y
+end
+if trajOwner ~= kChar or not trajFolder or not trajFolder.Parent then
+if trajFolder and trajFolder.Parent then
+pcall(function()
+trajFolder:Destroy()
+end)
+end
+if trajAnchor then
+for _, a in ipairs(trajAnchor) do
+pcall(function()
+a:Destroy()
+end)
+end
+end
+trajFolder = Instance.new("Folder")
+trajFolder.Name = "RICK_TrajTri"
+trajFolder.Parent = workspace
+trajAnchor = {}
+trajBeamSet = {}
+for k = 1, #TRI_DASHES do
+local a0 = Instance.new("Attachment")
+a0.Name = "RICK_TrajDash" .. k .. "a"
+a0.Parent = kHrp
+local a1 = Instance.new("Attachment")
+a1.Name = "RICK_TrajDash" .. k .. "b"
+a1.Parent = kHrp
+local b5 = Instance.new("Beam")
+b5.Attachment0 = a0
+b5.Attachment1 = a1
+b5.Color = ColorSequence.new(col)
+b5.LightEmission = 1
+b5.LightInfluence = 0
+b5.FaceCamera = true
+b5.Segments = 1
+b5.Width0 = TRI_W
+b5.Width1 = TRI_W
+b5.Transparency = NumberSequence.new(0.12)
+b5.Parent = trajFolder
+trajBeamSet[k] = b5
+trajAnchor[2 * k - 1] = a0
+trajAnchor[2 * k] = a1
+end
+trajPosGy, trajColApplied = nil, nil
+trajOwner = kChar
+end
+if trajPosGy ~= trajGyOff then
+trajPosGy = trajGyOff
+for k = 1, #TRI_DASHES do
+local dsh = TRI_DASHES[k]
+trajAnchor[2 * k - 1].Position = Vector3.new(dsh[1].X, trajGyOff, dsh[1].Z)
+trajAnchor[2 * k].Position = Vector3.new(dsh[2].X, trajGyOff, dsh[2].Z)
+end
+end
+if trajColApplied ~= col then
+trajColApplied = col
+local cs = ColorSequence.new(col)
+for _, b5 in ipairs(trajBeamSet) do
+b5.Color = cs
+end
+end
+if ringOwner ~= myChar or not ringFolder or not ringFolder.Parent then
+if ringFolder and ringFolder.Parent then
+pcall(function()
+ringFolder:Destroy()
+end)
+end
+if ringAnchor then
+for _, a in ipairs(ringAnchor) do
+pcall(function()
+a:Destroy()
+end)
+end
+end
+ringFolder = Instance.new("Folder")
+ringFolder.Name = "RICK_ParryRing"
+ringFolder.Parent = workspace
+ringAnchor = {}
+ringBeamSet = {}
+for i = 1, RING_ACTIVE do
+local ang = (i - 1) / RING_SEGS * math.pi * 2
+local ang2 = i / RING_SEGS * math.pi * 2
+local a0 = Instance.new("Attachment")
+a0.Name = "RICK_Ring" .. i .. "a"
+a0.Parent = myHrp
+local a1 = Instance.new("Attachment")
+a1.Name = "RICK_Ring" .. i .. "b"
+a1.Parent = myHrp
+local b5 = Instance.new("Beam")
+b5.Attachment0 = a0
+b5.Attachment1 = a1
+b5.Color = ColorSequence.new(COL_RING)
+b5.LightEmission = 1
+b5.LightInfluence = 0
+b5.FaceCamera = true
+b5.Segments = 1
+b5.Width0 = 0.5
+b5.Width1 = 0.5
+b5.Transparency = NumberSequence.new(0.15)
+b5.Parent = ringFolder
+ringAnchor[2 * i - 1] = a0
+ringAnchor[2 * i] = a1
+ringBeamSet[i] = b5
+ringAnchor[2 * i - 1].Position = Vector3.new(math.sin(ang) * TRAJ_REACH, ringGyOff, math.cos(ang) * TRAJ_REACH)
+ringAnchor[2 * i].Position = Vector3.new(math.sin(ang2) * TRAJ_REACH, ringGyOff, math.cos(ang2) * TRAJ_REACH)
+end
+ringOwner = myChar
+else
+for i = 1, RING_ACTIVE do
+local ang = (i - 1) / RING_SEGS * math.pi * 2
+local ang2 = i / RING_SEGS * math.pi * 2
+ringAnchor[2 * i - 1].Position = Vector3.new(math.sin(ang) * TRAJ_REACH, ringGyOff, math.cos(ang) * TRAJ_REACH)
+ringAnchor[2 * i].Position = Vector3.new(math.sin(ang2) * TRAJ_REACH, ringGyOff, math.cos(ang2) * TRAJ_REACH)
+end
+end
+end
+local trajConn
+trajConn = rs5.Heartbeat:Connect(function(dt)
+if Crown._Unloaded then
+if trajConn then
+trajConn:Disconnect()
+end
+trajClear()
+return
+end
+pcall(trajStep, dt)
+end)
+table.insert(Crown.Connections, trajConn)
+end

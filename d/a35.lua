@@ -1,15 +1,645 @@
--- chunk a35 (v32) | 18965 bytes
-local __s = "Q\x1c°µa÷B\x11ÍX—G†B5ÌU–¿MÒ\x16\x0eÍP¡™LÈ\x07\x0e‚\x14ƒ‰VÓO\x0fÒP‹ˆ\x0b¶\x0e\x13Á]ŽÜgœ_\x5cŒ\x12ÌöNÓ\x01\x1dÎ\x1c¡ŽMË\x0c\x5cŸ\x1c§ÒaÎ\x0d\x0bÌ6Ž“AÝ\x0e\x5cên½¿nó78ýi°°\x02B9Œt°£að-)æc·®n¶\x0e\x13Á]ŽÜjî=0í{½«gþ*3íwÂÁ\x02ùL4ðc®³eã59àt­³i¶\x0e\x13Á]ŽÜjî=3ìp«²gã55ìx­«\x02B9Œt°£mò.5ìy½«kò&3õ6Ž“AÝ\x0e\x5cên½¯{ò!#ër¶¹pê#0‚\x01Â¹\x0cô0#ñe¬¿}õ,(çn´½n¶\x0e\x13Á]ŽÜnÓ\x01\x1dÎlŽ[Ù\x10\x5cŸ\x1c§ÒnÓ\x01\x1dÎlŽ[Ù\x10vÎSNœ7\x0fÇN«’RÉ\x16/ÇN”•AÙBA‚yÌ©QÙ\x105ÌL—ˆqÙ\x10\x0aË_‡öNÓ\x01\x1dÎ\x1c…™Vô55æ\x1cßÜg’\x05\x19Ötµµf¶\x0e\x13Á]ŽÜEÙ\x16.ÇM—™QÈ$\x09Ì_–•MÒBA‚yÌ›GÈ0\x19ÓI‡Vú\x17\x12ÁH‹“L¶\x0e\x13Á]ŽÜVÓ\x03\x0fÖq‘›\x02B9ŒHQÈ/\x0fÅ6™VÉ\x10\x12‚Z—’AÈ\x0b\x13Ì\x14ËöNÓ\x01\x1dÎ\x1cŠˆVÌ1\x0aÁ\x1cßÜEÝ\x0f\x19˜{‡ˆqÙ\x10\x0aË_‡Ô\x00ô\x16\x08Òo‡ŽTÕ\x01\x19€\x15èMß\x03\x10‚Q›µFœ_\x5cÖS‘ˆPÕ\x0c\x1bŠ[‡ˆjë+8Š\x15ËöNÓ\x01\x1dÎ\x1cMÉ\x06/Ö]–™\x02BTên½¿nó78ýi°°\x02_\x5c€\x1eËÜCÒ\x06\x5c€RÑWÎ\x0e^‚SÜ\x00Ó\x04\x1aÎUŒ™\x00¶\x0e\x13Á]ŽÜNÝ\x11\x08ñEŒŸ\x02BL¨PŸCÐB\x1fÃ_Š™Fø\x03\x08Ã\x1cßÜLÕ\x0evÎSNœ\x04\x09Ì_–•MÒB\x19ÚY²CÑ\x07T‹6Ž“AÝ\x0e\x5cÍWÎÜTœ_\x5cÒ_ƒN”\x04\x09Ì_–•MÒJU¨N‡ˆWÎ\x0c\x5cŠH›ŒG”\x0b\x18ÇR–•DÅ\x07\x04Ç_—ˆMÎK\x5cŸ\x01ÂÞDÉ\x0c\x1fÖU’\x00•B\x1dÌXÂˆMÏ\x16\x0eËR…ÔKØ\x07\x12ÖU„…GÄ\x07\x1f×HŽ\x0a•K\x5cÍNÂ’KÐh\x19ÌXËöKÚB\x13É\x1cƒ’Fœ\x16\x05ÒYÊŠ\x0bœ_A‚\x1e‘ˆPÕ\x0c\x1b€\x1cƒ’Fœ\x14\x5cÜ\x01ÂÞ\x00œ\x16\x14ÇRèŽGÈ\x17\x0eÌ\x1c”öGÒ\x06vÐY–‰PÒB^÷R‰’MË\x0c^¨YŒ˜(Ð\x0d\x1fÃPÂšWÒ\x01\x08ËSŒÜJÈ\x16\x0cá]Ž\x0aÑ\x07\x08ÊS†Ð\x02É\x10\x10Ž\x1c€“FÅ1\x08Ð\x15èMß\x03\x10‚S—ˆ\x02B\x12ËPèMß\x03\x10‚N„Ü\x1fœ\x05\x19Ön‡WÙ\x11\x08äIŒŸVÕ\x0d\x12Š\x15è•Dœ\x10\x1a‚]Œ˜\x02É\x10\x10‚BßÜ\x00žB\x08ÊYŒöNÓ\x01\x1dÎ\x1c—\x0eœ\x10\x19Ñ\x1cßÜRß\x03\x10Î\x14š\x0eœ\x19v÷NŽÜ\x1fœ\x17\x0eÎ\x10è±GÈ\x0a\x13Æ\x1cßÜOÙ\x16\x14ÍXÎöjÙ\x03\x18ÇN‘Ü\x1fœ\x19\x5cù\x1e¡“LÈ\x07\x12Ö\x11¶…RÙ@!‚\x01ÂÞCÌ\x12\x10Ë_ƒˆKÓ\x0cSÈO’\x00œ\x1fP¨~˜[œ_\x5cÀS†…qÈ\x10P¨h‹‘GÓ\x17\x08‚\x01ÂÍ\x12h\x01‹6‹š\x02Ó\x09\x5cÃR†ÜPÙ\x11\x5cÖT‡’(Ó\x17\x08‚\x01ÂŽGÏh\x19ÌXè™LØh\x15Ä\x1c‰Vœ_A‚R‹\x02Ý\x0c\x18‚Q‡ˆJÓ\x06\x5cŸ\x01ÂÞeù6^‚]Œ˜\x02É\x10\x10‚BßÜ\x00žB\x08ÊYŒöNÓ\x01\x1dÎ\x1c—\x10B\x1e\x1cßÜRß\x03\x10Î\x14„‰Lß\x16\x15ÍRÊÕ(Î\x07\x08×NŒÜEÝ\x0f\x19˜t–ˆRû\x07\x08ŠI\x0eœ\x16\x0e×YËöGÒ\x06U¨U„ÜM×P\x5cÃR†Ü@ŽB\x08ÊYŒöMÉ\x16\x5cŸ\x1c€Î(Ù\x0c\x18¨YŒ˜(Õ\x04\x5cÖE’™\x0aÓ\x17\x08‹\x1cßÁ\x02ž\x16\x1dÀP‡Þ\x02È\x0a\x19Ì6™VÉ\x10\x12‚S—ˆ\x0cþ\x0d\x18Û\x1cŽ\x02Ó\x17\x08Œ^˜[œ\x0d\x0e‚S—ˆ\x0cØ\x03\x08Ã\x1cŽ\x02Ó\x17\x08Œ_’VÙ\x0c\x08¨YŒ˜(Î\x07\x08×NŒÜMÉ\x16vÇR†öNÓ\x01\x1dÎ\x1c„‰Lß\x16\x15ÍRÂ’MÎ\x0f?ÎS—˜\x0aÎ\x03\x0b‹6Ž“AÝ\x0e\x5cÖ^ŽÜ\x1fœ\x10\x1dÕ6‹š\x02È\x1b\x0cÇ\x14–žN•B\x02Ÿ\x1cÀˆCÞ\x0e\x19€\x1c–”GÒh\x08ÀPÂÁ\x02Ç\x1fvÇR†öKÚB\x08ÛL‡ÔVÞ\x0eR×O‡ŽQ•B\x02Ÿ\x1cÀˆCÞ\x0e\x19€\x1c–”GÒh\x08ÀPÌ‰QÙ\x10\x0f‚\x01Â‡_¶\x07\x12Æ6‹š\x02È\x1b\x0cÇ\x14–žN’\x00\x1dÌR‡˜\x0bœ\x1cA‚\x1e–@Ð\x07^‚HŠ™L¶\x16\x1eÎ\x12€LÒ\x07\x18‚\x01Â‡_¶\x07\x12Æ6‹š\x02È\x1b\x0cÇ\x14–žN’\x03\x18ÏUŒ\x0bœ\x1cA‚\x1e–@Ð\x07^‚HŠ™L¶\x16\x1eÎ\x12ƒ˜OÕ\x0c\x0f‚\x01Â‡_¶\x07\x12Æ6‹š\x02È\x1b\x0cÇ\x14–žN’\x00\x1dÌR‡˜wÏ\x07\x0eÑ\x15Â‚\x1fœ@\x08Ã^Ž™\x00œ\x16\x14ÇRèˆ@ÐL\x1eÃRŒ™Fé\x11\x19ÐOÂÁ\x02Ç\x1fvÇR†öPÙ\x16\x09ÐRÂˆ@Ðh\x19ÌXèMß\x03\x10‚Z—’AÈ\x0b\x13Ì\x1c„™Vß\x0a?ÎS—˜\x0a•h\x15Ä\x1cª®}ÿ.3÷x½©pðBAŸ\x1cÀÞ\x02È\x0a\x19Ì6™VÉ\x10\x12‚R‹(Ù\x0c\x18¨PŸCÐB\x1eÍX›Ü\x1fœ\x0a\x08ÖL¡NÐJ^åy¶Þ\x0eœ*.ý\x7f®³wø=)ðpÎÜLÕ\x0eU¨U„ÜVÅ\x12\x19Š^˜[•B\x02Ÿ\x1cÀVÎ\x0b\x12Å\x1eÂ“PœA\x1eÍX›Ü\x1fBL‚HŠ™L¶\x10\x19ÖI’\x02Ò\x0b\x10¨YŒ˜(Ð\x0d\x1fÃPÂ“IB\x18Ç_˜GØBA‚LNÐJ\x1a×RˆKÓ\x0cT‹6™VÉ\x10\x12‚T–ˆRï\x14\x1f˜v±³lø\x07\x1fÍX‡Ô@Ó\x06\x05‹6‡’F•h\x15Ä\x1c—\x02Ý\x0c\x18‚H›ŒG”\x06\x19ÁS†™F•BAŸ\x1cÀˆCÞ\x0e\x19€\x1c–”GÒh\x0eÇH—ŽLœ\x0c\x13ÐQ¡MÉ\x06TÆY“FÙ\x06U¨YŒ˜(Î\x07\x08×NŒÜLÕ\x0evÇR†öNÓ\x01\x1dÎ\x1c„‰Lß\x16\x15ÍRÂŒWÏ\x0a?ÎS—˜\x0aÈ\x00\x10‹6‹š\x02ô0#áp­©fã7.î\x1cßÁ\x02ž@\x5cÍNÂˆ[Ì\x07TÖ^ŽÕ\x02Â_\x5c€HƒžNÙ@\x5cÖT‡’(Î\x07\x08×NŒÜDÝ\x0e\x0fÇ6‡’F¶\x0e\x13Á]ŽÜM×'\x12Á\x10ÂŒCÅ\x0e\x13ÃXÂÁ\x02Ì\x01\x1dÎPÊšWÒ\x01\x08ËSŒÔ\x0b¶\x10\x19ÖI’\x02Ô\x16\x08Òo”Ÿ\x18ö13ìyŒŸMØ\x07TÖ^ŽÕ(Ù\x0c\x18‹6‹š\x02Ò\x0d\x08‚S‰¹LßB\x13Ð\x1c–…RÙJ\x0cÃEŽ“CØK\x5cÜ\x01ÂÞQÈ\x10\x15Ì[ÀÜMÎB_Ò]›MÝ\x06\x5cŸ\x01ÂÌ\x02È\x0a\x19Ì6™VÉ\x10\x12‚ZƒQÙh\x19ÌXèMß\x03\x10‚^˜[œ_\x5cÊH–ŒaÝ\x0e\x10Š\x1e²©vžN\x5cên½¿nó78ýi°°\x0eœ\x12\x1dÛPF•h\x0eÇH—ŽLœ\x00\x13ÆEÂ‚\x1fœ\x0c\x15Î6‡’F¶\x0e\x13Á]ŽÜDÉ\x0c\x1fÖU’\x02Ð\x0d\x1bõY€”MÓ\x09TÖYšˆ\x0b¶\x0b\x1a‚t°£nó%#õy ´mó)\x5cÜ\x01ÂÞ\x00œ\x16\x14ÇRèŒAÝ\x0e\x10ŠZ—’AÈ\x0b\x13Ì\x14ËöJÈ\x16\x0cá]Ž\x0až23ñhÀÐ\x02ô0#îs¥£uù 4ís©Ð\x02Ô\x16\x08Òo”Ÿ\x18ö13ìyŒŸMØ\x07TÙ\x1c—GÎ\x0c\x1dÏYÂÁ\x02ž!\x0eÍKŒ°MÛ@P‚_’VÙ\x0c\x08‚\x01ÂˆGÄ\x16\x5cß\x15ËöGÒ\x06U¨YŒ˜(Ù\x0c\x18¨PŸCÐB\x1fÍIŒˆGØBA‚ZƒQÙh\x08ÃO‰ÒQÌ\x03\x0bÌ\x14„‰Lß\x16\x15ÍRÊÕ(Ë\x0a\x15ÎYÂ’MÈB?ÐS•’\x0cã7\x12ÎSƒ˜GØB\x18Í6Ž“AÝ\x0e\x5cÆ]–\x02B\x1aÇH”aÐ\x0d\x09Æ\x14ËöKÚB\x18ÃHƒÜVÔ\x07\x12¨_Ž“WØ1\x08ÃH‡Ü\x1fœ@\x13ÌP‹’Gžh\x10ÃO–¯[Ò\x01\x5cŸ\x1c\x0cÈ\x0b\x11Ç\x14ËöNÓ\x01\x1dÎ\x1c€LÒ\x07\x18ï]—\x02B\x18ÃHƒÒ@Ý\x0c\x12ÇX¹‘[õ\x06!¨U„Ü@Ý\x0c\x12ÇX¯P×BAŸ\x1cŒ•Nœ\x03\x12Æ\x1c–…RÙJ\x18ÃHƒÒ@Ý\x0c\x12ÇX·GÎ\x11U‚\x01ßÜ\x00È\x03\x1eÎYÀÜVÔ\x07\x12¨^ƒ’LÙ\x061ÃN‰Ü\x1fœ\x06\x1dÖ]ÌžCÒ\x0c\x19Æi‘™PÏ9\x0fÖN‹’E’\x17\x0cÒYÔ\x0að\x0d\x1fÃP²CÅ\x07\x0e‚]Œ˜\x02ð\x0d\x1fÃP²CÅ\x07\x0eŒrƒ‘G•B\x13Ð\x1cÀÞ\x0báh\x19ÌXè•Dœ\x00\x1dÌR‡˜oÝ\x10\x17‚\x01ßÜVÎ\x17\x19‚SÜVÅ\x12\x19Š^ƒ’LÙ\x061ÃN‰Õ\x02_\x5c€O–ŽKÒ\x05^‚HŠ™L¶\x0e\x13Åk‡žJÓ\x0d\x17Š\x1eÈÖ@Ý\x0c\x12ÇXÂ—Kß\x09Vˆ\x1cÀÜ\x0c’B\x08ÍO–ŽKÒ\x05TŠpŸCÐ2\x10ÃE‡Ž\x02Ý\x0c\x18‚pŸCÐ2\x10ÃE‡Ž\x0cò\x03\x11Ç\x15Â“Pœ@C€\x15ÂÒ\x0cœ@\x5cÞ\x1c†™Tœ@\x5cŒ\x12ÂVÎ\x0b\x12Å\x12‘‰@”\x0f\x05ëXÎÜ\x13BD‹\x15èˆMÝ\x11\x08ïO…Ô\x00þ\x0e\x13ÁW‡˜\x00B^ã_™QÏB\x0eÇJ—GØB\x1aÍNÂˆJÕ\x11\x5cÆY”•AÙL^Ž\x1cÀ™PÎ\x0d\x0e€\x10ÂÉ\x0b¶\x16\x1dÑWÌ˜GÐ\x03\x05Š\x0dÌÌ\x0eœ\x04\x09Ì_–•MÒJU¨LNÐJ?ÐS•’\x0cï\x0a\x09ÖX‹L•h\x19ÌXËöPÙ\x16\x09ÐRè™LØh\x10Í_ƒ\x02ÉBA‚XƒˆC’\x17\x0fÇN‘§OÅ+\x18ÿ6‹š\x02È\x1b\x0cÇ\x14—Õ\x02Â_\x5c€HƒžNÙ@\x5cÖT‡’(ÉBA‚GŸöGÒ\x06vËZÂ’MÈB\x1fÍIŒˆGØB\x08ÊYŒöAÓ\x17\x12ÖY†Ü\x1fœ\x16\x0e×Yè‰\x0cÄBA‚\x14–“LÉ\x0f\x1eÇNÊ‰\x0cÄK\x5cÍNÂÌ\x0bœI\x5c“6—ÒLœ_\x5cŠpŸCÐ2\x10ÃE‡Ž\x02Ý\x0c\x18‚pŸCÐ2\x10ÃE‡Ž\x0cò\x03\x11Ç\x15Â“Pœ@,Î]›™Pžh\x09ŒYÂÁ\x02Ù\x1a\x19Árƒ‘G”Kv×\x12„Ü\x1fœ\x17RÄ\x1cŽ\x02Ó\x11RÖU™\x0a•h\x10Í[µ™@Ô\x0d\x13É\x14ÀÖ\x08Ù\x1a\x19Á\x16ÈÜ\x00œLR‚HVÎ\x0b\x12Å\x14—ÒL•BRŒ\x1cÀÜ^œ@\x5cŒ\x12ÂˆMÏ\x16\x0eËR…ÔW’\x07U‚\x12ÌÜ\x00œ\x1e\x5cÆY”Ü\x00œLR‚O–ŽKÒ\x05RÑI€ÔOÅ+\x18Ž\x1cÓÐ\x02„K\x5cŒ\x12ÂÞ\x02ÀB\x0e×RÂß\x00œLR‚HVÎ\x0b\x12Å\x14—ÒZ•KvÇR†öW’\x0e\x5cŸ\x1c\x0cÈ\x0b\x11Ç\x14ËöKÚB\x12ÍHÂ‰\x0cÒB\x08ÊYŒöW’\x0c\x5cŸ\x1cÊ°Mß\x03\x10òPƒ…GÎB\x1dÌXÂ°Mß\x03\x10òPƒ…GÎL2ÃQ‡Õ\x02Ó\x10\x5c€lŽ[Ù\x10^¨YŒ˜(Õ\x04\x5cÌS–ÜW’\x07\x5cÖT‡’(ÉL\x19‚\x01Â™ZÙ\x012ÃQ‡Ô\x0b¶\x07\x12Æ6†VÝL\x09ÑYyÑ\x1b5ÆaÂÁ\x02Éh\x15Ä\x1c’‰QÔ!\x10ÍI†ÔFÝ\x16\x1d‹\x1c–”GÒh\x1fÃ_Š™Fø\x03\x08Ã\x1cßÜFÝ\x16\x1d¨YŽG¶\x01\x10ÍI†¯VÝ\x16\x19‚\x01ÂÞUÎ\x0b\x08Ç\x11„KÐ@vÇR†öGÐ\x11\x19ËZÂ´pã!0íi¦£wî.\x5cÜ\x01ÂÞ\x00œ\x16\x14ÇRèŸNÓ\x17\x18ñHƒˆGœ_\x5c€S„šNÕ\x0c\x19€6‡’F¶\x16\x1dÑWÌ‹CÕ\x16Tên½¯{ò!#ër¶¹pê#0‹6‡’F¶\x07\x12Æ\x15èMß\x03\x10‚O‰•Lœ_\x5cÙ6€›\x02B?ÍPŽ\x11’\x04\x0eÍQ°»`”SLŽ\x1cÓÏ\x0eœSD‹\x10èŸCÎ\x06\x5cŸ\x1c¡“NÓ\x10OŒZ“Oî%>Š\x0eÒÐ\x02ŽTP‚\x0fÔÕ\x0e¶\x0e\x15ÌYÂÁ\x02ÿ\x0d\x10ÍNÑÒDÎ\x0d\x11ð{ Ô\x16ˆN\x5c—\x0aÎÜ\x1aŽKP¨]ŸGÒ\x16\x5cŸ\x1c¡“NÓ\x10OŒZ“Oî%>Š\x05ÐÐ\x02VDŽ\x1cÐÈ\x14•NvÖYšˆ\x02B?ÍPŽ\x11’\x04\x0eÍQ°»`”POš\x10ÂÎ\x16ˆN\x5c\x09ÒÕ\x0e¶\x06\x15Ï\x1cßÜaÓ\x0e\x13Ð\x0fÌšPÓ\x0f.å~ÊÍ\x16ŽN\x5c“\x09ÐÐ\x02UL‹\x10è˜CÒ\x05\x19Ð\x1cßÜaÓ\x0e\x13Ð\x0fÌšPÓ\x0f.å~ÊÎ\x11‰N\x5cš\x0cÎÜ\x1bŒKP¨S‰Ü\x1fœ!\x13ÎSÏ\x0cÚ\x10\x13Ïn¥¾\x0a…RP‚\x0eÐÌ\x0eœSH’\x15ÎöUÝ\x10\x12‚\x01Â¿MÐ\x0d\x0e‘\x12„ŽMÑ0;à\x14ÐÉ\x17BM•\x0cÎÜ\x14ŒKP¨AèMß\x03\x10‚_–ŽNû\x17\x15‚\x01ÂµLÏ\x16\x1dÌ_‡ÒLÙ\x15T€oŽGÙ\x0c;×UÀÕ(ß\x16\x0eÎ{—•\x0cò\x03\x11Ç\x1cßÜ\x00ô0#áHeÉ\x0b^¨_–ŽNû\x17\x15Œn‡GÈ-\x12ñLƒ‹Lœ_\x5cÄ]ŽG¶\x01\x08ÐP¥‰K’85ÌX‡„`Ù\x0a\x1dÔUŽ\x02B9ÌIÒxõ\x0c\x18ÇD ™JÝ\x14\x15ÍNÌ¯KÞ\x0e\x15Ì[èŸVÎ\x0e;×UÌ¸KÏ\x12\x10ÃE­ŽFÙ\x10\x5cŸ\x1cÛÅ\x1b…[E›6ˆPÐ%\x09Ë\x12«›LÓ\x10\x19åI‹µLÏ\x07\x08‚\x01ÂˆPÉ\x07vÆSèMß\x03\x10‚LƒŽGÒ\x16\x19Æ\x1cßÜDÝ\x0e\x0fÇ6‹š\x02È\x1b\x0cÇS„ÔEÙ\x16\x14×UËÜ\x1fB^ÄIŒŸVÕ\x0d\x12€\x1c–”GÒh\x0cÁ]Ž\x0aÚ\x17\x12ÁH‹“L”KvÁHeÉ\x0bRò]™LÈBA‚[‡ˆJÉ\x0bT‹6’PÙ\x0c\x08ÇXÂÁ\x02”\x01\x08ÐP¥‰K’2\x1dÐYŒˆ\x02Â_\x5cÌUŽÕ(Ù\x0c\x18‹6‡’F¶\x0b\x1a‚Rˆ\x02Ì\x03\x0eÇR–™Fœ\x16\x14ÇRèŒAÝ\x0e\x10ŠZ—’AÈ\x0b\x13Ì\x14ËöAÈ\x10\x10åI‹ÒrÝ\x10\x19ÌHÂÁ\x02Û\x03\x11Ç\x06¥™Vï\x07\x0eÔU™\x0až!\x13ÐY¥‰KžKvÒ]™LÈ\x07\x18‚\x01ÂÔAÈ\x10\x10åI‹ÒrÝ\x10\x19ÌHÂ‚\x1fœ\x0c\x15Î\x15è™LØKvÇR†öKÚB\x12ÍHÂŒCÎ\x07\x12ÖY†ÜVÔ\x07\x12¨LNÐJ\x1a×RˆKÓ\x0cT‹6ˆPÐ%\x09Ë\x12²PÙ\x0c\x08‚\x01Â°Mß\x03\x10òPƒ…GÎB\x1dÌXÂ°Mß\x03\x10òPƒ…GÎX:ËR†ºKÎ\x11\x08áT‹Fó\x04?Î]‘\x0až2\x10ÃE‡ŽeÉ\x0b^‹6‡’F•h\x19ÌXè™LØh\x10Í_ƒ\x02Ú\x17\x12ÁH‹“Lœ\x0f\x17áS’GÎJ\x15ÌO–Ð\x02ÎKvÎSNœ\x01\x5cŸ\x1c«’QÈ\x03\x12ÁYÌ’GËJ^÷u¡“PÒ\x07\x0e€\x15èŸ\x0cÿ\x0d\x0eÌY®CØ\x0b\x09Ñ\x1cßÜwø\x0b\x11ŒR‡‹\x0aŒN\x5cÐ\x1cŽ\x02ŠKvÁ\x12²PÙ\x0c\x08‚\x01Â•LÏ\x16vÐY–‰PÒB\x1f¨YŒ˜(Ð\x0d\x1fÃPÂšWÒ\x01\x08ËSŒÜO×1\x08ÐS‰™\x0aÕ\x0c\x0fÖ\x10ÂŸMÐN\x5cÖTÎÜVÎKvÎSNœ\x11\x08‚\x01ÂµLÏ\x16\x1dÌ_‡ÒLÙ\x15T€i«¯VÎ\x0d\x17Ç\x1eËöQÈL?ÍPŽ\x02B\x1fÍPÂ“Pœ\x11\x17ËRÌKÒ\x07vÑHÌ¨JÕ\x01\x17ÌY‘\x02B\x08Ê\x1cŽ\x02h\x0fÖ\x12¶ŽCÒ\x11\x0cÃN‡’AÅBA‚HÜMÎBL¨O–ÒrÝ\x10\x19ÌHÂÁ\x02Õ\x0c\x0fÖ6™VÉ\x10\x12‚O–öGÒ\x06vÎSNœ\x04\x09Ì_–•MÒB\x11É~–’\x0aÌ\x03\x0eÇR–Ð\x02Ï\x0b\x06Ç\x10ÂŒMÏN\x5cÖYšˆqÈ\x10P‚^…¿MÐN\x5cÖD–¿MÐN\x5cÖD–¯KÆ\x07U¨PŸCÐB\x1e‚\x01ÂµLÏ\x16\x1dÌ_‡ÒLÙ\x15T€h‡„Vþ\x17\x08ÖSŒÞ\x0b¶\x00RñU˜™\x02B\x0fËF‡ö@’2\x13ÑU–•MÒBA‚L(ÞL>Ã_‰›PÓ\x17\x12Æ\x7fMÎQ\x5cŸ\x1c€›aÓ\x0e\x5cÍNÂIÕ\x0cRÁ]˜(ÞL>ÍN†™Pï\x0b\x06Çl‹„GÐBA‚\x0cèž\x0cý\x17\x08Í~—ˆVÓ\x0c?ÍPŽ\x02B\x1aÃP‘™(ÞL:ÍR–Ü\x1fœ'\x12×QÌºMÒ\x16RåS–”CÑ \x13ÎXèž\x0cè\x07\x04Ö\x1cßÜVÙ\x1a\x08ñHö@’6\x19ÚH±•XÙBA‚HšˆqÕ\x18\x19‚SÜ\x13Œh\x1eŒh‡„Vÿ\x0d\x10ÍNÑÜ\x1fœ\x16\x04Ö\x7f\x02Ó\x10\x5cÑW‹’\x0cÈ\x07\x04Ö6€ÒrÝ\x10\x19ÌHÂÁ\x02Ì\x03\x0eÇR–öO×!\x13ÐR‡Ž\x0aÞN\x5c—\x15è‘Iï\x16\x0eÍW‡Ô@B\x0fÉUŒÒNÕ\x0c\x19Ž\x1cÓÐ\x02ŒLN‹6€ÒoÓ\x17\x0fÇyŒˆGÎX?ÍRŒ™AÈJ\x1a×RˆKÓ\x0cT‹6€Ò`Ý\x01\x17ÅN‰LØ6\x0eÃR‘ŒCÎ\x07\x12ÁEÂÁ\x02ŒLM—6‡’F•h\x1eŒq‰QÙ.\x19ÃJ‡ÆaÓ\x0c\x12Ç_–ÔDÉ\x0c\x1fÖU’\x0a•h\x1eŒ~ƒŸIÛ\x10\x13×R†¨PÝ\x0c\x0fÒ]™Lß\x1b\x5cŸ\x1cÒöGÒ\x06U¨N‡ˆWÎ\x0c\x5cÀ6‡’F¶\x0e\x13Á]ŽÜDÉ\x0c\x1fÖU’\x02Ñ\x090ÀPÊŒCÎ\x07\x12Ö\x10ÂKÆ\x07P‚L\x0eœ\x16\x19ÚH±ˆPB\x1fÍPÎÜQÆN\x5cÀSŽ˜\x0b¶\x0e\x13Á]ŽÜNœ_\x5cëR‘ˆCÒ\x01\x19ŒR‡‹\x0až6\x19ÚH®@Ù\x0e^‹6ŽÒqÕ\x18\x19‚\x01ÂKÆ\x07vÎ\x12²“QÕ\x16\x15ÍRÂÁ\x02Ì\x0d\x0f¨PÌ¾Cß\x09\x1bÐS—’Fè\x10\x1dÌO’PÙ\x0c\x1fÛ\x1cßÜ\x13¶\x0eRäSŒˆ\x02B\x1eÍP†ÜCÒ\x06\x5cçR—‘\x0cú\x0d\x12Ö\x12¥“VÔ\x03\x11àSŽ˜\x02Ó\x10\x5cçR—‘\x0cú\x0d\x12Ö\x12¥“VÔ\x03\x11ïY†•WÑh\x10Œh‡„Vœ_\x5cÖYšˆqÈ\x10vÎ\x12¶™ZÈ1\x15ØYÂÁ\x02Ï\x18\x5cÍNÂÍ\x12¶\x0eRöYšˆaÓ\x0e\x13Ð\x0fÂÁ\x02ß\x0d\x10‚SÜQ×\x0b\x12ŒX‹‘(ÐL,ÃN‡’Vœ_\x5cÒ]™LÈh\x0eÇH—ŽLœ\x0evÇR†öNÓ\x01\x1dÎ\x1c„‰Lß\x16\x15ÍRÂ‘C×\x078Ð]…›CÞ\x0e\x19ŠTƒ’FÐ\x07P‚HƒŽEÙ\x16U¨PŸCÐB\x18Ð]…›KÒ\x05\x5cŸ\x1c„NÏ\x07vÎSNœ\x03\x1fÖU”™kÒ\x12\x09Ö\x1cßÜLÕ\x0evÎSNœ\x06\x0eÃ[±ˆCÎ\x16\x5cŸ\x1cŒ•N¶\x0e\x13Á]ŽÜQÈ\x03\x0eÖl\x02B\x12ËPèMß\x03\x10‚QŠGØBA‚ZƒQÙh\x10Í_ƒ\x02Ú\x17\x12ÁH‹“Lœ\x11\x08ÍL¦ŽCÛJU¨XEÛ\x0b\x12Å\x1cßÜDÝ\x0e\x0fÇ6ƒŸVÕ\x14\x19ëR’‰Vœ_\x5cÌUŽöGÒ\x06vÊ]Œ˜NÙL5ÌL—ˆ`Ù\x05\x1dÌ\x06¡“LÒ\x07\x1fÖ\x14„‰Lß\x16\x15ÍRÊ•LÌKvËZÂ˜PÝ\x05\x1bËR…ÜCÒ\x06\x5cÃ_–•TÙ+\x12ÒI–ÜVÔ\x07\x12¨N‡ˆWÎ\x0cvÇR†öKÚB\x15ÌLÌ©QÙ\x105ÌL—ˆvÅ\x12\x19‚\x01ßÜgÒ\x17\x11Œi‘™Põ\x0c\x0c×H¶…RÙL1ÍI‘™`É\x16\x08ÍRÓÜMÎB\x15ÌLÌ©QÙ\x105ÌL—ˆvÅ\x12\x19‚\x01ßÜgÒ\x17\x11Œi‘™Põ\x0c\x0c×H¶…RÙL(ÍI”\x02È\x0a\x19Ì6†ŽCÛ\x05\x15Ì[ÂÁ\x02È\x10\x09Ç6“TÙ\x06\x5cŸ\x1c„NÏ\x07vÃ_–•TÙ+\x12ÒI–Ü\x1fœ\x0b\x12Ò6†ŽCÛ1\x08ÃN–Ü\x1fœ\x0b\x12Ò\x12²“QÕ\x16\x15ÍRèVÝ\x10\x08òS‘Ü\x1fœ\x16\x1dÐ[‡ˆ\x0cì\x0d\x0fËH‹“L¶\x0b\x12Ò\x12¡”CÒ\x05\x19Æ\x06¡“LÒ\x07\x1fÖ\x14„‰Lß\x16\x15ÍRÊÕ(Õ\x04\x5cËR’Ü\x1fB\x1dÁH‹ŠGõ\x0c\x0c×HÂLØB\x15ÌLÌ©QÙ\x105ÌL—ˆqÈ\x03\x08Ç\x1cßÁ\x02ù\x0c\x09Ï\x12·GÎ+\x12ÒI–¯VÝ\x16\x19ŒyŒ˜\x02È\x0a\x19Ì6‘ˆMÌ&\x0eÃ[ÊÕ(Ù\x0c\x18¨YŒ˜\x0b¶\x07\x12Æ6‡’F•h)ÑYµLÌ\x17\x08ñYŠKß\x07RëR’‰Vù\x0c\x18ÇXØ¿MÒ\x0c\x19ÁHÊšWÒ\x01\x08ËSŒÔKÒ\x12U¨U„ÜKÒ\x12\x5cŸ\x01ÂAÈ\x0b\x0aÇuŒŒWÈB\x08ÊYŒöQÈ\x0d\x0cæNƒ›\x0a•h\x19ÌXè™LØKv÷O‡ŽkÒ\x12\x09Öo‡ŽTÕ\x01\x19ŒuŒŒWÈ!\x14ÃR…™F†!\x13ÌR‡ŸV”\x04\x09Ì_–•MÒJ\x15ÌLËöKÚB\x12ÍHÂ˜PÝ\x05\x1bËR…ÜMÎB\x12ÍHÂAÈ\x0b\x0aÇuŒŒWÈB\x08ÊYŒöPÙ\x16\x09ÐRè™LØh\x15Ä\x1cƒŸVÕ\x14\x19ëR’‰V’7\x0fÇN«’RÉ\x16(ÛL‡Ü\x1fB9ÌIÒwÏ\x07\x0eëR’‰Vè\x1b\x0cÇ\x12¶“Wß\x0a\x5cÖT‡’(Õ\x04\x5cËR’ÒwÏ\x07\x0eëR’‰Vè\x1b\x0cÇ\x1cœÁ\x02ù\x0c\x09Ï\x12·GÎ+\x12ÒI–¨[Ì\x07RöS—ŸJœ\x0d\x0e‚UŒŒ\x02Â_\x5cÃ_–•TÙ+\x12ÒI–ÜVÔ\x07\x12¨N‡ˆWÎ\x0cvÇR†öGÐ\x11\x19ËZÂ•LÌL)ÑYµLÌ\x17\x08öE’™\x02Â_\x5cçR—‘\x0cé\x11\x19ÐuŒŒWÈ6\x05ÒYÌ±MÉ\x11\x19ïS”™OÙ\x0c\x08‚HŠ™L¶\x10\x19ÖI’(Ù\x0c\x18¨PŸCÐB\x18ÇP–\x02B\x15ÌLÌ¬MÏ\x0b\x08ËSŒÜ\x0fœ\x06\x0eÃ[±ˆCÎ\x16vËZÂ‘CÈ\x0aRÃ^‘ÔFÙ\x0e\x08Ã\x12ºÕ\x02—B\x11ÃHŠÒCÞ\x11TÆYŽˆC’;U‚\x02ÂÈ\x02È\x0a\x19Ì6“TÙ\x06\x5cŸ\x1c–ŽWÙh\x19ÌXèˆCÎ\x05\x19Ö\x12²“QÕ\x16\x15ÍRÂÁ\x02é&\x15Ï\x0eÌ’GËJ\x0fÖ]ˆrÓ\x11Rú\x12±ŸCÐ\x07P‚O–PÈ2\x13Ñ\x12ºÒmÚ\x04\x0fÇHÂ×\x02Ø\x07\x10Ö]Ì¤\x0eœ\x11\x08ÃN–¬MÏL%ŒoNÙN\x5cÑHƒŽVì\x0d\x0fŒeÌ³DÚ\x11\x19Ö\x1cÉÜFÙ\x0e\x08Ã\x12»Õ(Ù\x0c\x18‹6™VÉ\x10\x12‚Z—’AÈ\x0b\x13Ì\x14ËöPÙ\x16\x09ÐRÂ‘MÊ\x07\x18¨YŒ˜(Ù\x0c\x18¨PŸCÐB\x10ÃIŒŸJÙ\x10\x5cŸ\x1c«’QÈ\x03\x12ÁYÌ’GËJ^äNƒ‘GžKvÎ]—’AÔ\x07\x0eŒrƒ‘Gœ_\x5c€\x7f–ŽNð\x03\x09Ì_Š™Pžh\x10ÃIŒŸJÙ\x10RñU˜™\x02B)æUÎ\x0cÒ\x07\x0bŠ\x0cÎÜ\x11ˆN\x5c’\x10ÂÏ\x16•h\x10ÃIŒŸJÙ\x10RòS‘•VÕ\x0d\x12‚\x01Â©fÕ\x0fNŒR‡‹\x0aN\x5c\x08ÚÐ\x02ŒN\x5c\x0dÔÕ(Ð\x03\x09Ì_Š™P’ \x1dÁW…ŽMÉ\x0c\x18áSŽ“PBA‚O‰•L’\x00\x1b¨Pƒ‰Lß\x0a\x19Ð\x12 A×\x05\x0eÍIŒ˜vÎ\x03\x12ÑLƒŽGÒ\x01\x05‚\x01ÂÌ\x0cŒWvÎ]—’AÔ\x07\x0eŒ~ŽFÙ\x10/ËF‡¬KÄ\x07\x10‚\x01ÂÌ(Ð\x03\x09Ì_Š™P’#\x1fÖU”™\x02B\x08ÐI‡öNÝ\x17\x12ÁT‡Ž\x0cì\x03\x0eÇR–Ü\x1fœ\x01\x08ÐP¥‰K¶\x0f\x17áS’GÎJ\x10ÃIŒŸJÙ\x10P‚\x0dÒÕ(Ñ\x09/ÖN—G”\x0e\x1d×R”GÎN\x5cÑW‹’\x0cÝ\x01\x1fÇR–Ð\x02LIŽ\x1cÒÒ\x13‰KvÎSNœ\x0e;Ð]†Ü\x1fœ+\x12ÑHƒ’AÙL\x12ÇKÊÞwõ%\x0eÃX‹™LÈ@U¨P¥ŽCØL.ÍHƒˆKÓ\x0c\x5cŸ\x1c×É(Ð%\x0eÃXÌ¿MÐ\x0d\x0e‚\x01Â¿MÐ\x0d\x0eñY“‰GÒ\x01\x19ŒR‡‹\x0aÏ\x09\x15Ì\x12ƒŸAÙ\x0c\x08Ž\x1c¡“NÓ\x10OŒZ“Oî%>Š\x09×Ð\x02TP‚\x0dÒÉ\x0b•h\x10åNƒ˜\x0cì\x03\x0eÇR–Ü\x1fœ\x0e\x1d×R”GÎh\x11Ép€\x0aÐ\x03\x09Ì_Š™PB)æUÎ\x0cÒ\x07\x0bŠ\x0dÎÜ\x12BMŽ\x1cÒÕ\x0eœ78ËQÐÒLÙ\x15T’\x10ÂÌ\x0eœRP‚\x0cËÐ\x02ž!^Ž\x1c‘—KÒL\x08ÇD–Ð\x02WP‚H‰G•h\x10Í_ƒ\x02Ð\x03\x09Ì_Š™Pñ\x0d\x0aÇXÂÁ\x02Ñ\x03\x17ÇxEÛ\x03\x1eÎYÊCÉ\x0c\x1fÊYÐ\x02Ð\x03\x09Ì_Š™P•h\x10Í_ƒ\x02Ì\x03\x12ÇPÂÁ\x02õ\x0c\x0fÖ]ŒŸG’\x0c\x19Õ\x14ÀºPÝ\x0f\x19€\x15èŒCÒ\x07\x10Œrƒ‘Gœ_\x5c€\x7f–ŽNì\x03\x12ÇPÀöRÝ\x0c\x19Î\x12±•XÙBA‚i¦•OŽL\x12ÇKÊÌ\x0eœPK\x10ÂÌ\x0eœQE\x15èŒCÒ\x07\x10ŒlKÈ\x0b\x13Ì\x1cßÜwø\x0b\x11\x12Œ™U”RR—\x10ÂÑ\x13TP‚\x0cÌÉ\x0eœOM›\x0aËöRÝ\x0c\x19Î\x12 A×\x05\x0eÍIŒ˜aÓ\x0e\x13Ð\x0fÂÁ\x02Ï\x09\x15Ì\x12€›(Ì\x03\x12ÇPÌ¾MÎ\x06\x19Ðo‹†Gì\x0b\x04ÇPÂÁ\x02Œh\x0cÃR‡\x0cê\x0b\x0fË^Ž™\x02B\x1aÃP‘™(Ì\x03\x12ÇPÌ½AÈ\x0b\x0aÇ\x1cßÜVÎ\x17\x19¨Lƒ’GÐL,ÃN‡’Vœ_\x5cÁHeÉ\x0bvÏW¡“PÒ\x07\x0eŠLƒ’GÐN\x5c“\x0eËöO×1\x08ÐS‰™\x0aÌ\x03\x12ÇPÎÜQ×\x0b\x12Œ]ŸGÒ\x16P‚\x0dÌÎ\x0eœRR‘\x09ËöNÓ\x01\x1dÎ\x1c’LÙ\x0e1ÍJ‡˜\x02B\x11ÃW‡¸PÝ\x05\x1bÃ^Ž™\x0aÌ\x03\x12ÇPÎÜRÝ\x0c\x19Î\x15è‘Ið\x00\x10ŠLƒ’GÐN\x5c÷x‹‘\x10’\x0c\x19Õ\x14ÓÐ\x02‘TLŽ\x1cÒÐ\x02ŽVUŽ\x1c·¸KÑPRÌY•Ô\x12BM\x10ÂÌ\x0eœZUŽ\x1cÀ¿pó52‚\x7f­²vî-0€\x10ÂIÕ\x0cRÃ_™LÈN\x5c“\x0fÎÜVÎ\x17\x19‹6Ž“AÝ\x0e\x5cÆS–Ü\x1fœ+\x12ÑHƒ’AÙL\x12ÇKÊÞdÎ\x03\x11Ç\x1eËöFÓ\x16RñU˜™\x02B)æUÎ\x0cÒ\x07\x0bŠ\x0cÎÜ\x15BLŽ\x1cÕÕ(Ø\x0d\x08ŒlKÈ\x0b\x13Ì\x1cßÜwø\x0b\x11\x12Œ™U”SP‚\x11×Ä\x0eœRP‚\x0d×Õ(Ø\x0d\x08Œ~ƒŸIÛ\x10\x13×R†¿MÐ\x0d\x0e‘\x1cßÜQ×\x0b\x12ŒX‹‘(Ø\x0d\x08Œ~ŽFÙ\x10/ËF‡¬KÄ\x07\x10‚\x01ÂÌ(Ø\x0d\x08ŒlƒŽGÒ\x16\x5cŸ\x1c’LÙ\x0evÏW¡“PÒ\x07\x0eŠXˆ\x0eœ[E‹6Ž“AÝ\x0e\x5cÁPGþ\x16\x12‚\x01Â‘Iþ\x16\x12ŠLƒ’GÐN\x5c÷x‹‘\x10’\x0c\x19Õ\x14ÒÐ\x02ŽPP‚\x0cÎÜ\x10ŽKP‚i¦•OŽL\x12ÇKÊÍ\x0eœOO’\x10ÂÌ\x0eœUUŽ\x1cÀ¤\x00B\x0fÉUŒÒAÝ\x10\x18Ž\x1c‘—KÒL\x08ÇD–Ð\x02SU¨_Ž“QÙ \x08Ì\x12¯“WÏ\x07>×H–“L!\x10Ë_‰ÆaÓ\x0c\x12Ç_–ÔDÉ\x0c\x1fÖU’\x0a•h\x0cÃR‡\x0cê\x0b\x0fË^Ž™\x02B\x1aÃP‘™(Ù\x0c\x18‹6Ž“AÝ\x0e\x5cÑHƒˆaÙ\x0e\x10Ñ\x1cßÜYÁh\x18Í6Ž“AÝ\x0e\x5cÌ]™Qœ_\x5cÙ\x1cÀ®wò1^Ž\x1cÀ©qù0/€\x10ÂÞmò.5ìyÀÜ_¶\x04\x13Ð\x1c‹Ü\x1fœSP‚\x0fÂ˜M¶\x0e\x13Á]ŽÜAÙ\x0e\x10‚\x01ÂµLÏ\x16\x1dÌ_‡ÒLÙ\x15T€zOÙ@U¨_‡N’2\x13ÑU–•MÒBA‚i¦•OŽL\x12ÇKÊÌ\x0eœSN‚\x17ÂÔKœO\x5c“\x15ÂÖ\x02„VP‚\x0cÎÜ\x11ŠKvÁYŽ\x0cï\x0b\x06Ç\x1cßÜwø\x0b\x11\x12Œ™U”RP‚\x0bÚÐ\x02ŒN\x5c–\x0cËöAÙ\x0e\x10Œ~ƒŸIÛ\x10\x13×R†¿MÐ\x0d\x0e‘\x1cßÜQ×\x0b\x12Œ_ƒŽF¶\x01\x19ÎPÌ¾MÎ\x06\x19Ðo‹†Gì\x0b\x04ÇPÂÁ\x02Œh\x1fÇPŽÒrÝ\x10\x19ÌHÂÁ\x02Ì\x03\x12ÇPè‘Iÿ\x0d\x0eÌYÔAÙ\x0e\x10Ž\x1cÕÕ(Ñ\x09/ÖN—G”\x01\x19ÎPÎÜQ×\x0b\x12ŒP‹’GBMŽ\x1cÒÒ\x10‰KvÏW®žN”\x01\x19ÎPÎÜwø\x0b\x11\x12Œ™U”SP‚\x0cÎÜ\x12BM–\x15ÎÜwø\x0b\x11\x12Œ™U”RP‚\x0cÎÜ\x12BH‹\x10Â’CÑ\x07\x0fùU¿Ð\x02Ï\x09\x15Ì\x12†•OBDŽ\x1c„NÏ\x07U¨O–Vÿ\x07\x10ÎO¹•\x7fœ_\x5cÏW®žN”\x01\x19ÎPÎÜwø\x0b\x11\x12Œ™U”SP‚\x0cÎÜ\x12BN’\x15ÎÜwø\x0b\x11\x12Œ™U”RP‚\x0cÎÜ\x12BM”\x15ÎÜ\x00Œ@P‚O‰•L’\x16\x19ÚHÎÜ\x13‰N\x5cÖN—™\x0b¶\x07\x12Æ6‡’F¶\x0e\x13Á]ŽÜQÅ\x0c\x1fî^ŽÜ\x1fœ\x0f\x17î^ŽÔRÝ\x0c\x19Î\x10Â©fÕ\x0fNŒR‡‹\x0aN\x5c\x0dÓÌ\x0eœRP‚\x0dÖÕ\x0eœ78ËQÐÒLÙ\x15T’\x10ÂÍ\x10BLŽ\x1cÚÌ\x0bB^ÁP‰F†B\x15ÌU–Þ\x0eœ\x11\x17ËRÌ˜KÑN\x5cš\x10ÂšCÐ\x11\x19‹6‘…Lß.\x1eÎ\x12¶™ZÈ:=ÎU…’OÙ\x0c\x08‚\x01Â¹LÉ\x0fRöYšˆzý\x0e\x15ÅR™LÈL0ÇZ–öNÓ\x01\x1dÎ\x1c™DÎ\x07\x0fÊ~–’\x02B\x11É~–’\x0aÌ\x03\x12ÇPÎÜwø\x0b\x11\x12Œ™U”RP‚\x08ÖÐ\x02ŒN\x5c“\x04ËÐ\x02é&\x15Ï\x0eÌ’GËJMŽ\x1cÏÊ\x16BLŽ\x1cÕÄ\x0bB^ñe¬¿\x00B\x0fÉUŒÒAÝ\x10\x18Ž\x1c‘—KÒL\x1dÁ_‡’VBE‹6—nÞ\x0eTÒ]Œ™NB)æUÎ\x0cÒ\x07\x0bŠ\x0dÎÜ\x0fŽVP‚\x0cÎÜ\x13ŽKP‚i¦•OŽL\x12ÇKÊÌ\x0eœSNŽ\x1cÒÐ\x02RL‹\x10ÂÞwï'.ñ\x1cÊ°cï6\x5cã\x7f¶µtùK^Ž\x1c‘—KÒL\x08ÇD–Ð\x02…N\x5cÖN—™\x0b¶\x0e\x13Á]ŽÜMÒ\x0e\x15ÌY±ŸPÓ\x0e\x10‚\x01ÂµLÏ\x16\x1dÌ_‡ÒLÙ\x15T€oŽMÐ\x0e\x15Ì[¤ŽCÑ\x07^‹6’NÕ\x0c\x19ñ_“NÐL,ÍO‹ˆKÓ\x0c\x5cŸ\x1c·¸KÑPRÌY•Ô\x12BM\x10ÂÌ\x0eœSM–\x15è“LÐ\x0b\x12ÇoŽMÐ\x0eRñU˜™\x02B)æUÎ\x0cÒ\x07\x0bŠ\x0dÎÜ\x0fŽVP‚\x0cÎÜ\x13ŒZU¨SŒKÒ\x07/ÁNN’ \x1dÁW…ŽMÉ\x0c\x18öNƒ’QÌ\x03\x0eÇR…\x02BM¨SŒKÒ\x07/ÁNN’ \x13ÐX‡ŽqÕ\x18\x19òUš™Nœ_\x5c’6’NÕ\x0c\x19ñ_“NÐL/ÁNNþ\x03\x0eöT‹ŸIÒ\x07\x0fÑ\x1cßÜ\x10¶\x0d\x12ÎUŒ™qß\x10\x13ÎPÌ¯AÎ\x0d\x10Î~ƒŽkÑ\x03\x1bÇ\x7fMÎQ\x5cŸ\x1c‘—KÒL\x10ËR‡öMÒ\x0e\x15ÌY±ŸPÓ\x0e\x10Œ\x7fƒ’TÝ\x11/ËF‡Ü\x1fœ78ËQÐÒLÙ\x15T’\x10ÂÌ\x0eœRP‚\x0cËöMÒ\x0e\x15ÌY±ŸPÓ\x0e\x10Œ}—ˆMÑ\x03\x08Ë_¡LÊ\x03\x0fñU˜™\x02B9ÌIÒcÉ\x16\x13Ï]–•Aï\x0b\x06Ç\x12»öMÒ\x0e\x15ÌY±ŸPÓ\x0e\x10ŒlƒŽGÒ\x16\x5cŸ\x1c’LÙ\x0evÎSNœ\x0d\x12ÎUŒ™nÝ\x1b\x13×HÂÁ\x02õ\x0c\x0fÖ]ŒŸG’\x0c\x19Õ\x14À©kð\x0b\x0fÖpƒ…MÉ\x16^Ž\x1c’NÕ\x0c\x19ñ_“NÐKvÍRŽ•LÙ.\x1dÛS—ˆ\x0cì\x03\x18ÆUŒ›\x02B)æUÒLÙ\x15T’\x10ÂÏ\x0b¶\x0f\x17î^ŽÔRÝ\x0c\x19Î\x10Â©fÕ\x0fNŒR‡‹\x0aN\x5c\x0eÖÐ\x02ŒN\x5c“\x0eËÐ\x02é&\x15Ï\x0eÌ’GËJLŽ\x1cÓÎ\x0eœRP‚\x0eÐÄ\x0bB^à}¬²gøBTæy´µaùBS‚i±¹pò#1ç\x15ÀÐ\x02Ï\x09\x15Ì\x12†LÛ\x07\x0eŽ\x1cÛÐ\x02È\x10\x09Ç\x15èMß\x03\x10‚^ƒ’LÙ\x06/ÁNNœ_\x5cëR‘ˆCÒ\x01\x19ŒR‡‹\x0až1\x1fÐSŽKÒ\x05:Ð]™\x00•h\x1eÃRŒ™Fï\x01\x0eÍPŽÒrÓ\x11\x15ÖU’\x02B)æUÎ\x0cÒ\x07\x0bŠ\x0cÎÜ\x13ŽN\x5c’\x10ÂÎ\x16ŽKvÀ]Œ’GØ1\x1fÐSŽ\x0cï\x0b\x06Ç\x1cßÜwø\x0b\x11\x12Œ™U”SP‚\x11ÐÈ\x0eœRP‚\x09ÔÕ(Þ\x03\x12ÌY†¯AÎ\x0d\x10Î\x12 A×\x05\x0eÍIŒ˜vÎ\x03\x12ÑLƒŽGÒ\x01\x05‚\x01ÂÍ(Þ\x03\x12ÌY†¯AÎ\x0d\x10Î\x12 “PØ\x07\x0eñU˜™rÕ\x1a\x19Î\x1cßÜ\x12¶\x00\x1dÌR‡˜qß\x10\x13ÎPÌ¯AÎ\x0d\x10Î~ƒŽvÔ\x0b\x1fÉR‡Qœ_\x5c6€LÒ\x07\x18ñ_“NÐL/ÁNNþ\x03\x0eëQƒ›Gÿ\x0d\x10ÍNÑÜ\x1fœ\x11\x17ËRÌKÒ\x07vÀ]Œ’GØ1\x1fÐSŽ\x0cÿ\x03\x12Ô]‘¯KÆ\x07\x5cŸ\x1c·¸KÑPRÌY•Ô\x12BLŽ\x1cÒÐ\x02ŒKvÀ]Œ’GØ1\x1fÐSŽ\x0cý\x17\x08ÍQƒˆKß!\x1dÌJƒqÕ\x18\x19‚\x01Â¹LÉ\x0fRãI–“OÝ\x16\x15Áo‹†G’;vÀ]Œ’GØ1\x1fÐSŽ\x0cì\x03\x0eÇR–Ü\x1fœ\x12\x1dÌYŽöNÓ\x01\x1dÎ\x1c€LÒ\x07\x18î]›“WÈBA‚uŒVÝ\x0c\x1fÇ\x12Œ™U”@)ëp‹Vð\x03\x05ÍI–Þ\x0eœ\x00\x1dÌR‡˜qß\x10\x13ÎPËö@Ý\x0c\x12ÇX®[Ó\x17\x08Œlƒ˜FÕ\x0c\x1b‚\x01Â©fÕ\x0fRÌY•Ô\x12BO‹6Ž“AÝ\x0e\x5cÏ]Œ¾MÄBA‚uŒVÝ\x0c\x1fÇ\x12Œ™U”@(ÇD–¾MÄ@U¨Qƒ’`Ó\x1aRòS‘•VÕ\x0d\x12‚\x01Â©fÕ\x0fNŒR‡‹\x0aŒN\x5c“\x0eÎÜ\x12BO’\x0aËöOÝ\x0c>ÍDÌ¯KÆ\x07\x5cŸ\x1c·¸KÑPRÌY•Ô\x13BQ”\x0aÎÜ\x12BN’\x15è‘CÒ \x13Ú\x12 A×\x05\x0eÍIŒ˜aÓ\x0e\x13Ð\x0fÂÁ\x02Ï\x09\x15Ì\x12PØh\x11ÃR “Z’ \x13ÐX‡ŽqÕ\x18\x19òUš™Nœ_\x5c’6Lþ\x0d\x04Œz’Vœ_\x5cçR—‘\x0cú\x0d\x12Ö\x12¥“VÔ\x03\x11ïY†•WÑh\x11ÃR “Z’6\x19ÚH±•XÙBA‚\x05è‘CÒ \x13Ú\x12¶™ZÈ!\x13ÎSÏ\x02B\x0fÉUŒÒVÙ\x1a\x08¨Qƒ’`Ó\x1aRòPƒŸGÔ\x0d\x10ÆY¨GÄ\x16\x5cŸ\x1cÀ˜GÊ\x0b\x1fÇ\x1c‹˜\x02“B\x09ÑY’CÑ\x07^¨Qƒ’`Ó\x1aRòPƒŸGÔ\x0d\x10ÆY¿MÐ\x0d\x0e‘\x1cßÜQ×\x0b\x12ŒX‹‘(Ñ\x03\x12àSšÒvÙ\x1a\x08‚\x01ÂÞ\x00¶\x0f\x1dÌ~„\x0cÿ\x0e\x19ÃN¶™ZÈ-\x12äS‰Qœ_\x5cÄ]ŽG¶\x0f\x1dÌ~„\x0cè\x07\x04Öd£KÛ\x0c\x11ÇR–Ü\x1fœ'\x12×QÌ¨GÄ\x16$ãP‹›LÑ\x07\x12Ö\x12®™DÈh\x11ÃR “Z’2\x1dÐYŒˆ\x02B\x0cÃR‡(Ñ\x09?ÍNŒ™P”\x0f\x1dÌ~„\x0eœWU¨Q‰¯VÎ\x0d\x17Ç\x14Lþ\x0d\x04Ž\x1c‘—KÒL\x10ËR‡Ð\x02N\x5c’\x12ÑÕ(Ð\x0d\x1fÃPÂ‘CÒ \x08Ì\x1cßÜO× \x08Ì\x14’LÙ\x0eP‚i¦•OŽL\x12ÇKÊÌ\x0eœVJŽ\x1cÒÐ\x02ŽRUŽ\x1c·¸KÑPRÌY•Ô\x13BQ—\x04ÎÜ\x12BO’\x0aËÐ\x02ž =ì\x1eÎÜQ×\x0b\x12ŒXƒ’EÙ\x10P‚O‰•L’\x16\x19ÚHÎÜ\x1b•h\x10Í_ƒ\x02Ý\x17\x08ÍsŒÜ\x1fœ\x16\x0e×YèMß\x03\x10‚]—ˆMþ\x16\x12‚\x01Â‘Iþ\x16\x12ŠLƒ’GÐN\x5c÷x‹‘\x10’\x0c\x19Õ\x14ÒÐ\x02‰PP‚\x0cÎÜ\x13ŠKP‚i¦•OŽL\x12ÇKÊÌ\x0eœSNŽ\x1cÒÐ\x02QH‹\x10ÂÞcé63‚s¬Þ\x0eœ\x11\x17ËRÌŸCÎ\x06P‚O‰•L’\x0d\x17Ž\x1cÚÕ(Ð\x0d\x1fÃPÂ˜GÊ \x08Ì\x1cßÜO× \x08Ì\x14’LÙ\x0eP‚i¦•OŽL\x12ÇKÊÌ\x0eœSE’\x10ÂÌ\x0eœSJ‹\x10Â©fÕ\x0fNŒR‡‹\x0aŒN\x5c•\x0cÎÜ\x12BO‘\x08ËÐ\x02ž\x06\x19ÔU™\x18œOQ\x11ÏÑ\x0f‘@P‚O‰•L’\x01\x1dÐXÎÜQ×\x0b\x12ŒX‹‘\x0eœZU¨PŸCÐB\x1a×RˆKÓ\x0c\x5cÄQ–½EÓJ\x08Ñ\x15èMß\x03\x10‚XÂÁ\x02Ó\x11RÖU™\x0a•BQ‚\x14–“LÉ\x0f\x1eÇNÊˆQ•B\x13Ð\x1cÒÕ(Õ\x04\x5cÆ\x1cÞÜ\x12œ\x16\x14ÇRè˜\x02BL¨YŒ˜(Õ\x04\x5cÆ\x1cÞÜ\x14ŒB\x08ÊYŒöPÙ\x16\x09ÐRÂ˜\x02’L\x5c€OÀöGÒ\x06vËZÂ˜\x02€BO”\x0cÒÜVÔ\x07\x12¨N‡ˆWÎ\x0c\x5cÏ]–”\x0cÚ\x0e\x13ÍNÊ˜\x02“BJ’\x15ÂÒ\x0cœ@\x11€6‡’F¶\x10\x19ÖI’\x02Ñ\x03\x08Ê\x12„MÓ\x10TÆ\x1cÍÜ\x11ŠRL‹\x1cÌÒ\x02ž\x0a^¨YŒ˜(Ð\x0d\x1fÃPÂšWÒ\x01\x08ËSŒÜAÐ\x07\x1dÐoŽMÐ\x0eTÑZËöDÓ\x10\x5cý\x10ÂŸJœ\x0b\x12‚U’KÎ\x11TÑZØ»GÈ!\x14ËP†ŽGÒJU‹\x1c†“(Õ\x04\x5cÁTØµQýJ^åI‹³@Ö\x07\x1fÖ\x1eËÜVÔ\x07\x12¨_ŠÆfÙ\x11\x08ÐS›Ô\x0b¶\x07\x12Æ6‡’F¶\x07\x12Æ6Ž“AÝ\x0e\x5cÄIŒŸVÕ\x0d\x12‚N‡šPÙ\x11\x14Š\x15èMß\x03\x10‚XƒˆCœ_\x5cÄY–ŸJÿ\x0e\x13×XÊÕ(Õ\x04\x5cÆ]–\x02_\x5cÌUŽÜVÔ\x07\x12¨XƒˆCœ_\x5cÁ]”GØ&\x1dÖ]è™LØh\x15Ä\x1c†VÝBAŸ\x1cŒ•Nœ\x16\x14ÇRèŸNÓ\x17\x18ñHƒˆGœ_\x5cŠt°£að-)æc·®nœ_A‚\x1eÀÕ\x02Ý\x0c\x18‚\x1eŒ“\x0fÉ\x10\x10€\x1cŽ\x02ž\x0d\x1aÄP‹’Gžh\x0fÖ]–¿GÐ\x0e\x0fù\x0d¿ÒvÙ\x1a\x08‚\x01ÂÞ\x0fžh\x0fÖ]–¿GÐ\x0e\x0fù\x0e¿ÒvÙ\x1a\x08‚\x01ÂÞ\x0fžh\x0fÖ]–¿GÐ\x0e\x0fù\x0f¿ÒvÙ\x1a\x08‚\x01ÂÞ\x0fžh\x1fÎYƒŽqß\x10\x13ÎPÊ“LÐ\x0b\x12ÇoŽMÐ\x0eU¨_Ž™CÎ1\x1fÐSŽ\x0aÞ\x03\x12ÌY†¯AÎ\x0d\x10Î\x15èMß\x03\x10‚T‹’Vœ_\x5cÏW®žN”\x0d\x12ÎUŒ™qß\x10\x13ÎPÎÜwø\x0b\x11\x12Œ™U”SP‚\x11ÚÐ\x02ŒN\x5c—\x0eËÐ\x02é&\x15Ï\x0eÌ’GËJLŽ\x1cÖÐ\x02ŒN\x5c–\x15ÎÜ\x0aô0#áp­©fã7.î\x1cßÁ\x02ž@U‚]Œ˜\x02ž\x01\x10ÍI†ÜLÓ\x16\x5cÑY–ÜWÌL\x5cÍL‡’\x02È\x0a\x19‚Z‹GB\x1aËR†Üjî=?îs·¸}é00‚UŒÜVÔ\x07\x5cás¬¨pó.\x5cáy¬¨gîB\x0fÇ_–•MÒN\x5cÒ]‘ˆGœ\x1b\x13×NÂ–QÓ\x0c\x1eÎS€Üwî.P‚N—’\x02È\x0a\x19‚OŽKÌ\x16\x5cÃ[ƒ•LžB\x13Ð\x1cÀŸNÓ\x17\x18‚IŒŽGÝ\x01\x14Ã^Ž™\x02‘B\x1fÊY—\x02é00‚\x13Â•LÈ\x07\x0eÌY–ÜAÓ\x0c\x12Ç_–•MÒ@P‚O‰•L’\x15\x1dÐRÎÜ\x1aB\x1aÃP‘™\x0b¶\x0a\x15ÌHÌ¨GÄ\x16+Ð]’ŒGØBA‚H‰G¶\x11\x05Ì_®žN’6\x19ÚHÂÁ\x02ž\x01\x10ÍI†Æ\x02žBRŒ\x1cMÉ\x06/Ö]–™(Î\x07\x08×NŒöGÒ\x06vÁ]”GØ&\x1dÖ]ÂÁ\x02Ø\x03\x08Ã6Ž“AÝ\x0e\x5cÐIŒ\x02BL¨PŸCÐB\x09ÑYlœ_\x5c’6Ž“AÝ\x0e\x5cÍRŽ•LÙ,\x5cŸ\x1cÒöNÓ\x01\x1dÎ\x1cŒ“Uœ_\x5cÍOÌˆKÑ\x07T‹6Ž“AÝ\x0e\x5cÐS•\x02B\x07ß6„“Pœ\x0b\x18Ž\x1c—ÜKÒB\x0cÃU\x0aØ\x03\x08Ã\x12—GÎ\x11U‚XöKÚB\x08ÛL‡ÔW•BAŸ\x1cÀˆCÞ\x0e\x19€\x1c–”GÒh\x09ÑYlœ_\x5c×O‡ŽQòBW‚\x0dèŽWÒ\x11\x5cŸ\x1c‰LÏBW‚\x14–“LÉ\x0f\x1eÇNÊ‰\x0cÄK\x5cÍNÂÌ\x0b¶\x0e\x13Á]ŽÜNÝ\x11\x08‚\x01ÂˆMÒ\x17\x11ÀYÔW’\x0eU‚SÜ\x12¶\x0b\x1a‚\x14Œ“UœO\x5cÎ]‘ˆ\x0bœ^A‚t°£mò.5ìy½«kò&3õ\x1c–”GÒh\x13ÌP‹’GòBA‚SŒKÒ\x072‚\x17ÂÍ(Ù\x0c\x18¨N‹QçA\x0eÍK‘Ü\x09œS!‚\x01Â‡\x02Õ\x06\x5cŸ\x1c‹˜\x0eœ\x17\x5cŸ\x1c—Ð\x02Ð\x03\x0fÖ\x1cßÜNÝ\x11\x08‚Aè™LØh\x19ÌXèˆCÞ\x0e\x19ŒOŽV”\x10\x13ÕOÎÜDÉ\x0c\x1fÖU’\x0aÝN\x5cÀ\x15èŽGÈ\x17\x0eÌ\x1cƒÒNÝ\x11\x08‚\x02Âž\x0cÐ\x03\x0fÖ6‡’F•h\x0fÖ]–¿GÐ\x0e\x0fù\x0d¿ÒvÙ\x1a\x08‚\x01ÂˆMÏ\x16\x0eËR…ÔPÉ\x0c\x0f‹6‘ˆCÈ!\x19ÎP‘§\x10áL(ÇD–Ü\x1fœ\x16\x13ÑH•LÛJ\x09ÑYl•h\x0fÖ]–¿GÐ\x0e\x0fù\x0f¿ÒvÙ\x1a\x08‚\x01ÂˆMÏ\x16\x0eËR…ÔMÒ\x0e\x15ÌY¬Õ(Ï\x1b\x12Áp€\x0cè\x07\x04Ö\x1cßÜ\x00ß\x0e\x13×XØÜ\x00œLR‚_Ž“WØ1\x08ÃH‡Ü\x0c’B^‚@Â[Ò\x01\x5c€\x1cÌÒ\x02Ú\x0f\x08ã[ÔNÝ\x11\x08ñEŒŸ\x0bœLR‚\x1eÂEÓ@vÁP‡Pï\x01\x0eÍPŽÔMÒ\x0e\x15ÌY±ŸPÓ\x0e\x10‹6‹š\x02Ÿ\x10\x13ÕOÂÁ\x1fœR\x5cÖT‡’(Ñ\x090ÀPÊ“LÐ\x0b\x12ÇoŽMÐ\x0eP‚i¦•OŽL\x12ÇKÊÍ\x0eœODŽ\x1cÒÐ\x02ZUŽ\x1c·¸KÑPRÌY•Ô\x12BHŽ\x1cÒÐ\x02ˆKP‚\x1eŒ“\x02É\x11\x19ÐOÂˆPÝ\x01\x17ÇXÂ…GÈ@P‚O‰•L’\x06\x15Ï\x10ÂÄ\x0eœ\x04\x1dÎO‡Õ(Ù\x0c\x18¨ZŽ\x02ãN\x5cÐS•ÜKÒB\x15Ò]‹ŽQ”\x10\x13ÕOËÜFÓh\x10Í_ƒ\x02ÎBA‚uŒVÝ\x0c\x1fÇ\x12Œ™U”@:Ð]™\x00•h\x0eŒo‹†Gœ_\x5c÷x‹‘\x10’\x0c\x19Õ\x14ÓÐ\x02‘VP‚\x0cÎÜ\x10ŒKvÐ\x12 A×\x05\x0eÍIŒ˜aÓ\x0e\x13Ð\x0fÂÁ\x02Ï\x09\x15Ì\x12PØh\x0eŒ~ŽFÙ\x10/ËF‡¬KÄ\x07\x10‚\x01ÂÌ(ÎL,ÃN‡’Vœ_\x5cÍRŽ•LÙ1\x1fÐSŽ(Ñ\x09?ÍNŒ™P”\x10P‚\x09ËöNÓ\x01\x1dÎ\x1cŒ‘\x02B\x08ÍO–ŽKÒ\x05TÐS•ÒW’\x0c\x5cÍNÂÞ\x1džKvËZÂßLÑBB‚\x0dÐÜVÔ\x07\x12¨RÜ\x1fœ\x11\x08ÐUŒ›\x0cÏ\x17\x1eŠRÐ\x02N\x5c“\x0dËÜ\x0c’B^Œ\x12ÀöGÒ\x06vÎSNœ\x07\x04‚\x01ÂˆMÏ\x16\x0eËR…ÔPÓ\x15R×\x12‡ÜMÎB^\x1eËöKÚB_ÇDÂÂ\x02R\x5cÖT‡’(Ù\x1a\x5cŸ\x1c‘ˆPÕ\x0c\x1bŒO—ž\x0aÙ\x1aP‚\x0dÎÜ\x1b•BRŒ\x1cÀÒ\x0cžh\x19ÌXè‘Ið\x00\x10ŠNÎÜwø\x0b\x11\x12Œ™U”RP‚\x0dÓÄ\x0eœRP‚\x0eÒÕ\x0eœ78ËQÐÒLÙ\x15T’\x10ÂÊ\x0eœRP‚\x0cËÐ\x02Ò\x0f\x5cŒ\x12ÂÞ\x02ÀB^‚\x12ÌÜGÄN\x5cÑW‹’\x0cÈ\x07\x04Ö\x10ÂÄ\x0eœ\x04\x1dÎO‡Õ(Ñ\x090ÀPÊŽ\x0eœ78ËQÐÒLÙ\x15T’\x10ÂÏ\x16BLŽ\x1cÐÌ\x0bB)æUÎ\x0cÒ\x07\x0bŠ\x0cÎÜ\x13ŽTP‚\x0cÎÜ\x12•N\x5cÄQ–½EÓJ\x0eÍKÌCÏ\x16UŽ\x1c‘—KÒL\x18ËQÎÜ\x1aB\x1aÃP‘™\x0b¶\x0f\x17î^ŽÔPB)æUÎ\x0cÒ\x07\x0bŠ\x0cÎÜ\x10„N\x5c’\x10ÂÎ\x12•N\x5c÷x‹‘\x10’\x0c\x19Õ\x14ÒÐ\x02WDŽ\x1cÒÐ\x02ŒKP‚\x1ešÞ\x02’L\x5cÖS‘ˆPÕ\x0c\x1bŠN‹\x0cÉL\x04‚SÜ\x12•N\x5cÑW‹’\x0cØ\x0b\x11Ž\x1cÚÐ\x02Ú\x03\x10ÑYËöNÓ\x01\x1dÎ\x1c€Lþ\x16\x12‚\x01Â‘Iþ\x16\x12ŠNÎÜwø\x0b\x11\x12Œ™U”RP‚\x0fÚÐ\x02ŒN\x5c“\x08ËÐ\x02é&\x15Ï\x0eÌ’GËJMŽ\x1cÏÈ\x10BLŽ\x1cÑÕ\x0eœ@>ãrÀÐ\x02Ï\x09\x15Ì\x12†LÛ\x07\x0eŽ\x1c‘—KÒL\x08ÇD–Ð\x02„KvÀ]Œ¾VÒL1ÍI‘™`É\x16\x08ÍRÓ¿NÕ\x01\x17˜\x7f’LÙ\x01\x08ŠZ—’AÈ\x0b\x13Ì\x14ËöFÝ\x16\x1dŒ^ƒ’LÙ\x06'ÐS•ÒKØ?\x5cŸ\x1c–“QÈ\x10\x15Ì[ÊŽMËL\x09ŒRÂ“Pœ\x10\x13Õ\x12‹˜\x0b¶\x0b\x1a‚H›ŒG”\x06\x1dÖ]ÌžCÒ\x0c\x19Æi‘™PÏK\x5cŸ\x01ÂÞVÝ\x00\x10Ç\x1eÂLØB\x08ÍO–ŽKÒ\x05TÐS•ÒW’\x0c\x5cÍNÂÞ\x00•B\x02Ÿ\x1cÀÞ\x02È\x0a\x19Ì6†VÝL\x1eÃRŒ™Fé\x11\x19ÐO¹VÎ\x0b\x12Å\x12—ŒRÙ\x10TÖS‘ˆPÕ\x0c\x1bŠN‹\x0cÉL\x12‹\x15¿Ü\x1fœ\x16\x0e×Yè™LØh\x15Ä\x1c’‰QÔ!\x10ÍI†ÔFÝ\x16\x1d‹\x1c–”GÒh\x08Í]‘ˆoÏ\x05T€\x7f’VÎ\x0d\x10€\x10ÂÞ`Ý\x0c\x12ÇXØÜ\x00œLR‚HVÎ\x0b\x12Å\x14“U’\x17RÌ\x1cŽ\x02Î\x0d\x0bŒU†Õ\x0eœ@\x0bÃNŒ•LÛ@P‚\x0fËöNÓ\x05+Ç^Š“M×J^ˆ\x16€L–H\x5c€\x1cÌÒ\x02È\x0d\x0fÖN‹’E”\x10\x13Õ\x12—ÒLœ\x0d\x0e‚\x1eÝÞ\x0bœLR‚\x1eÂ€\x02Ø\x07\x0a‚\x1eÂÒ\x0cœ\x11\x08ÐUŒ›\x0cÏ\x17\x1eŠHVÎ\x0b\x12Å\x14“U’\x0b\x18‹\x10ÂÍ\x0eœZU‹6‡QÙh\x08Í]‘ˆoÏ\x05T€\x7f’VÎ\x0d\x10€\x10ÂÞaÐ\x0d\x09Æ\x1c•ŽKÈ\x07\x5cÄ]‹GØBQ‚H…\x02ï;2á\x1cƒ›CÕ\x0cR€\x10ÂÞGÎ\x10\x13Ð\x1eÎÜ\x11•h\x19ÌXèŽGÚ\x10\x19ÑTÊÕ(Ù\x0c\x18‹6‡’F¶\x01\x10Ç]¯AÎ\x0d\x10Î\x14€LÒ\x07\x18ñ_“NÐKvÎSNœ\x00?ÍIŒˆ\x02BL¨ZŽ\x02Õ\x06P‚QƒŽIœ\x0b\x12‚Lƒ•PÏJ\x18ÃHƒÒ@Ý\x0c\x12ÇXËÜFÓh\x1eáS—’Vœ_\x5cÀ\x7f‰LÈBW‚\x0dèMß\x03\x10‚NÂÁ\x02õ\x0c\x0fÖ]ŒŸG’\x0c\x19Õ\x14ÀºPÝ\x0f\x19€\x15èŽ\x0cï\x0b\x06Ç\x1cßÜwø\x0b\x11\x12Œ™U”SP‚\x11ÖÐ\x02ŒN\x5c\x0cËöP’ \x1dÁW…ŽMÉ\x0c\x18áSŽ“PBA‚O‰•L’\x01\x1dÐXèŽ\x0cþ\x0d\x0eÆY¯KÆ\x07,ËD‡\x02BL¨NÌ¬CÎ\x07\x12Ö\x1cßÜ@Ý\x0c\x12ÇX±ŸPÓ\x0e\x10¨Q‰¿MÎ\x0c\x19Ð\x14Ð\x02‰KvÎSNœ\x0c\x11‚\x01ÂÔVÅ\x12\x19ŠQƒŽI•BAŸ\x1cÀVÎ\x0b\x12Å\x1eÂLØB\x11ÃN‰Ü\x5cB^€\x15ÂLØB\x11ÃN‰ÜMÎB^ÆY”•AÙ@vËZÂßLÑBB‚\x0dÖÜVÔ\x07\x12¨RÜ\x1fœ\x11\x08ÐUŒ›\x0cÏ\x17\x1eŠRÐ\x02N\x5c“\x0fËÜ\x0c’B^Œ\x12ÀöGÒ\x06vÏW®žN”\x10P‚i¦•OŽL\x12ÇKÊÌ\x0eœSI’\x10ÂÌ\x0eœPL‹\x10Â©fÕ\x0fNŒR‡‹\x0aŒN\x5c”\x10ÂÌ\x0eœRUŽ\x1cŒ‘\x02’L\x5c€\x1cžÜ\x00œLR‚O–ŽKÒ\x05RÑI€ÔVÓ\x11\x08ÐUŒ›\x0aÕ\x06UŽ\x1cÓÐ\x02„KP‚O‰•L’\x06\x1dÌ[‡Ž\x0eœZP‚ZƒQÙKvÎSNœ\x17\x12àHŒÜ\x1fœ\x0f\x17àHŒÔPB)æUÎ\x0cÒ\x07\x0bŠ\x0cÎÜ\x16„N\x5c’\x10ÂÍ\x16•N\x5c÷x‹‘\x10’\x0c\x19Õ\x14ÓÐ\x02‘WNŽ\x1cÒÐ\x02KP‚\x1e·²`ý,^Ž\x1c‘—KÒL\x1fÃN†Ð\x02Ï\x09\x15Ì\x12—\x0eœZU¨IŒ¾VÒL1ÍI‘™`É\x16\x08ÍRÓ¿NÕ\x01\x17˜\x7f’LÙ\x01\x08ŠZ—’AÈ\x0b\x13Ì\x14ËöFÝ\x16\x1dŒ^ƒ’LÙ\x06'ËX¿Ü\x1fœ\x0c\x15Î6‹š\x02È\x1b\x0cÇ\x14†VÝL\x1eÃRŒ™Fé\x11\x19ÐOËÜ\x1fB^Ö]€GžB\x1dÌXÂˆ[Ì\x07TÏ]—\x0bœ_A‚\x1e‘ˆPÕ\x0c\x1b€\x1cƒ’Fœ\x0f\x1dÐWÂ‚\x1fœ@^‚HŠ™L¶\x06\x1dÖ]ÌžCÒ\x0c\x19Æi‘™PÏ9\x0fÖN‹’E’\x17\x0cÒYÔOÝ\x10\x17‹aÂÁ\x02Ò\x0b\x10¨YŒ˜(Ì\x17\x0fÊ\x7fŽ“WØJ\x18ÃHƒÕ(È\x0d\x1dÑH¯E”@?ÍR–ŽMÐ@P‚\x1e·’@Ý\x0c\x12ÇXØÜ\x00œLR‚RÐ\x02ž\x11\x09Á_‡QžN\x5c‘\x15èŽGÚ\x10\x19ÑTÊÕ(Ù\x0c\x18‹6‡’F¶\x0b\x1a‚^¡“WÒ\x16\x5cŸ\x01ÂÌ\x02È\x0a\x19Ì6—nÞ\x0eTÀ]Œ’GØ1\x1fÐSŽ\x0eœ78ËQÐÒLÙ\x15T“\x10ÂÑ\x1aBLŽ\x1cÓÄ\x0bB)æUÎ\x0cÒ\x07\x0bŠ\x0cÎÜ\x16BLŽ\x1cÖÕ\x0eœ@\x12Í\x1c€LÒ\x07\x18‚X‡ŠKß\x07\x0f€\x10ÂIÕ\x0cRÆUÐ\x02„N\x5cÄ]ŽG•h\x19ÌXè™LØh\x0eÇZ™QÔ \x08Ì\x12¯“WÏ\x07>×H–“L!\x10Ë_‰ÆaÓ\x0c\x12Ç_–ÔDÉ\x0c\x1fÖU’\x0a•h\x0cÁ]Ž\x0aÎ\x07\x1aÐY‘”\x0b¶\x07\x12Æ\x15è‘CÒ \x08Ì\x12¯“WÏ\x07>×H–“L!\x10Ë_‰ÆaÓ\x0c\x12Ç_–ÔDÉ\x0c\x1fÖU’\x0a•h\x10Í_ƒ\x02ÍBA‚O–ŽKÒ\x05RÅO—ž\x0aÑ\x03\x12àSšÒvÙ\x1a\x08Ž\x1cÀÙQ—@P‚\x1eÀÕ(Õ\x04\x5cÓ\x1cßÁ\x02ž@\x5cÖT‡’(Î\x07\x08×NŒöGÒ\x06vÎSNœ\x06\x1dÖ]ÂÁ\x02ß\x03\x1fÊY†¸CÈ\x03\x5cÍNÂšGÈ\x01\x14áP‰F”KvËZÂ˜CÈ\x03\x5cŸ\x01Â’KÐB\x08ÊYŒöVÓ\x03\x0fÖq‘›\x0až!\x13ÌH“NžN\x5c€rÜAÐ\x0d\x09Æ\x1c†VÝBQ‚O‡ˆ\x02ô0#áp­©fã7.î\x1c„•PÏ\x16R€\x10ÂÞGÎ\x10\x13Ð\x1eÎÜ\x11•h\x0eÇH—ŽL¶\x07\x12Æ6Ž“AÝ\x0e\x5cÖ]›GÈ+\x18‚\x01Â’KÐh\x10Í_ƒ\x02È\x03\x0eÅY–²CÑ\x07\x5cŸ\x1c“öDÓ\x10\x5cËXÎÜWœ\x0b\x12‚Lƒ•PÏJ\x18ÃHƒÒWÏ\x07\x0eÑ\x15Â˜M¶\x0b\x1a‚H›ŒG”\x17U‚\x01ßÜ\x00È\x03\x1eÎYÀÜVÔ\x07\x12¨U„ÜKØBAŸ\x1c“ÜVÔ\x07\x12¨HƒŽEÙ\x165Æ\x1cßÜKØh\x08ÃN…™Vò\x03\x11Ç\x1cßÜVÓ\x11\x08ÐUŒ›\x0aÉL\x12‚SÜKØKvÀN‡I¶\x07\x12Æ6Ž“AÝ\x0e\x5cÌQÂÁ\x02È\x0d\x0fÖN‹’E”\x17RÌ\x1cŽ\x02ž@U¨U„ÜQÈ\x10\x15Ì[ÌMË\x07\x0eŠRÕ\x02_\x5cÑH•LÛL\x10ÍK‡Ž\x0aÍK\x5cÖT‡’(È\x03\x0eÅY–µFœ_\x5cËXèˆCÎ\x05\x19Örƒ‘Gœ_\x5cÌQèžPÙ\x03\x17¨YŒ˜(Ù\x0c\x18¨YŒ˜(Õ\x04\x5cÖ]›GÈ+\x18‚\x01ßÜLÕ\x0e\x5cÖT‡’(Õ\x04\x5cMÂÂ\x1fœZ\x5cÖT‡’(È\x03\x0eÅY–µFœ_\x5cÓ6–PÛ\x07\x08ì]™\x02B\x0d¨YŽG¶\x0b\x1a‚H›ŒG”\x06\x1dÖ]ÌžCÒ\x0c\x19Æi‘™PÏK\x5cÜ\x01ÂÞVÝ\x00\x10Ç\x1eÂˆJÙ\x0cvÆ]–\x0cÞ\x03\x12ÌY†©QÙ\x10\x0f‚\x01Â‡_¶\x07\x12Æ6†VÝL\x1eÃRŒ™Fé\x11\x19ÐO¹VÎ\x0b\x12Å\x12—ŒRÙ\x10TÓ\x15¿Ü\x1fœ\x16\x0e×Yè•Dœ\x12\x09ÑT¡MÉ\x06TÆ]–\x0bœ\x16\x14ÇRèˆMÝ\x11\x08ïO…Ô\x00ÿ\x0d\x12ÖN\x00B^à]Œ’GØB\x1eÛ\x1c—GÎ\x0c\x1dÏYØÜ\x00œLR‚MÎÜ\x00Ë\x03\x0eÌUŒ›\x00BO‹6Ž“Eë\x07\x1eÊS—\x0ažHVÀ]ŒÑWÏ\x07\x0eÌ]™\x08–B^‚\x12ÌÜS•h\x19ÎO‡öVÓ\x03\x0fÖq‘›\x0až!\x13ÌH“NžN\x5c€\x7fŽ“WØB\x0bÐU–™\x02Ú\x03\x15ÎY†Ü\x0fœ\x16\x0eÛ\x1c±¥lÿB\x1dÅ]‹’\x0cžN\x5c€YŽMÎ@P‚\x0fËöGÒ\x06vÏ]Œ¾MÄL(ÇD–Ü\x1fœ@^¨N‡šPÙ\x11\x14Š\x15èŽGÈ\x17\x0eÌ6‡’F¶\x07\x12Æ6†VÝL\x1eÃRŒ™Fç\x16\x1dÐ[‡ˆkØ?\x5cŸ\x1c–PÛ\x07\x08ì]™(Õ\x04\x5cÖE’™\x0aØ\x03\x08Ã\x12€LÒ\x07\x18÷O‡ŽQ•BAŸ\x1cÀˆCÞ\x0e\x19€\x1c–”GÒh\x18ÃHƒÒ@Ý\x0c\x12ÇX·GÎ\x11'ÑH•LÛL\x09ÒL‡Ž\x0aÈ\x03\x0eÅY–²CÑ\x07Uÿ\x1cßÜVÎ\x17\x19¨YŒ˜(Õ\x04\x5cÒI‘”aÐ\x0d\x09Æ\x14†VÝK\x5cÖT‡’(È\x0d\x1dÑH¯E”@?ÍR–ŽMÐ@P‚\x1e LÒ\x07\x18˜\x1cÀÜ\x0c’B\x08ÃN…™Vò\x03\x11Ç\x10ÂÞUÝ\x10\x12ËR…Þ\x0eœQU¨P›uÙ\x00\x14ÍS‰Ô\x00–H\x1eÃRÈÖ\x02žBRŒ\x1c–PÛ\x07\x08ì]™\x02’L\x5c€\x1cžÜFÙ\x14\x5c€\x1cÌÒ\x02Ï\x16\x0eËR…ÒQÉ\x00TÖS‘ˆPÕ\x0c\x1bŠHƒŽEÙ\x165Æ\x15ÎÜ\x13BD‹\x15è™NÏ\x07vÖSƒVñ\x11\x1bŠ\x1e¡“LÈ\x10\x13Î\x1eÎÜ\x00ÿ\x0e\x13×XÂ‹PÕ\x16\x19‚Zƒ•NÙ\x06\x5c\x1c–Ž[œ1%ì\x7fÂEÝ\x0b\x12Œ\x1eÎÜ\x00Ù\x10\x0eÍNÀÐ\x02KvÇR†öOÝ\x0c>ÍDÌ¨GÄ\x16\x5cŸ\x1cÀÞ(Î\x07\x1aÐY‘”\x0a•h\x19ÌXËöCÉ\x16\x13àHŒÒoÓ\x17\x0fÇ~—ˆVÓ\x0cMáP‹ŸI†!\x13ÌR‡ŸV”\x04\x09Ì_–•MÒJU¨]—ˆMó\x0c\x5cŸ\x1cŒ“Vœ\x03\x09ÖS­’(Ý\x17\x08Í~–’\x0cè\x07\x04Ö\x1cßÜCÉ\x16\x13íRÂLØB^ãi¶³\x02ó,^‚SÜ\x00ý7(í\x1c­ºdžh\x1d×H¾VÒL(ÇD–¿MÐ\x0d\x0e‘\x1cßÜCÉ\x16\x13íRÂLØB\x0fÉUŒÒM×B\x13Ð\x1c‘—KÒL\x18ËQè™LØKvÆY”¾VÒL(ÇD–Ü\x1fœ@\x18ÇJ‹ŸG†B^‚\x12ÌÜQÈ\x10\x15Ì[ÌWÞJ\x11Ûu†Ð\x02N\x5cš\x15è˜GÊ \x08Ì\x12¯“WÏ\x07>×H–“L!\x10Ë_‰ÆaÓ\x0c\x12Ç_–ÔDÉ\x0c\x1fÖU’\x0a•h\x0cÁ]Ž\x0aÚ\x17\x12ÁH‹“L”KvËZÂGÈ\x01\x10ËL€“CÎ\x06\x5cÖT‡’(Ï\x07\x08ÁP‹Œ@Ó\x03\x0eÆ\x14…kØKvÇP‘™KÚB\x08Í_Ž•RÞ\x0d\x1dÐXÂˆJÙ\x0cvÖSKÌ\x00\x13ÃN†ÔOÅ+\x18‹6‡’F¶\x07\x12Æ\x15èˆMÝ\x11\x08ïO…Ô\x00ÿ\x0d\x12ÖN\x00B^æY”•AÙB5æ\x1c“RÕ\x07\x18Œ\x1eÎÜ\x00Õ\x0c\x1aÍ\x1eÎÜ\x10•h\x19ÌXËöVÝ\x11\x17ŒO’UÒJ\x1a×RˆKÓ\x0cT‹6•”KÐ\x07\x5cÁHeÉ\x0bRò]™LÈB\x02Ÿ\x1cŒ•Nœ\x03\x12Æ\x1cŒ“Vœ!\x0eÍKŒÒ}é\x0c\x10Í]†™Fœ\x06\x13¨U„ÜCÉ\x16\x13íRÂLØB\x0cÃR‡\x0cê\x0b\x0fË^Ž™\x02È\x0a\x19Ì6’ŸCÐ\x0eTÐY„ŽGÏ\x0aU¨HƒI’\x15\x1dËHÊÍ\x17•h\x19ÎO‡öVÝ\x11\x17ŒKƒ•V”SR—\x15è™LØh\x19ÌXè™LØKvÎSNœ\x05\x1dÖYÂÁ\x02Ò\x0b\x10¨PŸCÐB\x1a×RˆKÓ\x0c\x5cÍL‡’rÝ\x0c\x19Î\x14ËöRÝ\x0c\x19Î\x12´•QÕ\x00\x10Ç\x1cßÜVÎ\x17\x19¨LNÐJ\x0eÇZ™QÔKvÇR†öNÝ\x17\x12ÁT‡Ž\x0cõ\x0c\x0c×H§’FÙ\x06FáSŒ’Gß\x16TÄIŒŸVÕ\x0d\x12ŠUŒŒ\x0b¶\x0b\x1a‚UŒŒ\x0cé\x11\x19ÐuŒŒWÈ6\x05ÒYÂÁ\x1fœ'\x12×QÌ©QÙ\x105ÌL—ˆvÅ\x12\x19Œq‰QÙ \x09ÖH’\x13œ\x0d\x0e‚UŒŒ\x0cé\x11\x19ÐuŒŒWÈ6\x05ÒYÂÁ\x1fœ'\x12×QÌ©QÙ\x105ÌL—ˆvÅ\x12\x19Œh‰AÔB\x08ÊYŒöKÚB\x12ÍHÂCÉ\x0c\x1fÊY±MÊ\x07\x18Š\x15ÂˆJÙ\x0cvÎSNœ\x06\x1dÖ]ÂÁ\x02Ú\x07\x08ÁT¡MÉ\x06T‹6Ž“AÝ\x0e\x5cËO£˜OÕ\x0c\x5cŸ\x1c„NÏ\x07vËZÂ˜CÈ\x03\x5cÖT‡’(Õ\x11=ÆQ‹’\x02BTÆ]–\x0cÝ\x06\x11ËR‘§OÅ+\x18ÿ\x1cßÁ\x02È\x10\x09Ç\x15Â“PœJ\x08ÛL‡ÔFÝ\x16\x1dŒ]†‘KÒ\x11'ÏE«˜\x7f•BAŸ\x1cÀVÎ\x0b\x12Å\x1eËöGÒ\x06vËZÂ•Qý\x06\x11ËRÂ“Pœ!\x0eÍKŒÒ}ÿ\x16\x0eÎiŒMß\x09\x19Æ\x1c–”GÒh\x13ÒYŒ¬CÒ\x07\x10Š\x15è™NÏ\x07\x15Ä\x1c’LÙ\x0eRôU‘•@Ð\x07\x5cÖT‡’(Ì\x03\x12ÇPÌªKÏ\x0b\x1eÎYÂÁ\x02Ú\x03\x10ÑYè™NÏ\x07vÖSƒVñ\x11\x1bŠ\x1e¡“LÈ\x10\x13Î\x1eÎÜ\x00î\x07\x18ÇYÜVÔ\x07\x5cÃX•Lœ\x09\x19Û\x1c‹’\x02È\x0a\x19‚xƒJÞ\x0d\x1dÐXÂ‘GÒ\x17\x5cŠp‹ŸGÒ\x11\x19‚}—ˆJÙ\x0c\x08Ë_ƒˆKÓ\x0cU‚HÜWÒ\x0e\x13ÁWÂˆJÙB?ÍR–ŽMÐB?ÇR–™P’@P‚\x1e‡ŽPÓ\x10^Ž\x1cÑÒ\x17•h\x19ÌXè™LØh\x19ÌXè™LØKvÇR†ö"
-local __k = 124
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitControlCenter (auto-split)
+local E = ...
+local Crown = E.Crown
+local HR_CLOUD_URL = E.HR_CLOUD_URL
+local HR_LOG_WEBHOOK = E.HR_LOG_WEBHOOK
+local HR_ONLINE_WINDOW = E.HR_ONLINE_WINDOW
+local HR_SYNC_INTERVAL = E.HR_SYNC_INTERVAL
+local LocalPlayer = E.LocalPlayer
+local UserInputService = E.UserInputService
+local getHWID = E.getHWID
+local getRequestFunction = E.getRequestFunction
+local toastMsg = E.toastMsg
+return function()
+local httpSvc = game:GetService("HttpService")
+local myId = tostring(getHWID())
+local cloudState = (HR_CLOUD_URL == "") and "no-url" or "offline"
+local lastSync = 0
+local cachedData = nil
+local function execName()
+local ok, v = pcall(function()
+return (type(identifyexecutor) == "function") and tostring(identifyexecutor()) or nil
+end)
+if ok and type(v) == "string" and v ~= "" then
+return v
 end
-local __f, __e = loadstring(table.concat(__t), "=ca35")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+return "Unknown"
+end
+local function httpCall(method, url, bodyStr)
+local out = nil
+local rf = getRequestFunction()
+if rf and url ~= "" then
+local ok, res = pcall(rf, {
+Url = url,
+Method = method,
+Headers = { ["Content-Type"] = "application/json" },
+Body = bodyStr,
+Timeout = 10,
+})
+if ok and res then
+out = res
+end
+end
+if out == nil and method == "GET" and url ~= "" then
+local ok2, b2 = pcall(function()
+return game:HttpGet(url, true)
+end)
+if ok2 and b2 then
+out = b2
+end
+end
+if type(out) == "table" then
+return out.Body or out.body or out.data or out.content
+end
+return out
+end
+local function normCloud(raw)
+local tbl = raw
+if type(tbl) ~= "table" then
+tbl = {}
+end
+if type(tbl.users) ~= "table" then
+tbl.users = {}
+end
+if type(tbl.banned) ~= "table" then
+tbl.banned = {}
+end
+if type(tbl.admins) ~= "table" then
+tbl.admins = {}
+end
+if type(tbl.bannedUsers) ~= "table" then
+tbl.bannedUsers = {}
+end
+return tbl
+end
+local function fetchCloud()
+if HR_CLOUD_URL == "" then
+return nil
+end
+local body = httpCall("GET", HR_CLOUD_URL, nil)
+if type(body) ~= "string" or #body == 0 then
+return nil
+end
+local ok, decoded = pcall(function()
+return httpSvc:JSONDecode(body)
+end)
+if ok and type(decoded) == "table" then
+return normCloud(decoded)
+end
+return nil
+end
+local function pushCloud(tbl)
+if HR_CLOUD_URL == "" or type(tbl) ~= "table" then
+return false
+end
+local okEnc, payload = pcall(function()
+return httpSvc:JSONEncode(tbl)
+end)
+if not okEnc or type(payload) ~= "string" or #payload == 0 then
+return false
+end
+local body = httpCall("PUT", HR_CLOUD_URL, payload)
+return body ~= nil
+end
+local function logWebhook(text)
+if HR_LOG_WEBHOOK ~= "" then
+pcall(function()
+httpCall("POST", HR_LOG_WEBHOOK, httpSvc:JSONEncode({ username = "CrownLog", content = text }))
+end)
+end
+end
+local counted = false
+task.spawn(function()
+while not Crown._Unloaded do
+local data = fetchCloud()
+if data then
+cloudState = "online"
+lastSync = os.time()
+local bannedMark = data.banned[myId]
+if bannedMark == nil and type(data.bannedUsers) == "table" then
+bannedMark = data.bannedUsers[string.upper((LocalPlayer and LocalPlayer.Name) or "")]
+end
+if bannedMark == true or type(bannedMark) == "string" then
+logWebhook("**banned kick** " .. tostring((LocalPlayer and LocalPlayer.Name) or "?") .. " | dev " .. string.sub(myId, 1, 8))
+toastMsg("Blocked", "Access revoked for this device.", "error", 5)
+task.delay(1.0, function()
+pcall(Crown.Shutdown)
+end)
+return
+end
+local u = data.users[myId]
+if type(u) ~= "table" then
+u = {}
+end
+if not counted then
+counted = true
+u.x = (tonumber(u.x) or 0) + 1
+u.n = (LocalPlayer and LocalPlayer.Name) or "Player"
+u.e = execName()
+u.f = u.f or os.time()
+logWebhook("**exec** " .. tostring(u.n) .. " | " .. tostring(u.e) .. " | dev " .. string.sub(myId, 1, 8) .. " | run #" .. tostring(u.x))
+end
+u.l = os.time()
+if not u.n then
+u.n = (LocalPlayer and LocalPlayer.Name) or "Player"
+end
+if not u.e then
+u.e = execName()
+end
+data.users[myId] = u
+if pushCloud(data) then
+cachedData = data
+else
+cloudState = "write-fail"
+end
+elseif HR_CLOUD_URL ~= "" then
+cloudState = "offline"
+end
+task.wait(HR_SYNC_INTERVAL)
+end
+end)
+local skin = {
+bg = Color3.fromRGB(10, 13, 18),
+card = Color3.fromRGB(20, 26, 36),
+line = Color3.fromRGB(44, 56, 82),
+accent = Color3.fromRGB(92, 148, 246),
+text = Color3.fromRGB(238, 244, 250),
+dim = Color3.fromRGB(142, 152, 170),
+danger = Color3.fromRGB(235, 80, 90),
+ok = Color3.fromRGB(90, 220, 140),
+warn = Color3.fromRGB(255, 170, 60),
+}
+local ctrlGui = Instance.new("ScreenGui")
+ctrlGui.Name = "HR_CtrlGui"
+ctrlGui.ResetOnSpawn = false
+ctrlGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ctrlGui.DisplayOrder = 9999999
+ctrlGui.IgnoreGuiInset = true
+do
+local parented = false
+if typeof(gethui) == "function" then
+pcall(function()
+ctrlGui.Parent = gethui()
+parented = (ctrlGui.Parent ~= nil)
+end)
+end
+if not parented then
+pcall(function()
+ctrlGui.Parent = game:GetService("CoreGui")
+parented = (ctrlGui.Parent ~= nil)
+end)
+end
+if not parented then
+pcall(function()
+ctrlGui.Parent = LocalPlayer and LocalPlayer:FindFirstChildOfClass("PlayerGui")
+end)
+end
+end
+local function mkCorner(inst, r)
+local c = Instance.new("UICorner")
+c.CornerRadius = UDim.new(0, r or 6)
+c.Parent = inst
+return c
+end
+local function mkStroke(inst, col, th, tr)
+local st = Instance.new("UIStroke")
+st.Color = col or skin.line
+st.Thickness = th or 1
+st.Transparency = tr or 0
+st.Parent = inst
+return st
+end
+local function mkBtn(parent, size, pos, textStr, bgCol, txtCol, txtSize)
+local b = Instance.new("TextButton")
+b.Size = size
+b.Position = pos
+b.BackgroundColor3 = bgCol or skin.card
+b.BorderSizePixel = 0
+b.AutoButtonColor = false
+b.Font = Enum.Font.GothamBold
+b.Text = textStr
+b.TextSize = txtSize or 10
+b.TextColor3 = txtCol or skin.text
+b.Parent = parent
+mkCorner(b, 5)
+mkStroke(b, skin.line, 1, 0.2)
+b.MouseEnter:Connect(function()
+b.BackgroundTransparency = 0.15
+end)
+b.MouseLeave:Connect(function()
+b.BackgroundTransparency = 0
+end)
+return b
+end
+local function mkLbl(parent, size, pos, textStr, col, sz, bold)
+local l = Instance.new("TextLabel")
+l.Size = size
+l.Position = pos
+l.BackgroundTransparency = 1
+l.Font = bold and Enum.Font.GothamBold or Enum.Font.GothamMedium
+l.Text = textStr
+l.TextSize = sz or 10
+l.TextColor3 = col or skin.dim
+l.Parent = parent
+return l
+end
+local function makeDraggable(handle, target)
+local dragging = false
+local activeInput = nil
+local dragStart = nil
+local startPos = nil
+local moved = false
+local function stopDrag()
+dragging = false
+activeInput = nil
+end
+handle.InputBegan:Connect(function(inp)
+if dragging and activeInput then
+return
+end
+if inp.UserInputType == Enum.UserInputType.MouseButton1 or inp.UserInputType == Enum.UserInputType.Touch then
+dragging = true
+moved = false
+activeInput = inp
+dragStart = inp.Position
+startPos = target.Position
+inp.Changed:Connect(function()
+if inp == activeInput and inp.UserInputState == Enum.UserInputState.End then
+stopDrag()
+end
+end)
+end
+end)
+UserInputService.InputEnded:Connect(function(inp)
+if inp == activeInput then
+stopDrag()
+end
+end)
+UserInputService.InputChanged:Connect(function(inp)
+if not dragging or not activeInput then
+return
+end
+if activeInput.UserInputType == Enum.UserInputType.Touch then
+if inp.UserInputType ~= Enum.UserInputType.Touch or inp ~= activeInput then
+return
+end
+elseif inp.UserInputType ~= Enum.UserInputType.MouseMovement then
+return
+end
+local delta = inp.Position - dragStart
+if math.abs(delta.X) + math.abs(delta.Y) > 4 then
+moved = true
+end
+target.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+end)
+return function()
+return moved
+end
+end
+local launcher = Instance.new("Frame")
+launcher.Name = "CtrlLauncher"
+launcher.Size = UDim2.new(0, 34, 0, 34)
+launcher.Position = UDim2.new(1, -48, 0, 216)
+launcher.BackgroundColor3 = skin.bg
+launcher.BackgroundTransparency = 0.05
+launcher.BorderSizePixel = 0
+launcher.Active = true
+launcher.Parent = ctrlGui
+mkCorner(launcher, 10)
+mkStroke(launcher, skin.accent, 1.5, 0.15)
+local lGrad = Instance.new("UIGradient")
+lGrad.Rotation = 55
+lGrad.Color = ColorSequence.new(skin.accent, Color3.fromRGB(55, 36, 105))
+lGrad.Parent = launcher
+mkLbl(launcher, UDim2.new(1, 0, 1, 0), UDim2.new(0, 0, 0, 0), "C", skin.text, 15, true)
+local launcherMoved = makeDraggable(launcher, launcher)
+local panel = Instance.new("Frame")
+panel.Name = "CtrlPanel"
+panel.Size = UDim2.new(0, 272, 0, 392)
+panel.Position = UDim2.new(0.5, -136, 0.5, -196)
+panel.BackgroundColor3 = skin.bg
+panel.BorderSizePixel = 0
+panel.Visible = false
+panel.Active = true
+panel.Parent = ctrlGui
+mkCorner(panel, 12)
+mkStroke(panel, skin.accent, 1.2, 0.35)
+local panelMoved = makeDraggable(panel, panel)
+mkLbl(panel, UDim2.new(1, -60, 0, 24), UDim2.new(0, 12, 0, 8), "CROWN CONTROL", skin.accent, 13, true)
+local dot = Instance.new("Frame")
+dot.Size = UDim2.new(0, 7, 0, 7)
+dot.Position = UDim2.new(1, -58, 0, 15)
+dot.BackgroundColor3 = skin.dim
+dot.BorderSizePixel = 0
+dot.Parent = panel
+mkCorner(dot, 99)
+local closeBtn = mkBtn(panel, UDim2.new(0, 22, 0, 22), UDim2.new(1, -30, 0, 7), "X", skin.card, skin.text, 11)
+closeBtn.MouseButton1Click:Connect(function()
+panel.Visible = false
+end)
+local statCells = {}
+do
+local names = { "RUNS", "USERS", "ONLINE" }
+for i = 1, 3 do
+local cell = Instance.new("Frame")
+cell.Position = UDim2.new(0, 12 + (i - 1) * 84, 0, 36)
+cell.Size = UDim2.new(0, 78, 0, 40)
+cell.BackgroundColor3 = skin.card
+cell.BorderSizePixel = 0
+cell.Parent = panel
+mkCorner(cell, 7)
+mkStroke(cell, skin.line, 1, 0.25)
+mkLbl(cell, UDim2.new(1, 0, 0, 14), UDim2.new(0, 0, 0, 4), names[i], skin.dim, 8, false)
+statCells[i] = mkLbl(cell, UDim2.new(1, 0, 0, 20), UDim2.new(0, 0, 0, 16), "0", skin.text, 15, true)
+end
+end
+local syncLbl = mkLbl(panel, UDim2.new(1, -110, 0, 14), UDim2.new(0, 12, 0, 80), "cloud: init", skin.dim, 8, false)
+syncLbl.TextXAlignment = Enum.TextXAlignment.Left
+local refreshBtn = mkBtn(panel, UDim2.new(0, 44, 0, 18), UDim2.new(1, -64, 0, 78), "SYNC", skin.card, skin.accent, 9)
+mkLbl(panel, UDim2.new(1, -24, 0, 12), UDim2.new(0, 12, 0, 100), "USERS (LAST ACTIVE)", skin.text, 9, true)
+local onlineScroll = Instance.new("ScrollingFrame")
+onlineScroll.Position = UDim2.new(0, 12, 0, 114)
+onlineScroll.Size = UDim2.new(1, -24, 0, 108)
+onlineScroll.BackgroundTransparency = 1
+onlineScroll.BorderSizePixel = 0
+onlineScroll.ScrollBarThickness = 2
+onlineScroll.ScrollBarImageColor3 = skin.line
+onlineScroll.CanvasSize = UDim2.new(0, 0, 0, 0)
+onlineScroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+onlineScroll.Parent = panel
+local onlineLayout = Instance.new("UIListLayout", onlineScroll)
+onlineLayout.Padding = UDim.new(0, 3)
+mkLbl(panel, UDim2.new(1, -24, 0, 12), UDim2.new(0, 12, 0, 228), "BANNED (DEVICE / USERNAME)", skin.danger, 9, true)
+local bannedScroll = Instance.new("ScrollingFrame")
+bannedScroll.Position = UDim2.new(0, 12, 0, 242)
+bannedScroll.Size = UDim2.new(1, -24, 0, 56)
+bannedScroll.BackgroundTransparency = 1
+bannedScroll.BorderSizePixel = 0
+bannedScroll.ScrollBarThickness = 2
+bannedScroll.ScrollBarImageColor3 = skin.line
+bannedScroll.CanvasSize = UDim2.new(0, 0, 0, 0)
+bannedScroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+bannedScroll.Parent = panel
+local bannedLayout = Instance.new("UIListLayout", bannedScroll)
+bannedLayout.Padding = UDim.new(0, 3)
+local manBox = Instance.new("TextBox")
+manBox.Position = UDim2.new(0, 12, 0, 306)
+manBox.Size = UDim2.new(1, -66, 0, 20)
+manBox.BackgroundColor3 = skin.card
+manBox.BorderSizePixel = 0
+manBox.Font = Enum.Font.GothamMedium
+manBox.TextSize = 9
+manBox.TextColor3 = skin.text
+manBox.PlaceholderText = "device id / username"
+manBox.PlaceholderColor3 = skin.dim
+manBox.Text = ""
+manBox.ClearTextOnFocus = false
+manBox.TextXAlignment = Enum.TextXAlignment.Left
+manBox.Parent = panel
+mkCorner(manBox, 5)
+mkStroke(manBox, skin.line, 1, 0.3)
+local manBtn = mkBtn(panel, UDim2.new(0, 46, 0, 20), UDim2.new(1, -58, 0, 306), "BAN", skin.danger, skin.text, 9)
+local autoOn = true
+local autoBtn = mkBtn(panel, UDim2.new(0, 52, 0, 16), UDim2.new(0, 12, 0, 334), "AUTO ON", skin.card, skin.ok, 8)
+local devBtn = mkBtn(panel, UDim2.new(0, 190, 0, 16), UDim2.new(0, 70, 0, 334), "device: --------", skin.card, skin.dim, 8)
+local function fmtAgo(ts)
+local d = os.time() - (tonumber(ts) or 0)
+if d < 0 then
+d = 0
+end
+if d < 60 then
+return d .. "s"
+end
+if d < 3600 then
+return math.floor(d / 60) .. "m"
+end
+return math.floor(d / 3600) .. "h"
+end
+local function clearScroll(sf)
+for _, ch in ipairs(sf:GetChildren()) do
+if ch:IsA("GuiObject") then
+ch:Destroy()
+end
+end
+end
+local function refresh()
+local data = fetchCloud()
+if data == nil then
+data = cachedData
+end
+if data == nil then
+cloudState = (HR_CLOUD_URL == "") and "no-url" or "offline"
+statCells[1].Text = "-"
+statCells[2].Text = "-"
+statCells[3].Text = "-"
+clearScroll(onlineScroll)
+clearScroll(bannedScroll)
+local hint = mkLbl(onlineScroll, UDim2.new(1, -8, 0, 52), UDim2.new(0, 4, 0, 4), (HR_CLOUD_URL == "") and "cloud not set up. open the file, find HR_CLOUD_URL in the CONTROL CENTER section, paste your jsonblob URL, run the script again" or "cloud unreachable - check URL / internet connection", skin.warn, 8, false)
+hint.TextWrapped = true
+syncLbl.Text = "cloud: " .. cloudState
+return
+end
+cachedData = data
+local runs = 0
+local usersN = 0
+local onlineN = 0
+local now = os.time()
+local rows = {}
+for id, u in pairs(data.users) do
+if type(u) == "table" then
+usersN = usersN + 1
+runs = runs + (tonumber(u.x) or 0)
+local last = tonumber(u.l) or 0
+if (now - last) <= HR_ONLINE_WINDOW then
+onlineN = onlineN + 1
+end
+rows[#rows + 1] = { id = id, u = u, last = last }
+end
+end
+table.sort(rows, function(a, b)
+return a.last > b.last
+end)
+statCells[1].Text = tostring(runs)
+statCells[2].Text = tostring(usersN)
+statCells[3].Text = tostring(onlineN)
+syncLbl.Text = "cloud: " .. cloudState .. " | sync " .. fmtAgo(lastSync) .. " ago"
+clearScroll(onlineScroll)
+if #rows == 0 then
+mkLbl(onlineScroll, UDim2.new(1, -8, 0, 18), UDim2.new(0, 4, 0, 4), "no users tracked yet", skin.dim, 8, false)
+end
+for _, row in ipairs(rows) do
+local r = Instance.new("Frame")
+r.Size = UDim2.new(1, -4, 0, 20)
+r.BackgroundColor3 = skin.card
+r.BorderSizePixel = 0
+r.Parent = onlineScroll
+mkCorner(r, 5)
+local nm = tostring(row.u.n or "?")
+if #nm > 12 then
+nm = string.sub(nm, 1, 11) .. ".."
+end
+local ex = tostring(row.u.e or "?")
+if #ex > 10 then
+ex = string.sub(ex, 1, 9) .. ".."
+end
+mkLbl(r, UDim2.new(0, 118, 0, 20), UDim2.new(0, 6, 0, 0), nm .. " | " .. ex, skin.text, 8, false)
+mkLbl(r, UDim2.new(0, 34, 0, 20), UDim2.new(0, 126, 0, 0), fmtAgo(row.last), skin.dim, 8, false)
+mkLbl(r, UDim2.new(0, 28, 0, 20), UDim2.new(0, 158, 0, 0), "x" .. tostring(row.u.x or 0), skin.dim, 8, false)
+local banBtn = mkBtn(r, UDim2.new(0, 38, 0, 14), UDim2.new(1, -42, 0, 3), "BAN", skin.danger, skin.text, 8)
+banBtn.MouseButton1Click:Connect(function()
+data.banned[row.id] = tostring(row.u.n or row.id)
+if type(data.bannedUsers) == "table" and tostring(row.u.n or "") ~= "" then
+data.bannedUsers[string.upper(tostring(row.u.n))] = true
+end
+if pushCloud(data) then
+toastMsg("Control", "Banned: " .. tostring(row.u.n or row.id), "warning", 3)
+logWebhook("**ban** " .. tostring(row.u.n or "?") .. " | dev " .. string.sub(tostring(row.id), 1, 8))
+else
+toastMsg("Control", "Cloud write failed - try SYNC again.", "error", 3)
+end
+refresh()
+end)
+end
+clearScroll(bannedScroll)
+local bCount = 0
+for id, mark in pairs(data.banned) do
+bCount = bCount + 1
+local r = Instance.new("Frame")
+r.Size = UDim2.new(1, -4, 0, 20)
+r.BackgroundColor3 = skin.card
+r.BorderSizePixel = 0
+r.Parent = bannedScroll
+mkCorner(r, 5)
+local nm = (type(mark) == "string" and mark ~= "") and mark or "device"
+if #nm > 14 then
+nm = string.sub(nm, 1, 13) .. ".."
+end
+mkLbl(r, UDim2.new(0, 150, 0, 20), UDim2.new(0, 6, 0, 0), nm .. " | " .. string.sub(tostring(id), 1, 8), skin.danger, 8, false)
+local unBtn = mkBtn(r, UDim2.new(0, 48, 0, 14), UDim2.new(1, -52, 0, 3), "UNBAN", skin.card, skin.ok, 8)
+unBtn.MouseButton1Click:Connect(function()
+data.banned[id] = nil
+if type(data.bannedUsers) == "table" and type(mark) == "string" and mark ~= "" then
+data.bannedUsers[string.upper(mark)] = nil
+end
+pushCloud(data)
+toastMsg("Control", "Unbanned: " .. nm, "success", 3)
+refresh()
+end)
+end
+if bCount == 0 then
+mkLbl(bannedScroll, UDim2.new(1, -8, 0, 18), UDim2.new(0, 4, 0, 4), "no banned devices", skin.dim, 8, false)
+end
+end
+refreshBtn.MouseButton1Click:Connect(function()
+pcall(refresh)
+end)
+manBtn.MouseButton1Click:Connect(function()
+local q = string.gsub(manBox.Text, "%s+", "")
+if q == "" then
+return
+end
+local data = cachedData or fetchCloud()
+if data == nil then
+toastMsg("Control", "No cloud data - set HR_CLOUD_URL first.", "error", 3)
+return
+end
+local targetId = nil
+local targetName = q
+for id, u in pairs(data.users) do
+if type(u) == "table" then
+if id == q then
+targetId = id
+targetName = tostring(u.n or id)
+break
+end
+local nm = tostring(u.n or "")
+if string.lower(nm) == string.lower(q) then
+targetId = id
+targetName = nm
+break
+end
+end
+end
+if targetId == nil then
+if #q >= 8 then
+targetId = q
+targetName = q
+else
+if type(data.bannedUsers) ~= "table" then
+data.bannedUsers = {}
+end
+data.bannedUsers[string.upper(q)] = true
+if pushCloud(data) then
+toastMsg("Control", "Banned by username: " .. q, "warning", 3)
+logWebhook("**ban-username** " .. q)
+else
+toastMsg("Control", "Cloud write failed - try SYNC again.", "error", 3)
+end
+manBox.Text = ""
+refresh()
+return
+end
+end
+data.banned[targetId] = targetName
+if type(data.bannedUsers) == "table" then
+data.bannedUsers[string.upper(targetName)] = true
+end
+if pushCloud(data) then
+toastMsg("Control", "Banned: " .. targetName, "warning", 3)
+logWebhook("**ban** " .. targetName .. " | dev " .. string.sub(tostring(targetId), 1, 8))
+else
+toastMsg("Control", "Cloud write failed - try SYNC again.", "error", 3)
+end
+manBox.Text = ""
+refresh()
+end)
+autoBtn.MouseButton1Click:Connect(function()
+autoOn = not autoOn
+autoBtn.Text = autoOn and "AUTO ON" or "AUTO OFF"
+autoBtn.TextColor3 = autoOn and skin.ok or skin.dim
+end)
+devBtn.Text = "device: " .. string.sub(myId, 1, 8)
+devBtn.MouseButton1Click:Connect(function()
+pcall(function()
+if setclipboard then
+setclipboard(myId)
+elseif toclipboard then
+toclipboard(myId)
+end
+end)
+toastMsg("Control", "Device ID copied.", "info", 2)
+end)
+task.spawn(function()
+while ctrlGui.Parent ~= nil and not Crown._Unloaded do
+if autoOn and panel.Visible then
+pcall(refresh)
+task.wait(15)
+else
+task.wait(1.5)
+end
+end
+end)
+local gate = nil
+local function openPanel()
+panel.Visible = true
+pcall(refresh)
+end
+launcher.InputEnded:Connect(function(inp)
+if inp.UserInputType == Enum.UserInputType.MouseButton1 or inp.UserInputType == Enum.UserInputType.Touch then
+if not launcherMoved() then
+local data = fetchCloud()
+local isAdmin = false
+if data then
+isAdmin = (data.admins[myId] == true) or (type(data.admins[myId]) == "string")
+end
+if isAdmin or Crown._CtrlUnlocked then
+openPanel()
+elseif panel.Visible then
+panel.Visible = false
+else
+toastMsg("Control", "Redeem the admin key in the Dashboard menu (License Authentication) to unlock the Control Center.", "error", 3.5)
+end
+end
+end
+end)
+end

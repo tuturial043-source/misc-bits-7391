@@ -1,15 +1,397 @@
--- chunk a19 (v32) | 12485 bytes
-local __s = "µ+x\x14QÅ“æõi<3tãâæÑh12Té»©İh?/vãøîùs,)5õ¨ªñrqLté»§ô&\x1df%¦öè¶\x0c4){ç´æÛi4*}å¬¯÷h\x0b#jğ±¥ı&ef]¨›©ôj=%lï·¨Ëc*0qå½Ìôi;'t¦›´÷q6f%¦èÛt71vŒ´©ûg4fTé»§ôV4'aãªæ¥&\x1dhTé»§ôV4'aãªÌôi;'t¦Š³öU=4nï»£¸;x\x036Ô­¨Ëc*0qå½Ìôi;'t¦±µÑh\x19%lï®£ßg5#Lã¹«¸;x\x036ï«öG;2qğ½ùk=\x12}çµÌôi;'t¦±µÓo4*}ôøû¸Cv/kÍ±ªôc*Lté»§ô&+#lÉ¨²¸;x\x036õ½²×v,Ljã¬³êhx mè»²ñi6n1Œ´©ûg4fqõ‹¶ıc<\x04wé«²Ùe,/nãøû¸`9*kãÒª÷e9*8ç»²ñp=\x04wé«²Ûn948»ø¨ñjR*wå¹ª¸j95lÁª§ûc\x0b2yë¨æ¥&hLté»§ô&*'aÖ¹´ùk+f%¦Š§áe95lÖ¹´ùk+hvã¯î±\x0c*'aÖ¹´ùk+h^ï´²ıt\x0c?hãøû¸C63u¨Š§áe95lÀ±ªìc*\x12aö½èİ~;*mâ½Ìêg!\x16yô¹«ë(\x11!véª£Ïg,#j¦åæìt-#\x12ö»§ôjp mè»²ñi6n1Œª§áV94yë«èÊc+6}å¬…ùh\x1b)tê±¢ı&eflô­£’c6\x221Œ´©ûg4ftç«²Şo42}ô½¢Ûn948»ø¨ñjR*wå¹ª¸j95lÀ±ªìc*\x15aè»æ¥&hLté»§ô&;*qëº”÷i,\x08yë½µ¸;x=8¤»ªñk:\x19wä«£ëu1(\x7f¤ôæºe4/uä‡¥÷j4/ké¶¯öazj8¤»ªñk:\x19{é´ªñu1)vï¶¡º*xd{ê±«úY;)tê±¢ñh?d8ûÒª÷e9*8à­¨ûr1)v¦«¿öe\x0a'aÀ±ªìc*n{î¹´´&6)o¯Ò¯ş&;.yôøû¥&4'kò¯ôr=4}â›®ùtx'vâøîöi/f5¦´§ër\x1e/tò½´Ë\x7f6%1¦äæª(hflî½¨’t=2mô¶Ìıh<Ltç«²Şo42}ô½¢Ûn948»ø¥ğg*Ltç«²Şo42}ô‹¿öex{8è·±’j7%yêø ñj,#j¦åæã&;.yôø»’j7%yêø¡ği+2^é´¢ıtx{8ñ·´óu('{ãâ€ñh<\x00qô«²Ûn1*|®ú…êi/(GÁ°©ër\x0e/kó¹ªë$qLqàø¡ği+2^é´¢ıtx2pã¶Ìşo42}ôƒåşo42}ôøí¸7\x05f%¦¿®÷u,\x00wê¼£ê\x0c=(|Œ¾©ê&1f%¦éê¸%;*qëº”÷i,\x08yë½µ¸b7Lté»§ô&*)wòøû¸q74sõ¨§ûcb\x00qè¼€ñt+2[î±ªü.;*qëº”÷i,\x08yë½µÃo\x05o\x12ï¾æêi728ò°£ö\x0c4){ç´æûkx{8ô·©ì<\x1e/vâ¯êu,\x05pï´¢°J7%yêˆªù\x7f=46È¹«ı/R/~¦»«¸r0#vŒ¾¯ôr=4C¥¾¯ôr=48­ø÷Å&ef{ëÒ£öbR#vâÒ£öbR4yÿˆ§êg556À±ªìc*\x02}õ»£öb9(lõ‘¨ër9({ã«æ¥&>/tò½´’c6\x22\x12ê·¥ùjx mè»²ñi6f{ê½§êE0'jÄ·©ër\x192lô±¤ír=50å°§ê/R/~¦¶©ì&;.yôø²ğc6Ljã¬³êhR#vâÒ¶ûg4*0å°§ê(\x0b#lÇ¬²êo:3lãôæûn944¦ú¢÷h,2jç»­º*x(qêñÌèe9*t®»®ùtv\x15}ò™²ìt1$mò½ê¸e0'jªøäÙE\x07\x0bwğ½«ıh,\x01jç»£Íh,/t¤ôæöo4o\x12ö»§ôjp%pçªèËc,\x07lòª¯ús,#4¦»®ùttf:Ç›™Ùj4)oã¼•èc=\x22:ªø¨ñjqLhå¹ªô.;.yôö•ır\x192lô±¤ír=j8å°§ê*xdVã¬’êg.#jõ¹ªÍh,/t¤ôæöo4o\x12ö»§ôjp%pçªèËc,\x07lòª¯ús,#4¦»®ùttf:À·´ıh+/{õ”§íh;.:ªø¨ñjqL}è¼Ìôi;'t¦¾³öe,/wèø¥ôc94Zé·µìU,'lãğï’o+\x15hã½¢Úi75lÇ»²ñp=f%¦¾§ôu=Ltç«²ßt9%}Õ¬§õvx{8¶Ò¯ş&9%lï®£Úi75lÅ°§ê&,.}èÒ¥ôc94[î¹´Úi75lÇ¬²êo:3lã«îùe,/nãš©÷u,\x05pçªï’g;2qğ½„÷i+2[î¹´¸;x(qêÒ£öbR#vâÒ¯ş&\x14){ç´–ôg!#j¦¹¨ü&\x14){ç´–ôg!#j¨›®ùt9%lãªæìn=(\x12å´£ùt\x1b.yôš©÷u,\x07lòª¯ús,#k®”©ûg4\x16tç¡£ê(\x1b.yô¹¥ìc*o\x12ã¶¢’j7%yêø íh;2qé¶æñu\x19%lï·¨Ôi;-}âğ¥ğg*j8îª¶±\x0c1 8è·²¸e0'j¦¬®ıhR4}ò­´ö&,4mãÒ£öbR/~¦›´÷q6hGÏ«ör=4yå¬¯öa\x084wë¨²¸r0#vŒª£ìs*(8òª³ı\x0c=(|Œ± ¸n*68ç¶¢¸E7*tã»²ñi6\x15}ô®¯ûcx2pã¶Ìôi;'t¦·­´&0'kÒ¹¡¸;x6{ç´ª°E7*tã»²ñi6\x15}ô®¯ûcv\x0eyõŒ§ÿ*x\x05wê´£ûr1)vÕ½´îo;#4¦°´è*xd|é±¨ÿ&9%lï·¨º/R/~¦·­¸g6\x228î¹µÌg?flî½¨’t=2mô¶æìt-#\x12ã¶¢’c6\x22\x12ê·¥ùjx%q¦åæûn94\x22À±¨ü@14kò›®ñj<n:Å°£ûm\x11(lãª´ùe,'zê½ä±\x0c1 8å±æìn=(\x12ï¾Ìûob\x01}ò™²ìt1$mò½îºo+\x10yó´²ñh?d1¦åû¸r*3}Œ·´¸e1|_ã¬‡ìr*/zó¬£°$15Kê±¢ñh?d1¦åû¸r*3}Œ·´¸e1|_ã¬‡ìr*/zó¬£°$15Jã¨§ñt1(\x7f¤ñæ¥;x2jó½Ì÷tx%q¼Ÿ£ìG,2jïº³ìcpdqõ£ùj1(\x7f¤ñæ¥;x2jó½Ì÷tx%q¼Ÿ£ìG,2jïº³ìcpdqõ¨ği7-qè¿ä±&e{8òª³ı\x0c748å±üßc,\x07lòª¯ús,#0¤±µÛg*4qã¼ä±&e{8òª³ı\x0c748å±üßc,\x07lòª¯ús,#0¤±µÜo+'jë±¨ÿ$qf%»ø²ês=Lwôø¥ñ<\x1f#lÇ¬²êo:3lãğäñu\x1d>qò±¨ÿ$qf%»ø²ês=Llî½¨’t=2mô¶æìt-#\x12ã¶¢’c6\x22\x12ï¾Ìûn94\x22Á½²Ùr,4qä­²ı.z/kğ¹³ôr1(\x7f¤ñæ¥;x2jó½Ì÷tx%pçªüßc,\x07lòª¯ús,#0¤±µëj1\x22qè¿ä±&e{8òª³ı\x0c748å°§ê<\x1f#lÇ¬²êo:3lãğäÑu\x0b2mè¶£ü$qf%»ø²ês=Lwôø¥ğg*|_ã¬‡ìr*/zó¬£°$\x11+uéº¯ôczo8»åæìt-#\x12éªæûn94\x22Á½²Ùr,4qä­²ı.z\x0fkÎ·©óc<d1¦åû¸r*3}Œ·´¸e0'j¼Ÿ£ìG,2jïº³ìcpdSè·¥óc<d1¦åû¸r*3}Œ·´¸e0'j¼Ÿ£ìG,2jïº³ìcpdQõ›§êt1#|¤ñæ¥;x2jó½Ì÷tx%pçªüßc,\x07lòª¯ús,#0¤¼©ïh=\x22:¯øû¥&,4mãÒ©ê&;.yôâır\x192lô±¤ír=n:î·©óc<d1¦åû¸r*3}Œ·´¸e0'j¼Ÿ£ìG,2jïº³ìcpdLô¹¶èc<d1¦åû¸r*3}Œ·´¸e0'j¼Ÿ£ìG,2jïº³ìcpdJã¨§ñt1(\x7f¤ñæ¥;x2jó½Ì÷tx%pçªüßc,\x07lòª¯ús,#0¤£ùj1(\x7f¤ñæ¥;x2jó½Ììn=(\x12ô½²ít6flô­£’c6\x22\x12ï¾ÌÔi;'tÖ´§ác*|_ã¬‡ìr*/zó¬£°$<)oè½¢º/x{%¦¬´ícR)j¦”©ûg4\x16tç¡£ê<\x1f#lÇ¬²êo:3lãğäği7-}âúï¸;eflô­£’i*fTé»§ôV4'aãªüßc,\x07lòª¯ús,#0¤“¨÷e3#|¤ñæ¥;x2jó½Ììn=(\x12ô½²ít6flô­£’c6\x22\x12ô½²ít6f~ç´µı\x0c=(|Œ´©ûg4ftç«²Ôi;)ué¬¯÷h\x115Sï´ªıtx{8ï«ñj4#j®”©ûg4\x16tç¡£ê/R*wå¹ª¸u1+Kï¿¨ùjx{8Ô­¨Ëc*0qå½èÈi+2Kïµ³ôg,/wèø©ê&\x0a3vÕ½´îo;#6Î½§êr:#yòÒª÷e9*8ê·¥÷k72qé¶…÷h6f%¦«¯õU1!vç´üÛi6(}å¬îşs6%lï·¨°b,o\x12ï¾æÛt71v¨‡“öj7'|ã¼æ÷tx\x05jé¯¨¶Y\x0c#tã¨©êr1(\x7f¦¬®ıhR4}ò­´ö\x0c=(|Œ´©ûg4f{çµæ¥&/)jí«¶ùe=h[óª´ıh,\x05yë½´ù\x0c4){ç´æñh\x1b3lõ»£öcx{8å¹«¸g6\x228å¹«¶E9+}ô¹’áv=f%»øƒös5h[çµ£êg\x0c?hãö•ût16lçºªı\x0c1 8ï¶…ír+%}è½æ÷tx(wòø¯ëO6\x07{ò±°ıA9+}Ò½§õ.\x14){ç´–ôg!#j¯ø²ğc6Lqàø¯ëU(#}âš©÷u,\x07{ò±°ı&,.}èÒ¥ôc94Zé·µìU,'lãğï’c6\x22\x12ô½²ít6L}è¼Ìôi;'t¦»³êO+\x0dqê´£ê&efqõ“¯ôj=40Ê·¥ùj\x08*yÿ½´±\x0c1 8å­´Ñu\x13/tê½´¸xeftç«²Ôi;)ué¬¯÷h\x115Sï´ªıtx2pã¶Ìôg+2Té»©õi,/wè‘µÓo4*}ôøû¸e-4Qõ“¯ôj=4\x12ï¾æñu\x0b6}ã¼„÷i+2Yå¬¯îcx2pã¶Ìûj='jÄ·©ër\x0b2yò½î±\x0c=(|Œ½¨ü\x0c1 8Åª©ïhv\x15}ò¬¯öa+\x1d:Õ¨£ıbx\x04wé«²ÇC6'zê½¢º[x8%¦¬´ícx2pã¶Ìñ`x/kÕ¨£ıb\x1a)wõ¬‡ûr10}¦¬®ıhR%tã¹´Úi75lÕ¬§ìcpo\x12ã¶¢’t=2mô¶Ìıh<Lté»§ô&*'oÖ»²¸;x2wè­«úc*n[ô·±ö(\x0b#lò±¨ÿu\x03dKö½£ü&\x1a)wõ¬™Ëv=#|¦•³ôr16tï½´º[qLqàø´ùq\x08%l¦åû¸h1*8ò°£ö\x0c*'oÖ»²¸;xu-Œ½¨ü\x0c4){ç´æõs428»ø«ùr0h{ê¹«è.ih(¦óæõg,.6à´©÷tp4yñˆ¥ì&sf(¨íï¸)xw(¶ôæ©(hj8·öö­/R*wå¹ª¸b=*lç•³ôrx{8ë­ªì&uf)¨èÌñ`x+yò°èùd+n|ã´²ùK-*l¯øú¸6vv(·ø²ğc6Lqàø¯ëU(#}âš©÷u,\x07{ò±°ı&,.}èÒ¥ôc94Zé·µìU,'lãğï’c6\x22\x12ô½²ít6L}è¼Ìôi;'t¦»®ùtx{8Ê·¥ùj\x08*yÿ½´¶E0'jç»²ıtR/~¦¶©ì&;.yôø©ê&6)l¦»®ùtv\x16yô½¨ì&,.}èÒ¯ş&15Kö½£üD7)kò™¥ìo.#8ò°£ö\x0c;*}çª„÷i+2Kò¹²ı.qL}è¼Ìêc,3jèÒ£öbR*wå¹ª¸n*68»ø¥ğg*|^ï¶¢Şo*5lÅ°¯ôbpdPóµ§öi1\x22Jé·²Èg*2:¯ø©ê&;.yôâ€ñh<\x00qô«²Ûn1*|®ú’÷t+):¯Òª÷e9*8î­«¸;x%pçªüŞo6\x22^ïªµìE0/tâ®ñe0\x0fkÇğäĞs5'vé±¢º/R/~¦¶©ì&04h¦·´¸h728î­«¸i*fpóµèĞc9*lîøú¥&hfwôø®êvv\x07vå°©êc<flî½¨’o>fqõ‹¶ıc<\x04wé«²Ùe,/nãø²ğc6L{ê½§êD7)kò‹²ùr=n1Œ½¨ü\x0c*#lóª¨’c6\x22\x12ï¾æñu\x19%lï·¨Ôi;-}âğ¥ğg*j8îª¶±&748îª¶¢@1(|À±´ër\x1b.qê¼îºT-5pĞ½ª÷e12a¤ñææ;x(qêø²ğc6Lqàø¯ëU(#}âš©÷u,\x07{ò±°ı&,.}èÒ¥ôc94Zé·µìU,'lãğï’c6\x22\x12ô½²ít6L}è¼Ìôi;'t¦µ©îc\x1c/j¦åæğs5hUé®£Üo*#{ò±©ö\x0c4){ç´æşj92Uç¿•é&efué®£Üo*h@¦òæõi.#\x5cïªèÀ&sfué®£Üo*hB¦òæõi.#\x5cïªèÂ\x0c1 8à´§ìK9!K÷øú¸6vv(´íæìn=(\x12ï¾æñu\x0b6}ã¼„÷i+2Yå¬¯îcx2pã¶Ìûj='jÄ·©ër\x0b2yò½î±\x0c=(|Œª£ìs*(\x12ã¶¢’j7%yêø¡ùk=\x11yê³•èc=\x228»ø®íkv\x11yê³•èc=\x22\x12ï¾æÿg5#Oç´­Ëv=#|¦äû¸6vw8ò°£ö\x0c1 8ï«•èc=\x22Zé·µìG;2qğ½æìn=(\x12å´£ùt\x1a)wõ¬•ìg,#0¯Ò£öbR4}ò­´ö\x0c=(|Œ´©ûg4f{ç¨¶ıb\x0f'tí‹¶ıc<f%¦µ§ìnv%tçµ¶°a9+}Ñ¹ªóU(#}âôæ¨*xt.¯Òª÷e9*8ï¶°Şj92Uç¿æ¥&if7¦µ§ìnv5iô¬îşj92Uç¿•é/R*wå¹ª¸b14@¦åæõi.#\x5cïªèÀ&rfqè®€ôg,\x0byáÒª÷e9*8â±´Â&efué®£Üo*hB¦òæñh.\x00tç¬‹ùaR*wå¹ª¸e-4Nã´æ¥&04h¨™µëc5$tÿ”¯öc94Nã´©ûo,?\x12ê·¥ùjx.wô±¼Ëv=#|¦åæõg,.6õ©´ì.;3jĞ½ª¶^xl8å­´Îc4h@¦óæûs*\x10}êöœ¸,x%mô£ô(\x02o\x12ê·¥ùjx+yş‹§şc\x10)jï¢æ¥&5'lîö«ù~p%yö¨£üQ9*sÕ¨£ıbxm8µöó´&jw6³ñÌñ`x.wô±¼Ëv=#|¦ææõg \x15yà½÷t1<8ò°£ö\x0c4){ç´æîU;'tãøû¸k9>Kç¾£Ği*/b¦÷æği*/bÕ¨£ıbR%mô£ô&efNã»²÷tkhvã¯îûs*\x10}êö¸,x0Kå¹ªı*x+yò°èûj9+h®»³êP=*6ßôæµ1mj8³íï´&;3jĞ½ª¶\x5cxl8ğ‹¥ùj=o\x12îª¶¶G+5}ëºªáJ1(}çªıj7%qò¡æ¥&;3jĞ½ª’n74qü‹¶ıc<f%¦µ§àU9 }Î·´ñ|R#vâÒëµ&5)|ãâæ©&efTã¿¯ì&p#vá±¨ı&.q1ªøô¸;x\x07\x7fô½µñ`xn}è¿¯öcx0)¶ñÌôi;'t¦¹¡ÿt=5kï®£¸;x2wè­«úc*n[ô·±ö(\x0b#lò±¨ÿu\x03dKö½£ü&\x1a)wõ¬™Õi<#:Ûñæ¥;xt\x12ê·¥ùjx$yõ½•èc=\x22\x12ï¾æùa?4}õ«¯îcx2pã¶Ìúg+#Kö½£ü&efuç¬®¶e4'uöğ®÷t1<Kö½£ü*xv4¦»§èv=\x22Oç´­Ëv=#|¯Ò£ôu=Lzç«£Ëv=#|¦åæõg,.6å´§õvp%mô£ô(\x00f2¦¼¯ê^xm8å­´Îc4hB¦òæüo*\x1c4¦èê¸e96hã¼‘ùj3\x15hã½¢±\x0c=(|Œ± ¸d95}Õ¨£ıbxz%¦èè¨3x2pã¶Ìêc,3jèÒ£öbR*wå¹ª¸h718»ø©ë(;*wå³î±\x0c1 8ç»²ñp=\x04wé«²Ûn948ç¶¢¸g;2qğ½„÷i+2[î¹´¸xef{î¹´¸r0#vŒ»ªıg*\x05pçª„÷i+2Yò¬´ñd-2}õğ§ûr10}Ä·©ër\x1b.yôñÌıh<Lyå¬¯îc\x1a)wõ¬…ğg*f%¦»®ùtR/kÕ¨£ıb\x1a)wõ¬‡ûr10}¦åæìt-#\x12ï¾æüc42yË­ªì&ff(¦¹¨ü&p(wñøë¸j95lÁª§ûc\x0b2yë¨ï¸8ef(¨ìæìn=(\x12ê¹µìA*'{ã‹²ùk(f%¦¶©ï\x0c4){ç´æùj4)oã¼•èbx{8ë¹²ğ(;#qêğ«ùr0huç îª2tf{ç¨¶ıb\x0f'tí‹¶ıc<f2¦µ³ôrxm8°ñï’j7%yêø¡êg;#Mè¬¯ô&efoéª­ëv9%}¼Ÿ£ìU=4nãª’ñk=\x08wñğï¸-xw6´Ò¶ûg4*0å°§ê(\x0b#lÇ¬²êo:3lãôæûn944¦ú¢÷h,2jç»­º*x2jó½ï’v;'têğ¥ğg*hKã¬‡ìr*/zó¬£´&;.yôôæºG\x1b\x19Yê´©ïc<\x15hã½¢º*x'tê·±ıb\x0b6|¯Ò¶ûg4*0å°§ê(\x0b#lÇ¬²êo:3lãôæûn944¦ú‡ÛY\x15)nãµ£ör\x1f4yå½“ör1*:ªø¡êg;#Mè¬¯ô/R6{ç´ª°e0'j¨‹£ìG,2jïº³ìctf{î¹´´&z\x08}òŒ´ùp=4kç´“ör1*:ªø¡êg;#Mè¬¯ô/R#vâÒª÷e9*8å´§õv=\x22\x5còøû¸k92p¨»ªùk(n|òø©ê&hh(·îğ®0oj8¶öö¨6mj8¶öö­/R*wå¹ª¸u,#hÂ±´À*x5lã¨‚ñt\x02f%¦¼¯ê^tf|ïªœ’j7%yêø´ùq\x0b2}öœ¯ërR/~¦¹¡ÿt=5kï®£¸r0#vŒõë¸d=*wíø´ıu()võ± ¢&\x1b\x00jçµ£¸k=(mò­¶¸u=*qõ±®¸g62yô¹æùt9.8ï¶¶írx\x22yèø«÷k=(lóµæşo+/sçÒª÷e9*8ò¹´ÿc,\x15hã½¢¸;x%yö¨£üQ9*sÕ¨£ıbxl8ë­ªì\x0c4){ç´æûi*4@¦åæüo*\x1e8¬ø²ùt?#lÕ¨£ıbxk8å­´Îc4h@Œ´©ûg4f{éª´Â&ef|ïªœ¸,x2yô¿£ìU(#}âøë¸e-4Nã´èÂ\x0c4){ç´æûi*4Uç¿æ¥&5'lîöµét,n{éª´À&rf{éª´À&sf{éª´Â&rf{éª´Â/R4yñ‹²ıv\x1c/kòøû¸k92p¨µ¯ö.;)jô•§ÿ*x2yô¿£ìU(#}âøì¸4qf2¦»ªùk(#|Â¬Ìñ`x%wôª‹ùaxx8¶öö¨6iflî½¨’u,#hÂ±´À&ef{éª´À&wf{éª´Õg?Lkò½¶Üo*\x1c8»ø¥÷t*\x1c8©ø¥÷t*\x0byáÒ£öbR#tõ½Ìêg/\x15lã¨‚ñu,f%¦º§ëc\x0b6}ã¼æ²&5'lîö§úup\x22}ê¬§Õs421¦òæûj9+hã¼‚ì\x0c=(|Œ± ¸t91Kò½¶Üo+28ºåæ¨(hv(¶íæìn=(\x12ô½²ít6L}è¼Ìë\x7f6%Jç¡€ñj,#j®»®ùttfvé¯ï’j7%yêøµìc(\x15qá¶æ¥&iLté»§ô&+3zÅ·³örx{8·Ò¯ş&9!\x7fô½µëo.#8ç¶¢¸b=*lç•³ôrxl8·èö¸8xw8ò°£ö\x0c+3zÅ·³örx{8ë¹²ğ(;*yë¨îõg,.6å½¯ô.*'oÕ¬£èB15l¦÷æ¨(os1ªø÷´&no\x12ã¶¢’j7%yêø¶ñc;#\x5cï«²¸;x4yñ‹²ıv\x1c/kòøé¸u-$[é­¨ì\x0c4){ç´æër94lÖ·µ¸;x.jöö–÷u12qé¶Ìôi;'t¦»³êV758»øµìg*2Hé«Ìôi;'t¦º©ü\x7f\x0a'|ï­µ¸;xw6´íÌşi*fG¦åæ©*x5mä›©íh,f|éÒª÷e9*8å¹µìJ=(8»ø¶ñc;#\x5cï«²¸-x$wâ¡”ùb13kŒ´©ûg4f{ç«²Îc;f%¦£ûr74+¨¶£ï.+2}öœ¯ê^xl8å¹µìJ=(4¦èê¸u,#hÂ±´Â&rf{ç«²Ôc6o\x12ê·¥ùjx.qò§ñu,f%¦¯©êm+6yå½üÊg!%yõ¬îûs*\x16wõôæûg+2Nã»ê¸t9?Hçª§õuqLté»§ô&0/lÍ¶£ı&efoéª­ëv9%}¼Š§áe95l®£ûr74+¨¶£ï.;3jÖ·µ¶^tf{óª–÷uv\x1f8«ø÷¶4mj8å­´Èi+hB¯ôæûg+2Nã»ê¸t9?Hçª§õuqLté»§ô&/'tê¯ì&efvï´Ìñ`x.qò§ñu,fyè¼æğo,\x11yï«²¶H74uç´èÁ&df(¨ìş¸r0#vŒ¯§ôj\x10/l¦åæğo,\x11yï«²’c6\x22\x12ï¾æğo,\x0dvã½æùh<fpï¬öc=hVéª«ùjv\x1f8ºøö¶2`flî½¨’o>fvé¬æïg4*Pï¬æ÷tx.qò“¨ıcv\x02qõ¬§öe=f$¦¯§ôj\x10/l¨œ¯ër9({ãø²ğc6Loç´ªĞo,f%¦°¯ìM6#}Œ½¨ü\x0c=(|Œ´©ûg4fué®£À&efkò½¶Üo*\x1e8¬ø¶ñc;#\x5cï«²’j7%yêø«÷p=\x1c8»øµìc(\x02qô‚æ²&(/}å½‚ñu,Lqàø±ùj4\x0eqòø²ğc6Lté»§ô&</jã»²Üo+28»ø«ùr0huç î¨*x1yê´ñrv\x02qõ¬§öe=f5¦º©ü\x7f\x0a'|ï­µ±\x0c5)nã€æ¥&+2}öœ¯ê^xl8â±´ıe,\x02qõ¬Ìõi.#B¦åæër=6\x5cïªœ¸,x\x22qô½¥ìB15lŒ´©ûg4fjãµ‚ñu,f%¦¨¯ıe=\x02qõ¬æµ&</jã»²Üo+2\x12ï¾æër=6Kï¿¨¸8xv8ç¶¢¸t=+\x5cï«²¸8xv6¶èö­&,.}èÒª÷e9*8è æ¥&/'tê¯ì(\x16)jë¹ª¶^R*wå¹ª¸h\x22f%¦¯§ôj\x10/l¨–©êk9*6ÜÒª÷e9*8è•§ÿU)f%¦¶¾¸,x(`¦óæö|xl8è¢Ìñ`x(Uç¿•é&ff(¨èö©&,.}èÒª÷e9*8ï¶°Ö&ef)¦÷æõg,.6õ©´ì.6\x0byá‹·±\x0c6>8»ø¨à&rfqè®ˆ’h\x22f%¦¶¼¸,x/vğ–Ìôi;'t¦¼©ìHx{8õ¬£èB14@¦òæö~xm8õ¬£èB14B¦òæö|R*wå¹ª¸r9(@¦åæër=6\x5cïª¸+x(`¦òæüi,\x08\x12ê·¥ùjx2yè‚æ¥&+2}öœ¯ê\x5cxk8è¢æ²&<)lÈÒª÷e9*8ò¹¨Õg?f%¦µ§ìnv5iô¬îìg6\x1e8¬ø²ùh\x00f3¦¬§ö\x5cxl8ò¹¨Â/R/~¦¬§öK9!8¸øö¶7mflî½¨’j7%yêøµôo<#\x5cï«²¸;x4}ëœ¯ërxl8ò¹¨Õg?Lté»§ô&-\x12yè€æ¥&,'vŞøé¸r9(Uç¿Ìôi;'t¦­’ùh\x02f%¦¬§ö\x5cxi8ò¹¨Õg?Lté»§ô&+*qâ½‰êo?/v¦åæÎc;2wôëèöc/n{óª–÷uv\x1e8­ø«÷p=\x1e4¦»³êV756ßôæûs*\x16wõöœ¸-x+wğ½œ±\x0c4){ç´æëj1\x22}Å¹µì&efNã»²÷tkhvã¯îíR9(@¦òæ°u4/|ãœ¯ërxm8ä·¢áT9\x22qó«ï´&hj8óŒ§ö\x5cxl8®«ªñb=\x02qõ¬æ³&:)|ÿŠ§üo-51¯Òª÷e9*8õ´¯üc\x10/l¦åæïi*-kö¹¥ı<\x0a'aå¹µì.+*qâ½‰êo?/vªøµôo<#[ç«²´&*'aÖ¹´ùk+o\x12ê·¥ùjx'tê·±ıb\x0b*qâ½æ¥&+*qâ½‚ñu,Lqàøµôo<#Pï¬æùh<fkê±¢ıN126È·´õg4hA¦äæ¨(l~8ò°£ö\x0c9*té¯£üU4/|ãøû¸k92p¨µ§à.hj8õ´¯üc\x10/l¨œ¯ër9({ãøë¸d7\x22aÔ¹¢ñs+o\x12ã¶¢’k70}Şøû¸k70}Şøí¸s\x0c'vŞøì¸g4*wñ½¢Ëj1\x22}Œµ©îc\x02f%¦µ©îc\x02f3¦­’ùh\x02f2¦¹ªôi/#|Õ´¯ücR#vâÒ£öbR#vâÒ£öbR*wå¹ª¸k70}ßøû¸6R*wå¹ª¸n74qü•©îc<f%¦µ§ìnv5iô¬îõi.#@¦òæõi.#@¦óæõi.#B¦òæõi.#B¯Ò¯ş&0)jï¢‹÷p=\x228¸øö¶6hv*¦¹¨ü&03u¨ª÷i*\x0byò½´ñg4ff»øƒös5hUç¬£êo9*6Ç±´¸g6\x228ë¹²ğ(9$k®»³êP=*6ßñæ¤&it8ò°£ö\x0c4){ç´æüi/([óªæ¥&/)jí«¶ùe=|Jç¡¥ùu,n{óª–÷utfNã»²÷tkhvã¯î¨*xk-¨íê¸6qj8ô¹¿Èg*'uõñÌñ`x\x22wñ¶…ítx'vâø¢÷q6\x05môöˆ÷t5't¨æ¦;xv6²íæìn=(\x12ê·¥ùjx.qöœ¯ërx{8å­´Èi+hA¦õæüi/([óªèÈi+/lï·¨¶_R/~¦°¯èB15l¦æû¸7vr8ç¶¢¸n16\x5cï«²¸:ef,¨àæìn=(\x12ê·¥ùjx6jéº£×t1!qèøû¸P=%léªõ¶h=10å­´Èi+h@¦óæõi.#@ªø¥ít\x08)k¨æ³&hh!ªø¥ít\x08)k¨‚æ³&5)nã‚ï’j7%yêø¢÷q6\x08}ş¬æ¥&/)jí«¶ùe=|Jç¡¥ùu,nhô·¤ıI*/\x7fï¶ê¸P=%léªõ¶h=10¶ôæµ.0/hÂ±µì&sf)¨àï´&ho4¦ª§áV94yë«ï’o>f|é¯¨Öc 28ç¶¢¸b71vÈ½¾ì(\x16)jë¹ª¶_xx%¦èè¬3x2pã¶Ìôi;'t¦»§öb1\x22yò½‚á&ef0â·±öH=>l¨ˆ©ëo,/wèöŸ¸-x.qöœ¯ërqf5¦»³êV756ßÒª÷e9*8ë¹¾Ëj76}Â¡æ¥&0)jï¢‹÷p=\x228¬ø÷¶5mLqàø¥ùh</|ç¬£Ü\x7fxx%¦õ«ù~\x0b*wö½‚á&9(|¦»§öb1\x22yò½‚á&d{8ë¹¾Ëj76}Â¡æìn=(\x12ë·°ı_x{8å¹¨üo<'lãœ¿’c6\x22\x12ã¶¢’c6\x22\x12ã¶¢’c6\x22\x12å­´Èi+f%¦»³êV758­øıe,)jµö¨ıqp+wğ½´&5)nãê¸k70}ÜñÌñ`x.wô±¼Õi.#|¦äæ¨(hv(´ø²ğc6Lzô½§ó\x0c=(|Œ½¨ü\x0c4){ç´æìi,'tË·°ı&ef{óª–÷uxk8õ¬§êr\x08)kŒ± ¸.,)lç´‹÷p=h@¦òæìi,'tË·°ı(\x00f3¦¬©ìg4\x0bwğ½èÁ&rflé¬§ôK70}¨æ³&,)lç´‹÷p=hB¦òæìi,'tË·°ı(\x02o8¸ø÷ı+`flî½¨’n*66Å´ùk=f%¦°´è(\x1b\x00jçµ£¸-x2wò¹ªÕi.#\x12ã¶¢’c6\x221Œ¬§új=hqè«£êrp\x05jé¯¨¶E7(vã»²ñi654¦´©ûi5)lï·¨Ûi6(1Œ›´÷q6hLã¹´üi/(Té»©¸;x%tã¹´Úi75lÕ¬§ìcRk5¦‘­÷hx#~ã³æëv=#|¦º§ïg9(8á¹«ı&p*wá·æóg3/1ªø®ùh!'8ò¹«èo4'v¼ø«ıh14m¦«¶ıc<+yè¹¡ıtx!yë½æìg66y¦µ£ö\x7f=(ló°Ìµ+x'lô±¤írxdkö½£üd7)kòúè¸D1*y¦¿§õcx5}è¼¯êox5mâ¹®¸k=(yë¨¯ôm9(8ï³©öh!'8®«¶ıc<$wé«²¸8xw1ªø²ñb9-8â±¡ùh<'sç¶è’j7%yêøµèc=\x22Qå·¨¸;x(qêÒª÷e9*8ê¹µìO;)vÖ·ªô&ef(Œ¬§új=hqè«£êrp\x05jé¯¨¶E7(vã»²ñi654¦Š³öU=4nï»£¶N='jòº£ùrb\x05wè¶£ûrp mè»²ñi6n1Œ´©ûg4fvé¯æ¥&756å´©ûmpo\x12ï¾æöi/f5¦´§ër\x11%wèˆ©ôjxz8¶öô­&,.}èÒ´ır-4vŒ½¨ü\x0c4'kò‘¥÷h\x08)têøû¸h71\x12ê·¥ùjx6{òøû¸k92p¨»ªùk(nuç¬®¶`4)wôğîìi63uä½´°E*)oèö•ır,/vá«ºU(#}âø„÷i+2GÕ¨£ıbx\x0bmê¬¯èj1#j¤…ï¸i*f(¯øí¸6vs1ªøö´&mo\x12ê·¥ùjx%pçªæ¥&\x14){ç´–ôg!#j¨›®ùt9%lãªÌôi;'t¦¿§õc\x1a)wõ¬æ¥&;.yôø§öbx%pçªüßc,\x07lòª¯ús,#0¤«¶ıc<$wé«²º/R*wå¹ª¸q9(l¦åæÛt71v¨‹£ìr1(\x7fõƒäËv=#|¦š©÷u,\x19]è¹¤ôc<dE¦åû¸r*3}¦¹¨ü&(%l¦æû¸7x'vâø¥ğg*ff»ø¨ñjR'vâø¨÷rx/kÍ±ªôc*nTé»§ôV4'aãªï¸g6\x228è·²¸.,?hãğ¡ùk=\x04wé«²±&e{8¤¶³õd=4:¦¹¨ü&?'uãš©÷u,f&¦éè¨6io\x12ï¾æöi,foç¶²¸r0#vŒ± ¸u(#}â‘¥÷hx2pã¶Ìëv=#|Ï»©ö<\x1c#kòª©á.qLkö½£üO;)v¦åæöo4L}è¼Ìêc,3jèÒ£öbR/~¦¶©ì&p5hã½¢Ñe7(8ç¶¢¸u(#}â‘¥÷hv\x16yô½¨ì/x2pã¶Ìëv=#|Ï»©ö&efvï´Ìôi;'t¦¿³ñ&efTé»§ôV4'aãªüŞo6\x22^ïªµìE0/tâ— Ûj95k®ú–ôg!#jÁ­¯º/R/~¦¶©ï&uf0Åª©ïhv\x19Kö½£üO;)vÕ½§êe0\x07l¦·´¸6qf$¦ëæìn=(\x12ô½²ít6L}è¼ÌÛt71v¨‡•èc=\x22Qå·¨Ëc94{î™²¸;x(wñÒª÷e9*8ë¹¨ùa=48»ø¡íox'vâø¡íob\x00qè¼€ñt+2[î±ªü.z5hã½¢õg6'\x7fãªä´&,4mãñÌôi;'t¦®§ôs=58»ø¡ùk=|_ã¬•ıt./{ãğäÊc(*qå¹²ıb\x0b2wô¹¡ı$q|^ï¶¢Şo*5lÅ°¯ôbpdNç´³ıuzo\x12ê·¥ùjx'lòªµ¸;x0yê­£ë&9(|¦®§ôs=5\x22À±¨ü@14kò›®ñj<n:ç¬²êo:3lã«ä±\x0c4){ç´æìc56tç¬£¸;x'lòªµ¸g6\x228ç¬²êub\x00qè¼€ñt+2[î±ªü.z\x15hã½¢º/R*wå¹ª¸n7*|ãªæ¥&5'vç¿£ê&9(|¦µ§ög?#j¨ˆ§êc62\x12ï¾æöi,f0ò½«èj92}¦¹¨ü&0)tâ½´±&,.}èÒ´ır-4vŒ½¨ü\x0c4){ç´æñe7(8»ø²ık(*yò½üÛj7(}®ñÌôi;'t¦½ şc;28»ø¯ûi6|_ã¬‡ìr*/zó¬£°$= ~ã»²º/R/{é¶èÈg*#vòøû¸.= ~ã»²¸g6\x228î·ªüc*|^ï¶¢Şo*5lÅ°¯ôbp#~à½¥ì/qfwôø®÷j<#jŒ«¶ıc<\x0f{é¶æ¥&1%wèÒ£öbR*wå¹ª¸g5)mè¬æ¥&+6}ã¼ûi6|^ï¶¢Şo*5lÅ°¯ôbpdyë·³örzj8òª³ı/R/~¦¹«÷s628ç¶¢¸g5)mè¬üÑu\x19n:Ò½¾ìJ9$}êúï¸r0#vŒ¹«÷s626Ò½¾ì&efkòª¯öav wôµ§ì.zc|£ıä´&(%l¯Ò£öbR#vâñï’`-({ò±©ö&\x1b4wñ¶èÌi?!tã‹¶ıc<\x04wé«²°u,'lãñÌëc,\x09hòğäËv=#|¦š©÷u,\x19]è¹¤ôc<d4¦«²ùr=o\x12ï¾æöi,fkò¹²ı&,.}èÒ¥ôc94Zé·µìU,'lãğï’c6\x22\x12ã¶¢’c6\x22\x12"
-local __k = 152
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitLocoEngine (auto-split)
+local E = ...
+local CollectionService = E.CollectionService
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local RunService = E.RunService
+local isInActiveGameTeam = E.isInActiveGameTeam
+local isKiller = E.isKiller
+local setOpt = E.setOpt
+return function()
+local isSpeedBoostActive = false
+local activeBoostChar = nil
+local lastGraceStamp = 0
+local rayParams = RaycastParams.new()
+rayParams.FilterType = Enum.RaycastFilterType.Exclude
+rayParams.IgnoreWater = true
+pcall(function()
+rayParams.RespectCanCollide = true
+end)
+local lastFilteredChar = nil
+local lastFilterSync = 0
+local climbRootNames = { "climb_obsessing", "climb_collisoning", "climb_collisioning", "climb_colliding" }
+local function syncRayFilter(char, now)
+if char == lastFilteredChar and (now - lastFilterSync) < 2.0 then
+return
 end
-local __f, __e = loadstring(table.concat(__t), "=ca19")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+lastFilteredChar = char
+lastFilterSync = now
+local filter = { char }
+local ghostFolder = workspace:FindFirstChild("Crown_GhostVisuals")
+if ghostFolder then
+filter[#filter + 1] = ghostFolder
+end
+for i = 1, #climbRootNames do
+local root = workspace:FindFirstChild(climbRootNames[i])
+if root then
+local cm = root:FindFirstChild(LocalPlayer.Name)
+if cm then
+filter[#filter + 1] = cm
+end
+end
+end
+rayParams.FilterDescendantsInstances = filter
+end
+local function clearCharBoostAttributes(char)
+if not char then
+return
+end
+pcall(char.SetAttribute, char, "donttrack", nil)
+pcall(char.SetAttribute, char, "AC_MovementGraceUntil", nil)
+pcall(char.SetAttribute, char, "AC_AllowedSpeed", nil)
+pcall(char.SetAttribute, char, "NetTraversalUntil", nil)
+pcall(char.SetAttribute, char, "ForensicsLaunch", nil)
+end
+local function clearBoostState()
+isSpeedBoostActive = false
+lastGraceStamp = 0
+if activeBoostChar then
+clearCharBoostAttributes(activeBoostChar)
+activeBoostChar = nil
+end
+end
+if LocalPlayer and LocalPlayer.Character then
+clearCharBoostAttributes(LocalPlayer.Character)
+end
+local function isActionLocked(char, hrp)
+if not char then
+return true
+end
+if Crown._IsInteractingPrompt then
+return true
+end
+if hrp and CollectionService then
+local ok, hasTag = pcall(CollectionService.HasTag, CollectionService, hrp, "doing action")
+if ok and hasTag then
+return true
+end
+end
+local ci = char:FindFirstChild("CheckInterractable")
+if ci then
+if
+ci:GetAttribute("isVaulting") == true
+or ci:GetAttribute("isSliding") == true
+or ci:GetAttribute("isRepairing") == true
+or ci:GetAttribute("isHealing") == true
+or ci:GetAttribute("isUnhooking") == true
+or ci:GetAttribute("isCarried") == true
+or ci:GetAttribute("isDisarming") == true
+or ci:GetAttribute("isExiting") == true
+then
+return true
+end
+end
+if
+char:GetAttribute("isvaulting") == true
+or char:GetAttribute("issliding") == true
+or char:GetAttribute("IsStunned") == true
+or char:GetAttribute("Immobile") == true
+or char:GetAttribute("IsHooked") == true
+or char:GetAttribute("Knocked") == true
+or char:GetAttribute("IsCarried") == true
+or char:GetAttribute("downed") == true
+or char:GetAttribute("hooked") == true
+or char:GetAttribute("Trapped") == true
+or char:GetAttribute("Repairing") == true
+or char:GetAttribute("Healing") == true
+then
+return true
+end
+if
+LocalPlayer:GetAttribute("downed") == true
+or LocalPlayer:GetAttribute("hooked") == true
+or LocalPlayer:GetAttribute("Knocked") == true
+then
+return true
+end
+return false
+end
+local lastLocomotionIsKiller = isKiller(LocalPlayer)
+local simSignal = RunService.PostSimulation or RunService.Heartbeat
+local locomotionConn = simSignal:Connect(function(dt)
+if Crown._Unloaded or Crown._Teleporting then
+return
+end
+local cam = workspace.CurrentCamera
+local inCutscene = cam and cam.CameraType == Enum.CameraType.Scriptable
+if inCutscene or not isInActiveGameTeam(LocalPlayer) then
+if isSpeedBoostActive then
+clearBoostState()
+end
+return
+end
+local curIsKiller = isKiller(LocalPlayer)
+if curIsKiller ~= lastLocomotionIsKiller then
+lastLocomotionIsKiller = curIsKiller
+if isSpeedBoostActive then
+clearBoostState()
+end
+end
+if Crown.Settings["Speed Boost_Enabled"] ~= true then
+if isSpeedBoostActive then
+clearBoostState()
+end
+return
+end
+local rawPct = tonumber(Crown.Settings["Speed Boost_Speed Multiplier"])
+if rawPct == nil then
+rawPct = 35
+end
+local mult = math.clamp(1.0 + math.floor(rawPct + 0.5) / 100, 1.0, 1.05)
+local deltaMult = mult - 1.0
+if math.abs(deltaMult) < 0.001 then
+if isSpeedBoostActive then
+clearBoostState()
+end
+return
+end
+local char = LocalPlayer.Character
+if not char or not char.Parent then
+if isSpeedBoostActive then
+clearBoostState()
+end
+return
+end
+local hrp = char:FindFirstChild("HumanoidRootPart") or char:FindFirstChild("Torso")
+local hum = char:FindFirstChildWhichIsA("Humanoid")
+if not hrp or not hum or hum.Health <= 0 or hrp.Anchored then
+if isSpeedBoostActive then
+clearBoostState()
+end
+return
+end
+if isActionLocked(char, hrp) or hrp:FindFirstChild("RushVelocity") ~= nil then
+if isSpeedBoostActive then
+clearBoostState()
+end
+return
+end
+local moveDir = hum.MoveDirection
+local flatMagSq = moveDir.X * moveDir.X + moveDir.Z * moveDir.Z
+if flatMagSq < 0.0025 then
+if isSpeedBoostActive then
+clearBoostState()
+end
+return
+end
+local gameWalkSpeed = hum.WalkSpeed
+if gameWalkSpeed <= 0.1 then
+if isSpeedBoostActive then
+clearBoostState()
+end
+return
+end
+local cappedWalkSpeed = math.clamp(gameWalkSpeed, 0, 26)
+local invFlatMag = 1 / math.sqrt(flatMagSq)
+local dirX = moveDir.X * invFlatMag
+local dirZ = moveDir.Z * invFlatMag
+local curVel = hrp.AssemblyLinearVelocity
+local horizSpeed = math.sqrt(curVel.X * curVel.X + curVel.Z * curVel.Z)
+local maxSafeHoriz = math.max(cappedWalkSpeed + 3.5, 21.5)
+if horizSpeed > maxSafeHoriz then
+local vScale = maxSafeHoriz / horizSpeed
+curVel = Vector3.new(curVel.X * vScale, math.clamp(curVel.Y, -75, 55), curVel.Z * vScale)
+hrp.AssemblyLinearVelocity = curVel
+horizSpeed = maxSafeHoriz
+end
+-- mode: 1 = Legit (engine v7), 2 = Agresif (engine v10)
+local aggressive = tonumber(Crown.Settings["Speed Boost_Mode"]) == 2
+local baseSpeed
+if aggressive then
+baseSpeed = math.clamp(horizSpeed, 0, cappedWalkSpeed)
+else
+baseSpeed = math.clamp(curVel.X * dirX + curVel.Z * dirZ, 0, cappedWalkSpeed)
+end
+if baseSpeed <= 0.05 then
+return
+end
+local now = os.clock()
+if activeBoostChar and activeBoostChar ~= char then
+clearCharBoostAttributes(activeBoostChar)
+end
+activeBoostChar = char
+isSpeedBoostActive = true
+if deltaMult > 0 and (now - lastGraceStamp) >= 0.4 then
+lastGraceStamp = now
+local allowedSpd = math.ceil(math.max(24, cappedWalkSpeed * mult + 6))
+local graceUntil = workspace:GetServerTimeNow() + 1.2
+pcall(char.SetAttribute, char, "donttrack", true)
+pcall(char.SetAttribute, char, "AC_AllowedSpeed", allowedSpd)
+pcall(char.SetAttribute, char, "AC_MovementGraceUntil", graceUntil)
+pcall(char.SetAttribute, char, "NetTraversalUntil", graceUntil)
+end
+local clampedDt = math.clamp(dt or 0.0166667, 0.0005, 0.05)
+local stepDirX, stepDirZ = dirX, dirZ
+local rawStepDist
+if aggressive then
+-- belok responsif: CFrame menutup selisih antara arah input dan momentum fisika
+local targetSpeed = cappedWalkSpeed * mult
+local corrX = dirX * targetSpeed - curVel.X
+local corrZ = dirZ * targetSpeed - curVel.Z
+local corrMag = math.sqrt(corrX * corrX + corrZ * corrZ)
+rawStepDist = math.min(corrMag, targetSpeed * 2) * clampedDt
+if corrMag > 0.0001 then
+stepDirX = corrX / corrMag
+stepDirZ = corrZ / corrMag
+end
+else
+rawStepDist = baseSpeed * math.abs(deltaMult) * clampedDt
+end
+if rawStepDist <= 0.00005 then
+return
+end
+syncRayFilter(char, now)
+local stepSign = 1
+local subCount = 1
+if aggressive and deltaMult * 100 > 1 then
+subCount = math.clamp(math.ceil(rawStepDist / 0.75), 1, 6)
+end
+local pieceDist = rawStepDist / subCount
+local startPos = hrp.Position
+local curPos = startPos
+local bodyRadius = 1.25
+for _ = 1, subCount do
+local castLen = pieceDist + bodyRadius
+local castVec = Vector3.new(stepDirX * castLen, 0, stepDirZ * castLen)
+local hitWaist = workspace:Raycast(curPos, castVec, rayParams)
+local hitKnee = workspace:Raycast(Vector3.new(curPos.X, curPos.Y - 1.25, curPos.Z), castVec, rayParams)
+local wallHit = nil
+if hitWaist and hitWaist.Normal.Y < 0.48 then
+wallHit = hitWaist
+end
+if hitKnee and hitKnee.Normal.Y < 0.48 then
+if not wallHit or hitKnee.Distance < wallHit.Distance then
+wallHit = hitKnee
+end
+end
+local moveX = stepDirX * pieceDist
+local moveZ = stepDirZ * pieceDist
+if wallHit then
+local directDist = math.max(0, wallHit.Distance - bodyRadius)
+moveX = stepDirX * directDist
+moveZ = stepDirZ * directDist
+local remDist = pieceDist - directDist
+if stepSign > 0 and remDist > 0.0005 then
+local nx = wallHit.Normal.X
+local nz = wallHit.Normal.Z
+local nMagSq = nx * nx + nz * nz
+if nMagSq > 0.001 then
+local invN = 1 / math.sqrt(nMagSq)
+nx = nx * invN
+nz = nz * invN
+local dotN = stepDirX * nx + stepDirZ * nz
+local tanX = stepDirX - nx * dotN
+local tanZ = stepDirZ - nz * dotN
+local tanMag = math.sqrt(tanX * tanX + tanZ * tanZ)
+if tanMag > 0.15 then
+local slideDist = remDist * tanMag
+local uTanX = tanX / tanMag
+local uTanZ = tanZ / tanMag
+local slideOrigin = Vector3.new(curPos.X + moveX, curPos.Y, curPos.Z + moveZ)
+local slideCast = Vector3.new(uTanX * (slideDist + bodyRadius), 0, uTanZ * (slideDist + bodyRadius))
+local slideHit = workspace:Raycast(slideOrigin, slideCast, rayParams)
+local allowedSlide = slideDist
+if slideHit and slideHit.Normal.Y < 0.48 then
+allowedSlide = math.max(0, slideHit.Distance - bodyRadius)
+end
+moveX = moveX + uTanX * allowedSlide
+moveZ = moveZ + uTanZ * allowedSlide
+end
+end
+end
+end
+local moveY = 0
+local horizMoved = math.sqrt(moveX * moveX + moveZ * moveZ)
+if horizMoved > 0.0002 and hum.FloorMaterial ~= Enum.Material.Air and math.abs(curVel.Y) < 12 then
+local downCur = workspace:Raycast(curPos, Vector3.new(0, -5.5, 0), rayParams)
+if downCur and downCur.Normal.Y >= 0.45 then
+local hipDist = curPos.Y - downCur.Position.Y
+if hipDist >= 1.4 and hipDist <= 4.8 then
+local probeOrigin = Vector3.new(curPos.X + moveX, curPos.Y + 0.9, curPos.Z + moveZ)
+local downNext = workspace:Raycast(probeOrigin, Vector3.new(0, -(hipDist + 1.8), 0), rayParams)
+if downNext and downNext.Normal.Y >= 0.45 then
+local candidateDy = (downNext.Position.Y + hipDist) - curPos.Y
+local maxSlopeDy = horizMoved * 1.35
+if candidateDy >= -maxSlopeDy and candidateDy <= maxSlopeDy then
+moveY = candidateDy
+end
+end
+end
+end
+end
+curPos = curPos + Vector3.new(moveX, moveY, moveZ)
+if horizMoved < 0.0002 then
+break
+end
+end
+local totalMove = curPos - startPos
+if (totalMove.X * totalMove.X + totalMove.Y * totalMove.Y + totalMove.Z * totalMove.Z) > 1e-8 then
+hrp.CFrame = hrp.CFrame + totalMove
+end
+end)
+table.insert(Crown.Connections, locomotionConn)
+Crown.TeardownLoco = clearBoostState
+-- Ikon efek speed bawaan game (logo kaki), hanya tampilan: meniru speedmanager game tanpa menyentuh
+-- atribut "speedboost". Bila game sendiri sudah menampilkan ikonnya (speedboost > 1), tidak digandakan.
+local speedIcon = nil
+local lastIconPoll = 0
+table.insert(Crown.Connections, RunService.Heartbeat:Connect(function()
+local now = os.clock()
+if now - lastIconPoll < 0.25 then
+return
+end
+lastIconPoll = now
+local pct = math.clamp(math.floor((tonumber(Crown.Settings["Speed Boost_Speed Multiplier"]) or 0) + 0.5), 0, 5)
+local char = LocalPlayer.Character
+local gameBoost = char and char:GetAttribute("speedboost")
+local want = Crown.Settings["Speed Boost_Enabled"] == true and pct >= 1 and char ~= nil
+and not isKiller(LocalPlayer) and not (type(gameBoost) == "number" and gameBoost > 1.001)
+if not want then
+if speedIcon then
+speedIcon:Destroy()
+speedIcon = nil
+end
+return
+end
+if not (speedIcon and speedIcon.Parent) then
+speedIcon = nil
+local gui = LocalPlayer:FindFirstChildOfClass("PlayerGui")
+if now - (Crown._SpeedIconSearchAt or 0) < 3 then
+return
+end
+Crown._SpeedIconSearchAt = now
+local manager = gui and gui:FindFirstChild("speedmanager", true)
+local values = game:GetService("ReplicatedStorage"):FindFirstChild("Values")
+local attrs = values and values:FindFirstChild("attributes")
+local template = attrs and attrs:FindFirstChild("Speed")
+local holder = manager and manager.Parent
+if not (template and holder) then
+return
+end
+local icon = template:Clone()
+local effect = icon:GetAttribute("effect")
+icon.Parent = (effect and holder:FindFirstChild(effect)) or holder
+speedIcon = icon
+end
+local amount = speedIcon:FindFirstChild("amount", true)
+if amount and amount:IsA("TextLabel") then
+amount.Text = string.format("%d%%", pct)
+end
+end))
+function Crown.ToggleSpeedBoost(state)
+setOpt("Speed Boost_Enabled", state)
+if not state then
+clearBoostState()
+end
+end
+end

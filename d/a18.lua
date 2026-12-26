@@ -1,15 +1,593 @@
--- chunk a18 (v32) | 18467 bytes
-local __s = "uk8Ô‘…Ó&5)|ó´£¢&\x11(qòŒ´ùl=%léª¯ıuxnyó¬©µu(*qòñÌôi;'t¦æ¥&vh6Œ´©ûg4f[ô·±ö&ef]¨›´÷q6Lté»§ô&\x14){ç´–ôg!#j¦åæİ(\x14){ç´–ôg!#jŒ´©ûg4fHê¹¿ıt+f%¦èÈj9?}ô«Ìôi;'t¦Š£èj1%yò½¢Ër74yá½æ¥&\x1dhJã¨ªñe92}â‹²÷t9!}Œ´©ûg4fJó¶•ıt./{ãøû¸Cv\x14mè‹£êp1%}Œ´©ûg4fqõ“¯ôj=48»øƒ¶o+\x0dqê´£ê\x0c4){ç´æñu\x0b#lò±¨ÿG;2qğ½æ¥&\x1dhqõ‹£ìr1(\x7fÇ»²ñp=Ljã¬³êhx mè»²ñi6n1Œ´©ûg4f{óª£Şi4\x22}ôøû¸O65lç¶¥ı(6#o®ú€÷j<#j¤ñÌûs*#^é´¢ıtv\x08yë½æ¥&z\x05jé¯¨ÇE-4}Òª§òc;2wô¡ä’v;'têğ íh;2qé¶î±\x0c;3jã©ôb=46Ö¹´ıh,f%¦¯©êm+6yå½èÌc*4yï¶Ìıh<o\x12Åª©ïhv\x05mô½’êg2#{ò·´áE7(lç±¨ıtx{8å­´ı@7*|ãªÌôi;'t¦¹¤áu+\x00wê¼£ê&efQè«²ùh;#6è½±°$\x1e)tâ½´º/R'zÿ«µŞi4\x22}ôöˆùk=f%¦ú…êi/(GÇº¿ëu9*Lô¹¬ıe,)jÿúÌèe9*t®¾³öe,/wèğï’g:?kõ©ôb=46Ö¹´ıh,f%¦¯©êm+6yå½èÌc*4yï¶Ìıh<o\x12Åª©ïhv\x07zÿ«µùj\x0c4yì½¥ìi*?[é¶²ùo6#j¦åæùd!5kÀ·ªüc*Lté»§ô&0/|â½¨Şi4\x22}ôøû¸O65lç¶¥ı(6#o®ú€÷j<#j¤ñÌğo<\x22}è©ôb=46È¹«ı&ef:Åª©ïh\x07\x0eqâ¼£öR*'rã»²÷t!d\x12ö»§ôjp mè»²ñi6n1Œ°¯üb=(^é´¢ıtv\x16yô½¨ì&efoéª­ëv9%}¨Œ£êt9/vŒ½¨ü/R\x05jé¯¨¶N1\x22|ã¶’êg2#{ò·´áE7(lç±¨ıtx{8î±¢üc6\x00wê¼£ê\x0c4){ç´æûg;.}â›³êc\x1b.yôøû¸h1*\x12ê·¥ùjx%yå°£üG:?kõ›®ùtx{8è±ª’j7%yêø¥ùe0#|Î±¢üc6\x05pçªæ¥&6/tŒ´©ûg4ftç«²Ûn94Kå¹¨¸;xv\x12ê·¥ùjx mè»²ñi6fjã¾´ıu0\x0dqê´£êE0'jõğï’j7%yêø¥ít=j8çº¿ëutfpï¼¢ıhx{8è±ª´&6/tªø¨ñjR wôø™´&(*8ï¶æñv9/jõğ–ôg!#jõâır\x08*yÿ½´ë.qo8â·Ìôi;'t¦»æ¥&(*6Å°§êg;2}ôÒ¯ş&;flî½¨’j7%yêø«÷t(.}âøû¸eb\x01}ò™²ìt1$mò½îºK74hî½¢Óo4*}ôúï’o>fuéª¶ğc<f%»øäÛs*#:¦·´¸eb\x01}ò™²ìt1$mò½îºE-4}¤ñæ¥;x2jó½æ÷tx%\x22À±¨ü@14kò›®ñj<n:À´§ëmzo8ò°£ö\x0c;3jãøû¸eR#tõ½¯ş&5)jö°£ü&e{8¤™¤áu+1yê³£ê$x)j¦»üßc,\x07lòª¯ús,#0¤™¤áu+1yê³£ê$qf%»ø²ês=flî½¨’g:?kõøû¸eR#tõ½¯ş&5)jö°£ü&e{8¤Œ®ıN1\x22|ã¶ä¸i*fuéª¶ğc<f%»øäĞo<\x22}èúæ÷tx%\x22Á½²Ùr,4qä­²ı.z\x0eqâ¼£ö$qf%»ø²ês=flî½¨’n1\x22|ã¶æ¥&;L}è¼Ìıh<L}è¼Ìñ`x(wòø¥ít=fwôø¨÷rx'zÿ«µ¸i*fvé¬æğo<\x22}èø²ğc6L~éªæÇ*x%pï´¢¸o6fqö¹¯êup1wô³µèg;#\x22Á½²Ûn1*|ô½¨°/qf|éÒ¯ş&;.qê¼üÑu\x19n:Ë·¢ıjzo8ò°£ö\x0c4){ç´æõi*6pã¼æ¥&;.qê¼üßc,\x07lòª¯ús,#0¤•©êv0#|Í±ªôc*d1Œ± ’h728å­´ı&9(|¦ğÌõi*6pã¼æ¥;xd[óª£º\x0c748å°¯ôbb\x01}ò™²ìt1$mò½îºE-4}¤ñæ¥;x2jó½Ì÷tx%pï´¢¢@1(|À±´ër\x1b.qê¼îº@4'kíúï’/R2pã¶Ìûs*#8»ø¥ğo4\x22\x12ã´µıo>fvé¬æùd!5k¦¹¨ü&p+wô¨®ıbx{%¦ú‡ú\x7f+5oç´­ıtzfwôø¥ğo4\x22\x22Á½²Ùr,4qä­²ı.z\x07zÿ«µïg4-}ôúï¸;eflô­£±&,.}èÒ§ú\x7f+58»ø¥ğo4\x22\x12ã´µıo>Lvé¬æğo<\x22}èø§öbxn\x12ë·´èn=\x228»åæºR0#Pï¼¢ıhzLwôø«÷t(.}âøû¥&z\x0eqâ¼£ö$R)j¦»®ñj<|_ã¬‡ìr*/zó¬£°$\x10/|â½¨º/x{%¦¬´ícRo\x12ò°£ö\x0c0/|â½¨¸;x%pï´¢’c6\x22\x12ã¶¢’c6\x22\x12ã¶¢’e9%pã¼…ít=\x05pçªæ¥&;3jãÒ¥ùe0#|Çº¿ëu\x1b.yôøû¸g:?kõÒ¥ùe0#|Î±¢üc6\x05pçªæ¥&0/|â½¨’c6\x22\x12ê·¥ùjx mè»²ñi6f}è«³êc\x13/tê½´Ûn94[ç»®ı.qLté»§ô&6)o¦åæìo;-0¯Òª÷e9*8ï¶°ùj1\x22yò½¢¸;xn{ç»®ıb\x1b3jã›®ùtx'vâø¨÷rx%yå°£üE-4}Å°§ê(\x08'jã¶²±\x0c748®»§ûn=\x22Yä¡µëE0'j¦¹¨ü&6)l¦»§ûn=\x22Yä¡µëE0'j¨ˆ§êc621Œ·´¸.;'{î½¢Ğo<\x22}è›®ùtx'vâø¨÷rx%yå°£üN1\x22|ã¶…ğg*hHçª£örqLqàø¯öp9*qâ¹²ıbx)j¦ğ¨÷qxk8ê¹µìE0'jÕ»§ö/xx%¦éè­&,.}èÒªùu,\x05pçª•ûg6f%¦¶©ï\x0c*#~ô½µğM1*tãª…ğg*50¯Ò£öbR#vâÒª÷e9*8à­¨ûr1)v¦¿£ìE-4}Å°§êg;2}ôğï’c65mô½ñj4#jÅ°§êE9%pãğï’t=2mô¶æûg;.}â›³êc\x1b.yôÒ£öbR*wå¹ª¸`-({ò±©ö&?#lÇº¿ëu/'tí½´Ûn94yå¬£ê.qL}è«³êc\x13/tê½´Ûn94[ç»®ı.qLjã¬³êhx%yå°£üG:?kõ›®ùtR#vâÒª÷e9*8à­¨ûr1)v¦¿£ìN1\x22|ã¶…ğg*'{ò½´°/R#võ­´ıM1*tãª…ğg*\x05yå°£°/R4}ò­´ö&;'{î½¢Ğo<\x22}è›®ùtR#vâÒª÷e9*8à­¨ûr1)v¦¨§êu=\x05wê·´«..'tªø ùj4$yå³ï’o>flÿ¨£÷`p0yêñæ¥;xd[é´©ê5zflî½¨’t=2mô¶æîg4L}è¼Ìñ`x2aö½îîg4o8»åæºr9$tãúæùh<f;ğ¹ª¸8ef+¦¬®ıhR*wå¹ª¸tx{8ò·¨ík:#j®®§ô]i\x1b1¦·´¸7R*wå¹ª¸ax{8ò·¨ík:#j®®§ô]j\x1b1¦·´¸7R*wå¹ª¸dx{8ò·¨ík:#j®®§ô]k\x1b1¦·´¸7R/~¦ªæ¦&ifwôø¡¸8xw8éªæú&ff)¦¬®ıhR4}ò­´ö&\x1b)téªõ¶`*)uÔŸ„°ttf\x7fªø¤±\x0c=(|Œª£ìs*(8Å·ª÷tkhvã¯îê*x!4¦ºï’c6\x22\x12ô½²ít6f~ç´ªúg;-8éªæÛi4)jµö êi5\x14_Äğô­3tf*³íê¸4ms1Œ½¨ü\x0c4){ç´æûs*#Kã¿«ıh,58»ø½å\x0c4){ç´æûs*#Uçª­ıtx{8è±ª’j7%yêø€Ì&efvï´Ìôi;'t¦¾³öe,/wèø¥ôc94Zé¬²ôc\x0c4yì½¥ìi*?0¯Ò ÷tx\x194¦«£ÿ&1(8ï¨§ñt+n{óª£Ëc?+}è¬µ±&<)\x12ï¾æëc?fyè¼æëc?hHçª£örx2pã¶Ìëc?|\x5cã«²êi!n1Œ½¨ü\x0c=(|Œ¬§új=h{ê½§ê.;3jã‹£ÿk=(lõñÌñ`x%mô½‹ùt3#j¦¹¨ü&;3jã•§êm=46Ö¹´ıh,flî½¨’e-4}Ë¹´óc*|\x5cã«²êi!n1Œ»³êc\x15'jí½´¸;x(qêÒ£öbR#vâÒª÷e9*8à­¨ûr1)v¦¼¯ëv4'aÄ·²ìj=\x12jç²£ûr74a®¨©ñh,54¦»©ôi*o\x12ï¾æöi,fhé±¨ìux)j¦û¶÷o62k¦äæª&,.}èÒ¥ôc94Zé¬²ôc\x0c4yì½¥ìi*?0¯Ò´ır-4vŒ½¨ü\x0c4){ç´æös5\x08}ã¼£ü&ef;ö·¯ör+f5¦éÌşi*fq¦åæ©*x(më–£ıb=\x228â·Ìôi;'t¦«£ÿ&ef{óª£Ëc?+}è¬µÃo\x05Lqàø¨÷rx5}áø©ê&6)l¦«£ÿ(\x08'jã¶²¸r0#vŒ«£ÿ&efQè«²ùh;#6è½±°$\x14/vã§öb4#Yâ·´ök=(l¤ñÌëc?hVçµ£¸;xd[óª£Ëc?\x19:¦öè¸oR5}áö‡üi*(}ãøû¸q74sõ¨§ûcv\x12}ôª§ñhR5}áö’ğo;-vã«µ¸;xu6³Òµıav\x07tñ¹¿ëI6\x12wöøû¸r*3}Œ«£ÿ(\x02\x0fvâ½¾¸;xs\x12õ½¡¶V94}è¬æ¥&;3jã©ôb=4\x12å­´ıU=!uã¶²ë]1\x1b8»øµıaR#vâÒª÷e9*8öéæ¥&()qè¬µÃo\x05Lté»§ô&(t8»ø¶÷o62kİ±æ³&i\x1b\x12ê·¥ùjx\x22qõ¬æ¥&p6*¦õæè7qhUç¿¨ñr-\x22}Œ«£ÿ(\x14#vá¬®¸;x\x22qõ¬Ìëc?h[é´©ê5x{8å·ª÷tR5}áöñu1$tãøû¸b15l¦ææ¨(hw\x12ï¾æüo+28¸øö¶6iflî½¨’u=!6Å´ùk=f%¦›€êg5#6ê·©óG,nh·ôæè4qL}è¼Ìıh<L~éªæñ&efvóµˆıc<#|¦óæ©*xe{óª£Ëc?+}è¬µ¸b7Lqàø¥ít=\x15}áµ£ör+\x1dqÛø§öbx%mô½•ıa5#vò«ñ[v\x16yô½¨ì&,.}èÒ¥ít=\x15}áµ£ör+\x1dqÛâ‚ıu,4wÿğï’c6\x22\x12å­´ıU=!uã¶²ë]1\x1b8»ø¨ñjR#vâÒª÷e9*8ê¹µìV,f%¦¨©ñh,5C¥¨©ñh,5EŒ± ¸h728å­´ıK94sãªæ÷tx(wòø¥ít=\x0byô³£ê(\x08'jã¶²¸r0#vŒ´©ûg4fuçª­ıtx{8Ï¶µìg6%}¨¶£ï.z\x15hî½´ıN9(|ê½‡üi*(uã¶²º/R+yô³£ê(\x16'uãøû¸$\x1b3jã‘«èg;2Uçª­ıtzLuçª­ıtv\x07|éª¨ıcx{8ñ·´óu('{ãö’ıt*'qèÒ«ùt3#j¨Š§üo-58»øö¶0mLuçª­ıtv\x07tñ¹¿ëI6\x12wöøû¸r*3}Œµ§êm=46Ü‘¨üc f%¦îÌõg*-}ôö–ùt=(l¦åæûs*#^é´¢ıtR%mô½‹ùt3#j¦åæõg*-}ôÒ£öbR%mô½‹ùt3#j¨›€êg5#8»ø…Şt9+}¨¶£ï.4'kòˆ²±\x0c;3jã•§êm=46Å·ª÷tkf%¦»©ôi*L{óª£Õg*-}ôöñu1$tãøû¸r*3}Œ½¨ü\x0c4){ç´æşs6%lï·¨¸o+\x05mô½–êc('jï¶¡Şj95s®»®ùtqLqàø¨÷rx%pçªæ÷tx(wòø¥ğg*hHçª£örx2pã¶Ìêc,3jèø ùj+#\x12ã¶¢’j7%yêø ôg+-8»ø¥ğg*|^ï¶¢Şo*5lÅ°¯ôbpd^ê¹µó$qLwôøîûn94\x22À±¨ü@14kò›®ñj<n:Ñ½§èi6d1¦¹¨ü&;.yôö‘ıg()v¼¯öb\x1e/jõ¬…ğo4\x220¤ªùu3d1¯Ò¯ş&>*yõ³æìn=(\x12ê·¥ùjx+yï¶æ¥&>*yõ³üŞo6\x22^ïªµìE0/tâğäõg1(:¯Ò©ê&>*yõ³üŞo6\x22^ïªµìE0/tâğäŞg4*zç»­Şj95s¤ñÌ÷tx tç«­¶V*/uçª¿Èg*2\x12éªæşj95s¼¯öb\x1e/jõ¬…ğo4\x22Oî±¥ğO+\x070¤š§ëc\x08'jòúï’o>fuç±¨¸g6\x228ë¹¯ö<\x115Y®ú„ùu=\x16yô¬ä±&9(|¦µ§ñhv\x12jç¶µèg*#vå¡æ¤&hh-¦¬®ıhR4}ò­´ö&,4mãÒ£öbR#vâÒª÷e9*8î­«¸;x%pçªüŞo6\x22^ïªµìE0/tâ— Ûj95k®úík9(wï¼ä±\x0c4){ç´æùh1+Qè«²¸;x.mëø§öbx.mëâ€ñh<\x00qô«²Ûn1*|É¾…ôg+50¤™¨ñk92wôúï’o>fyè±«Ñh+28ò°£ö\x0c>)j¦‡ê¸r*'{íø¯ö&16yïªµ°g6/uÏ¶µì<\x1f#lÖ´§áo6!Yè±«ùr1)vÒª§ûm+n1¯ø¢÷\x0c4){ç´æùh1+Wä²æ¥&,4yå³èÙh1+yò±©ö\x0c4){ç´æùh1+Qâøû¸g6/uÉº¬¸g6\x228ç¶¯õI:,6Ç¶¯õg,/wè‘¢¸i*f:¤Ò¯ş\x0c9(që‘¢¢`1(|®ú÷ª7iv µéğ¨0h~*´úï’i*fyè±«Ñbb qè¼îº1au!¶ì÷¨3ap,¶ëä±\x0c748ç¶¯õO<|~ï¶¢°$a\x7f*·èÿ¡0lv*¾ïòº/R)j¦¹¨ñk\x11\x22\x22à±¨ü.zw+²íöª4h\x7f*¶ëÿ 5zo\x12éªæùh1+Qââ ñh<n:·éô«0`\x7f.³ìş¯2`t:¯Ò©ê&9(që‘¢¢`1(|®úş¨1i\x7f,´áö¨6ht ¤ñÌìn=(\x12ô½²ít6flô­£’c6\x22\x12ã¶¢’c6\x22\x12ô½²ít6f~ç´µı\x0c=(|Œ´©ûg4fyå¬¯îc\x1b*wó¼‡üi*(k¦åæã{R*wå¹ª¸`-({ò±©ö&*#\x7fï«²ıt\x1e*yõ³œ÷h=n{î±ªü/R/~¦¶©ì&;.qê¼æ÷tx(wòø¥ğo4\x226Ö¹´ıh,flî½¨’t=2mô¶Ìıh<Lqàø¥ğo4\x226È¹«ı&e{8¤ªùu3\x1cwè½ä¸g6\x228å°¯ôbb\x0fkÇğäÚg+#Hçª²º/x'vâø¨÷rx'{ò±°ıE4)mâ™¢÷t65Cå°¯ôb\x05flî½¨’j7%yêø¥ôi-\x22]è¹¤ôc<f%¦±µËc,2qè¿‡ûr10}®ú’ğcx\x05mô½ä´&z\x16wï«©ö&\x1b*wó¼æĞo,$wşúï¸xef~ç´µı\x0c4){ç´æûj73|Å·ª¸;x6yô«£Ûi4)jµğ…êi/(6Õ½²ìo6!kİú’ğcx\x05mô½™Ûj73|¦›©ôi*\x19[é´©ê$\x05j8Å·ª÷tkh~ô·«ÊA\x1an ¶ôæª4hj8°èï±\x0c4){ç´æûj73|Òª§öu(f%¦ğ²÷h-+zãªîÛt71v¨‹£ìr1(\x7fõƒäÌn=f[óª£ÇE4)mâø’êg65hçª£öe!f0£ñäÅ/x)j¦àó±&wf)¶èÌôi;'t¦ª§üo-58»ø¥ğo4\x22\x22Á½²Ùr,4qä­²ı.z\x0eyü¹´üT9\x22qó«ä±&748®»®ñj<hKï¢£¶^xi8´ñÌñ`x4yâ±³ë&d{8¶ø²ğc6Ljç¼¯íux{8·êÌıh<Lté»§ô&9\x22wô¶æ¥&\x11(kò¹¨ûcv(}ñğäËv0#jã§öb4#Yâ·´ök=(l¤ñÌùb74v¨–§õcx{8¤›ª÷s<\x10qõ­§ô$R'|éª¨¶G<)jè½£¸;x%pï´¢’g<)jèö”ùb13k¦åæêg</mõÒ§üi*(6Å·ª÷tkf%¦»ª÷s<\x05wêÒ§üi*(6Òª§öu('jã¶¥á&ef{ê·³üR*'võ¨Ìùb74v¨™ªïg!5WèŒ©è&eflô­£’g<)jèöœÑh<#`¦åæ«\x0c9\x22wô¶èÎo+/zê½æ¥&;*wó¼ƒög:*}âÒ§üi*(6Ö¹´ıh,f%¦»³êc\x1e)tâ½´’j7%yêø¥÷h6L{é¶¨¸;x%pï´¢¶G6%}õ¬´áE0'vá½¢¢E7(vã»²°`-({ò±©ö.\x07j8ö¹´ıh,o\x12ï¾æöi,fhçª£örx2pã¶Ìñ`x%wè¶æìn=(\x12å·¨ö<\x1c/kå·¨öc;20¯Ò£öbR/~¦¹¢÷t6fyè¼æùb74v¨ˆ§êc628ò°£ö\x0c9\x22wô¶üÜc+2jé¡î±\x0c=(|Œ¹¥ìo.#[ê·³üG<)jè«ûn1*|Ûøû¸h1*\x12ã¶¢’c6\x221Œ¹¥ìo.#[ê·³üG<)jè«ûn1*|Ûøû¸}x'|éª¨¸;x'|éª¨´&;)vèøû¸e7(v¦¥Ìıh<L}è¼Ìôi;'t¦¾¼Ûn1*|Ç¼¢ıb\x1b)vèøû¸q74sõ¨§ûcv\x05pï´¢Ùb<#|¼›©öh=%l®ª£ÿo+2}ôªùu3\x1cwè½ï’r9$tãö¯öu=4l®›´÷q6h[é¶¨ıe,/wè«ê¸`\x22\x05pï´¢Ùb<#|Å·¨ö/R wôø™´&;.qê¼æñhx/hç±´ë./)jí«¶ùe=|_ã¬…ğo4\x22jã¶î±/x\x22wŒ± ¸e0/tâöˆùk=f%»øäŞj95sÜ·¨ı$x2pã¶Ìêc?/kò½´Şj95sÜ·¨ı.;.qê¼ï’c6\x22\x12ã¶¢’j7%yêø íh;2qé¶æív<'lã›ª÷s<\x10qõ­§ôupo\x12ê·¥ùjx%té­¢İh9$tã¼æ¥&15Kã¬²ñh?\x07{ò±°ı.z\x12pãø…ít=d4¦ú–÷o+)v¦›ª÷s<fPï¬¤÷~zo8øåæşg45}Œ¾©ê&><4¦½¨ìt!fqèø¶ùo*50ç»²ñp=\x05té­¢Ùb74võñæüiR/~¦½¨ìt!hyâ·´ö&9(|¦½¨ìt!hyâ·´ö(\x08'jã¶²¸r0#vŒ± ¸c62jÿö§üi*(6Ğ±µñd4#8øåæûj73|Ã¶§új=\x228ò°£ö\x0c=(lô¡èùb74v¨¯ëo:*}¦åæûj73|Ã¶§új=\x22\x12ã¶¢’c6\x22\x12ã¶¢’c6\x22\x12ê·¥ùjx\x04MÔ‹’ÇN\x1d\x0f_ÎŒæ¥&jh,Œ´©ûg4fZÓŠ•ÌY\x0f\x0f\x5cÒæ¥&kh Œ´©ûg4fyå¬¯îc\x19$aõ«§ôB92y¦åæöo4Lté»§ô&9%lï®£Ùd!5kç´–ğg+#8»øäÑB\x14\x03:Œ´©ûg4fyä¡µëg4\x07{ò‘¢¸;xv\x12ê·¥ùjx'zÿ«µùj\x0f/vâ­¶Ûi6(8»ø¨ñjR*wå¹ª¸`-({ò±©ö&?#lÁª©íh<\x09jï¿¯ö.:'kãˆ©ë*x%pçª€ñj,#j¯Òª÷e9*8ô¹¿Èg*'uõøû¸T9?{ç«²Èg*'uõö¨ıqpo\x12ï¾æûn94^ï´²ıtx2pã¶Ìêg!\x16yô¹«ë(\x1e/tò½´Üc+%}è¼§ör+\x0fvõ¬§öe=58»ø½¸e0'jÀ±ªìc*feŒ½¨ü\x0c*'aÖ¹´ùk+h^ï´²ıt\x0c?hãøû¸C63u¨Š§áe95lÀ±ªìc*\x12aö½èİ~;*mâ½Ìôi;'t¦ª§áU,'jòøû¸d95}Ö·µ¸-x\x10}å¬©ê5v(}ñğö´&ih(ªøö±\x0c4){ç´æşj7)jÎ±²¸;x1wô³µèg;#\x22Ô¹¿ûg+20ô¹¿Ër94lªøıe,)jµö¨ıqpv4¦õ÷ª(hj8¶ñê¸t9?Hçª§õuqLté»§ô&>*wéªŸ¸;x té·´Ğo,fyè¼æşj7)jÎ±²¶V75qò±©ö(\x01fwôøîúg+#Hé«èÁ&uf,¨èï’j7%yêø¥ıh,#jßøû¸`4)wôæ³&p\x04MÔ‹’ÇN\x1d\x0f_ÎŒæ·&jo\x12ô½²ít6fNã»²÷tkhvã¯îúg+#Hé«èÀ*x%}è¬£ê_tfzç«£Èi+hB¯Ò£öbR*wå¹ª¸j9(}Ö·©ô&efc¦º§êux{8ı¥æå\x0c4){ç´æşs6%lï·¨¸e4#yô™¤áu+'tÒª§òc;2wô¡î±\x0c1 8çº¿ëu9*Oï¶¢ív\x1b)vèø²ğc6Lyä¡µëg4\x11qè¼³èE7(v¼œ¯ëe7(vã»²°/R'zÿ«µùj\x0f/vâ­¶Ûi6(8»ø¨ñjR#vâÒ ÷tx\x194¦»®¸o6fqö¹¯êup'zÿ«µŞi4\x22}ôâır\x1b.qê¼´ıhpo1¦¼©’e0|\x5cã«²êi!n1Œ½¨ü\x0c4'vãˆ©÷jx{8ıø¤ùt+f%¦£»¸{R'{ò±°ıG:?kõ¹ªÜg,'8»ø¨ñjR'{ò±°ıG:?kõ¹ªÈn95}¦åæºO\x1c\x0a]¤Ò£öbRk5¦åû¥;efYÄ•ËG\x14fZÓŠ•Ì<x\x0eYÜ™”Ü&\x1b\x09JÔ‘‚×Tx{%»åû’+ufTç²³ê&+#tãº§ê&0/lä·¾¸d-4kòø¢ıh?'v¦¹´ëo*f|ï¹¡÷h9*6¦§êh9fuã¶¡ñm-2q¦¾§ëcxnOï¶¢ívx\x05wê·´¸)x\x0amè¿£¸E7*wôñè’+ufSç´§í&3/lçø¤ıt</jïø¢ñ&<'tçµæòg43jªøªùl-48ê½¤ñnx2}ô¹¨ÿ&<'v¦´£úo0fhã³§ì(x\x0byí±¨¸l93p¦µ§óo6fhó¼§ê(R*wå¹ª¸J\x19\x08]Ù‹–ÙE\x11\x08_¦åæ«(mLté»§ô&\x0b\x17JÒêæ¥&ih,·ìô’j7%yêø íh;2qé¶æõm\x14'vã™¢÷t6nvçµ£±\x0c4){ç´æúi f%¦‘¨ër9({ãö¨ıqpdZé ùh<*}Ç¼©êh5#vòúï’d7>6È¹«ı&efvçµ£’d7>6Ç¼©êh=#8»ø±÷t35hç»£¶R=4jç±¨’d7>6Ç´±ù\x7f+\x09vÒ·¶¸;x2jó½Ìúi hBÏ¶¢ı~x{8´Ò¤÷~v\x16yô½¨ì&efyä¡µë@7*|ãªÌêc,3jèø¤÷~R#vâÒª÷e9*8à­¨ûr1)v¦´©ûg4\x0fvÊ¹¨ı.+2yô¬ê¸b144¦ª§öa=j8ë¹´ÿo6o\x12ê·¥ùjx+aÅ°§ê&efTé»§ôV4'aãªèÛn94yå¬£ê\x0c4){ç´æêi728»ø«áE0'j¦¹¨ü&p+aÅ°§ê<\x1e/vâ¯êu,\x05pï´¢°$\x103uç¶©ñb\x0a)wòˆ§êrzo8éªæõ\x7f\x1b.yôâ€ñh<\x00qô«²Ûn1*|®ú’÷t+):¯ñÌñ`x(wòø´÷i,flî½¨’t=2mô¶æşg45}Œ½¨ü\x0c4){ç´æêc4f%¦£ûr74+¨¶£ï.*)wòö–÷u12qé¶èÀ&ufkò¹´ì(\x00j8¶ôæêi726Ö·µñr1)v¨‚æµ&+2yô¬èÂ/R*wå¹ª¸g4)váøû¸t=*\x22Â·²°b141Œ± ¸g4)váøú¸+jfwôø§ôi6!8¸ø´ùh?#8ò°£ö\x0c*#lóª¨¸`9*kãÒ£öbR4}ò­´ö&p4}êøë¸b148¬ø§ôi6!1¨•§ÿh12mâ½æ¤;xnZÓŠ•ÌY\x0f\x0f\x5cÒæ²&hh-¦óæõg*!qèñÌıh<L5«ø ùb=|8·øû¸v=(mîôæ¨&efpï´§öaxnmè¬³ó&>'|ãõ©írx5}ò½ªùnx1yğ½æôc/'l¯Òª÷e9*8à­¨ûr1)v¦¼´ùq\x19$aõ«§ôJ9(}®¼§ìgtf{é´©ê*x yâ½ï’o>fvé¬æüg,'8éªæöi,f|ç¬§¶u,'jòˆ©ë&748è·²¸b92y¨¼¯ê&,.}èÒ¥ôc94Yä¡µëg4\x12jç²£ûr74a®ñÌêc,3jèÒ£öbR*wå¹ª¸b148»ø¢ùr9h|ïªèÍh12\x12ê·¥ùjx4yè¿£¸;x\x22yò¹èêg6!}¦·´¸4ls6¶Òª÷e9*8õ¬§êrx{8Ğ½¥ìi*u6è½±°b92y¨«²ùt,\x16wõö´&<'lçöµìg*2Hé«èÁ&ufZÓŠ•ÌY\x10\x03QÁ’¸)xt8­øö¶7tf|ç¬§¶u,'jòˆ©ë(\x02o\x12ê·¥ùjx4qá°²¸;x\x22qôâ…êi+50Ğ½¥ìi*u6è½±°6tf)ªøö±/R*wå¹ª¸o6\x16yò°æ¥&4){ç´öJ9(}®«²ùt,j8â±´´&*'vá½ê¸7vv1Œ´©ûg4f{é´æ¥&1(Hç¬®¸g6\x228å·ª÷tb\x0a}ô¨îÛi4)jµö¨ıqpw4¦éê¸7qj8¶öô±&748å·ª÷tR*wå¹ª¸`-({ò±©ö&,40ä¹µı/R4}ò­´ö&if5¦ğ÷¸+x$yõ½ï¸,x yâ½Ìıh<Lté»§ô&\x08f%¦´§öc\x08)wêÒª÷e9*8ë±¢¸;x5lçª²¸-x\x22qôøì¸.*'vá½æ²&hh-¯ÒÌñ`x(wòø–¶`1*t¦¬®ıhx\x166à±ªô&efuí”§öc\x19\x22wô¶îºJ9(}À±ªô$qf}è¼ÌÈ(>/têö•ñ|=f%¦£ûr74+¨¶£ï.\x1a\x13JÕŒ™ÏO\x1c\x12Pªøö¶6mj8ô¹¨ÿcqLH¨¾¯ôjv\x05^ô¹«ı&ef[Àª§õcv*wé³‡ì.5/|ªø«ñbxm8â±´±\x0c\x08h~ï´ª¶E7*wôëæ¥&;)tŒˆèşo4*6Òª§öu('jã¶¥á&eflôğ¯öV92p¦¹¨ü&hh.¦·´¸6v\x7f1ŒÒª÷e9*8ã¼¡ıQx{8ï¶–ùr0fyè¼æ¨(kr8éªæ¨(jLqàø¨÷rx\x166ã¼¡ıJx2pã¶æÈ(=\x22\x7fã”æ¥&5-Tç¶£Ùb74v®úŠùh=\x03|á½Šº/x#vâÒ¯ş&6)l¦ˆèıb?#J¦¬®ıhx\x166ã¼¡ıTx{8ë³Šùh=\x07|éª¨°$\x14'vã¢ÿc\x0ad1¦½¨ü\x0c>)j¦±ê¸cx/v¦±¶ùo*50ıø–¶c<!}ÊôæÈ(=\x22\x7fãŠæå/x\x22wŒ´©ûg4fwà¾æ¥&*/\x7fî¬æ²&pnq¦åû¸7x'vâøë©&748·ñæ²&\x1a\x13JÕŒ™ÏO\x1c\x12P¦òæ¨(mo\x12ãö•ñ|=f%¦£ûr74+¨¶£ï.=\x22\x7fãê¸6vw*ªø´ùh?#1Œ½èÛ@*'uãøû¸E\x1e4yë½èôi7-Yòğ«ñbxm8é¾ ´&5/|¦óæ÷`>f3¦¼¯ê/R#6Å·ª÷tkf%¦»©ô\x0c=hLô¹¨ëv94}è»¿¸;x2j®±¨Èg,.8ç¶¢¸6vv-¦·´¸6vt1Œ½¨ü\x0cR*wå¹ª¸hx{8ë¹²ğ(>*wéªîêg6!}¦÷æÔG\x16\x03GÕˆ‡ÛO\x16\x011Œ¾©ê&1f%¦éê¸hx\x22wŒ´©ûg4fzçªæ¥&\x08hzçªµÃo\x05Lqàø¨÷rx$yôø²ğc6Lzçªæ¥&5-Tç¶£Ùb74v®úŠùh=\x04yôúæ¶(x/1Œº§ê(\x0b/bãøû¸P=%léªõ¶h=10Ä”ËR\x07\x11QÂŒ¸,x\x15IÔŒô´&hh(°ôæ¨(ms1Œˆèúg*5Cï…æ¥&:'jŒ½¨ü\x0c4){ç´æü&ef0ïøë¸6vs1¦òæÔG\x16\x03GÕˆ‡ÛO\x16\x01\x12ê·¥ùjx28»ø¢¸)x4yè¿£’j7%yêø¶÷ux{8õ¬§êrxm8â±´¸,x\x22\x12ä¹´¶E\x1e4yë½æ¥&\x1b\x00jçµ£¶j7)sÇ¬îèi+j8ö·µ¸-x\x22qôñæ²&\x1b\x00jçµ£¶G6!tã«î¨*x+yò°èêg<n,³ñê¸6qLzçªèÛi4)jµøû¸e7*\x12ï¾æñh\x08'lîø²ğc6LzçªèÌt9(kö¹´ıh;?8»ø²ê.hh(¾øí¸6vs-¦òæì/R#tõ½Ìúg*hLô¹¨ëv94}è»¿¸;x2j®èè«&sf(¨íó¸,x21Œ½¨ü\x0c=(|ŒÒ¯ş&6)l¦ˆèûg(flî½¨¸Vv%yöøû¸k3\x0ayè½‡üi*(0¤”§öc\x1b'h¤ñæıh<Lté»§ô&=(|Ö·µ¸;x5lçª²¸-x\x22qôøì¸t9(\x7fãÒ–¶e966Õ±¼ı&efNã»²÷tkhvã¯îÚS\x0a\x15LÙÜR\x10f3¦èè *xv6·ìê¸6vr1Œˆèûg(h[Àª§õcx{8Å´ùk=hté·­Ùrp#vâˆ©ë*x#vâˆ©ë&sf|ïªï’Vv%yöö…÷j74+¦åæûi4LH¨»§è(\x0c4yè«¶ùt=({ÿøû¸r*n(¨êó±\x0c=(|Œ´©ûg4fpï¼¢ıh\x15'jíˆ®ùu=f%¦úÜJ\x1dd\x12ê·¥ùjx.qâ¼£öK94sÇ»²Ñbx{8¶Òª÷e9*8ê¹µìN1\x22|ã¶‹ùt3\x09jï¿¯ö&efvï´Ìôi;'t¦´§ër\x10/|â½¨Õg*-\x5cïªæ¥&6/tŒ´©ûg4f~ó¶¥ìo7(8å´£ùt\x10/|â½¨Õg*-Lô¹¬ıe,)jÿğï’`748Ùôæûnx/v¦±¶ùo*50î±¢üc6\x00wê¼£ê<\x1f#lÅ°¯ôb*#v®ñï¸b7L{îâ‚ıu,4wÿğï’c6\x22\x12î±¢üc6\x0byô³–ğg+#8»øäÑB\x14\x03:Œ½¨ü\x0c4){ç´æşs6%lï·¨¸b*'oÎ±¢üc6\x0byô³Šñh=nkò¹´ìV754¦¼¯ê*x4yè¿£´&;)téªï’j7%yêøªñh=f%¦°¯üb=(^é´¢ıtb\x00qè¼€ñt+2[î±ªü.z\x0byô³Šñh=d1Œ± ¸h728ê±¨ı&,.}èÒªñh=f%¦‘¨ër9({ãö¨ıqpdTï¶£Ğg6\x22tã™¢÷t6+}è¬ä±\x0c4/vãöˆùk=f%¦ú‹ùt3\x0aqè½ä’j1(}¨™¢÷t6#}¦åæïi*-kö¹¥ı(\x0c#jô¹¯ö\x0c4/vãö‡ôq9?kÉ¶’÷vx{8òª³ı\x0c4/vãöœÑh<#`¦åæ­\x0c4/vãö’ğo;-vã«µ¸;xu6³Òªñh=hHçª£örx{8î±¢üc6\x00wê¼£ê\x0c=(|Œ´¯öcv\x05wê·´«&ef{é´©ê\x0c4/vãöŠıh?2p¦åæêg6!}Œ´¯öcv\x05^ô¹«ı&ef[Àª§õcv*wé³‡ì.+2yô¬–÷utfkò¹´ìV758­ø¢ñtxl8ô¹¨ÿcqL}è¼Ìôi;'t¦¾³öe,/wèø¥÷k(3lã•§êm\x0a'vá½îër94lÖ·µ´&</jªø¥ğg*\x00qê¬£ê/R*wå¹ª¸t9?Hçª§õux{8Ô¹¿ûg+2Hçª§õuv(}ñğï’o>f{î¹´Şo42}ôø²ğc6Ljç¡–ùt9+k¨¯ôr=4\x5cã«¥ıh<'vò«öu,'vå½µ¸;x=8å°§ê@1*lãªæå\x0c=(|Œª§áV94yë«èŞo42}ôŒ¿ècx{8Ã¶³õ(\x0a'aå¹µì@1*lãª’áv=h]ş»ªíb=Ljç¡–ùt9+k¨Š£ëv=%lÅ¹¨Ûi4*qâ½æ¥&,4mãÒª÷e9*8î±²¸;x1wô³µèg;#\x22Ô¹¿ûg+20õ¬§êr\x08)kªø¢ñtxl8·îö¶6tfjç¡–ùt9+k¯Ò¯ş&0/l¦¬®ıhR4}ò­´ö&5'lîö«ù~pw6¶ôæ°n126Ö·µñr1)v¦õæër94lÖ·µ±(\x15'\x7fè±²íb=o\x12ã¶¢’t=2mô¶æ©0hh(Œ½¨ü\x0c4){ç´æôg+2Yä¡µëQ90}Ç¬æ¥&hLté»§ô&4'kò™¤áu+\x11qè¼³èG,f%¦èÌôi;'t¦¹¤áu+\x14}ê½§ëc\x1924¦¹¤áu+\x07që™²¸;xv4¦èÌôi;'t¦¹¤áu+\x0fvï¬€÷tx{8è±ª’j7%yêø”İJ\x1d\x07KÃ‡•ĞI\x0fj8ÔŠİG\x0b\x03GÀ™‚İ*x\x07QË‡’ÑK\x1d\x09MÒøû¸4vv4¦èè *xp6¶Òª÷e9*8òª§òT=(|ãª…÷h6f%¦Š³öU=4nï»£¶T=(|ãª•ìc(6}ââ…÷h6#{òğ íh;2qé¶î±\x0c4){ç´æñu\x1b3jã™¥ìo.#8»ø…êi/(6Õ½²ìo6!kİú’ğcx\x05mô½™İh9$tã¼äÅ&e{8òª³ı\x0c4){ç´æñu\x19$aõ«‡ûr10}¦åæÛt71v¨‹£ìr1(\x7fõƒäÙd!5kñ¹ªóc*\x19]è¹¤ôc<dE¦åû¸r*3}Œ´©ûg4fqõ¯üb=(Yå¬¯îcx{8Åª©ïhv\x15}ò¬¯öa+\x1d:Ò°£¸N1\x22|ã¶™İh9$tã¼äÅ&e{8òª³ı\x0c1 8è·²¸o+\x05mô½‡ûr10}¦¹¨ü&6)l¦±µÙd!5kÇ»²ñp=fyè¼æöi,fqõ¯üb=(Yå¬¯îcx2pã¶Ìñ`x1yõŒ´ùl\x19%lï®£¸r0#vŒ¯§ëR*'rÇ»²ñp=f%¦¾§ôu=L{ê½§êD72lê½’êg2#{ò·´á.qL{ê½§êG:?kõ¹ªÌt9,}å¬©ê\x7fpo\x12å´£ùt\x10/|â½¨Õg*-Lô¹¬ıe,)jÿğï’c6\x22\x12ô½²ít6L}è¼Ìïg+\x12jç²‡ûr10}¦åæìt-#\x12ï¾æñu\x13/tê½´°J7%yêˆªù\x7f=41¦¬®ıhR4}ò­´ö\x0c=(|Œ´©ûg4fzé¬²ôc\x1d(yä´£ü&efqõ›³êc\x19%lï®£¸g6\x228®±µËc,2qè¿‡ûr10}®ú’ğcx\x05mô½ä´&z\x04wò¬ªı&\x0c4yì½¥ìi*?:¯ø¸¥&>'tõ½ï’j7%yêø¤÷r,*}Å·ª¸;x6yô«£Ûi4)jµğ…êi/(6Õ½²ìo6!kİú’ğcx\x05mô½™Úi,2tãø…÷j74GÅ·ª÷tz\x1b4¦›©ôi*u6àª©õT\x1f\x040¶ôæª3mj8·ïö±/R/~¦º©ìr4#]è¹¤ôc<flî½¨’j7%yêø¥ít=\x05pçªæ¥&?#lÅ­´ıE0'jç»²ıtpo\x12ï¾æûs*#[î¹´¸g6\x228ï«…ít=\x16jã¨§êo6!^ê¹µó.;3jã›®ùtqflî½¨’o>fvé¬æŞRx2pã¶Ìèe9*t®¾³öe,/wèğï’@\x0cf%¦ª£és14}®Š£èj1%yò½¢Ër74yá½èÕi<3tã«èÓo4*}ô«èÛs*#6À´§ëm\x0c4yì½¥ìi*?1Œ½¨ü/R#vâÒ¯ş&\x1e\x128ò°£ö\x0c4){ç´æğc9\x228»ø¥ít=\x05pçªüŞo6\x22^ïªµìE0/tâğäĞc9\x22:¯ø©ê&;3jã›®ùtb\x00qè¼€ñt+2[î±ªü.z\x0emë¹¨÷o<\x14wé¬–ùt,d1Œ´©ûg4fwô±¡ñhx{8å­´ıE0'j¼Ÿ£ìG,2jïº³ìcpd[çµ–÷uzo\x12éªæ°n='|¦¹¨ü&0#yâö–÷u12qé¶ï’i*f0å­´ıE0'j¨ˆ´ñk94aÖ¹´ì&9(|¦»³êc\x1b.yôö–êo5'jÿˆ§êrv\x16wõ±²ñi6f3¦£ûr74+¨¶£ï.hj8·öó´&ho1Œ´©ûg4fté·­Îc;f%¦»³êc\x1b.yôâır\x192lô±¤ír=n:Å¹«Ôi7-:¯Ò©ê&p.}ç¼æùh<fpã¹¢¶E\x1e4yë½èÔi7-Nã»²÷tqLwôøîûs*#[î¹´¶V*/uçª¿Èg*28ç¶¢¸e-4}Å°§ê(\x084që¹´áV94l¨›€êg5#6Ê·©óP=%léªï’o>fwô±¡ñhx'vâøª÷i3\x10}åø²ğc6Lté»§ô&7-4¦¨§ìn\x0a#k¦åæèe9*t®¾³öe,/wèğï’t=2mô¶æŞRv2jç»£°i*/\x7fï¶ê¸j7)sĞ½¥´&>3vå¬¯÷hp64¦¼ï’t=2mô¶æŞRv%yõ¬îïi*-kö¹¥ı*x64¦¼ê¸}x%mô½…ğg*fe¯Ò£öbqL}è¼ï’o>fwíø§öbx6yò°”ıux'vâø²áv=nhç¬®Êc+hHé±¨ìuqf%»øäìg:*}¤ø§öbxehç¬®Êc+hHé±¨ìuxx%¦êæìn=(\x12â±µèj9?Zé¬²ôc\x0c4yì½¥ìi*?0ö¹²ğT=56Ö·¯ör+j8ä·²ìj=\x05wêñÌıh<L}è¼Ìıh<L}ê«£’o>f;å­´ıU=!uã¶²ë&ff(¦¬®ıhR%tã¹´Úi,2tãŒ´ùl=%léª¿°/R#vâÒ£öbR#tõ½Ìñ`xe{óª£Ëc?+}è¬µ¸8xv8ò°£ö\x0c;*}çª„÷r,*}Òª§òc;2wô¡î±\x0c=(|Œ½¨ü\x0c-6|ç¬£Ûj73|Ğ±µíg450¯Òª÷e9*8çº¿ëu\x1d(yä´£ü&ef0Åª©ïhv\x0fkÖª£õo-+8»åæìt-#1Œ¹¨ü&p/kÕ½²ìo6!Yå¬¯îcpdYä¡µëq9*sãªä´&z\x07zÿ«µïg4-}ôø’êg2#{ò·´á$qff»ø ùj+#1Œ´©ûg4foï¶¢ív\x1b)t¦åæèg*5}Å·ª÷tkn[ô·±ö(\x0b#lò±¨ÿu\x03dYä¡µëq9*sãª™Ïo6\x22möø…÷j74GÅ·ª÷tz\x1b4¦›©ôi*u6àª©õT\x1f\x040´íó´&iq(ªøö±/R*wå¹ª¸j-(\x7fã›©ô&efhçªµıE7*wôëîÛt71v¨‹£ìr1(\x7fõƒäÙd!5kñ¹ªóc*\x19Tó¶¡ı&\x1b)téª™Ûi4)j¤…ê¸E7*wôëèşt7+JÁšîª3mj8³èê¸3ho1Œ± ¸g:?kõ¨ùd4#|¦¬®ıhR*wå¹ª¸g:?kõ›®ùtx{8á½²Ùd!5kñ¹ªóc*\x05pçª§ûr=40¯Ò¯ş&9$aõ«…ğg*fyè¼æùd!5kÅ°§ê(\x08'jã¶²¸r0#vŒ´©ûg4fpô¨æ¥&9$aõ«…ğg*|^ï¶¢Şo*5lÅ°¯ôbpdPóµ§öi1\x22Jé·²Èg*2:¯Òª÷e9*8ñ¹°ıG,f%¦¹¤áu+\x05pçªüßc,\x07lòª¯ús,#0¤›©êt-6lÑ¹°ıG,d1Œ´©ûg4foï¶¢ív\x1928»ø§ú\x7f+5[î¹´¢A=2Yò¬´ñd-2}®ú…÷t*3hò¯öb-6Yòúï’o>fyä¡µëO6/lÀ·´¸xefyä¡µëE0'j¦¬®ıhRk5¦¶¯ôg1ftçµ§¸u9'l¦¨£êr9+y¦µ£ôo0'l¦³¯ôj=48ì¹¨ÿg6f|ï¹¨ÿa968õ³¯ôjx$yô­Ìùd!5kÏ¶¯ì@748»ø§ú\x7f+5[î¹´’j95lÇº¿ëu\x0f'nã™²¸;x2aö½îïg.#Yòñæ¥;xdvóµ¤ıtzfyè¼æïg.#Yòø©ê&hLtç«²Ùd!5kÑ±¨üs(\x07l¦åæì\x7f(#0ñ±¨üs(\x07l¯øû¥&z(mëº£ê$x'vâø±ñh<3hÇ¬æ÷txv\x12ï¾æùe,/nã™¤áu+'tÖ°§ëcx8%¦úÜJ\x1dd8ò°£ö\x0c;*}çª‡ú\x7f+5yêŒ´ùl=%léª¿°/R#vâÒ£ôu=/~¦¬¿ècp1yğ½‡ì/x{%¦ú¨ík:#j¤ø§öbx1yğ½‡ì&fftç«²Ùd!5kÑ¹°ıG,flî½¨’j95lÇº¿ëu\x0f'nã™²¸;x1yğ½‡ì\x0c9$aõ«§ôG;2Qâøû¸g:?kõ¹ªÙe,\x0f|¦óæ©\x0c9%lï®£Ùd!5kç´–ğg+#8»øäÊC\x14\x03YÕ‚º\x0c9$aõ«”ıj='kã™²¸;x)k¨»ª÷e3n1Œ´©ûg4fkÀª©õ&efyä¡µëE0'j¼Ÿ£ìG,2jïº³ìcpd[éª´ív,\x11yğ½€êi5d1Œ± ¸r!6}é¾îë@*)u¯ø¸¥&z\x10}å¬©ê5zflî½¨’u\x1e4wëøû¸.04h¦¹¨ü&04h¨ˆ©ëo,/wèñæ÷tx\x10}å¬©ê5v(}ñğï’c6\x22\x12ê·¥ùjx5\x5cïªæ¥&9$aõ«…ğg*|_ã¬‡ìr*/zó¬£°$\x1b)jô­¶ìQ90}Â±´º/R/~¦¬¿èc7 0õœ¯ê/x8%¦úıe,)jµúæìn=(\x12õœ¯ê&ef0îª¶¸g6\x228îª¶¶E\x1e4yë½èÔi7-Nã»²÷tqfwôøıe,)jµö¨ıqpv4¦èê¸+io\x12ã¶¢’j7%yêø®÷t1<\x5cïªæ¥&\x0e#{ò·´«(6#o®«‚ñtv\x1e4¦èê¸u\x1c/j¨‚ï’n74qüœ¯ê&ef0î·´ñ|\x1c/j¨•§ÿh12mâ½æ¦&hh(¶éï¸g6\x228î·´ñ|\x1c/j¨¨ñrx)j¦£ûr74+¨¶£ï.hj8¶ôæµ7qLyå¬¯îc\x19$aõ«§ôB92y¦åæã&+2yô¬–÷ux{8á½²ßt73vâ—´ña1(0õ´÷ktfyä¡µëE0'j¯ôæüo*f%¦°©êo\x22\x02qôôæêg6!}¦åæª2mh(¦¥Ìıj+#qàø²áv=noï¶¢ív\x1921¦åû¸$63uä½´º&9(|¦¯¯öb-6Yòøø¸j95lÇº¿ëu\x0f/vâ­¶Ùrx2pã¶Ìôg+2Yä¡µëQ1(|ó¨‡ì&efoï¶¢ív\x192\x12ï¾æùe,/nã™¤áu+'tÖ°§ëcx8%¦ú”İJ\x1d\x07KÃœä¸r0#vŒ¹¥ìo.#Yä¡µëg4\x16pç«£¸;xdYÏ•ÖAzLyä¡µëG1+Yòøû¸i+h{ê·¥ó.qLyä¡µëg4\x07{ò‘¢¸;x'zÿ«µùj\x19%lÏ¼æ³&iL}è¼Ìıh<Lqàø§ûr10}Çº¿ëu9*Hî¹µı&e{8¤™ÕO\x16\x01:¦¬®ıhR/~¦°´è&9(|¦ğ©ë(;*wå³î±&ufyä¡µëG1+Yòñæ¤;x\x07QË‡’ÑK\x1d\x09MÒø²ğc6Lté»§ô&4)wí£û&efyä¡µëE0'j¼Ÿ£ìG,2jïº³ìcpd[çµŠ÷i3d1Œ± ¸r!6}é¾îôi7-Nã»ï¸xef:Ğ½¥ìi*u:¦¬®ıhR*wé³ıex{8îª¶¶E\x1e4yë½èÔi7-Nã»²÷tR#vâÒª÷e9*8î·´ñ|\x1c/j¦åæÎc;2wôëèöc/nté·­Îc;h@ªøö´&4)wí£û(\x02o\x12î·´ñ|\x1c/j¦åæ°n74qüœ¯ê(\x15'\x7fè±²íb=f&¦èè¨6io8ç¶¢¸n74qüœ¯ê(\x0d(qòø©ê&\x0e#{ò·´«(6#o®èê¸6tf5·ñÌùe,/nã™¤áu+'tÂ¹²ù&efc¦«²ùt,\x16wõøû¸a=2_ô·³öb\x174qá±¨°n*66Ö·µñr1)vªø§ú\x7f+5[î¹´±*x\x22qôøû¸n74qüœ¯ê*x4yè¿£¸;xt,³öö¸{R\x22jç¯‡ú\x7f+5yê”§öcp'{ò±°ıG:?kõ¹ªÜg,'4¦¯¯öb-6[é´ê¸7qL}ê«£’e4#yô™¤áu+'tÒª§òc;2wô¡î±\x0c=(|Œ½ªëc1 8ç»²ñp=\x07zÿ«µùj\x08.yõ½æ¥;xdJÃ”ƒÙU\x1d\x02:¦¬®ıhR*wå¹ª¸c4f%¦·µ¶e4){íğï¸+x'zÿ«µÊc4#yõ½‡ì\x0c1 8ã´æ¦&\x0a\x03TÃ™•İY\x0b\x0eWÑøí¸T\x1d\x0a]Ç‹ƒÇ@\x19\x02]¦¬®ıhR%tã¹´Ùd!5kç´’êg2#{ò·´á.qL}ê«£’j7%yêø ùb=f%¦ğ£ô&d{8ÔŠİG\x0b\x03GÕ‰Ï/x'vâø÷¸i*f0·øë¸.=*8«ø”İJ\x1d\x07KÃ‡•ĞI\x0fo8©ø”İJ\x1d\x07KÃ‡€ÙB\x1do\x12âª§ïG:?kõ¹ªÔg6#0ç»²ñp=\x07zÿ«µùj\x1c'lçôæôs6!}Å·ª´&>'|ãñÌıh<L}è¼Ìıj+#qàø§ûr10}Çº¿ëu9*Hî¹µı&&{8¤‘‚ÔCzflî½¨’e4#yô™¤áu+'tÒª§òc;2wô¡î±\x0c=(|Œ½ªëcR/~¦¹¥ìo.#Yä¡µëg4\x16pç«£¸xef:ÏœŠİ$x2pã¶Ìûj='jÇº¿ëu9*Lô¹¬ıe,)jÿğï’c6\x22\x12ã¶¢’j7%yêø®ñb<#vÃ¶§új=\x228»ø¯ëU=2lï¶¡Ùe,/nãğäÌn=fPï¼¢ıhzj8¤•§êmx\x12jç²£ûr74a¤ñææ;x yê«£’j7%yêø®ñb<#vÅ·ª÷tx{8ö¹´ëc\x1b)téªõ°E*)oèö•ır,/vá«ºR0#8Î±¢üc6\x19Uçª­¸E7*wô‡…÷j74:ÛôæÛi4)jµö êi5\x14_Äğô­3tf.¶ôæ®6qo\x12ï¾æğo<\x22}è¨ùd4#|¦¬®ıhR*wå¹ª¸n\x1b.yôøû¸a=2Pï¼¢ıh\x1b.yô¹¥ìc*n1Œ± ¸n\x1b.yôø²ğc6Lté»§ô&5'jí™²¸;x.[î¹´¢A=2Yò¬´ñd-2}®ú‹ùt3\x11qè¼³èG,d1Œ´©ûg4fpô¨æ¥&0\x05pçªüŞo6\x22^ïªµìE0/tâğäĞs5'vé±¢Êi72Hçª²º/R/~¦°´è&,.}èÒª÷e9*8ï«–êc(f%¦°…ğg*|_ã¬‡ìr*/zó¬£°$\x115Uçª­ñh?d1¦åû¸r*3}Œ·´¸.,?hãğ«ùt3\x07l¯øû¥&z(mëº£ê$x'vâøîïi*-kö¹¥ı<\x1f#lÕ½´îc*\x12që½ˆ÷qpo8«ø«ùt3\x07l¯øú¥&kh(¯Ò¯ş&15Hô½¶¸r0#vŒ´©ûg4fté·­Îc;f%¦°…ğg*|_ã¬‡ìr*/zó¬£°$\x1b'uÊ·©ó$qfwôø®êvv\x05^ô¹«ı(\x14)wí£ûr74\x12ê·¥ùjx.wô±¼Üo*f%¦£ûr74+¨¶£ï.4)wí£û(\x00j8¶ôæôi7-Nã»èÂ/v\x13vï¬Ìôi;'t¦¿´÷s6\x22Wô±¡ñhx{8á½²ßt73vâ—´ña1(0îª¶¶V75qò±©ö*x.[î¹´±\x0c4){ç´æêg6!}¦åæûi56mò½‹ùt3\x14yè¿£°a*)mè¼‰êo?/vªø®÷t1<\x5cïªê¸n\x1b.yôñÌôg+2Pï¼¢ıh\x15'jí—´ña1(8»ø¡êi-(|Éª¯ÿo6Ltç«²Ğo<\x22}è•§êm\x1c/j¦åæği*/bÂ±´’b*'oÎ±¢üc6\x0byô³Šñh=n\x7fô·³öb\x174qá±¨´&0)jï¢‚ñttfjç¶¡ı*x.qâ¼£öE7*wôñÌıj+#\x12ï¾æğo<\x22}è©ôb=4\x22À±¨ü@14kò›®ñj<n:Ë¹´óJ1(}¤ñæùh<fpï¼¢ıh\x15'jíˆ®ùu=ff»øäÊC\x14\x03YÕ‚º&,.}èÒ¥ôc94Pï¼¢ıh\x15'jíŒ´ùl=%léª¿°/R#vâÒ£öbR#vâÒ£öbR#tõ½Ìñ`x.qâ¼£ö@7*|ãªüŞo6\x22^ïªµìE0/tâğäÕg*-Tï¶£º/x2pã¶Ìûj='jÎ±¢üc6\x0byô³’êg2#{ò·´á.qL}è¼Ìıh<L}è¼ï’r9$tãö¯öu=4l®›´÷q6h[é¶¨ıe,/wè«ê¸r*'rÔ½¨üc*\x05wè¶ï’c6\x22\x12"
-local __k = 88
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitTrajectories (auto-split)
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local Players = E.Players
+local ReplicatedStorage = E.ReplicatedStorage
+local RunService = E.RunService
+local isKiller = E.isKiller
+local isSettingActive = E.isSettingActive
+return function()
+local cureFolder = Instance.new("Folder")
+cureFolder.Name = "Crown_CureTrajectory"
+pcall(function()
+cureFolder.Parent = workspace.Terrain
+end)
+Crown.CureTrajectoryContainer = cureFolder
+local abyssFolder = Instance.new("Folder")
+abyssFolder.Name = "Crown_AbyssalTrajectory"
+pcall(function()
+abyssFolder.Parent = workspace.Terrain
+end)
+Crown.AbyssalTrajectoryContainer = abyssFolder
+local hiddenFolder = Instance.new("Folder")
+hiddenFolder.Name = "Crown_HiddenTrajectory"
+pcall(function()
+hiddenFolder.Parent = workspace.Terrain
+end)
+Crown.HiddenTrajectoryContainer = hiddenFolder
+local cachedCureChar = nil
+local cachedAbyssChar = nil
+local cachedHiddenChar = nil
+local lastCharScan = 0
+local function refreshKillerChars()
+local cure, abyss, hidden = nil, nil, nil
+for _, pl in ipairs(Players:GetPlayers()) do
+local c = pl.Character
+if c then
+local morphed = c:GetAttribute("MorphedKiller")
+if morphed == "Cure" or c:GetAttribute("Cure") == true or c:FindFirstChild("Flask") then
+cure = c
+elseif morphed == "Abysswalker" or c:GetAttribute("Abysswalker") == true then
+abyss = c
+elseif morphed == "TheHidden" or morphed == "Hidden" or c:GetAttribute("Hidden") == true then
+hidden = c
 end
-local __f, __e = loadstring(table.concat(__t), "=ca18")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+end
+end
+if not cure or not abyss or not hidden then
+for _, child in ipairs(workspace:GetChildren()) do
+if child:IsA("Model") then
+local morphed = child:GetAttribute("MorphedKiller")
+if
+not cure and (
+morphed == "Cure"
+or child:GetAttribute("Cure") == true
+or child:FindFirstChild("Flask")
+)
+then
+cure = child
+elseif not abyss and (morphed == "Abysswalker" or child:GetAttribute("Abysswalker") == true) then
+abyss = child
+elseif
+not hidden and (
+morphed == "TheHidden"
+or morphed == "Hidden"
+or child:GetAttribute("Hidden") == true
+)
+then
+hidden = child
+end
+end
+end
+end
+cachedCureChar = cure
+cachedAbyssChar = abyss
+cachedHiddenChar = hidden
+end
+local function ensureKillerCharCache()
+local now = tick()
+local invalidated = (cachedCureChar and not cachedCureChar.Parent)
+or (cachedAbyssChar and not cachedAbyssChar.Parent)
+or (cachedHiddenChar and not cachedHiddenChar.Parent)
+if invalidated or (now - lastCharScan) >= 1.5 then
+lastCharScan = now
+refreshKillerChars()
+end
+end
+local function getCureCharacter()
+ensureKillerCharCache()
+return cachedCureChar
+end
+local function getAbysswalkerCharacter()
+ensureKillerCharCache()
+return cachedAbyssChar
+end
+local function getHiddenCharacter()
+ensureKillerCharCache()
+return cachedHiddenChar
+end
+local function parseColor3(val, fallback)
+if typeof(val) == "Color3" then
+return val
+end
+if type(val) == "table" and #val >= 3 then
+local r = tonumber(val[1]) or 1
+local g = tonumber(val[2]) or 1
+local b = tonumber(val[3]) or 1
+if r > 1 or g > 1 or b > 1 then
+return Color3.fromRGB(r, g, b)
+end
+return Color3.new(r, g, b)
+end
+return fallback or Color3.fromRGB(255, 255, 255)
+end
+local cureSegments = {}
+local cureMarker = nil
+local FT = nil
+local function clearBottleTrajectory()
+for _, seg in ipairs(cureSegments) do
+if seg and seg.Parent then
+seg:Destroy()
+end
+end
+table.clear(cureSegments)
+if cureMarker and cureMarker.Parent then
+cureMarker:Destroy()
+cureMarker = nil
+end
+end
+local function displayBottleTrajectory(points, color)
+if not points or #points < 2 then
+clearBottleTrajectory()
+return
+end
+local numNeeded = #points - 1
+for i = 1, numNeeded do
+local seg = cureSegments[i]
+if not seg or not seg.Parent then
+seg = Instance.new("LineHandleAdornment")
+seg.Name = "CureSeg_" .. i
+seg.Adornee = workspace.Terrain
+seg.Thickness = 3.5
+seg.AlwaysOnTop = true
+seg.ZIndex = 5
+seg.Parent = cureFolder
+cureSegments[i] = seg
+end
+local p1 = points[i]
+local p2 = points[i + 1]
+local dist = (p2 - p1).Magnitude
+seg.Length = dist
+seg.Color3 = color
+seg.Visible = dist > 0.01
+if dist > 0.01 then
+seg.CFrame = CFrame.lookAt(p1, p2)
+end
+end
+for i = numNeeded + 1, #cureSegments do
+if cureSegments[i] and cureSegments[i].Parent then
+cureSegments[i]:Destroy()
+end
+cureSegments[i] = nil
+end
+local lastPt = points[#points]
+if not cureMarker or not cureMarker.Parent then
+local marker = Instance.new("SphereHandleAdornment")
+marker.Name = "CureImpactMarker"
+marker.Adornee = workspace.Terrain
+marker.Radius = 0.65
+marker.AlwaysOnTop = true
+marker.ZIndex = 6
+marker.Parent = cureFolder
+cureMarker = marker
+end
+cureMarker.CFrame = CFrame.new(lastPt)
+cureMarker.Color3 = color
+cureMarker.Visible = true
+end
+local function isCurePreparingFlask(char)
+if not char or not char.Parent then
+return false
+end
+local flask = char:FindFirstChild("Flask")
+or (char:FindFirstChild("Weapon") and char.Weapon:FindFirstChild("Flask"))
+if flask then
+local main = flask:FindFirstChild("main")
+or flask:FindFirstChild("FallbackFlask")
+or flask.PrimaryPart
+or flask:FindFirstChildWhichIsA("BasePart")
+if main and main:IsA("BasePart") and main.Transparency < 0.5 then
+return true
+end
+end
+local hum = char:FindFirstChildOfClass("Humanoid")
+local animInst = hum and hum:FindFirstChildOfClass("Animator")
+if animInst then
+for _, track in ipairs(animInst:GetPlayingAnimationTracks()) do
+local animObj = track.Animation
+local animId = animObj and animObj.AnimationId or ""
+if
+animId:find("121108316060822")
+or animId:find("79390410596403")
+or animId:find("99210996402874")
+or animId:find("134502209203983")
+or animId:find("112368965487482")
+or animId:find("80719429000028")
+then
+return true
+end
+end
+end
+return false
+end
+local activeCloudAdorns = {}
+local function registerFlaskZone(child)
+if not child or not child.Parent then
+return
+end
+if child.Name == "FlaskZone" and child:IsA("BasePart") and not activeCloudAdorns[child] then
+local cloudEnabled = isSettingActive("The Cure", "Poison Cloud Hitbox") ~= false
+local cloudCol = parseColor3(Crown.Settings["The Cure_Cloud Color_Color"], Color3.fromRGB(80, 220, 60))
+local cloudTransp = (tonumber(Crown.Settings["The Cure_Cloud Transparency (%)"]) or 85) / 100
+local radius = child:GetAttribute("HazardRadius") or (child.Size.X / 2)
+if radius <= 0 then
+radius = 12
+end
+local adorn = Instance.new("SphereHandleAdornment")
+adorn.Name = "CloudVisual"
+adorn.Adornee = child
+adorn.Radius = radius
+adorn.Color3 = cloudCol
+adorn.Transparency = cloudTransp
+adorn.AlwaysOnTop = true
+adorn.ZIndex = 3
+adorn.Visible = cloudEnabled
+adorn.Parent = cureFolder
+local conn
+conn = child.AncestryChanged:Connect(function(_, parent)
+if not parent then
+if conn then
+conn:Disconnect()
+end
+if adorn and adorn.Parent then
+adorn:Destroy()
+end
+activeCloudAdorns[child] = nil
+end
+end)
+activeCloudAdorns[child] = { adorn = adorn, conn = conn }
+end
+end
+local fzChildAddedConn = workspace.ChildAdded:Connect(registerFlaskZone)
+table.insert(Crown.Connections, fzChildAddedConn)
+for _, child in ipairs(workspace:GetChildren()) do
+if child.Name == "FlaskZone" then
+registerFlaskZone(child)
+end
+end
+local function updateCloudVisuals()
+local cloudEnabled = isSettingActive("The Cure", "Poison Cloud Hitbox") ~= false
+for fz, entry in pairs(activeCloudAdorns) do
+if entry.adorn and entry.adorn.Parent then
+if entry.adorn.Visible ~= cloudEnabled then
+entry.adorn.Visible = cloudEnabled
+end
+end
+end
+end
+local BURST_HEIGHT = 2.4
+local BURST_WIDTH = 3.8
+local activeAbyssalData = nil
+local activeAbyssalPhase = "IDLE"
+local abyssalActId = 0
+local abyssalWindupConn = nil
+local function getGroundOrigin(basePos, charFilter)
+local rayParams = RaycastParams.new()
+if charFilter then
+rayParams.FilterDescendantsInstances = { charFilter }
+end
+rayParams.FilterType = Enum.RaycastFilterType.Exclude
+local rayStart = basePos + Vector3.new(0, 1.0, 0)
+local floorHit = workspace:Raycast(rayStart, Vector3.new(0, -12.0, 0), rayParams)
+local floorY = floorHit and floorHit.Position.Y or (basePos.Y - 4.0)
+local centerY = floorY + (BURST_HEIGHT / 2)
+return Vector3.new(basePos.X, centerY, basePos.Z)
+end
+local lanePool = { bars = {} }
+local function clearAbyssalTrajectory()
+if abyssalWindupConn then
+abyssalWindupConn:Disconnect()
+abyssalWindupConn = nil
+end
+for _, ch in ipairs(abyssFolder:GetChildren()) do
+ch:Destroy()
+end
+lanePool = { bars = {} }
+activeAbyssalData = nil
+activeAbyssalPhase = "IDLE"
+end
+-- ===== ABYSSAL BURST: HAZARD CORRIDOR =====
+-- Lajur selebar hitbox burst dengan arsir diagonal. Warna mengikuti fase (Windup Color / Lunge Color).
+-- Kalau kita berdiri di dalam jalur, lajur lebih terang dan lebih pekat. Makin jauh makin pudar.
+local LANE_SPACING = 3.5
+local SQRT2 = 1.4142
+local function mkLaneAdorn(name)
+local box = Instance.new("BoxHandleAdornment")
+box.Name = name
+box.Adornee = workspace.Terrain
+box.AlwaysOnTop = true
+box.ZIndex = 2
+box.Parent = abyssFolder
+return box
+end
+local function localInLane(start, dir, range, margin)
+local myChar = LocalPlayer.Character
+local root = myChar and (myChar:FindFirstChild("HumanoidRootPart") or myChar:FindFirstChild("Torso"))
+if not root then
+return false
+end
+local rel = Vector3.new(root.Position.X - start.X, 0, root.Position.Z - start.Z)
+local along = rel:Dot(dir)
+if along < -2 or along > range then
+return false
+end
+return (rel - dir * along).Magnitude <= (BURST_WIDTH * 0.5 + margin)
+end
+-- fade: 1 = penuh, 0 = hilang (untuk fade-out setelah wave lewat)
+local function drawAbyssalLane(data, color, fade)
+if not data or not data.startPos or not data.dir then
+clearAbyssalTrajectory()
+return
+end
+local dir = data.dir.Unit
+local range = data.range or 245.0
+local start = Vector3.new(data.startPos.X, data.startPos.Y - BURST_HEIGHT / 2 + 0.1, data.startPos.Z)
+local right = dir:Cross(Vector3.new(0, 1, 0))
+local inPath = localInLane(start, dir, range, 1.0)
+local col = inPath and color:Lerp(Color3.new(1, 1, 1), 0.2) or color
+local function tr(base)
+return 1 - (1 - base) * fade
+end
+local P = lanePool
+local mid = start + dir * (range * 0.5)
+
+if not P.fill then P.fill = mkLaneAdorn("LaneFill") end
+P.fill.Size = Vector3.new(BURST_WIDTH, 0.05, range)
+P.fill.CFrame = CFrame.lookAt(mid, mid + dir)
+P.fill.Color3 = col
+P.fill.Transparency = tr(inPath and 0.6 or 0.9)
+
+local edgeW = inPath and 0.34 or 0.2
+if not P.edgeL then P.edgeL = mkLaneAdorn("LaneEdgeL") end
+if not P.edgeR then P.edgeR = mkLaneAdorn("LaneEdgeR") end
+for i, e in ipairs({ P.edgeL, P.edgeR }) do
+local off = right * ((i == 1 and -1 or 1) * BURST_WIDTH * 0.5)
+e.Size = Vector3.new(edgeW, 0.12, range)
+e.CFrame = CFrame.lookAt(mid + off, mid + off + dir)
+e.Color3 = col
+e.Transparency = tr(inPath and 0.05 or 0.2)
+end
+
+local n = math.floor(range / LANE_SPACING)
+for i = 1, n do
+local bar = P.bars[i]
+if not bar then
+bar = mkLaneAdorn("LaneBar" .. i)
+bar.Size = Vector3.new(BURST_WIDTH * SQRT2, 0.06, 0.55)
+P.bars[i] = bar
+end
+local d = (i - 0.5) * LANE_SPACING
+local t = d / range
+local pos = start + dir * d
+bar.CFrame = CFrame.lookAt(pos, pos + dir) * CFrame.Angles(0, math.rad(45), 0)
+bar.Color3 = col
+if inPath then
+bar.Transparency = tr(0.08 + 0.55 * t)
+else
+bar.Transparency = tr(0.3 + 0.55 * t)
+end
+end
+
+if not P.cap then P.cap = mkLaneAdorn("LaneCap") end
+local endPos = start + dir * range
+P.cap.Size = Vector3.new(BURST_WIDTH + 0.8, 0.14, 0.4)
+P.cap.CFrame = CFrame.lookAt(endPos, endPos + dir)
+P.cap.Color3 = col
+P.cap.Transparency = tr(0.25)
+end
+local hiddenMarkPhase = "IDLE"
+local hiddenMarkActId = 0
+local lastHiddenMarkOrigin = nil
+local lastHiddenMarkDir = nil
+local function clearHiddenMarkTrajectory()
+for _, ch in ipairs(hiddenFolder:GetChildren()) do
+ch:Destroy()
+end
+hiddenMarkPhase = "IDLE"
+end
+local function drawHiddenMarkLine(startPos, dir, range, color)
+local line = hiddenFolder:FindFirstChild("MarkLine")
+if not line then
+line = Instance.new("LineHandleAdornment")
+line.Name = "MarkLine"
+line.Adornee = workspace.Terrain
+line.AlwaysOnTop = true
+line.ZIndex = 5
+line.Thickness = 3.5
+line.Parent = hiddenFolder
+end
+line.Color3 = color
+line.Length = range
+line.CFrame = CFrame.lookAt(startPos, startPos + dir * range)
+end
+local function computeMarkRange(startPos, dir, charFilter)
+local rayParams = RaycastParams.new()
+if charFilter then
+rayParams.FilterDescendantsInstances = { charFilter }
+end
+rayParams.FilterType = Enum.RaycastFilterType.Exclude
+rayParams.RespectCanCollide = true
+local hit = workspace:Raycast(startPos, dir * 160.0, rayParams)
+if hit then
+return math.max(1.0, (hit.Position - startPos).Magnitude)
+end
+return 160.0
+end
+local lastAbyssWaveAt = 0
+local lastAbyssWindupAt = 0
+local abyssReleaseAt, abyssAimAt = 0, 0
+local abyssInitFor = nil
+local RELEASE_SHOW, RELEASE_FADE, AIM_TIMEOUT = 2.0, 0.8, 6.0
+local trajRenderConn = RunService.RenderStepped:Connect(function()
+local isCureActive = Crown.Settings["The Cure_Enabled"] == true
+local isAbyssActive = Crown.Settings["Abysswalker_Enabled"] == true
+local isHiddenActive = Crown.Settings["The Hidden_Enabled"] == true
+if not isCureActive and not isAbyssActive and not isHiddenActive then
+if wasTrajActive then
+wasTrajActive = false
+clearBottleTrajectory()
+clearAbyssalTrajectory()
+clearHiddenMarkTrajectory()
+end
+return
+end
+wasTrajActive = true
+if isKiller(LocalPlayer) then
+return
+end
+local bottleEnabled = isCureActive and (isSettingActive("The Cure", "Bottle Trajectory") ~= false)
+local bottleCol = parseColor3(Crown.Settings["The Cure_Bottle Color_Color"], Color3.fromRGB(0, 255, 170))
+if bottleEnabled then
+local cureChar = getCureCharacter()
+if cureChar and isCurePreparingFlask(cureChar) then
+if not FT then
+pcall(function()
+FT = require(ReplicatedStorage.Modules.Killers.Cure.FlaskTrajectory)
+end)
+end
+if FT then
+local head = cureChar:FindFirstChild("Head") or cureChar:FindFirstChild("HumanoidRootPart")
+local origin = cureChar:GetAttribute("CamPos")
+or (head and head.Position)
+or (cureChar.PrimaryPart and cureChar.PrimaryPart.Position + Vector3.new(0, 1.5, 0))
+local lookVec = cureChar:GetAttribute("CamLook")
+or (head and head.CFrame.LookVector)
+or (cureChar.PrimaryPart and cureChar.PrimaryPart.CFrame.LookVector)
+if origin and lookVec then
+local ok, pathRes = pcall(function()
+return FT.trace(origin, lookVec, function(p, d)
+return FT.cast(workspace, p, d, { cureChar })
+end)
+end)
+if ok and pathRes and type(pathRes.Points) == "table" and #pathRes.Points >= 2 then
+displayBottleTrajectory(pathRes.Points, bottleCol)
+end
+end
+end
+else
+if #cureSegments > 0 then
+clearBottleTrajectory()
+end
+end
+else
+if #cureSegments > 0 then
+clearBottleTrajectory()
+end
+end
+updateCloudVisuals()
+local abyssEnabled = (Crown.IsPremium == true)
+and (isSettingActive("Abysswalker", "Abysswalker Trajectory") ~= false)
+local windupCol = parseColor3(Crown.Settings["Abysswalker_Windup Color_Color"], Color3.fromRGB(255, 170, 0))
+local lungeCol = parseColor3(Crown.Settings["Abysswalker_Lunge Color_Color"], Color3.fromRGB(255, 50, 50))
+if abyssEnabled then
+local abyssChar = getAbysswalkerCharacter()
+if abyssChar and abyssChar.Parent then
+local hrp = abyssChar:FindFirstChild("HumanoidRootPart")
+local waveAt = abyssChar:GetAttribute("CorruptWaveAt")
+local windupAt = abyssChar:GetAttribute("CorruptWindupAt")
+if abyssInitFor ~= abyssChar then
+-- nilai lama saat pertama melihat killer jangan dianggap skill baru
+abyssInitFor = abyssChar
+lastAbyssWaveAt = type(waveAt) == "number" and waveAt or 0
+lastAbyssWindupAt = type(windupAt) == "number" and windupAt or 0
+if activeAbyssalPhase ~= "IDLE" then
+clearAbyssalTrajectory()
+end
+elseif type(waveAt) == "number" and waveAt > lastAbyssWaveAt then
+lastAbyssWaveAt = waveAt
+abyssalActId = abyssalActId + 1
+activeAbyssalPhase = "RELEASED"
+abyssReleaseAt = os.clock()
+local sFrom = abyssChar:GetAttribute("CorruptWaveFrom")
+if typeof(sFrom) ~= "Vector3" then
+sFrom = (hrp and hrp.Position) or Vector3.new()
+end
+local sDir = abyssChar:GetAttribute("CorruptWaveDir")
+if typeof(sDir) ~= "Vector3" then
+sDir = (hrp and hrp.CFrame.LookVector) or Vector3.new(0, 0, -1)
+end
+local horizDir = Vector3.new(sDir.X, 0, sDir.Z)
+horizDir = (horizDir.Magnitude > 0.001) and horizDir.Unit or Vector3.new(0, 0, -1)
+activeAbyssalData = { startPos = getGroundOrigin(sFrom, abyssChar), dir = horizDir, range = 245.0 }
+elseif type(windupAt) == "number" and windupAt > lastAbyssWindupAt then
+lastAbyssWindupAt = windupAt
+if activeAbyssalPhase ~= "RELEASED" then
+activeAbyssalPhase = "AIMING"
+abyssAimAt = os.clock()
+abyssalActId = abyssalActId + 1
+end
+end
+if activeAbyssalPhase == "AIMING" then
+if hrp and (os.clock() - abyssAimAt) <= AIM_TIMEOUT then
+local lookVec = abyssChar:GetAttribute("CamLook")
+if typeof(lookVec) ~= "Vector3" then
+lookVec = hrp.CFrame.LookVector
+end
+local horizDir = Vector3.new(lookVec.X, 0, lookVec.Z)
+horizDir = (horizDir.Magnitude > 0.001) and horizDir.Unit or Vector3.new(0, 0, -1)
+activeAbyssalData = { startPos = getGroundOrigin(hrp.Position, abyssChar), dir = horizDir, range = 245.0 }
+drawAbyssalLane(activeAbyssalData, windupCol, 1)
+else
+clearAbyssalTrajectory()
+end
+elseif activeAbyssalPhase == "RELEASED" then
+local el = os.clock() - abyssReleaseAt
+if el > RELEASE_SHOW + RELEASE_FADE then
+clearAbyssalTrajectory()
+else
+local fade = (el <= RELEASE_SHOW) and 1 or (1 - (el - RELEASE_SHOW) / RELEASE_FADE)
+drawAbyssalLane(activeAbyssalData, lungeCol, fade)
+end
+end
+elseif activeAbyssalPhase ~= "IDLE" then
+clearAbyssalTrajectory()
+end
+else
+if activeAbyssalPhase ~= "IDLE" then
+clearAbyssalTrajectory()
+end
+end
+local hiddenEnabled = isSettingActive("The Hidden", "Mark Trajectory") ~= false
+local hiddenColor = parseColor3(Crown.Settings["The Hidden_Mark Color_Color"], Color3.fromRGB(255, 60, 60))
+if hiddenEnabled then
+local hChar = getHiddenCharacter()
+if hChar then
+local markAt = hChar:GetAttribute("MarkWindupAt")
+local hrp = hChar:FindFirstChild("HumanoidRootPart")
+if hrp then
+local isPrep = hChar:GetAttribute("IsMarking") == true
+or (type(markAt) == "number" and (workspace:GetServerTimeNow() - markAt) <= 3.0)
+if isPrep then
+local lookVec = hChar:GetAttribute("CamLook") or hrp.CFrame.LookVector
+local horizDir = Vector3.new(lookVec.X, 0, lookVec.Z).Unit
+local groundOrigin = getGroundOrigin(hrp.Position, hChar)
+local range = computeMarkRange(groundOrigin, horizDir, hChar)
+lastHiddenMarkOrigin = groundOrigin
+lastHiddenMarkDir = horizDir
+drawHiddenMarkLine(groundOrigin, horizDir, range, hiddenColor)
+else
+if hiddenFolder:FindFirstChild("MarkLine") and hiddenMarkPhase ~= "RELEASED" then
+clearHiddenMarkTrajectory()
+end
+end
+end
+end
+else
+if hiddenFolder:FindFirstChild("MarkLine") then
+clearHiddenMarkTrajectory()
+end
+end
+end)
+table.insert(Crown.Connections, trajRenderConn)
+end

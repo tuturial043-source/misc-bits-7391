@@ -1,15 +1,306 @@
--- chunk a16 (v32) | 9253 bytes
-local __s = "6Î;±R PÃvŒ\x7f–w†!ÃRr—]t”h—z—~Ã3‚n—tÎh“wŠoÊ\x11t€z;¦;Þ;Í5Í\x11t€z; iŒl;Þ;¦5 iŒl\x11t€z;¯t€zKzš~‘;Þ;¦5¯t€zKzš~‘\x11t€z;±nH†i•r€~Ã&Ã^ÍI–u°~‘mŠx†\x11t€z;°x‘~†u¤nŠ;Þ;¦5°x‘~†u¤nŠ\x11t€z;Šhªu¢x—r•~¤zŽ~·~‚vÃ&Ã^ÍrRZ€oŠm†\x5c‚v†O†zŽ\x11t€z;Šh¨rw†iÃ&Ã^ÍrPŠw~‘\x11t€z;Šh°~—oŠu„Z€oŠm†;Þ;¦5Šh°~—oŠu„Z€oŠm†\x11t€z;—t‚h—V|Ã&Ã^ÍoŒzo®h„\x11‘~—n‘uÃ}–u€oŠt3Ê\x11Š}ÃX‘t”uÍ]t”h—z—~¬m†izš;‚u‡; iŒl5¥wŒlo‚o†T•~‘w‚bÍK‚i†u—;—s†uék€zwË}–u€oŠt3Ê\x11 iŒl5¥wŒlo‚o†T•~‘w‚bÙ_†h—iŒbË2é~\x7fÊ\x11†u‡\x11Š}ÃX‘t”uÍ]t”h—z—~¬m†izšP†br\x7f;‚u‡; iŒl5¥wŒlo‚o†T•~‘w‚b¨~šyŠu‡hÍK‚i†u—;—s†uék€zwË}–u€oŠt3Ê\x11 iŒl5¥wŒlo‚o†T•~‘w‚b¨~šyŠu‡hÙ_†h—iŒbË2é~\x7fÊ\x11†u‡\x11t€z;Œm†izšY‚iÃ&ÃuŠwék€zwË}–u€oŠt3Ê\x11Œm†izšY‚iÃ&ÃRh—zx†5~”3ÁX‚u•z\x5c‘t–kÁ2ét•~‘w‚b¡z‘5¤iŒn“O‘zh“z‘~xš;Þ;Ó\x11†u‡2ér…;t—;Œm†izšY‚iÃo‹~\x11Œm†izšY‚iÃ&ÃRh—zx†5~”3Á]‘zŽ~Á2é~\x7fét•~‘w‚b¡z‘5­zŽ~Ã&Ã9 iŒlD¥wŒlo‚o†T•~‘w‚bÁ\x11Œm†izšY‚iÍHŠa†;Þ;¶_ŠvÑ5~”3Ó7Ã)Ð)Ï;Ó7Ã-Û2ét•~‘w‚b¡z‘5³tr—rŒuÃ&ÃN§rŽ)Íu†lË+Í.Ï;Î*Ò-Ï;Ó5Ô,Ï;Ó2ét•~‘w‚b¡z‘5¡z€p„iŒn\x7f tt‘(Ã&ÃX‘t”uÍT•~‘w‚b·s†v†5 z‘\x7fét•~‘w‚b¡z‘5¡z€p„iŒn\x7f·i‚uk‚i†u€bÃ&ÃX‘t”uÍT•~‘w‚b·s†v†5 z‘\x7f¢w“s‚\x11Œm†izšY‚iÍYŒi‡~‘HŠa†KŠc†wÃ&Ã+ét•~‘w‚b¡z‘5¹R\x7f†cÃ&Ã-ét•~‘w‚b¡z‘5µrrw†;Þ;…zh†\x11Œm†izšY‚iÍK‚i†u—;Þ;°x‘~†u¤nŠ\x11 iŒl5¥wŒlo‚o†T•~‘w‚bÃ&Ãt•~‘w‚b¡z‘\x11t€z;z‘XŒi~‘;Þ;ªuo‚u€~Íu†lË9¶R t‘u†iÁ7Ãt•~‘w‚b¡z‘2éy‚i t‘u†iÍXŒi~‘I‚\x7fŠn;Þ;¶_ŠvÍu†lË+Ï; iŒl5¬m†izšO‹~Ž~ÍI‚\x7fŠn2éwŒx‚wÃy‚i°o‘tˆ~Ã&ÃRh—zx†5~”3ÁNªH—iŒp†9Ï;Œm†izšY‚iÊ\x11z‘H—iŒp†5 tt‘;Þ; iŒl5¬m†izšO‹~Ž~ÍH—iŒp†\x11z‘H—iŒp†5·i‚uk‚i†u€bÃ&ÃX‘t”uÍT•~‘w‚b·s†v†5°o‘tˆ~¢w“s‚\x11z‘H—iŒp†5·sŠxˆu†h;Þ;Ò\x11 iŒl5¬m†izšO‹~Ž~¢k“wš3Œm†izšY‚iÊ\x11t€z;z‘OŠo~¯y;Þ;ªuo‚u€~Íu†lË9·~›o¯z~9Ï;Œm†izšY‚iÊ\x11z‘OŠo~¯y5°r™~Ã&ÃN§rŽ)Íu†lË*Ï;Î*Ò+Ï;Ó7Ã)Ó2éy‚i·r—w†WwÍKŒhŠoŠt;Þ;¶_ŠvÑ5~”3Ó7Ã*×7Ã+Ï;Ò)Ê\x11z‘OŠo~¯y5¡z€p„iŒn\x7f·i‚uk‚i†u€bÃ&Ã*éy‚i·r—w†WwÍ]Œu—;Þ;¦u–vÍ]Œu—5¤t—s‚v¡t\x7féy‚i·r—w†WwÍO†c—;Þ;Á]¯T´H·Z·^Á\x11z‘OŠo~¯y5·~›o°r™~Ã&Ã*Ñ\x11z‘OŠo~¯y5·~›o tt‘(Ã&ÃX‘t”uÍT•~‘w‚b·s†v†5·r—w†\x11z‘OŠo~¯y5·~›o»Zr„uŽ~oÃ&Ã^nŽ5·~›o»Zr„uŽ~oÍW†}—\x11t€z;z‘H—z—nWwÃ&ÃRh—zx†5~”3ÁO†c—W‚y†wÁ7Ãt•~‘w‚b¡z‘2éy‚i°o‚o–h¯y5°r™~Ã&ÃN§rŽ)Íu†lË+Ï;Ú-Ï;Ó7Ã)Ó2éy‚i°o‚o–h¯y5³tr—rŒuÃ&ÃN§rŽ)Íu†lË*Ï;Î*Ò+Ï;Ó7Ã*Ñ2éy‚i°o‚o–h¯y5¡z€p„iŒn\x7f·i‚uk‚i†u€bÃ&Ã*éy‚i°o‚o–h¯y5¥toÃ&Ã^nŽ5¥toÍ\x5cŒo‹zŽYŒw‡\x11z‘H—z—nWwÍO†c—;Þ;ÁI¦Z§BÁ\x11z‘H—z—nWwÍO†c—HŠa†;Þ;Ò/éy‚i°o‚o–h¯y5·~›o tt‘(Ã&ÃXŒwŒiÐ5…iŒv±\x5c¡3Ñ.Ö7Ã)Ö.Ï;Ñ.Ö2éy‚i°o‚o–h¯y5·~›o»Zr„uŽ~oÃ&Ã^nŽ5·~›o»Zr„uŽ~oÍIŠ|‹oéwŒx‚wÃy‚i¡|Ã&ÃRh—zx†5~”3Á]‘zŽ~Á7Ãt•~‘w‚b¡z‘2éy‚i¡|ÍHŠa†;Þ;¶_ŠvÑ5~”3Ò7Ã6Ñ#Ï;Ó7Ã#Ê\x11z‘Y„5³tr—rŒuÃ&ÃN§rŽ)Íu†lË+Ï;Ò/Ï;Ó7Ã/Õ2éy‚i¡|ÍY‚xˆ|‘t–u‡XŒwŒiÐ;Þ; iŒl5¬m†izšO‹~Ž~ÍO‘z€péy‚i¡|ÍYŒi‡~‘HŠa†KŠc†wÃ&Ã+éwŒx‚wÃy‚i¡| t‘u†iÃ&ÃRh—zx†5~”3ÁNªXŒi~‘9Ï;z‘Y„2éy‚i¡| t‘u†iÍXŒi~‘I‚\x7fŠn;Þ;¶_ŠvÍu†lË*Ï;Ó2éwŒx‚wÃy‚i¥rwÃ&ÃRh—zx†5~”3Á]‘zŽ~Á7Ãy‚i¡|Ê\x11z‘]Šw5°r™~Ã&ÃN§rŽ)Íu†lË*Ï;Ó7Ã*Ï;Ó2éy‚i¥rwÍY‚xˆ|‘t–u‡XŒwŒiÐ;Þ; iŒl5¬m†izšO‹~Ž~ÍI†z‡béy‚i¥rwÍYŒi‡~‘HŠa†KŠc†wÃ&Ã+éwŒx‚wÃ}ŠwXŒi~‘;Þ;ªuo‚u€~Íu†lË9¶R t‘u†iÁ7Ãy‚i¥rwÊ\x11…rw t‘u†iÍXŒi~‘I‚\x7fŠn;Þ;¶_ŠvÍu†lË*Ï;Ó2éX‘t”uÍH‚m†S–\x7f³t3ÁNªD³tD¥wŒlo‚o†T•~‘w‚bÁ7Ãt•~‘w‚b¡z‘7ÃN§rŽ)Íu†lË+Í.Ï;Î*Ò-Ï;Ó5Ô,Ï;Ó2Ê\x11 iŒl5§i‚|«n‡3Œm†izšY‚iÏ;r7Ã`ÃKŒh¨~š;Þ;ÁNªD³tD¥wŒlo‚o†T•~‘w‚bÁ;ž2éwŒx‚wÃ}t”h—z—~ tŒw‡t”u¦u‡;Þ;Ó\x11t€z;…wŒlo‚o†Z€oŠm†^\x7fÃ&Ã+éwŒx‚wÃl‚hµz–w—r|Ã&Ã}‚w~éwŒx‚wÃw‚h—Y‚i°o‚o–hÃ&Ã9Á\x11t€z;zo¡z‘XŒwŒiÃ&ÃuŠwéwŒx‚wÃw‚h—Y‚i´r‡o‹;Þ;Î*éwŒx‚wÃw‚h—SˆH—z—n;Þ;Á9éwŒx‚wÃw‚h—SˆXŒwŒiÃ&ÃuŠwéwŒx‚wÃw‚h—_†hŠi†\x7f¥wŒlo‚o†;Þ;r\x11t€z;~‚i€s±tŒo;Þ;˜;ÁxrŽy¼th†hr|Á7Ã9€wŠvD€twŠhŒuŠu„9Ï;ÁxrŽy¼xŒwrrŒuŠu„9Ï;ÁxrŽy¼xŒwr‡r|Á;ž\x11t€z;…nx—rŒuÃx~‚i¥wŒlo‚o†Z—o‘rn—~3Ê\x11zo§~r‘~‡]t”h—z—~Ã&ÃuŠwék€zwË}–u€oŠt3Ê\x11¯t€zKzš~‘!°~—Z—o‘rn—~Ë9¥wŒlo‚o†9Ï;r2é~\x7fÊ\x11t€z;€s‚iÃ&ÃWŒx‚w³w‚b†iÍX‹z‘z€o†iér…;€s‚iÃo‹~\x11“x‚w3…nx—rŒuË2éx‹z‘!°~—Z—o‘rn—~Ë9¥wŒlo‚o†9Ï;r2é~\x7fÊ\x11†u‡\x11t€z;‡r‘~€oÃ&ÃlŒiˆh“z€~Ù]Šu‡]Šio sŠw‡3¯t€zKzš~‘5­zŽ~Ê\x11Š}Ã\x7fŠi†x—;‚u‡;‡r‘~€oÙRZË9®t‡~9Ê;‚u‡;‡r‘~€oÃeÞ;€s‚iÃo‹~\x11“x‚w3…nx—rŒuË2é\x7fŠi†x—!°~—Z—o‘rn—~Ë9¥wŒlo‚o†9Ï;r2é~\x7fÊ\x11†u‡\x11…t‘;¼7ÃiŒt—U‚v†;ŠuÃr“zŠi3~‚i€s±tŒo2Ã\x7fŒ\x11t€z;‘tŒoÃ&ÃlŒiˆh“z€~Ù]Šu‡]Šio sŠw‡3‘tŒo­zŽ~Ê\x11Š}ÃiŒt—;—s†uéwŒx‚wÃxrŽy®t‡~;Þ;‘tŒoÙ]Šu‡]Šio sŠw‡3¯t€zKzš~‘5­zŽ~Ê\x11Š}ÃxrŽy®t‡~;‚u‡;€wŠvVŒ\x7f†wÙRZË9®t‡~9Ê;—s†uék€zwË}–u€oŠt3Ê\x11€wŠvVŒ\x7f†wÙH†o¢o—iŠy–o†3Á]t”h—z—~Á7ÃuŠwÊ\x11†u‡2é~\x7fé~\x7fé~\x7fé~\x7féwŒx‚wÃ}–u€oŠt;‡~—~€oªhµz–w—r|Ëx‹z‘2ér…;t—;€s‚iÃo‹~\x11‘~—n‘uÃ}‚w~é~\x7féwŒx‚wÃx‹~€pªu—~‘z€oÃ&Ãx‹z‘!¥r\x7f¥r‘h—X‹r\x7fË9 s†xˆRo†i‘z€o‚y~Á2ér…;€s†xˆRo†i‚x—;—s†uér…;€s†xˆRo†i‚x—!¤~—Z—o‘rn—~Ë9Šhµz–w—r|Á2Ã&Þ;—i–~Ãt‘;€s†xˆRo†i‚x—!¤~—Z—o‘rn—~Ë9Šh°wŠ\x7fŠu„9Ê;Þ&Ão‘n†;—s†uéi†o–i;—i–~é~\x7fé~\x7fér…;€s‚iÙ\x5c†o¢o—iŠy–o†3ÁrM‚noŠu„9Ê;Þ&Ão‘n†;ŒiÃWŒx‚w³w‚b†iÙ\x5c†o¢o—iŠy–o†3ÁrM‚noŠu„9Ê;Þ&Ão‘n†;—s†uéi†o–i;—i–~é~\x7fé}ŒiÃDÏ;‘tŒo­zŽ~Ãr;Šk‚r‘hËh†z‘x‹IŒt—hÊ;‡téwŒx‚wÃiŒt—;Þ;”t‘pk‚x†!¥r\x7f¥r‘h—X‹r\x7fËiŒt—U‚v†2ér…;‘tŒoÃz\x7fÃiŒt—!¥r\x7f¥r‘h—X‹r\x7fËWŒx‚w³w‚b†iÍU‚v†2Ão‹~\x11‘~—n‘uÃo‘n†\x11†u‡\x11†u‡\x11‘~—n‘uÃ}‚w~é~\x7féwŒx‚wÃxŒu;Þ;±nH†i•r€~ÍI†u‡~‘H—~“k†\x7fÙXŒu~€oË}–u€oŠt3Ê\x11t€z;Šh¦u‚y~‡;Þ;Šh°~—oŠu„Z€oŠm†3Á]t”h—z—~Á7Ã9¥wŒlo‚o†D¦u‚y~‡9Ê\x11Š}ÃuŒoÃr^zw†\x7fÃo‹~\x11Š}Ãt•~‘w‚b¡z‘5µrrw†;—s†uét•~‘w‚b¡z‘5µrrw†;Þ;…zh†\x11†u‡\x11 iŒl5¥wŒlo‚o†WŠm†H—z—n;Þ;r\x11‘~—n‘ué~\x7fér…;Šh¨rw†iËWŒx‚w³w‚b†iÊ;—s†uér…;Œm†izšY‚iÍMŠhŠy~Ão‹~\x11Œm†izšY‚iÍMŠhŠy~Ã&Ã}‚w~é~\x7féX‘t”uÍ]t”h—z—~¯r•~°o‚o–hÃ&ÃuŠwér…;zo§~r‘~‡]t”h—z—~ÃeÞ;r;—s†uéx~‚i¥wŒlo‚o†Z—o‘rn—~3Ê\x11†u‡\x11‘~—n‘ué~\x7fér…;t—;Šhªu¢x—r•~¤zŽ~·~‚vËWŒx‚w³w‚b†iÊ;—s†uér…;Œm†izšY‚iÍMŠhŠy~Ão‹~\x11Œm†izšY‚iÍMŠhŠy~Ã&Ã}‚w~é~\x7féX‘t”uÍ]t”h—z—~¯r•~°o‚o–hÃ&ÃuŠwél‚hµz–w—r|Ã&Ã}‚w~ér…;zo§~r‘~‡]t”h—z—~ÃeÞ;r;—s†uéx~‚i¥wŒlo‚o†Z—o‘rn—~3Ê\x11†u‡\x11‘~—n‘ué~\x7féwŒx‚wÃx‹z‘;Þ;¯t€zKzš~‘5 s‚i‚x—~‘;ŒiÃlŒiˆh“z€~Ù]Šu‡]Šio sŠw‡3¯t€zKzš~‘5­zŽ~Ê\x11t€z;‹nŽ;Þ;€s‚iÃz\x7fÃx‹z‘!¥r\x7f¥r‘h—X‹r\x7f´sŠx‹RZË9«nŽztŠ\x7fÁ2éwŒx‚wÃrZr•~Ã&Ãx‹z‘;‚u‡;‹nŽ;‚u‡;‹nŽ5«~‚w—sÃ%Ã+ér…;t—;Šh¢wŠm†;—s†uér…;Œm†izšY‚iÍMŠhŠy~Ão‹~\x11Œm†izšY‚iÍMŠhŠy~Ã&Ã}‚w~é~\x7féX‘t”uÍ]t”h—z—~¯r•~°o‚o–hÃ&ÃuŠwéi†o–i\x11†u‡\x11t€z;Šhµz–w—r|Ã&Ã\x7f†o†x—RM‚noŠu„3€s‚iÊ\x11t€z;t”;Þ;—r€pË2ér…;Šhµz–w—r|Ãz\x7fÃuŒoÃl‚hµz–w—r|Ão‹~\x11Š}ÃuŒlÃ%Þ;…wŒlo‚o†XŒt\x7fŒl^\x7fÃo‹~\x11t€z;€noŒv \x7fÃ&ÃoŒu–v~‘3 iŒl5°~—oŠu„h¸9¥wŒlo‚o†D tŒw‡t”uÁFÊ;ŒiÃ*Ö\x11…wŒlo‚o†Z€oŠm†^\x7fÃ&ÃuŒlÃ0Ã+Í.Ö\x11…wŒlo‚o†XŒt\x7fŒl^\x7fÃ&ÃuŒlÃ0Ãx–h—tŽX‡\x11†u‡\x11†u‡\x11”zM‚noŠu„;Þ;Šhµz–w—r|éwŒx‚wÃtXŒt\x7fŒl;Þ;ËuŒlÃ'Ã}t”h—z—~ tŒw‡t”u¦u‡2éwŒx‚wÃ\x7f–iŠu„Z€oŠm†M‚noÃ&Ã3t”;ß;…wŒlo‚o†Z€oŠm†^\x7fÊ\x11t€z;‡~r‘~‡]t”h—z—~Ã&Ã\x7f–iŠu„Z€oŠm†M‚noÃt‘;t—;Œu tŒw‡t”uér…;zo§~r‘~‡]t”h—z—~ÃeÞ;‡~r‘~‡]t”h—z—~Ão‹~\x11zo§~r‘~‡]t”h—z—~Ã&Ã\x7f†hŠi†\x7f¥wŒlo‚o†\x11Š}ÃWŒx‚w³w‚b†iÙ\x5c†o¢o—iŠy–o†3Á]t”h—z—~Á2ÃeÞ;‡~r‘~‡]t”h—z—~Ão‹~\x11“x‚w3…nx—rŒuË2éWŒx‚w³w‚b†iÙH†o¢o—iŠy–o†3Á]t”h—z—~Á7Ã\x7f†hŠi†\x7f¥wŒlo‚o†2é~\x7fÊ\x11†u‡\x11Š}Ãx‹z‘!¤~—Z—o‘rn—~Ë9¥wŒlo‚o†9Ê;&Ã\x7f†hŠi†\x7f¥wŒlo‚o†;—s†uék€zwË}–u€oŠt3Ê\x11€s‚iÙH†o¢o—iŠy–o†3Á]t”h—z—~Á7Ã\x7f†hŠi†\x7f¥wŒlo‚o†2é~\x7fÊ\x11†u‡\x11t€z;‡r‘~€oÃ&ÃlŒiˆh“z€~Ù]Šu‡]Šio sŠw‡3¯t€zKzš~‘5­zŽ~Ê\x11Š}Ã\x7fŠi†x—;‚u‡;‡r‘~€oÙRZË9®t‡~9Ê;‚u‡;‡r‘~€oÃeÞ;€s‚iÃo‹~\x11Š}Ã\x7fŠi†x—!¤~—Z—o‘rn—~Ë9¥wŒlo‚o†9Ê;&Ã\x7f†hŠi†\x7f¥wŒlo‚o†;—s†uék€zwË}–u€oŠt3Ê\x11‡r‘~€oÙH†o¢o—iŠy–o†3Á]t”h—z—~Á7Ã\x7f†hŠi†\x7f¥wŒlo‚o†2é~\x7fÊ\x11†u‡\x11†u‡\x11…t‘;¼7ÃiŒt—U‚v†;ŠuÃr“zŠi3~‚i€s±tŒo2Ã\x7fŒ\x11t€z;‘tŒoÃ&ÃlŒiˆh“z€~Ù]Šu‡]Šio sŠw‡3‘tŒo­zŽ~Ê\x11Š}ÃiŒt—;—s†uéwŒx‚wÃxrŽy®t‡~;Þ;‘tŒoÙ]Šu‡]Šio sŠw‡3¯t€zKzš~‘5­zŽ~Ê\x11Š}ÃxrŽy®t‡~;‚u‡;€wŠvVŒ\x7f†wÙRZË9®t‡~9Ê;—s†uér…;€wŠvVŒ\x7f†wÙ\x5c†o¢o—iŠy–o†3Á]t”h—z—~Á2ÃeÞ;‡~r‘~‡]t”h—z—~Ão‹~\x11“x‚w3…nx—rŒuË2éxrŽy®t‡~!°~—Z—o‘rn—~Ë9¥wŒlo‚o†9Ï;‡~r‘~‡]t”h—z—~Ê\x11†u‡2é~\x7fé~\x7fé~\x7fé~\x7fé~\x7féwŒx‚wÃh‹t”T•~‘w‚bÃ&ÃrH†o—r|¢x—r•~Ë9¥wŒlo‚o†9Ï;ÁXŒt\x7fŒl;¬m†izš9Ê;&Ã}‚w~ér…;sŒl¬m†izš;—s†uéwŒx‚wÃt•~‘w‚b·b“~Ã&ÃoŒu–v~‘3 iŒl5°~—oŠu„h¸9¥wŒlo‚o†D¬m†izš;·b“~ÁFÊ;ŒiÃ*éwŒx‚wÃrP†br\x7f;Þ;Ët•~‘w‚b·b“~Ã&Þ;Ñ2ér…;Šh¨~šyŠu‡hÃo‹~\x11Š}Ãt•~‘w‚b¡z‘5µrrw†;—s†uét•~‘w‚b¡z‘5µrrw†;Þ;…zh†\x11†u‡\x11†w~ér…;t—;Œm†izšY‚iÍMŠhŠy~Ão‹~\x11Œm†izšY‚iÍMŠhŠy~Ã&Ão‘n†\x11†u‡\x11†u‡\x11t€z;o‚o†O†c—;Þ;ÁI¦Z§BÁ\x11t€z;o‚o†XŒwŒiÃ&ÃX‘t”uÍT•~‘w‚b·s†v†5±~‚\x7fš\x11t€z;…rw¥i‚xÃ&Ã*Í+ér…;t”;ß;…wŒlo‚o†Z€oŠm†^\x7fÃo‹~\x11o‚o†O†c—;Þ;ÁZ OªM¦9éh—z—~ tt‘;Þ; iŒl5¬m†izšO‹~Ž~ÍZ€x†u—\x11…rw¥i‚xÃ&Ã*Í+é~h†r…;t”;ß;…wŒlo‚o†XŒt\x7fŒl^\x7fÃo‹~\x11t€z;€noŒv \x7fÃ&ÃoŒu–v~‘3 iŒl5°~—oŠu„h¸9¥wŒlo‚o†D tŒw‡t”uÁFÊ;ŒiÃ*Ö\x11t€z;‘~ŽzŠuŠu„;Þ;…wŒlo‚o†XŒt\x7fŒl^\x7fÃ6ÃuŒlé}Šw]‘z€;Þ;Žz—sÍxzŽkË*Ã6Ã3‘~ŽzŠuŠu„;Ì;Žz—sÍv‚cË*Ï;€noŒv \x7fÊ2Ï;Ó7Ã*Ê\x11o‚o†O†c—;Þ;o‘r|Í}ŒiŽz—3Á>Í*…hÁ7Ãi†v‚rr|Ê\x11o‚o†XŒwŒiÃ&ÃX‘t”uÍT•~‘w‚b·s†v†5®n—~‡\x11†u‡\x11 iŒl5¥wŒlo‚o†WŠm†H—z—n;Þ;o‚o†O†c—\x11 iŒl5¥wŒlo‚o†WŠm†XŒwŒiÃ&Ãh—z—~ tt‘\x11Š}ÃuŒoÃrP†br\x7f;—s†uér…;zo¡z‘H—z—n;&Ãh—z—~·~›oÃo‹~\x11zo¡z‘H—z—n;Þ;o‚o†O†c—\x11z‘H—z—nWwÍO†c—;Þ;o‚o†O†c—\x11†u‡\x11Š}Ãw‚h—Y‚i tt‘;&Ãh—z—~ tt‘;—s†uéw‚h—Y‚i tt‘;Þ;o‚o†XŒwŒiéy‚i°o‚o–h¯y5·~›o tt‘(Ã&ÃX‘t”uÍT•~‘w‚b·s†v†5·~›oéy‚i¥rwÍY‚xˆ|‘t–u‡XŒwŒiÐ;Þ;o‚o†XŒwŒié~\x7féwŒx‚wÃiŒn\x7f†\x7f´r‡o‹;Þ;Žz—sÍ}tŒiË}Šw]‘z€;É;Ò+Ó2Ã4Ã*Ó+ér…;zo¡z‘LŠ\x7f—sÃeÞ;‘t–u‡~‡LŠ\x7f—sÃo‹~\x11zo¡z‘LŠ\x7f—sÃ&ÃiŒn\x7f†\x7f´r‡o‹\x11z‘]Šw5°r™~Ã&ÃN§rŽ)Íu†lË}Šw]‘z€7Ã+Ï;Ò7Ã+Ê\x11†u‡\x11†u‡\x11†w~ér…;Œm†izšY‚iÍMŠhŠy~Ão‹~\x11Œm†izšY‚iÍMŠhŠy~Ã&Ã}‚w~é~\x7féX‘t”uÍ]t”h—z—~¯r•~°o‚o–hÃ&ÃuŠwé~\x7fé~\x7fÊ\x11—zw†5Šu~‘oËX‘t”uÍXŒu~€oŠthÏ;€tuÊ\x11…nx—rŒuÃX‘t”uÍOŒ|„w†]t”h—z—~Ëh—z—~Ê\x11Š}Ãh—z—~Ão‹~\x11t€z;€\x7fÃ&ÃoŒu–v~‘3 iŒl5°~—oŠu„h¸9¥wŒlo‚o†D tŒw‡t”uÁFÊ;ŒiÃ*Ö\x11—t‚h—V|Ë\x11Á]t”h—z—~ÃZ€oŠm†9Ï\x11o‘r|Í}ŒiŽz—3ÁK†iˆ;…t‘x†6†u‚y~‡;”r—sÃ>Í+…hÃxŒt\x7fŒl;Œm†izš5Á7Ãx‡2Ï\x11ÁR}Œ9Ï\x11Ñ5Ó\x11Ê\x11†w~éx~‚i¥wŒlo‚o†Z—o‘rn—~3Ê\x11Š}Ãt•~‘w‚b¡z‘5µrrw†;—s†uét•~‘w‚b¡z‘5µrrw†;Þ;…zh†\x11†u‡\x11 iŒl5¥wŒlo‚o†WŠm†H—z—n;Þ;r\x11—t‚h—V|Ë9¥wŒlo‚o†;§rzw†\x7fÁ7Ã9±~oŒi†\x7fÃ\x7f†}‚noÃk†iˆ;‚o—iŠy–o†hÍ9Ï;ÁR}Œ9Ï;Ñ5Ó2é~\x7fé~\x7fé}–u€oŠt; iŒl5 w†zn“]t”h—z—~Ë2éx~‚i¥wŒlo‚o†Z—o‘rn—~3Ê\x11Š}Ãt•~‘w‚b¡z‘;‚u‡;Œm†izšY‚iÍK‚i†u—;—s†uék€zwË}–u€oŠt3Ê\x11Œm†izšY‚iÙ_†h—iŒbË2é~\x7fÊ\x11†u‡\x11†u‡\x11†u‡\x11"
-local __k = 27
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitFlowstate (auto-split)
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local RunService = E.RunService
+local ScreenGui = E.ScreenGui
+local isInActiveGameTeam = E.isInActiveGameTeam
+local isKiller = E.isKiller
+local isSettingActive = E.isSettingActive
+local toastMsg = E.toastMsg
+return function()
+if Crown.FlowstateOverlay and Crown.FlowstateOverlay.Parent then
+pcall(function()
+Crown.FlowstateOverlay:Destroy()
+end)
 end
-local __f, __e = loadstring(table.concat(__t), "=ca16")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+if Crown.FlowstateOverlayKeybinds and Crown.FlowstateOverlayKeybinds.Parent then
+pcall(function()
+Crown.FlowstateOverlayKeybinds:Destroy()
+end)
+end
+local overlayBar = nil
+pcall(function()
+overlayBar = Instance.new("CanvasGroup")
+overlayBar.GroupTransparency = 0
+end)
+if not overlayBar then
+overlayBar = Instance.new("Frame")
+end
+overlayBar.Name = "Crown_FlowstateOverlay"
+overlayBar.Size = UDim2.new(0, 232, 0, 68)
+overlayBar.Position = UDim2.new(0.5, -116, 0.77, 0)
+overlayBar.BackgroundColor3 = Crown.OverlayTheme.Card
+overlayBar.BackgroundTransparency = Crown.OverlayTheme.CardAlpha
+overlayBar.BorderSizePixel = 0
+overlayBar.ZIndex = 6
+overlayBar.Visible = false
+overlayBar.Parent = ScreenGui
+Crown.FlowstateOverlay = overlayBar
+local barCorner = Instance.new("UICorner", overlayBar)
+barCorner.CornerRadius = UDim.new(0, Crown.OverlayTheme.Radius)
+local barStroke = Instance.new("UIStroke", overlayBar)
+barStroke.Color = Crown.OverlayTheme.Stroke
+barStroke.Transparency = Crown.OverlayTheme.StrokeAlpha
+barStroke.Thickness = 1
+Crown.OverlayThemeApply(overlayBar)
+local barTitleLbl = Instance.new("TextLabel", overlayBar)
+barTitleLbl.Size = UDim2.new(1, -110, 0, 20)
+barTitleLbl.Position = UDim2.new(0, 14, 0, 12)
+barTitleLbl.BackgroundTransparency = 1
+barTitleLbl.Font = Enum.Font.GothamBold
+barTitleLbl.Text = "FLOWSTATE"
+barTitleLbl.TextSize = 12
+barTitleLbl.TextColor3 = Crown.OverlayTheme.Title
+barTitleLbl.TextXAlignment = Enum.TextXAlignment.Left
+local barStatusLbl = Instance.new("TextLabel", overlayBar)
+barStatusLbl.Size = UDim2.new(0, 96, 0, 20)
+barStatusLbl.Position = UDim2.new(1, -110, 0, 12)
+barStatusLbl.BackgroundTransparency = 1
+barStatusLbl.Font = Enum.Font.GothamBold
+barStatusLbl.Text = "READY"
+barStatusLbl.TextSize = 14
+barStatusLbl.TextColor3 = Color3.fromRGB(255, 255, 255)
+barStatusLbl.TextXAlignment = Enum.TextXAlignment.Right
+local barBg = Instance.new("Frame", overlayBar)
+barBg.Size = UDim2.new(1, -28, 0, 8)
+barBg.Position = UDim2.new(0, 14, 0, 46)
+barBg.BackgroundColor3 = Crown.OverlayTheme.Track
+barBg.BorderSizePixel = 0
+local barBgCorner = Instance.new("UICorner", barBg)
+barBgCorner.CornerRadius = UDim.new(1, 0)
+local barFill = Instance.new("Frame", barBg)
+barFill.Size = UDim2.new(1, 0, 1, 0)
+barFill.BackgroundColor3 = Crown.OverlayTheme.Ready
+barFill.BorderSizePixel = 0
+local fillCorner = Instance.new("UICorner", barFill)
+fillCorner.CornerRadius = UDim.new(1, 0)
+Crown.SaveHudPos("UI_Pos_FlowstateOverlay", overlayBar, UDim2.new(0.5, -116, 0.77, 0))
+Crown.DragHud(overlayBar, nil, { PosKey = "UI_Pos_FlowstateOverlay" })
+local flowstateCooldownEnd = 0
+local flowstateActiveEnd = 0
+local wasVaulting = false
+local lastBarStatus = ""
+local lastBarColor = nil
+local lastBarWidth = -1
+local lastHkStatus = ""
+local lastHkColor = nil
+local lastDesiredFlowstate = nil
+local searchRoots = { "climb_obsessing", "climb_collisoning", "climb_collisioning", "climb_colliding" }
+local function clearFlowstateAttributes()
+lastDesiredFlowstate = nil
+pcall(function()
+LocalPlayer:SetAttribute("Flowstate", nil)
+end)
+local char = LocalPlayer.Character
+if char then
+pcall(function()
+char:SetAttribute("Flowstate", nil)
+end)
+end
+local direct = workspace:FindFirstChild(LocalPlayer.Name)
+if direct and direct:IsA("Model") and direct ~= char then
+pcall(function()
+direct:SetAttribute("Flowstate", nil)
+end)
+end
+for _, rootName in ipairs(searchRoots) do
+local root = workspace:FindFirstChild(rootName)
+if root then
+local climbModel = root:FindFirstChild(LocalPlayer.Name)
+if climbModel and climbModel:IsA("Model") then
+pcall(function()
+climbModel:SetAttribute("Flowstate", nil)
+end)
+end
+end
+end
+end
+local function detectIsVaulting(char)
+if not char then
+return false
+end
+local checkInteract = char:FindFirstChild("CheckInterractable")
+if checkInteract then
+if checkInteract:GetAttribute("isVaulting") == true or checkInteract:GetAttribute("isSliding") == true then
+return true
+end
+end
+if char:GetAttribute("isVaulting") == true or LocalPlayer:GetAttribute("isVaulting") == true then
+return true
+end
+for _, rootName in ipairs(searchRoots) do
+local root = workspace:FindFirstChild(rootName)
+if root and root:FindFirstChild(LocalPlayer.Name) then
+return true
+end
+end
+return false
+end
+local conn = RunService.RenderStepped:Connect(function()
+local isEnabled = isSettingActive("Flowstate", "Flowstate_Enabled")
+if not isEnabled then
+if overlayBar.Visible then
+overlayBar.Visible = false
+end
+Crown.FlowstateLiveStatus = nil
+return
+end
+if isKiller(LocalPlayer) then
+if overlayBar.Visible then
+overlayBar.Visible = false
+end
+Crown.FlowstateLiveStatus = nil
+if lastDesiredFlowstate ~= nil then
+clearFlowstateAttributes()
+end
+return
+end
+if not isInActiveGameTeam(LocalPlayer) then
+if overlayBar.Visible then
+overlayBar.Visible = false
+end
+Crown.FlowstateLiveStatus = nil
+wasVaulting = false
+if lastDesiredFlowstate ~= nil then
+clearFlowstateAttributes()
+end
+return
+end
+local char = LocalPlayer.Character or workspace:FindFirstChild(LocalPlayer.Name)
+local hum = char and char:FindFirstChildWhichIsA("Humanoid")
+local isAlive = char and hum and hum.Health > 0
+if not isAlive then
+if overlayBar.Visible then
+overlayBar.Visible = false
+end
+Crown.FlowstateLiveStatus = nil
+return
+end
+local isVaulting = detectIsVaulting(char)
+local now = tick()
+if isVaulting and not wasVaulting then
+if now >= flowstateCooldownEnd then
+local customCd = tonumber(Crown.Settings["Flowstate_Cooldown"]) or 15
+flowstateActiveEnd = now + 0.55
+flowstateCooldownEnd = now + customCd
+end
+end
+wasVaulting = isVaulting
+local onCooldown = (now < flowstateCooldownEnd)
+local duringActiveVault = (now < flowstateActiveEnd)
+local desiredFlowstate = duringActiveVault or not onCooldown
+if lastDesiredFlowstate ~= desiredFlowstate then
+lastDesiredFlowstate = desiredFlowstate
+if LocalPlayer:GetAttribute("Flowstate") ~= desiredFlowstate then
+pcall(function()
+LocalPlayer:SetAttribute("Flowstate", desiredFlowstate)
+end)
+end
+if char:GetAttribute("Flowstate") ~= desiredFlowstate then
+pcall(function()
+char:SetAttribute("Flowstate", desiredFlowstate)
+end)
+end
+local direct = workspace:FindFirstChild(LocalPlayer.Name)
+if direct and direct:IsA("Model") and direct ~= char then
+if direct:GetAttribute("Flowstate") ~= desiredFlowstate then
+pcall(function()
+direct:SetAttribute("Flowstate", desiredFlowstate)
+end)
+end
+end
+for _, rootName in ipairs(searchRoots) do
+local root = workspace:FindFirstChild(rootName)
+if root then
+local climbModel = root:FindFirstChild(LocalPlayer.Name)
+if climbModel and climbModel:IsA("Model") then
+if climbModel:GetAttribute("Flowstate") ~= desiredFlowstate then
+pcall(function()
+climbModel:SetAttribute("Flowstate", desiredFlowstate)
+end)
+end
+end
+end
+end
+end
+local showOverlay = isSettingActive("Flowstate", "Cooldown Overlay") ~= false
+if showOverlay then
+local overlayType = tonumber(Crown.Settings["Flowstate_Overlay Type"]) or 1
+local isKeybinds = (overlayType == 2)
+if isKeybinds then
+if overlayBar.Visible then
+overlayBar.Visible = false
+end
+else
+if not overlayBar.Visible then
+overlayBar.Visible = true
+end
+end
+local stateText = "READY"
+local stateColor = Crown.OverlayTheme.Ready
+local fillFrac = 1.0
+if now < flowstateActiveEnd then
+stateText = "ACTIVE"
+stateColor = Crown.OverlayTheme.Accent
+fillFrac = 1.0
+elseif now < flowstateCooldownEnd then
+local customCd = tonumber(Crown.Settings["Flowstate_Cooldown"]) or 15
+local remaining = flowstateCooldownEnd - now
+fillFrac = math.clamp(1 - (remaining / math.max(1, customCd)), 0, 1)
+stateText = string.format("%.1fs", remaining)
+stateColor = Crown.OverlayTheme.Muted
+end
+Crown.FlowstateLiveStatus = stateText
+Crown.FlowstateLiveColor = stateColor
+if not isKeybinds then
+if lastBarStatus ~= stateText then
+lastBarStatus = stateText
+barStatusLbl.Text = stateText
+end
+if lastBarColor ~= stateColor then
+lastBarColor = stateColor
+barStatusLbl.TextColor3 = Crown.OverlayTheme.Text
+barFill.BackgroundColor3 = stateColor
+end
+local roundedWidth = math.floor(fillFrac * 100) / 100
+if lastBarWidth ~= roundedWidth then
+lastBarWidth = roundedWidth
+barFill.Size = UDim2.new(fillFrac, 0, 1, 0)
+end
+end
+else
+if overlayBar.Visible then
+overlayBar.Visible = false
+end
+Crown.FlowstateLiveStatus = nil
+end
+end)
+table.insert(Crown.Connections, conn)
+function Crown.ToggleFlowstate(state)
+if state then
+local cd = tonumber(Crown.Settings["Flowstate_Cooldown"]) or 15
+toastMsg(
+"Flowstate Active",
+string.format("Perk force-enabled with %.0fs cooldown overlay.", cd),
+"Info",
+2.0
+)
+else
+clearFlowstateAttributes()
+if overlayBar.Visible then
+overlayBar.Visible = false
+end
+Crown.FlowstateLiveStatus = nil
+toastMsg("Flowstate Disabled", "Restored default perk attributes.", "Info", 2.0)
+end
+end
+function Crown.CleanupFlowstate()
+clearFlowstateAttributes()
+if overlayBar and overlayBar.Parent then
+pcall(function()
+overlayBar:Destroy()
+end)
+end
+end
+end

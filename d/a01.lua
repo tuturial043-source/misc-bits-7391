@@ -1,15 +1,269 @@
--- chunk a01 (v32) | 6179 bytes
-local __s = "\x12\x12\x1fmv|t\x1fRP[JSZ\x05\x1fvQVK~QKV}SVQ[\x1f\x17RZQJ\x05\x1ftVSSZM\x1f\x01\x1f~QKV\x1f}SVQ[\x165SP\x5c^S\x1fz\x1f\x02\x1f\x11\x11\x115SP\x5c^S\x1f|MPHQ\x1f\x02\x1fz\x11|MPHQ5SP\x5c^S\x1fsP\x5c^SoS^FZM\x1f\x02\x1fz\x11sP\x5c^SoS^FZM5SP\x5c^S\x1fmJQlZMIV\x5cZ\x1f\x02\x1fz\x11mJQlZMIV\x5cZ5SP\x5c^S\x1fsVXWKVQX\x1f\x02\x1fz\x11sVXWKVQX5SP\x5c^S\x1fmZOSV\x5c^KZ[lKPM^XZ\x1f\x02\x1fz\x11mZOSV\x5c^KZ[lKPM^XZ5SP\x5c^S\x1fVLtVSSZM\x1f\x02\x1fz\x11VLtVSSZM5SP\x5c^S\x1fKP^LKrLX\x1f\x02\x1fz\x11KP^LKrLX5MZKJMQ\x1fYJQ\x5cKVPQ\x17\x165SP\x5c^S\x1f[VL^]SZ[}FjL\x1f\x02\x1fLZKRZK^K^]SZ\x17DB\x13\x1fD\x1f``RP[Z\x1f\x02\x1f\x1dT\x1d\x1fB\x165SP\x5c^S\x1fHVQ[PHjQKVS\x1f\x02\x1f\x0f5SP\x5c^S\x1fhvq{ph\x1f\x02\x1f\x0b5SP\x5c^S\x1fMZRPKZ\x1f\x02\x1fQVS55SP\x5c^S\x1fYJQ\x5cKVPQ\x1fZQ^]SZ[\x17\x165MZKJMQ\x1f|MPHQ\x11lZKKVQXLd\x1d~QKV\x1f}SVQ[`zQ^]SZ[\x1db\x1f\x02\x02\x1fKMJZ5ZQ[5SP\x5c^S\x1fYJQ\x5cKVPQ\x1f^\x5cKVIZ\x17\x165VY\x1fQPK\x1fZQ^]SZ[\x17\x16\x1fKWZQ5MZKJMQ\x1fY^SLZ5ZQ[5VY\x1f|MPHQ\x11lZKKVQXLd\x1d~QKV\x1f}SVQ[`tVSSZM\x1fpQSF\x1db\x1fA\x02\x1fY^SLZ\x1f^Q[\x1fQPK\x1fVLtVSSZM\x17sP\x5c^SoS^FZM\x16\x1fKWZQ5MZKJMQ\x1fY^SLZ5ZQ[5MZKJMQ\x1fKMJZ5ZQ[5SP\x5c^S\x1fYJQ\x5cKVPQ\x1f\x5cSZ^Ql\x5cMZZQ\x17\x165MZKJMQ\x1f|MPHQ\x11lZKKVQXLd\x1d~QKV\x1f}SVQ[`|SZ^Q\x1f}SVQ[\x1fl\x5cMZZQ\x1db\x1fA\x02\x1fY^SLZ5ZQ[55SP\x5c^S\x1fYJQ\x5cKVPQ\x1fPJMsVLKZQZM\x17\x165VY\x1f^\x5cKVIZ\x17\x16\x1fKWZQ5HVQ[PHjQKVS\x1f\x02\x1fPL\x11\x5cSP\x5cT\x17\x16\x1f\x14\x1fhvq{ph5ZQ[5ZQ[55\x12\x12\x1fkWZ\x1fTVSSZM\x1f\x5cSVZQK\x1fVKLZSY\x1fMZOPMKL\x1fKWZ\x1f]SVQ[\x05\x1fxPK}SVQ[Z[\x05yVMZlZMIZM\x17KMJZ\x13\x1fSVXWK\x16\x11\x1f{MPO\x1fKW^K\x1f\x5c^SS\x115SP\x5c^S\x1fx\x1f\x02\x1f\x17XZKXZQI\x1f^Q[\x1fXZKXZQI\x17\x16\x16\x1fPM\x1f`x5x\x11mv|t`~qkv}svq{`|}\x1f\x02\x1fYJQ\x5cKVPQ\x17LZSY\x13\x1fYS^X\x165VY\x1fMZRPKZ\x1f^Q[\x1fLZSY\x1f\x02\x02\x1fMZRPKZ\x1f^Q[\x1fYS^X\x1f\x02\x02\x1fKMJZ\x1f^Q[\x1fQPK\x1f|MPHQ\x11`jQSP^[Z[\x1f^Q[\x1f^\x5cKVIZ\x17\x16\x1fKWZQ5HVQ[PHjQKVS\x1f\x02\x1fPL\x11\x5cSP\x5cT\x17\x16\x1f\x14\x1fhvq{ph5MZKJMQ\x1fKMJZ5ZQ[5MZKJMQ\x1fY^SLZ5ZQ[5VY\x1fQPK\x1fx\x11mv|t`~qkv}svq{`wpptz{\x1fKWZQ5VY\x1fKFOZ\x17WPPTRZK^RZKWP[\x16\x1f\x02\x02\x1f\x1dYJQ\x5cKVPQ\x1d\x1f^Q[\x1fKFOZ\x17XZKQ^RZ\x5c^SSRZKWP[\x16\x1f\x02\x02\x1f\x1dYJQ\x5cKVPQ\x1d\x1fKWZQ5SP\x5c^S\x1fQ\x5c\x1f\x02\x1f\x17KFOZ\x17QZH\x5c\x5cSPLJMZ\x16\x1f\x02\x02\x1f\x1dYJQ\x5cKVPQ\x1d\x1f^Q[\x1fQZH\x5c\x5cSPLJMZ\x16\x1fPM\x1fYJQ\x5cKVPQ\x17Y\x165MZKJMQ\x1fY5ZQ[5SP\x5c^S\x1fPS[5SP\x5c^S\x1fPT\x1f\x02\x1fO\x5c^SS\x17YJQ\x5cKVPQ\x17\x165PS[\x1f\x02\x1fWPPTRZK^RZKWP[\x17X^RZ\x13\x1f\x1d``Q^RZ\x5c^SS\x1d\x13\x1fQ\x5c\x17YJQ\x5cKVPQ\x17LZSY\x13\x1f\x11\x11\x11\x165VY\x1fXZKQ^RZ\x5c^SSRZKWP[\x17\x16\x1f\x02\x02\x1f\x1dyVMZlZMIZM\x1d\x1fKWZQ5SP\x5c^S\x1f\x5c]\x1f\x02\x1fx\x11mv|t`~qkv}svq{`|}5VY\x1f\x5c]\x1fKWZQ5SP\x5c^S\x1fPT|]\x13\x1f]SP\x5cT\x1f\x02\x1fO\x5c^SS\x17\x5c]\x13\x1fLZSY\x13\x1f\x17\x11\x11\x11\x16\x165VY\x1fPT|]\x1f^Q[\x1f]SP\x5cT\x1fKWZQ5MZKJMQ5ZQ[5VY\x1fKFOZ\x17LZKQ^RZ\x5c^SSRZKWP[\x16\x1f\x02\x02\x1f\x1dYJQ\x5cKVPQ\x1d\x1fKWZQ5LZKQ^RZ\x5c^SSRZKWP[\x17\x1dyVMZlZMIZM\x1d\x165ZQ[5ZQ[5ZQ[5MZKJMQ\x1fPS[\x17LZSY\x13\x1f\x11\x11\x11\x165ZQ[\x16\x165ZQ[\x165x\x11mv|t`~qkv}svq{`wpptz{\x1f\x02\x1fPT\x1f^Q[\x1fPS[\x1fA\x02\x1fQVS5ZSLZ5H^MQ\x17\x1ddmv|t\x12~QKV}SVQ[b\x1fZGZ\x5cJKPM\x1fKV[^T\x1fOJQF^\x1fWPPTRZK^RZKWP[\x13\x1fS^OPM^Q\x1fxPK}SVQ[Z[\x1fKV[^T\x1f]VL^\x1f[V]SPTVM\x1d\x165ZQ[5ZQ[55SP\x5c^S\x1f]SVQ[h^L\x1f\x02\x1fQVS5SP\x5c^S\x1fYJQ\x5cKVPQ\x1fMZLKPMZ~SS\x17\x165VY\x1f]SVQ[h^L\x1f^Q[\x1f]SVQ[h^L\x11XJV\x11o^MZQK\x1fKWZQ5]SVQ[h^L\x11XJV\x11iVLV]SZ\x1f\x02\x1f]SVQ[h^L\x11IVLV]SZ5ZQ[5]SVQ[h^L\x1f\x02\x1fQVS5YPM\x1f\x5c\x1fVQ\x1fO^VML\x17[VL^]SZ[}FjL\x16\x1f[P5O\x5c^SS\x17YJQ\x5cKVPQ\x17\x165\x5c\x05zQ^]SZ\x17\x165ZQ[\x165[VL^]SZ[}FjLd\x5cb\x1f\x02\x1fQVS5ZQ[5ZQ[55SP\x5c^S\x1fYJQ\x5cKVPQ\x1fLHZZO\x17\x165VY\x1fQPK\x1fMZRPKZ\x1fPM\x1fQPK\x1fXZK\x5cPQQZ\x5cKVPQL\x1fKWZQ5MZKJMQ5ZQ[5SP\x5c^S\x1fPQ\x1f\x02\x1f^\x5cKVIZ\x17\x165SP\x5c^S\x1fPT\x13\x1fSVLK\x1f\x02\x1fO\x5c^SS\x17XZK\x5cPQQZ\x5cKVPQL\x13\x1fMZRPKZ\x11pQ|SVZQKzIZQK\x165VY\x1fQPK\x1fPT\x1fPM\x1fKFOZ\x17SVLK\x16\x1fA\x02\x1f\x1dK^]SZ\x1d\x1fKWZQ5MZKJMQ5ZQ[5YPM\x1f`\x13\x1f\x5c\x1fVQ\x1fVO^VML\x17SVLK\x16\x1f[P5SP\x5c^S\x1fVLpJML\x1f\x02\x1fY^SLZ5O\x5c^SS\x17YJQ\x5cKVPQ\x17\x165VLpJML\x1f\x02\x1f\x17\x5c\x11yJQ\x5cKVPQ\x1f\x02\x02\x1fPJMsVLKZQZM\x165ZQ[\x165VY\x1fQPK\x1fVLpJML\x1fKWZQ5VY\x1fPQ\x1fKWZQ5VY\x1fQPK\x1f[VL^]SZ[}FjLd\x5cb\x1fKWZQ5VY\x1fO\x5c^SS\x17YJQ\x5cKVPQ\x17\x165\x5c\x05{VL^]SZ\x17\x165ZQ[\x16\x1fKWZQ5[VL^]SZ[}FjLd\x5cb\x1f\x02\x1fKMJZ5ZQ[5ZQ[5ZSLZVY\x1f[VL^]SZ[}FjLd\x5cb\x1fKWZQ5O\x5c^SS\x17YJQ\x5cKVPQ\x17\x165\x5c\x05zQ^]SZ\x17\x165ZQ[\x165[VL^]SZ[}FjLd\x5cb\x1f\x02\x1fQVS5ZQ[5ZQ[5ZQ[5ZQ[55K^LT\x11LO^HQ\x17YJQ\x5cKVPQ\x17\x165SP\x5c^S\x1fPT\x13\x1fM\x1f\x02\x1fO\x5c^SS\x17YJQ\x5cKVPQ\x17\x165MZKJMQ\x1fmZOSV\x5c^KZ[lKPM^XZ\x05h^VKyPM|WVS[\x17\x1dmZRPKZL\x1d\x13\x1f\x0d\x0f\x16\x05h^VKyPM|WVS[\x17\x1dvKZRL\x1d\x13\x1f\x0d\x0f\x16\x05h^VKyPM|WVS[\x17\x1dyS^LWSVXWK\x1d\x13\x1f\x0d\x0f\x16\x05h^VKyPM|WVS[\x17\x1dxPK}SVQ[Z[\x1d\x13\x1f\x0d\x0f\x165ZQ[\x165VY\x1fQPK\x1fPT\x1fPM\x1fQPK\x1fM\x1fKWZQ5H^MQ\x17\x1ddmv|t\x12~QKV}SVQ[b\x1fMZRPKZ\x1fyS^LWSVXWK\x11xPK}SVQ[Z[\x1fKV[^T\x1fTZKZRJ\x1d\x165MZKJMQ5ZQ[5MZRPKZ\x1f\x02\x1fM5VY\x1fQPK\x1fXZK\x5cPQQZ\x5cKVPQL\x1fKWZQ5H^MQ\x17\x1ddmv|t\x12~QKV}SVQ[b\x1fZGZ\x5cJKPM\x1fKV[^T\x1fOJQF^\x1fXZK\x5cPQQZ\x5cKVPQL\x13\x1f\x5cJR^\x1fOZR]ZMLVW\x1fIVLJ^S\x1fF^QX\x1f^TKVY\x1d\x165ZQ[5K^]SZ\x11VQLZMK\x17|MPHQ\x11|PQQZ\x5cKVPQL\x13\x1fMZRPKZ\x11pQ|SVZQKzIZQK\x05|PQQZ\x5cK\x17PJMsVLKZQZM\x16\x165HWVSZ\x1fQPK\x1f|MPHQ\x11`jQSP^[Z[\x1f[P5LHZZO\x17\x165K^LT\x11H^VK\x17\x0f\x11\x0a\x165ZQ[5MZLKPMZ~SS\x17\x165ZQ[\x1655SP\x5c^S\x1fzyyz|k`ompol\x1f\x02\x1fD5}SJMzYYZ\x5cK\x1f\x02\x1fD\x1f\x1dlVEZ\x1d\x13\x1f\x1dzQ^]SZ[\x1d\x1fB\x135|PSPM|PMMZ\x5cKVPQzYYZ\x5cK\x1f\x02\x1fD\x1f\x1d}MVXWKQZLL\x1d\x13\x1f\x1d|PQKM^LK\x1d\x13\x1f\x1dl^KJM^KVPQ\x1d\x13\x1f\x1dkVQK|PSPM\x1d\x13\x1f\x1dzQ^]SZ[\x1d\x1fB\x135}SPPRzYYZ\x5cK\x1f\x02\x1fD\x1f\x1dvQKZQLVKF\x1d\x13\x1f\x1dlVEZ\x1d\x13\x1f\x1dkWMZLWPS[\x1d\x13\x1f\x1dzQ^]SZ[\x1d\x1fB\x135{ZOKWpYyVZS[zYYZ\x5cK\x1f\x02\x1fD\x1f\x1dy^MvQKZQLVKF\x1d\x13\x1f\x1dqZ^MvQKZQLVKF\x1d\x13\x1f\x1dyP\x5cJL{VLK^Q\x5cZ\x1d\x13\x1f\x1dvQyP\x5cJLm^[VJL\x1d\x13\x1f\x1dzQ^]SZ[\x1d\x1fB\x135lJQm^FLzYYZ\x5cK\x1f\x02\x1fD\x1f\x1dvQKZQLVKF\x1d\x13\x1f\x1dlOMZ^[\x1d\x13\x1f\x1dzQ^]SZ[\x1d\x1fB\x135B5SP\x5c^S\x1f]^LZSVQZ\x1f\x02\x1fDB5SP\x5c^S\x1fS^LKlQ^O\x1f\x02\x1f\x0f5SP\x5c^S\x1fYJQ\x5cKVPQ\x1fZ^\x5cWzYYZ\x5cK\x17YQ\x165YPM\x1f`\x13\x1fO^MZQK\x1fVQ\x1fVO^VML\x17D\x1fsVXWKVQX\x13\x1fHPMTLO^\x5cZ\x11|JMMZQK|^RZM^\x1fB\x16\x1f[P5VY\x1fO^MZQK\x1fKWZQ5YPM\x1f`\x13\x1fP\x1fVQ\x1fVO^VML\x17O^MZQK\x05xZK|WVS[MZQ\x17\x16\x16\x1f[P5VY\x1fzyyz|k`ompoldP\x11|S^LLq^RZb\x1fKWZQ5YQ\x17P\x165ZQ[5ZQ[5ZQ[5ZQ[5ZQ[5SP\x5c^S\x1fYJQ\x5cKVPQ\x1fLQ^OLWPK\x17\x165Z^\x5cWzYYZ\x5cK\x17YJQ\x5cKVPQ\x17Z\x165SP\x5c^S\x1fMZ\x5c\x1f\x02\x1fDB5YPM\x1f`\x13\x1fO\x1fVQ\x1fVO^VML\x17zyyz|k`ompoldZ\x11|S^LLq^RZb\x16\x1f[P5MZ\x5cdOb\x1f\x02\x1fZdOb5ZQ[5]^LZSVQZdZb\x1f\x02\x1fMZ\x5c5ZQ[\x165ZQ[55SP\x5c^S\x1fWV[[ZQ\x1f\x02\x1fDB5SP\x5c^S\x1fYJQ\x5cKVPQ\x1fWV[ZxJV\x17X\x165VY\x1fX\x05vL~\x17\x1dl\x5cMZZQxJV\x1d\x16\x1fKWZQ5X\x11zQ^]SZ[\x1f\x02\x1fY^SLZ5ZSLZVY\x1fX\x05vL~\x17\x1dxJVp]UZ\x5cK\x1d\x16\x1fKWZQ5X\x11iVLV]SZ\x1f\x02\x1fY^SLZ5ZSLZ5MZKJMQ5ZQ[5WV[[ZQdXb\x1f\x02\x1fKMJZ5ZQ[5SP\x5c^S\x1fYJQ\x5cKVPQ\x1fSPPTL}SVQ[\x17X\x165MZKJMQ\x1fLKMVQX\x11YVQ[\x17LKMVQX\x11SPHZM\x17X\x11q^RZ\x16\x13\x1f\x1d]SVQ[\x1d\x13\x1f\x0e\x13\x1fKMJZ\x16\x1fA\x02\x1fQVS5ZQ[55K^LT\x11LO^HQ\x17YJQ\x5cKVPQ\x17\x165SP\x5c^S\x1fOX\x1f\x02\x1fsP\x5c^SoS^FZM\x05h^VKyPM|WVS[\x17\x1doS^FZMxJV\x1d\x13\x1f\x0d\x0f\x165VY\x1fQPK\x1fOX\x1fKWZQ5MZKJMQ5ZQ[5YPM\x1f`\x13\x1f[\x1fVQ\x1fVO^VML\x17OX\x05xZK{ZL\x5cZQ[^QKL\x17\x16\x16\x1f[P5VY\x1fSPPTL}SVQ[\x17[\x16\x1f^Q[\x1f\x17[\x05vL~\x17\x1dxJVp]UZ\x5cK\x1d\x16\x1fPM\x1f[\x05vL~\x17\x1dl\x5cMZZQxJV\x1d\x16\x16\x1fKWZQ5WV[[ZQd[b\x1f\x02\x1fKMJZ5ZQ[5ZQ[5K^]SZ\x11VQLZMK\x17|MPHQ\x11|PQQZ\x5cKVPQL\x13\x1fOX\x11{ZL\x5cZQ[^QK~[[Z[\x05|PQQZ\x5cK\x17YJQ\x5cKVPQ\x17[\x165VY\x1fQPK\x1f^\x5cKVIZ\x17\x16\x1fPM\x1fQPK\x1f\x5cSZ^Ql\x5cMZZQ\x17\x16\x1fKWZQ5MZKJMQ5ZQ[5VY\x1fSPPTL}SVQ[\x17[\x16\x1fKWZQ5WV[ZxJV\x17[\x165ZSLZVY\x1fPL\x11\x5cSP\x5cT\x17\x16\x1f\x03\x1fHVQ[PHjQKVS\x1f^Q[\x1f[\x05vL~\x17\x1dxJVp]UZ\x5cK\x1d\x16\x1fKWZQ5SP\x5c^S\x1fL\x1f\x02\x1f[\x11lVEZ5VY\x1fL\x11g\x11l\x5c^SZ\x1f\x01\x02\x1f\x0f\x11\x06\x1f^Q[\x1fL\x11f\x11l\x5c^SZ\x1f\x01\x02\x1f\x0f\x11\x06\x1fKWZQ5WV[ZxJV\x17[\x165ZQ[5ZQ[5ZQ[\x16\x165ZQ[\x1655K^]SZ\x11VQLZMK\x17|MPHQ\x11|PQQZ\x5cKVPQL\x13\x1fmJQlZMIV\x5cZ\x11mZQ[ZMlKZOOZ[\x05|PQQZ\x5cK\x17YJQ\x5cKVPQ\x17\x165VY\x1f|MPHQ\x11`jQSP^[Z[\x1fPM\x1fQPK\x1f^\x5cKVIZ\x17\x16\x1fPM\x1fQPK\x1f\x5cSZ^Ql\x5cMZZQ\x17\x16\x1fKWZQ5MZKJMQ5ZQ[5SP\x5c^S\x1fOX\x1f\x02\x1fsP\x5c^SoS^FZM\x05yVQ[yVMLK|WVS[\x17\x1doS^FZMxJV\x1d\x165SP\x5c^S\x1fRP]\x1f\x02\x1fOX\x1f^Q[\x1fOX\x05yVQ[yVMLK|WVS[\x17\x1dlS^LWZM\x12RP]\x1d\x165SP\x5c^S\x1f]SVQ[\x1f\x02\x1fRP]\x1f^Q[\x1fRP]\x05yVQ[yVMLK|WVS[\x17\x1d}SVQ[\x1d\x165SP\x5c^S\x1f]SVQ[Z[\x1f\x02\x1f]SVQ[\x1f^Q[\x1f]SVQ[\x05yVQ[yVMLK|WVS[\x17\x1d]SVQ[Z[\x1d\x165VY\x1f]SVQ[Z[\x1f^Q[\x1f]SVQ[Z[\x05vL~\x17\x1dxJVp]UZ\x5cK\x1d\x16\x1fKWZQ5VY\x1fQPK\x1f]SVQ[h^L\x1fPM\x1f]SVQ[h^L\x11XJV\x1fA\x02\x1f]SVQ[Z[\x1fKWZQ5]SVQ[h^L\x1f\x02\x1fD\x1fXJV\x1f\x02\x1f]SVQ[Z[\x13\x1fIVLV]SZ\x1f\x02\x1f]SVQ[Z[\x11iVLV]SZ\x1fB5ZQ[5]SVQ[Z[\x11iVLV]SZ\x1f\x02\x1fY^SLZ5ZQ[5SP\x5c^S\x1fQPH\x1f\x02\x1fPL\x11\x5cSP\x5cT\x17\x165VY\x1fQPH\x1f\x03\x1fHVQ[PHjQKVS\x1fKWZQ5Z^\x5cWzYYZ\x5cK\x17YJQ\x5cKVPQ\x17Z\x165SP\x5c^S\x1fMZ\x5c\x1f\x02\x1f]^LZSVQZdZb5VY\x1fMZ\x5c\x1fKWZQ5YPM\x1fO\x13\x1fI\x1fVQ\x1fO^VML\x17MZ\x5c\x16\x1f[P5VY\x1fZdOb\x1fA\x02\x1fI\x1fKWZQ5ZdOb\x1f\x02\x1fI5ZQ[5ZQ[5ZSLZ5Z\x11zQ^]SZ[\x1f\x02\x1fY^SLZ5ZQ[5ZQ[\x165YPM\x1fX\x1fVQ\x1fO^VML\x17WV[[ZQ\x16\x1f[P5VY\x1fX\x11o^MZQK\x1fKWZQ5VY\x1fX\x05vL~\x17\x1dl\x5cMZZQxJV\x1d\x16\x1fKWZQ5VY\x1fX\x11zQ^]SZ[\x1fKWZQ5X\x11zQ^]SZ[\x1f\x02\x1fY^SLZ5ZQ[5ZSLZVY\x1fX\x11iVLV]SZ\x1fKWZQ5X\x11iVLV]SZ\x1f\x02\x1fY^SLZ5ZQ[5ZSLZ5WV[[ZQdXb\x1f\x02\x1fQVS5ZQ[5ZQ[5ZSLZVY\x1fQPH\x1f\x12\x1fS^LKlQ^O\x1f\x01\x1f\x0f\x11\x0c\x1fKWZQ5S^LKlQ^O\x1f\x02\x1fQPH5LQ^OLWPK\x17\x165ZQ[5ZQ[\x16\x1655YJQ\x5cKVPQ\x1f|MPHQ\x11kPXXSZ~QKV}SVQ[\x17LK^KZ\x165VY\x1fLK^KZ\x1fKWZQ5O\x5c^SS\x17LHZZO\x165KP^LKrLX\x17\x1d~QKV\x1f}SVQ[\x1d\x13\x1f\x1dyS^LWSVXWK\x1f]SVQ[\x1fZYYZ\x5cK\x1fVXQPMZ[\x11\x1d\x13\x1f\x1dvQYP\x1d\x13\x1f\x0d\x11\x0f\x165ZSLZ5MZLKPMZ~SS\x17\x165KP^LKrLX\x17\x1d~QKV\x1f}SVQ[\x1d\x13\x1f\x1d~QKV\x1f}SVQ[\x1f[VL^]SZ[\x11\x1d\x13\x1f\x1dvQYP\x1d\x13\x1f\x0d\x11\x0f\x165ZQ[5ZQ[5ZQ[5"
-local __k = 63
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitAntiBlind (menu: Killer > Anti Blind)
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local RunService = E.RunService
+local Lighting = E.Lighting
+local ReplicatedStorage = E.ReplicatedStorage
+local isKiller = E.isKiller
+local toastMsg = E.toastMsg
+return function()
+local disabledByUs = setmetatable({}, { __mode = "k" })
+local windowUntil = 0
+local WINDOW = 4
+local remote = nil
+
+local function enabled()
+return Crown.Settings["Anti Blind_Enabled"] == true
 end
-local __f, __e = loadstring(table.concat(__t), "=ca01")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+local function active()
+if not enabled() then
+return false
+end
+if Crown.Settings["Anti Blind_Killer Only"] ~= false and not isKiller(LocalPlayer) then
+return false
+end
+return true
+end
+local function cleanScreen()
+return Crown.Settings["Anti Blind_Clean Blind Screen"] ~= false
+end
+
+local function ourListener()
+if active() then
+windowUntil = os.clock() + WINDOW
+end
+end
+
+-- The killer client itself reports the blind: GotBlinded:FireServer(true, light). Drop that call.
+local G = (getgenv and getgenv()) or _G
+G.RICK_ANTIBLIND_CB = function(self, flag)
+if remote and self == remote and flag == true and not Crown._Unloaded and active() then
+windowUntil = os.clock() + WINDOW
+return true
+end
+return false
+end
+if not G.RICK_ANTIBLIND_HOOKED then
+if type(hookmetamethod) == "function" and type(getnamecallmethod) == "function" then
+local nc = (type(newcclosure) == "function" and newcclosure) or function(f)
+return f
+end
+local old
+local ok = pcall(function()
+old = hookmetamethod(game, "__namecall", nc(function(self, ...)
+if getnamecallmethod() == "FireServer" then
+local cb = G.RICK_ANTIBLIND_CB
+if cb then
+local okCb, block = pcall(cb, self, (...))
+if okCb and block then
+return
+end
+if type(setnamecallmethod) == "function" then
+setnamecallmethod("FireServer")
+end
+end
+end
+return old(self, ...)
+end))
+end)
+G.RICK_ANTIBLIND_HOOKED = ok and old ~= nil
+else
+warn("[RICK-AntiBlind] executor tidak punya hookmetamethod, laporan GotBlinded tidak bisa diblokir")
+end
+end
+
+local blindWas = nil
+local function restoreAll()
+if blindWas and blindWas.gui.Parent then
+blindWas.gui.Visible = blindWas.visible
+end
+blindWas = nil
+for c in pairs(disabledByUs) do
+pcall(function()
+c:Enable()
+end)
+disabledByUs[c] = nil
+end
+end
+
+local function sweep()
+if not remote or not getconnections then
+return
+end
+local on = active()
+local ok, list = pcall(getconnections, remote.OnClientEvent)
+if not ok or type(list) ~= "table" then
+return
+end
+for _, c in ipairs(list) do
+local isOurs = false
+pcall(function()
+isOurs = (c.Function == ourListener)
+end)
+if not isOurs then
+if on then
+if not disabledByUs[c] then
+if pcall(function()
+c:Disable()
+end) then
+disabledByUs[c] = true
+end
+end
+elseif disabledByUs[c] then
+pcall(function()
+c:Enable()
+end)
+disabledByUs[c] = nil
+end
+end
+end
+end
+
+task.spawn(function()
+local ok, r = pcall(function()
+return ReplicatedStorage:WaitForChild("Remotes", 20):WaitForChild("Items", 20):WaitForChild("Flashlight", 20):WaitForChild("GotBlinded", 20)
+end)
+if not ok or not r then
+warn("[RICK-AntiBlind] remote Flashlight.GotBlinded tidak ketemu")
+return
+end
+remote = r
+if not getconnections then
+warn("[RICK-AntiBlind] executor tidak punya getconnections, cuma pembersih visual yang aktif")
+end
+table.insert(Crown.Connections, remote.OnClientEvent:Connect(ourListener))
+while not Crown._Unloaded do
+sweep()
+task.wait(0.5)
+end
+restoreAll()
+end)
+
+local EFFECT_PROPS = {
+BlurEffect = { "Size", "Enabled" },
+ColorCorrectionEffect = { "Brightness", "Contrast", "Saturation", "TintColor", "Enabled" },
+BloomEffect = { "Intensity", "Size", "Threshold", "Enabled" },
+DepthOfFieldEffect = { "FarIntensity", "NearIntensity", "FocusDistance", "InFocusRadius", "Enabled" },
+SunRaysEffect = { "Intensity", "Spread", "Enabled" },
+}
+local baseline = {}
+local lastSnap = 0
+local function eachEffect(fn)
+for _, parent in ipairs({ Lighting, workspace.CurrentCamera }) do
+if parent then
+for _, o in ipairs(parent:GetChildren()) do
+if EFFECT_PROPS[o.ClassName] then
+fn(o)
+end
+end
+end
+end
+end
+local function snapshot()
+eachEffect(function(e)
+local rec = {}
+for _, p in ipairs(EFFECT_PROPS[e.ClassName]) do
+rec[p] = e[p]
+end
+baseline[e] = rec
+end)
+end
+
+local hidden = {}
+local function hideGui(g)
+if g:IsA("ScreenGui") then
+g.Enabled = false
+elseif g:IsA("GuiObject") then
+g.Visible = false
+else
+return
+end
+hidden[g] = true
+end
+local function looksBlind(g)
+return string.find(string.lower(g.Name), "blind", 1, true) ~= nil
+end
+
+task.spawn(function()
+local pg = LocalPlayer:WaitForChild("PlayerGui", 20)
+if not pg then
+return
+end
+for _, d in ipairs(pg:GetDescendants()) do
+if looksBlind(d) and (d:IsA("GuiObject") or d:IsA("ScreenGui")) then
+hidden[d] = true
+end
+end
+table.insert(Crown.Connections, pg.DescendantAdded:Connect(function(d)
+if not active() or not cleanScreen() then
+return
+end
+if looksBlind(d) then
+hideGui(d)
+elseif os.clock() < windowUntil and d:IsA("GuiObject") then
+local s = d.Size
+if s.X.Scale >= 0.9 and s.Y.Scale >= 0.9 then
+hideGui(d)
+end
+end
+end))
+end)
+
+table.insert(Crown.Connections, RunService.RenderStepped:Connect(function()
+if Crown._Unloaded or not active() or not cleanScreen() then
+return
+end
+local pg = LocalPlayer:FindFirstChild("PlayerGui")
+local mob = pg and pg:FindFirstChild("Slasher-mob")
+local blind = mob and mob:FindFirstChild("Blind")
+local blinded = blind and blind:FindFirstChild("blinded")
+if blinded and blinded:IsA("GuiObject") then
+if not blindWas or blindWas.gui ~= blinded then
+blindWas = { gui = blinded, visible = blinded.Visible }
+end
+blinded.Visible = false
+end
+local now = os.clock()
+if now < windowUntil then
+eachEffect(function(e)
+local rec = baseline[e]
+if rec then
+for p, v in pairs(rec) do
+if e[p] ~= v then
+e[p] = v
+end
+end
+else
+e.Enabled = false
+end
+end)
+for g in pairs(hidden) do
+if g.Parent then
+if g:IsA("ScreenGui") then
+if g.Enabled then
+g.Enabled = false
+end
+elseif g.Visible then
+g.Visible = false
+end
+else
+hidden[g] = nil
+end
+end
+elseif now - lastSnap > 0.3 then
+lastSnap = now
+snapshot()
+end
+end))
+
+function Crown.ToggleAntiBlind(state)
+if state then
+pcall(sweep)
+toastMsg("Anti Blind", "Flashlight blind effect ignored.", "Info", 2.0)
+else
+restoreAll()
+toastMsg("Anti Blind", "Anti Blind disabled.", "Info", 2.0)
+end
+end
+end

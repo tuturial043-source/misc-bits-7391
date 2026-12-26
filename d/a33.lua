@@ -1,15 +1,693 @@
--- chunk a33 (v32) | 24318 bytes
-local __s = "´\x089÷ĞfR…ôJ}Ğõ@#…ĞKpÑÏ@pÉÊU|Äëca…±uuÄêHx…ÚJtÀí\x05jÕüDk…ïLjĞøIjŒ“IvÆøI9à¹\x189‹·\x0b\x13ÉöFxÉ¹fkÊîK9˜¹`7æëJnË“IvÆøI9÷ìKJÀëSpÆü\x05$…Ü\x0bKĞ÷v|×ïLzÀ“IvÆøI9ñî@|ËÊ@kÓğF|…¤\x05~Äô@#âüQJÀëSpÆü\x0d;ñî@|ËÊ@kÓğF|‡°/uÊúDu…İ@{×ğV9˜¹BxÈü\x1f^Àív|×ïLzÀ±\x07]ÀûWpÖ»\x0c\x13¯ë@mĞëK9ÃìKzÑğJw°/uÊúDu…Ş\x05$…±B|Ñş@wÓ¹DwÁ¹B|Ñş@wÓ±\x0c0…öW9úŞ/pÃ¹b7óüLuãávmÊé\x05mÍüK9ÕúDuÉ±b7óüLuãávmÊé\x0c9À÷A\x13¯õJzÄõ\x05\x7fĞ÷FmÌöK9Ìêjw°/\x10×üQl×÷\x05wÊí\x05Z×öRw‹Ê@mÑğK~Ö¹Jk…ÚWvÒ÷\x0bJÀíQpËşVB‡Ï@pÉÆfvÈüQ9ãÁ\x07D…ç\x189ÃøIjÀ“@wÁ“IvÆøI9ÑüWkÄğK9˜¹Rv×òViÄú@7ñüWkÄğK\x13ÉöFxÉ¹DzÑğS|…¤\x05bØ¹\x054ˆ¹~tÊı@uø¹\x189ÖíDmÀ“IvÆøI9ÆöKwÖ¹\x189Şä/\x13ÉöFxÉ¹kV÷ÔdU…¤\x05b…şIvÒ¹\x189æöIv×ª\x0b\x7f×öHKâÛ\x0d*•µ\x05(”©\x099—¬\x100‰¹Fv×ü\x05$…ÚJuÊë\x167ÃëJt÷Şg1” \x155…«\x17,‰¹\x17,°\x05d¯õJzÄõ\x05IìÜwZà¹\x189Ş¹BuÊî\x05$…ÚJuÊë\x167ÃëJt÷Şg1•µ\x05+—©\x099—¬\x100‰¹Fv×ü\x05$…ÚJuÊë\x167ÃëJt÷Şg1—¬\x105…«\x10,‰¹\x17,°\x05d¯“\x084…íMpÆòK|Öê\x05i×üV|Ñê\x051ã¡\x05v×¹QqÀ¹JwˆêFkÀüK9ÇìQmÊ÷\x05mÊ¹VnÌíFqŒ“IvÆøI9éÜs\x5céÊ\x05$…â/\x10Ş¹KxÈü\x05$…»kv×ôDu‡µ\x059Ò¹\x189”µ\x059…êUx×ò\x05$…¨\x099…¹WxÑü\x05$…®\x155…¹GvÉí\x05$…©\x0b)œµ\x05kÌ÷B9˜¹\x149Øµ/\x10Ş¹KxÈü\x05$…»qqÌúN;‰¹\x059Ò¹\x189”·\x1d5…êUx×ò\x05$…¨\x0b,‰¹WxÑü\x05$…¨\x14)‰¹GvÉí\x05$…©\x0b(µ\x05kÌ÷B9˜¹\x147–¹X5¯^9ËøH|…¤\x05;íüDoÜ»\x099…¹R9˜¹\x177µ\x05jÕøWr…¤\x05+‹«\x099×øQ|…¤\x05(“©\x099ÇöIm…¤\x05)‹ª\x099…ëLwÂ¹\x189”·\x129Øµ/\x10Ş¹KxÈü\x05$…»`aÑë@tÀ»\x099Ò¹\x189‘·\x175…êUx×ò\x05$…ª\x099…¹WxÑü\x05$…«\x11)‰¹GvÉí\x05$…©\x0b-µ\x05kÌ÷B9˜¹\x177–¹X5¯ä/uÊúDu…õ@oÀõ\x05$…«/uÊúDu…ÿPwÆíLvË¹W|Äıi|ÓüI1Œ“,uÊúDu…÷DtÀ¹\x189æëJnË·v|ÑíLwÂê\x05xËı\x05Z×öRw‹Ê@mÑğK~ÖÂ\x07OÀğIFãÁ\x05MÍğFrËüVj‡Ä/\x10ÃöW9Ìµ\x05U…ğK9ÌéDp×ê\x0dUàÏ`Uö°\x05}Ê“,\x10Ìÿ\x05U‹÷DtÀ¹\x18$…÷DtÀ¹QqÀ÷\x05kÀíPkË¹L9À÷A\x13¬üK}¯W|ÑìWw…«/|Ëı/\x13ÉöFxÉ¹ClËúQpÊ÷\x05jÑàI|êQ0¯IvÆøI9é¹\x189éÜs\x5céÊ~uÀï@uø“,jÑ·ViÄëN7öğ_|…¤\x05WĞôG|×Ê@hĞüKzÀ·K|Ò±\x157–¬\x053…Õ\x0bjÕøWr‰¹\x150¯Vm‹êUx×ò\x0bKÄí@9˜¹i7×øQ|¯Cv×¹z5…ûJuÑ¹Lw…ğUxÌëV1Öí\x0b{ÊõQjŒ¹Av¯,{ÊõQB–Ä\x0bNÌıQq•µ\x05{ÊõQB–Ä\x0bNÌıQq”¹\x189é·GvÉí\x099é·GvÉí/\x10À÷A\x13¬êQ7ÍüD}‹ÊLcÀ¹\x189óüFmÊë\x167Ê÷@9¹\x157¬\x053…Õ\x0bn…Ç\x05)‹¯/\x10Öí\x0buÌşMm‹ËDwÂü\x05$…¨\x159¹\x119¹i7Ò“@wÁ“/4ˆ¹V|ÆöK}…ôJ}À£\x05^ÄõDaÜ¹sv×í@a¯õJzÄõ\x05^äÕdAü¹\x189Ş¹BuÊî\x05$…ÚJuÊë\x167ÃëJt÷Şg1”ª\x155…¯\x155…«\x10,Œµ\x05zÊë@9˜¹fvÉöW*‹ÿWvÈËb[¨\x17)‰¹\x17(•µ\x05+¬\x0c5…şDuÄá\x5c9˜¹QkĞü\x05d¯õJzÄõ\x05^äÕdAüÆuPàËf\x5c…¤\x05b…şIvÒ¹\x189æöIv×ª\x0b\x7f×öHKâÛ\x0d+–©\x099©\x099—¬\x100‰¹Fv×ü\x05$…ÚJuÊë\x167ÃëJt÷Şg1—¬\x105…«\x10,‰¹\x17,°\x099ÂøIxİà\x05$…íWlÀ¹X\x13¯õJzÄõ\x05\x7fĞ÷FmÌöK9ÄíQ1Œ“,uÊúDu…ø\x05$…ĞKjÑøKzÀ·K|Ò±\x07XÑíDzÍô@wÑ»\x0c\x13¬ø\x0bIÄë@wÑ¹\x189ÑüWkÄğK\x13¬ë@mĞëK9Ä“@wÁ“/uÊúDu…ÿPwÆíLvË¹QkÄğI1Öí\x099ÆöIv×µ\x05uÌÿ@5…ÿD}À°/\x10ÉöFxÉ¹D)‰¹D(…¤\x05xÑí\x0d0‰¹DmÑ±\x0c\x13¬õJzÄõ\x05m…¤\x05PËêQxËú@7ËüR1‡ÍWxÌõ\x070¯Q7äíQxÆñH|Ëí\x155…í\x0bXÑíDzÍô@wÑ¨\x05$…ø\x155…ø\x14\x13¬í\x0bZÊõJk…¤\x05ZÊõJköüTlÀ÷F|‹÷@núJuÊë\x0c\x13¬í\x0bM×øKjÕøW|Ëú\x5c9˜¹klÈû@köüTlÀ÷F|‹÷@nÿD}Àµ\x05(Œ“,m‹ÎL}ÑñvzÄõ@9˜¹klÈû@köüTlÀ÷F|‹÷@n¨\x099•°/\x10Ñ·ipÃüQpÈü\x05$…õL\x7fÀ“,m‹ÕL~Íí`tÌêVpÊ÷\x05$…¨/\x10Ñ·ipÂñQPËÿIlÀ÷F|…¤\x05)¯Q7ãøF|æøH|×ø\x05$…íWlÀ“,m‹ÔLwéüK~Ññ\x05$…©\x0b)“,m‹ÉDkÀ÷Q9˜¹D)¯QxÇõ@7Ì÷V|×í\x0djÑ·Ux×íV5…ø\x150¯QxÇõ@7Ì÷V|×í\x0djÑ·Ux×íV5…ø\x140¯W|ÑìWw…â\x05x•µ\x05x”µ\x05m…ä/|Ëı/\x13ÉöFxÉ¹ClËúQpÊ÷\x05pÖÉL|×úLwÂ±HvÁüI0¯IvÆøI9ÄìWx…¤\x05tÊı@uŸßLwÁßLkÖífqÌõA1‡ØPkÄ»\x0c\x13¬ğC9ËöQ9ÄìWx…íM|Ë¹W|ÑìWw…ÿDuÖü\x05|Ëı/\x10ÃöW9úµ\x05}…ğK9ÌéDp×ê\x0dxĞëD#âüQ]ÀêF|ËıDwÑê\x0d0Œ¹Av¯,pÃ¹\x0d}ŸĞVX»ux×íLzÉü`tÌíQ|×»\x0c9Êë\x05}ŸĞVX»g|Äô\x070…öW9Á£ljä±\x07M×øLu‡°\x0c9Ä÷A9Á·`wÄûI|Á¹QqÀ÷/\x10¬W|ÑìWw…íWlÀ“,\x10À÷A\x13¬üK}¯W|ÑìWw…ÿDuÖü/|Ëı/\x13ÉöFxÉ¹ClËúQpÊ÷\x05iÄõ@mÑü\x0dtÊı@uŒ“,uÊúDu…éL|×ú@9˜¹HvÁüI9Û¤\x05wÌõ\x05xËı\x05pÖÉL|×úLwÂ±HvÁüI0¯L\x7f…ÚWvÒ÷\x0bJÀíQpËşV9Ä÷A9æëJnË·v|ÑíLwÂê~;óüLuúß}9èöA|‡Ä\x05$˜¹\x07^ÄõDaÜ¹sv×í@a‡¹QqÀ÷/\x10¬ë@mĞëK9Õğ@kÆü\x05xËı\x05^äÕdAüÆuPàËf\x5c…öW9âØiXıÀ/\x10À÷A\x13¬ë@mĞëK9Õğ@kÆü\x05xËı\x05IìÜwZà¹Jk…×jKèØi\x13À÷A\x13¯õJzÄõ\x05\x7fĞ÷FmÌöK9ÖíDkÑ±HvÁüI0¯IvÆøI9ÕøI9˜¹UxÉüQmÀ±HvÁüI0¯IvÆøI9ÕöV9˜¹HvÁüI#âüQIÌïJm°\x0bIÊêLmÌöK\x13¬õJzÄõ\x05jÑ¹\x189Ş¹Ux×íV9˜¹^d‰¹UxÉ¹\x189ÕøI5…õDjÑ¹\x189ÕöV5…ıLk…¤\x05OÀúQv×ª\x0bwÀî\x0d)‰¹\x155…´\x140‰¹MpÖíJkÜ¹\x189Ş¹UvÖ¹X5…í\x05$…©\x099ÇöImäí\x05$…©\x099ÇöImÖ¹\x189Şä\x05d¯\x084…¨\x0b9ÎöH|Ñ£\x05~ÉöR9ÉüGx×¹\x0e9Ì÷Qp…íLiÌê/\x10Öí\x0b~ÉöR9˜¹QkÄğI1Öí\x099ÕøI7ÂõJn‰¹\x157œµ\x05)‹«\x0c\x13¬êQ7ÆöW|…¤\x05m×øLuêQ5…ÚJuÊë\x167ËüR1”µ\x05(‰¹\x140‰¹\x157µ\x05)Œ“,jÑ·Dl×ø\x05$…íWxÌõ\x0djÑµ\x05iÄõ\x0b~ÉöR5…©\x0b.µ\x05)‹®\x0c9ˆ´\x05jÊÿQ9ÊìQ|×¹IxÜüW\x13¬´\x089ÑîJ9ÕõDjÈø\x05kÌûGvËê\x05jÕğWxÉõLwÂ¹DkÊìK}…íM|…íDpÉ“,jÑ·WpÇûJwÖ¹\x189Ş¹QkÄğI1Öí\x099ÕøI7ÆöW|‰¹\x157“µ\x05)‹¨\x100‰¹QkÄğI1Öí\x099ÕøI7ÂõJn‰¹\x157“µ\x05)‹¨\x100…ä/\x10ˆ´\x05iÉøVtÄ¹M|Äı/\x10ÉöFxÉ¹M|Äı\x05$…ĞKjÑøKzÀ·K|Ò±\x07IÄëQ;Œ“,qÀøA7öñDiÀµ\x05qÀøA7èøQ|×ğDu…¤\x05\x5cËìH7õøWmñàU|‹ÛDuÉµ\x05\x5cËìH7èøQ|×ğDu‹×@vË“,qÀøA7ä÷FqÊë@}‰¹M|Äı\x0bZÄ÷fvÉõL}Àµ\x05qÀøA7æøKHĞüW`‰¹M|Äı\x0bZÄ÷qvĞúM9˜¹QkĞü\x099ÃøIjÀµ\x05\x7fÄõV|‰¹CxÉê@\x13¬ñ@xÁ·fxÖívqÄıJn…¤\x05\x7fÄõV|¯M|Äı\x0bZÊõJk…¤\x05iÄõ\x0bzÊë@\x13¬ñ@xÁ·f_×øH|…¤\x05ZãëDtÀ·K|Ò±UvÖ°/\x10ÍüD}‹ÉDkÀ÷Q9˜¹Rv×òViÄú@7æìWkÀ÷QZÄô@kÄ“,jÑ·M|Äı\x05$…ñ@xÁ“,uÊúDu…õL~Íí\x05$…ĞKjÑøKzÀ·K|Ò±\x07IÊğKméğBqÑ»\x0c\x13¬õL~Íí\x0bZÊõJk…¤\x05iÄõ\x0b~ÉöR\x13¬õL~Íí\x0b[×ğBqÑ÷@jÖ¹\x189“,uÌşMm‹ÉDkÀ÷Q9˜¹M|Äı/\x10Öí\x0buÌşMm…¤\x05uÌşMm¯QxÇõ@7Ì÷V|×í\x0djÑ·Ux×íV5…ñ@xÁ°/\x10ˆ´\x05iÀëFpÎøK9ª\x0c\x13¬êQ7ÖéDkÎØQm…¤\x05xÑí\x0d0¯QxÇõ@7Ì÷V|×í\x0djÑ·Ux×íV5…êQ7ÖéDkÎØQmŒ“,uÊúDu…é\x05$…ĞKjÑøKzÀ·K|Ò±\x07IÄëQpÆõ@\x5cÈğQmÀë\x070¯U7ñü]mĞë@9˜¹\x07kÇáDjÖüQ#Š¶Q|İíPkÀê\x0aiÄëQpÆõ@jŠêUx×òI|ÖÆHxÌ÷\x0b}Áê\x07\x13¬é\x0bZÊõJk…¤\x05ZÊõJköüTlÀ÷F|‹÷@néDu‹úJkÀµ\x05iÄõ\x0b~ÉöR0¯U7öğ_|…¤\x05WĞôG|×Ê@hĞüKzÀ·K|Ò±\x157–¬\x099•°/\x10Õ·ipÃüQpÈü\x05$…×PtÇüWKÄ÷B|‹÷@n©\x0b+µ\x05)‹¬\x0c\x13¬é\x0bJÕü@}…¤\x05WĞôG|×ËDwÂü\x0bwÀî\x0d(‰¹\x110¯U7öéW|ÄıdwÂõ@9˜¹s|ÆíJk—·K|Ò±\x14!•µ\x05(©\x0c\x13¬é\x0bKÄí@9˜¹\x12)¯U7éğBqÑÜHpÖêLvË¹\x189”“,i‹ÉDkÀ÷Q9˜¹Vm‹êUx×òdmÑ“,jÑ·ViÄëN9˜¹U\x13¬´\x089ÕüQp×¹U|Ëı@r…±\x110¯Cv×¹L9˜¹\x145…¬\x05}Ê“,\x10ÉöFxÉ¹D)‰¹D(…¤\x05xÑí\x0d0‰¹DmÑ±\x0c\x13¬IvÆøI9Ç¹\x189ì÷VmÄ÷F|‹÷@n»g|Äô\x070¯,{‹ØQmÄúMtÀ÷Q)‰¹G7äíQxÆñH|Ëí\x149˜¹D)‰¹D(¯,{‹ÚJuÊë\x05$…ÚJuÊëv|Ôì@wÆü\x0bwÀî\x0diÄõ\x0bzÊë@0¯,{‹ÎL}Ññ\x155…û\x0bNÌıQq”¹\x189•·\x15 ‰¹\x157• /\x10¬û\x0bUÌşMmàôLjÖğJw…¤\x05(¯,{‹ßDzÀÚDtÀëD9˜¹QkĞü/\x10¬û\x0bJÀşH|ËíV9˜¹\x14\x13¬G7à÷D{ÉüA9˜¹CxÉê@\x13¬G7õøW|Ëí\x05$…ø\x15\x13¬QxÇõ@7Ì÷V|×í\x0djÑ·Ux×íV5…ø\x150¯,mÄûI|‹ğKjÀëQ1Öí\x0biÄëQj‰¹D(Œ“,\x10Öí\x0b{ÊõQjşğx9˜¹^9Ä©\x099Ä¨\x099Ç¹X\x13¬üK}¯L\x7f…éDu‹şDuÄá\x5c9Ññ@w¯,4ˆ¹QqÌëA9ÖéLkÄõ\x05x×ô\x05xËı\x05x…îL}À¹FuÊìA9Êÿ\x05jÑøWj¯,mÄûI|‹ğKjÀëQ1Öí\x0bkÌûGvËê\x099ÑëDpÉ±Vm‰¹fvÉöW*‹ÿWvÈËb[«\x10,‰¹\x14+•µ\x05+–©\x0c5…©\x0b/‰¹\x157”¬\x0c0¯,jÑ·ViÄëN7æöIv×¹\x189æöIv×Ê@hĞüKzÀ·K|Ò±fvÉöW*‹÷@n¨\x099”µ\x05(Œµ\x05iÄõ\x0b~ÉöR0¯,jÑ·ViÄëN7éğC|ÑğH|…¤\x05WĞôG|×ËDwÂü\x0bwÀî\x0d)‹¯\x099”·\x140¯,jÑ·ViÄëN7öé@|Á¹\x189ëìH{ÀëwxËş@7ËüR1–µ\x05 Œ“,|Ëı/\x10Öí\x5cuÀ±VmŒ“,xÆíLoÀÂHvÁüID…¤\x05jÑ“@wÁ“/uÊúDu…ÿPwÆíLvË¹LtÕøFméJjÌíLvËµ\x05iÄõ\x0c\x13¬õJzÄõ\x05xËúMv×¹\x189ì÷VmÄ÷F|‹÷@n»ux×í\x070¯DwÆñJk‹ØKzÍöW|Áµ\x05xËúMv×·fxËÚJuÉğA|‰¹DwÆñJk‹ÚDwôì@kÜµ\x05xËúMv×·fxËÍJlÆñ\x05$…íWlÀµ\x05\x7fÄõV|‰¹CxÉê@5…ÿDuÖü/\x10Ä÷FqÊë\x0bM×øKjÕøW|Ëú\x5c9˜¹\x14\x13¬øKzÍöW7öğ_|…¤\x05OÀúQv×ª\x0bwÀî\x0d)‹«\x099•·\x175…©\x0b+Œ“,xËúMv×·f_×øH|…¤\x05ZãëDtÀ·IvÊòdméJjÌíLvËµ\x05nÊëNjÕøF|‹ÚPk×üKmæøH|×ø\x0bZãëDtÀ·uvÖğQpÊ÷\x0c\x13¬øKzÍöW7õøW|Ëí\x05$…îJkÎêUxÆü/\x10ÉöFxÉ¹WpËş\x05$…ĞKjÑøKzÀ·K|Ò±\x07ZÜõLwÁüWQÄ÷AuÀØAv×÷H|Ëí\x070¯WpËş\x0bXÁöWwÀü\x05$…øKzÍöW\x13¬ëLwÂ·fvÉöW*…¤\x05iÄõ\x0b~ÉöR\x13¬õJzÄõ\x05r…¤\x05UàÏ`UöÂI|ÓüID‹ëLwÂ“,kÌ÷B7íüL~Íí\x05$…©\x0b(…³\x05r¯WpËş\x0bKÄıLlÖµ\x05kÌ÷B7ì÷K|×ËD}ÌìV9˜¹\x157¹\x0f9Îµ\x05)‹¬\x053…ò/\x10×ğK~‹ÉDkÀ÷Q9˜¹DwÆñJk¯IvÆøI9ÉğBqÑ¹\x189ì÷VmÄ÷F|‹÷@n»uvÌ÷QUÌşMm‡°/\x10ÉğBqÑ·fvÉöW9˜¹UxÉ·BuÊî/\x10ÉğBqÑ·gkÌşMmËüVj‰¹IpÂñQ7÷øK~À¹\x189“¹\x0f9Îµ\x05(“¹\x0f9Î“,uÌşMm‹ÉDkÀ÷Q9˜¹DwÆñJk¯IvÆøI9Ì÷Cv…¤\x05MÒü@wì÷Cv‹÷@n©\x0b-µ\x05\x5cËìH7àøVpËşvmÜõ@7ôìD}‰¹`wĞô\x0b\x5cÄêLwÂİLkÀúQpÊ÷\x0bVĞí\x0c\x13¬ÍR|À÷v|×ïLzÀ£fkÀøQ|ëLwÂµ\x05pËÿJ5…â\x05KÄıLlÖ¹\x189’¹\x0f9Îµ\x05PË÷@k÷øApĞê\x05$…®\x053…ò\x054…©\x0b+…³\x05r…³\x05r‰¹qkÄ÷ViÄë@wÆà\x05$…¨\x05dŒ£uuÄà\x0d0¯qnÀüKJÀëSpÆü\x1fZ×üDmÀ±IpÂñQ5…ğK\x7fÊµ\x05b…ÛWpÂñQwÀêV9˜¹\x159Ø°\x1fIÉø\x5c1Œ“,uÊúDu…ÿIxÖñ\x05$…ĞKjÑøKzÀ·K|Ò±\x07IÄëQ;Œ“,\x7fÉøVq‹ÊMxÕü\x099ÃõDjÍ·hxÑüWpÄõ\x05$…ÜKlÈ·ux×íq`Õü\x0b[ÄõI5…ÜKlÈ·hxÑüWpÄõ\x0bWÀöK\x13¬ÿIxÖñ\x0bXËúMv×üA5…ÿIxÖñ\x0bZÄ÷fvÉõL}Àµ\x05\x7fÉøVq‹ÚDwôì@kÜµ\x05\x7fÉøVq‹ÚDwñöPzÍ¹\x189ÑëP|‰¹CxÉê@5…ÿDuÖü\x099ÃøIjÀ“,\x7fÉøVq‹ÚDjÑÊMxÁöR9˜¹CxÉê@\x13¬ÿIxÖñ\x0bZÊõJk…¤\x05iÄõ\x0bzÊë@\x13¬ÿIxÖñ\x0bJÌã@9˜¹s|ÆíJk–·JwÀ¹\x0f9Î“,\x7fÉøVq‹ÚckÄô@9˜¹f_×øH|‹÷@néJjÌíLvË°/\x10ÃõDjÍ·ux×üKm…¤\x05xËúMv×“,MÒü@wöüWoÌú@#æë@xÑü\x0d\x7fÉøVq‰¹LwÃö\x099Ş¹vpßü\x05$…Ï@zÑöW*‹öK|…³\x05/…³\x05r‰¹qkÄ÷ViÄë@wÆà\x05$…¨\x05dŒ£uuÄà\x0d0¯L\x7f…éDu‹şDuÄá\x5c9Ññ@w¯,uÊúDu…öPmÀë\x05$…ëLwÂ£fuÊ÷@1Œ“,\x10ÊìQ|×·d}ÊëK|Àµ\x05vĞí@k‹ÚJuÊë\x169˜¹DwÆñJk‰¹UxÉ·Fv×ü/\x10¬öPmÀë\x0bKÄıLlÖµ\x05vĞí@k‹ĞKwÀëwxÁğPj…¤\x05)‹¬\x053…ò\x099•·\x169¹N\x13¬JlÑüW7ñëDwÖéDkÀ÷F`…¤\x05)¯,vĞí@k‹ÉDkÀ÷Q9˜¹DwÆñJk¯,MÒü@wöüWoÌú@#æë@xÑü\x0dvĞí@k‰¹qnÀüKPËÿJ7ËüR1•·\x130‰¹^9÷øApĞê\x05$…¨\x149¹N5…ĞKwÀëwxÁğPj…¤\x05(”¹\x0f9Î¹\x089•·\x175…ÍWxËêUx×üKzÜ¹\x189”¹X0ŸÉIxÜ±\x0c\x13¬IvÆøI9ÖíDkÖ¹\x189ì÷VmÄ÷F|‹÷@n»ux×íLzÉü`tÌíQ|×»\x0c\x13¬VmÄëV7ñü]mĞë@9˜¹\x07kÇáDjÖüQ#Š¶Q|İíPkÀê\x0aiÄëQpÆõ@jŠêUx×òI|ÖÆHxÌ÷\x0b}Áê\x07\x13¬VmÄëV7æöIv×¹\x189æöIv×Ê@hĞüKzÀ·K|Ò±UxÉ·Fv×ü\x099ÕøI7ÂõJnŒ“,\x10ÖíDkÖ·vpßü\x05$…×PtÇüWJÀèP|Ëú@7ËüR1•·\x139¹N5…©\x0c\x13¬VmÄëV7éğC|ÑğH|…¤\x05WĞôG|×ËDwÂü\x0bwÀî\x0d)‹­\x099•·\x1d0¯,jÑøWj‹ÊU|Àı\x05$…×PtÇüWKÄ÷B|‹÷@n¨\x159¹N5…«\x179¹N0¯,jÑøWj‹ÊUkÀøAXËşI|…¤\x05OÀúQv×«\x0bwÀî\x0d(©\x099”¡\x150¯,jÑøWj‹İWxÂµ\x05jÑøWj‹ËDmÀµ\x05jÑøWj‹ÕL~Íí`tÌêVpÊ÷\x05$…ª\x099•µ\x05(¯,jÑøWj‹ÉDkÀ÷Q9˜¹DwÆñJk¯,jÑøWjŸÜHpÑ±\x13)Œ“,|Ëı/\x10áüGkÌê\x1fXÁılmÀô\x0dxËúMv×µ\x05)‹ \x0c\x13À÷A\x13¯´\x089ÇõP|…õL~ÍíKpËş\x05jÑëLrÀ¹Jw…ø\x05jĞëSpÓöW9ÍğQ9Çà\x05mÍü\x05jÕüDk¯õJzÄõ\x05\x7fĞ÷FmÌöK9ÖìWoÌïJkëüDkéJj‰¹Ap×°/\x10ÃöW9úµ\x05iÉë\x05pË¹LiÄğWjşDtÀ£b|ÑÊ@kÓğF|»uuÄà@kÖ»\x0c#âüQIÉø\x5c|×ê\x0d0Œ¹Av¯,uÊúDu…ëJvÑ¹\x189ÕõW7æñDkÄúQ|×¹DwÁ¹Uu×·fqÄëDzÑüW#ãğK}ãğWjÑÚMpÉı\x0d;íìHxËöL}÷öJmõøWm‡°/\x10¬ğC9×öJm…øK}…÷Jm…±Uu×·q|Äô\x05xËı\x05iÉë\x0bMÀøH7ëøH|…¤\x189‡ÒLuÉüW;Œ¹QqÀ÷/\x10¬\x084…íM|…êU|Äë\x05zÄ÷\x05oÄ÷LjÍ¹D9ÃüR9ÖíP}Ö¹G|ÃöW|…ë@xÆñLwÂ¹QqÀ¹GvÁà/\x10¬IvÆøI9ÄõJwÂ¹\x189ÈøQq‹úIxÈé\x0d1×öJm‹ÉJjÌíLvË¹\x089ÕöV0ŸİJmıLkŒµ\x054—µ\x05.Œ“,\x10¬ğC9ëJvÑ·uvÖğQpÊ÷\x054…±UvÖ¹\x0e9ÁğW9¹DuÊ÷B0Œ·hxÂ÷LmĞı@9™¹\x119Ññ@w…ë@mĞëK9×öJm…üK}¯,|Ëı/\x10À÷A\x13À÷A\x13¯´\x089ÃëDzÑøI9ÕøQqŸ¹ViÉğQ9Àï@kÜ¹V|Âô@wÑ¹Lw…íM|…ôL}Áõ@9Ä÷A9ÕìVq…ğQ9ÖğA|Òø\x5cj‰¹IpÎü\x05kÀøI9ÉğBqÑ÷LwÂ“IvÆøI9ÃìKzÑğJw…ÿWxÆíDuÿWvÈµ\x05mÊµ\x05kÊìBq‰¹A|ÕíM0¯IvÆøI9ÕíV9˜¹^9ÃëJt‰¹Qv…ä/\x10ÉöFxÉ¹J\x7fÃê@m…¤\x051Ñö\x054…ÿWvÈ°\x0bTÄşKpÑìA|…³\x05kÊìBq¯Cv×¹z9˜¹\x145…ı@iÑñ\x05}Ê“,\x10ÉöFxÉ¹K|İíumÖ¹\x189Ş¹UmÖÂ\x14D…ä/\x10¬ÿJk…ğ\x05$…¨\x099†éQj…´\x05(…ıJ\x13¬,uÊúDu…ø\x099Ç¹\x189ÕíVBÌÄ\x099ÕíVBÌ¹\x0e9”Ä/\x10¬IvÆøI9ÁğW9˜¹\x0d{…´\x05xŒ·pwÌí/\x10¬IvÆøI9×øK}…¤\x05OÀúQv×ª\x0bwÀî\x0dtÄíM7×øK}Êô\x0d0…´\x05)‹¬\x099ÈøQq‹ëDwÁöH1Œ¹\x089•·\x105…ôDmÍ·WxËıJt°\x054…©\x0b,Œ“,\x10¬ëDwÁ¹\x08$…ıLk…³\x05kÄ÷A#áöQ1ÁğW0¯,\x10Ëü]mõíVB†÷@aÑÉQj…²\x05(ø¹\x189Ä£i|×é\x0d{‰¹\x157–¬\x052…ôDmÍ·WxËıJt°\x053…©\x0b*Œ¹\x0e9×øK}…³\x05vÃÿV|Ñ“,\x10¬÷@aÑÉQjşºK|İíumÖ¹\x0e9”Ä\x05$…û/\x10¬üK}¯,iÑê\x099ÊÿCjÀí\x05$…÷@aÑÉQj‰¹J\x7fÃê@m…³\x05)‹¬/\x10À÷A\x13¬ë@mĞëK9ÕíV\x13À÷A\x13¯´\x089ÁëDnÖ¹D9ÕøQq…îLmÍ¹D9ÖöCm…şIvÒ¹DwÁ¹D9ÍöQ9ÆöW|‰¹B|ÑíLwÂ¹QqÌ÷K|×¹QvÒøW}Ö¹QqÀ¹@wÁ“IvÆøI9ÃìKzÑğJw…ıWxÒÛJuÑ±Ux×íV5…éQj‰¹RpÁíM5…úJuÊë\x0c\x13¬õJzÄõ\x05xÑíV9˜¹^d¯Cv×¹L5…é\x05pË¹LiÄğWjéQjŒ¹Av¯,uÊúDu…ø\x05$…øQm°/\x10¬ø\x0bNÊëI}õöVpÑğJw…¤\x05i¯,xÑíVBÌÄ\x099ÕøWmÖÂ\x06iÄëQj…²\x05(ø¹\x189Äµ\x05x¯@wÁ“,uÊúDu…÷\x05$…ºUmÖ¹\x089”“,\x7fÊë\x05p…¤\x05(‰¹K9Áö/\x10¬õJzÄõ\x05n•µ\x05n”¹\x189ÒğAmÍ¹\x0f9¨\x054…©\x0b.…³\x051Ì¹\x089”°\x056…÷\x0c5…îL}Ññ\x053…±\x149ˆ¹\x157’¹\x0f9Ì¹\x0a9Ë°/\x10¬ÿJk…õD`Àë\x05$…¨\x099—¹Av¯,\x10ÉöFxÉ¹G9˜¹lwÖíDwÆü\x0bwÀî\x0d;çüDt‡°/\x10¬G7äíQxÆñH|Ëí\x155…û\x0bXÑíDzÍô@wÑ¨\x05$…øQmÖÂLD‰¹DmÑê~p…²\x05(ø“,\x10¬õJzÄõ\x05~ÉöR9˜¹IxÜüW9˜¤\x05(¯,\x10Ç·fvÉöW9˜¹fvÉöWJÀèP|Ëú@7ËüR1ÂõJn…øK}…úJuÊë\x05v×¹fvÉöW*‹ÿWvÈËb[«\x16,‰¹\x17-“µ\x05+¬\x0c0¯,\x10Ç·rpÁíM)‰¹G7òğAmÍ¨\x05$…î\x159¹\x0d~ÉöR9Ä÷A9‘¹Jk…¨\x0c5…î\x149¹\x0d~ÉöR9Ä÷A9‘¹Jk…¨\x0c\x13¬,{‹ÍWxËêUx×üKzÜ¹\x189ëìH{Àëv|Ôì@wÆü\x0bwÀî\x0d~ÉöR9Ä÷A9•·\x129Êë\x05)Œ“,\x10¬û\x0bUÌşMmàôLjÖğJw‰¹G7éğBqÑĞK\x7fÉì@wÆü\x05$…¨\x099•“,\x10¬û\x0b_Äú@ZÄô@kÄµ\x05{‹Ê@~ÈüKmÖ¹\x189ÑëP|‰¹\x14\x13¬,{‹ÉDkÀ÷Q9˜¹DmÑê~pø“,\x10À÷A\x13¬üK}¯üK}¯“IvÆøI9ÃìKzÑğJw…ı@jÑëJ`äõI1ÕøWmÖ°/\x10ÃöW9úµ\x05x…ğK9ÌéDp×ê\x0diÄëQjŒ¹Av…ø\x1f]ÀêQkÊà\x0d0…üK}¯üK}¯“\x084…íMlËı@k…êJlËı\x1f9Ññ@9ÃğWjÑ¹l]…íMxÑ¹IvÄıV9Ìê\x05lÖüA5…éPm…àJl×¹JnË¹l]…ÿLkÖí\x05mÊ¹FqÄ÷B|…ğQ\x13ÉöFxÉ¹qQğ×a\x5c÷Æl]ö¹\x189Ş¹\x13 ¬\x17*–ª\x10*‰¹\x13.–­\x16 –«\x14)‰¹\x13-¡\x16)’¨\x14!…ä/uÊúDu…íMlËı@kìı\x05$…÷Lu¯íDjÎ·ViÄîK1ÃìKzÑğJw°/\x10ÃöW9úµ\x05pÁ¹Lw…ğUxÌëV1ñÑpWáÜwFìİv0…ıJ\x13¬IvÆøI9ÕëJ{À¹\x189ì÷VmÄ÷F|‹÷@n»vvĞ÷A;Œ“,\x10ÕëJ{À·vvĞ÷APÁ¹\x189‡ëGaÄêV|ÑğA#Š¶\x079‹·\x05pÁ“,\x10ÕëJ{À·ux×üKm…¤\x05~Äô@#âüQJÀëSpÆü\x0d;ööPwÁÊ@kÓğF|‡°/\x10¬õJzÄõ\x05m•¹\x189Êê\x0bzÉöFr°/\x10¬îMpÉü\x05wÊí\x05i×öG|‹ĞVUÊøA|Á¹DwÁ¹Jj‹úIvÆò\x0d0…´\x05m•¹\x199‘¹Av…íDjÎ·RxÌí\x0d)‹¨\x0c9À÷A\x13¬IvÆøI9Êò\x05$…éWvÇü\x0bPÖÕJxÁüA9Ä÷A9ÕëJ{À·qpÈüi|ËşQq…§\x05)¯,i×öG|Ÿİ@jÑëJ`°/\x10¬ğC9Êò\x05mÍüK\x13¬,mÍìK}Àël}…¤\x05;×û]xÖê@mÌı\x1f6Š»\x057‹¹L}¯,\x10×üQl×÷/\x10¬üK}¯@wÁ“,nÄëK1‡ÂwPæÒx9Ëö\x05mÍìK}Àë\x05jÊìK}…úJlÉı\x05{À¹IvÄı@}‡°/|Ëı\x0c\x13¯õJzÄõ\x05\x7fĞ÷FmÌöK9ÑñPwÁüW1×öJmŒ“,pÃ¹fkÊîK7öüQmÌ÷Bj…øK}…ÚWvÒ÷\x0bJÀíQpËşVB‡Ï@pÉÆmpÑ¹vvĞ÷A;ø¹\x18$…ÿDuÖü\x05mÍüK9×üQl×÷\x05|Ëı/\x10ˆ´\x05mÍü\x05lÖüW>Ö¹JnË¹l]…îLwÖµ\x05|ÈéQ`…ûJa…¤\x05}ÀÿDlÉí\x05mÍìK}Àë/\x10ÉöFxÉ¹FlÖíJt…¤\x05jÑëLwÂ·HxÑúM1ÑöVm×ğK~ÚWvÒ÷\x0bJÀíQpËşV9Ä÷A9æëJnË·v|ÑíLwÂê~;óüLuúÑLm…ÊJlËı\x05Pá»x9Êë\x05;‡°\x099‡¼A2‡°/\x10ÉöFxÉ¹L}…¤\x05zĞêQvÈ¹DwÁ¹\x0d;×û]xÖê@mÌı\x1f6Š»\x057‹¹FlÖíJtŒ¹Jk…íMlËı@kìı/\x10Ìÿ\x05wÊí\x05pÁ¹QqÀ÷\x05kÀíPkË¹@wÁ“,uÊúDu…ê\x05$…ĞKjÑøKzÀ·K|Ò±\x07JÊìK}‡°/\x10Ö·vvĞ÷APÁµ\x05j‹ÏJuĞô@9˜¹L}‰¹\x14\x13¬ê\x0bKÊõIVÃÿhxİİLjÑøKzÀ¹\x189—¬\x15\x13¬õJzÄõ\x05xËúMv×¹\x189ÄíQ1Œ“,xËúMv×·rv×õAIÊêLmÌöK9˜¹WvÊí\x0bIÊêLmÌöK\x13¬ê\x0bIÄë@wÑ¹\x189Ä÷FqÊë/\x10áüGkÌê\x1fXÁılmÀô\x0dxËúMv×µ\x05*‹«\x0c\x13¬ê\x1fIÉø\x5c1Œ“,pÃ¹FlÖíJt…íM|Ë“,\x10ÑøVr‹ı@uÄà\x0d(‹¬\x099ÃìKzÑğJw°/\x10¬L\x7f…ê\x0bIÄë@wÑ¹DwÁ¹KvÑ¹V7ìêivÄı@}…íM|Ë“,\x10¬Rx×÷\x0d;şËlZîÄ\x05jÊìK}…Ğa9‡¹\x0b7…úPjÑöH9‹·\x05;…ıL}…÷Jm…õJxÁ¹\x0di×ğSxÑü\x05v×¹RkÊ÷B9ìİ\x0c;Œ“,\x10¬üK}¯,|Ëı\x0c\x13¬üK}¯\x084…úPm…õJwÂ¹QkÄúNj…êMv×í\x05nÌíM9Ä¹TlÌúN9ÃøA|¯QxÖò\x0b}ÀõD`«\x0b,‰¹ClËúQpÊ÷\x0d0¯,MÒü@wöüWoÌú@#æë@xÑü\x0dj‰¹qnÀüKPËÿJ7ËüR1•·\x100‰¹^9óöIlÈü\x05$…©\x05dŒ£uuÄà\x0d0¯@wÁ°/\x10áüGkÌê\x1fXÁılmÀô\x0dj‰¹\x167”°/|Ëı/\x13ÉöFxÉ¹ClËúQpÊ÷\x05jÆë@|ËßIxÖñ\x0diÊê\x0c\x13¬õJzÄõ\x05zÄô\x05$…îJkÎêUxÆü\x0bZĞëW|ËífxÈüWx¯L\x7f…÷Jm…úDt…öW9úDt‹ÚckÄô@7õöVpÑğJw…´\x05iÊê\x0c7èøBwÌíP}À¹\x1b9œ©\x05mÍüK9×üQl×÷\x05|Ëı/\x10ÉöFxÉ¹Fz…¤\x05PËêQxËú@7ËüR1‡ÚJuÊëfv×ë@zÑğJwàÿC|Æí\x070¯Fz‹ÛWpÂñQwÀêV5…úF7ñğKmæöIv×¹\x189•·\x17,‰¹fvÉöW*‹ÿWvÈËb[¨\x1d,‰¹\x17(µ\x05+¬\x0c\x13¬úF7õøW|Ëí\x05$…úDt¯qnÀüKJÀëSpÆü\x1fZ×üDmÀ±Fz‰¹qnÀüKPËÿJ7ËüR1•·\x17,Œµ\x05b…ÛWpÂñQwÀêV9˜¹\x155…ÍLwÑÚJuÊë\x05$…ÚJuÊë\x167ËüR1”µ\x05(‰¹\x140…ä\x0c#õõD`°/\x10áüGkÌê\x1fXÁılmÀô\x0dzÆµ\x05)‹ª\x0c\x13À÷A\x13¯õJzÄõ\x05\x7fĞ÷FmÌöK9ÖíWpÎü\x0dkÊöQ0¯QqĞ÷A|×±WvÊí\x0c\x13¬íDjÎ·ViÄîK1ÃìKzÑğJw°/\x10¬õJzÄõ\x05{Éì@9˜¹fvÉöW*‹ÿWvÈËb[­\x105…¨\x17,‰¹\x17,°/\x10¬õJzÄõ\x05qÌí\x05$…ëJvÑ·uvÖğQpÊ÷/\x10¬õJzÄõ\x05jÎà\x05$…ñLm…²\x05OÀúQv×ª\x0bwÀî\x0dtÄíM7×øK}Êô\x0d4”­\x099”­\x0c5…®\x155…ôDmÍ·WxËıJt´\x14-‰¹\x14-Œ°/\x10¬õJzÄõ\x05tÄğK9˜¹CkÄúQxÉ±VrÜµ\x05qÌí\x099•·\x175…¬\x0c\x13¬IvÆøI9ÇëDwÆñ@j…¤\x05bØ“,\x10ÃöW9ú¹\x189”µ\x05/…ıJ\x13¬,uÊúDu…ò\x05$…ôDmÍ·WxËıJt­\x099†ôDpË¹\x089“°/\x10¬IvÆøI9ÖíDkÑ¹\x189ÈøLwşòx\x13¬,uÊúDu…êQvÕ¹\x189ÖíDkÑ¹\x0e9óüFmÊë\x167ËüR1ÈøQq‹ëDwÁöH1ˆ¨\x175…¨\x170‰¹\x08tÄíM7×øK}Êô\x0d-‰¹\x14-Œµ\x05tÄíM7×øK}Êô\x0d4”«\x099”«\x0c0¯,\x10ÇëDwÆñ@jşºGkÄ÷FqÀê\x052…¨x9˜¹CkÄúQxÉ±VmÄëQ5…êQvÕµ\x05)‹«\x175…ª\x0c\x13¬@wÁ“,\x10ˆ´\x05vËü\x05{×ğBqÑ¹Vm×öN|‰¹QqÀ÷\x05nÀøN|×¹W|ÑìWw…êQkÊò@j…øIvËş\x05mÍü\x05jÄô@9ÆñDwËüI\x13¬Cv×¹CuÄêM5…îL}Ññ\x05pË¹LiÄğWjâ\x05)‹ \x099•·\x11,‰¹\x157’¹X0…ıJ\x13¬,uÊúDu…éDkÑê\x05$…âX\x13¬,}×øR[ÊõQ1ÕøWmÖµ\x05tÄğK5…îL}Ññ\x099ÇõP|Œ“,\x10¬ğC9ÃõDjÍ¹\x18$…¨\x05mÍüK\x13¬,\x10ÃöW9úµ\x05{×øKzÍ¹Lw…ğUxÌëV1ÇëDwÆñ@jŒ¹Av…ıWxÒÛJuÑ±Ux×íV5…ûWxËúM5…îL}Ññ\x053…©\x0b*µ\x05{Éì@0…üK}¯,\x10À÷A\x13¬,\x7fÊë\x05F…¤\x05(‰¹\x139Áö\x054ˆ¹DkÆê\x05z×øRuÌ÷B9Êï@k…íM|…ûJ}Ü“,\x10¬IvÆøI9ÃëJt…¤\x05qÌí\x052…Ï@zÑöW*‹÷@nôDmÍ·WxËıJt°\x054…©\x0b,‰¹HxÑñ\x0bkÄ÷AvÈ±\x0c9ˆ¹\x157µ\x05tÄíM7×øK}Êô\x0d0…´\x05)‹¬\x0c9¹\x13\x13¬,\x10ÁëDnçöIméDkÑê\x099ÃëDzÑøI1ÃëJt‰¹MpÑ¹\x0e9óüFmÊë\x167ËüR1•µ\x05tÄíM7×øK}Êô\x0d4–µ\x05+Œµ\x05)Œµ\x05)‹ª\x099–°\x099•·\x145…ûIlÀ°/\x10¬@wÁ“,\x10¬õJzÄõ\x05~ÉöR9˜¹DmÑ±\x0c\x13¬,~ÉöR7òöWuÁÉJjÌíLvË¹\x189ÍğQ9¹s|ÆíJk–·K|Ò±\x155…«\x099•°/\x10¬Ux×íVB†éDkÑê\x052…¨x9˜¹BuÊî/\x10¬IvÆøI9ÉğBqÑ¹\x189ì÷VmÄ÷F|‹÷@n»uvÌ÷QUÌşMm‡°/\x10¬IpÂñQ7æöIv×µ\x05uÌşMm‹ËDwÂü\x099ÉğBqÑ·gkÌşMmËüVj…¤\x05{Éì@5…¯\x155…îL}Ññ\x053…¨\x11\x13¬,uÌşMm‹ÉDkÀ÷Q9˜¹BuÊî/\x10¬Vz×ü@wãõDjÍ±MpÑ°/\x10¬QxÖò\x0bnÄğQ1•·\x15.Œ“,\x10¬ı@jÑëJ`äõI1ÕøWmÖ°/\x10¬QxÖò\x0bnÄğQ1ÃõDjÍ¹\x18$…¨\x05xËı\x05)‹©\x109Êë\x05)‹©\x1c0¯,|Ëı/\x10¬ğHiÄúQ1ÍğQ5…â\x05~ÉöR9˜¹GuĞü\x099ÆöW|…¤\x05ZÊõJk–·K|Ò±\x145…¨\x099”°\x05dŒ“,|Ëı\x0c\x13À÷A\x13¯õJzÄõ\x05\x7fĞ÷FmÌöK9ÃğKpÖñ\x0dtÊı@u‰¹GvÊô\x0c\x13¬õJzÄõ\x05jÑ¹\x189ÄúQpÓü~tÊı@uø“,pÃ¹KvÑ¹Vm…íM|Ë¹W|ÑìWw…üK}¯DzÑğS|şôJ}Àõx9˜¹KpÉ“,jÑ·ViÄëN7à÷D{ÉüA9˜¹CxÉê@\x13¬êQ7ÍüD}‹ÍWxËêUx×üKzÜ¹\x189”“,jÑ·IpÂñQ7à÷D{ÉüA9˜¹CxÉê@\x13¬ÿJk…Æ\x099ÇöIm…ğK9ÌéDp×ê\x0djÑ·GvÉíV0…ıJ9ÇöImşªx7à÷D{ÉüA9˜¹CxÉê@9À÷A\x13¬ğC9ÇöJt…íM|Ë¹LtÕøFmêQ7ÉøVm‰¹Vm‹éDuŒ¹@wÁ“,pÃ¹\x0d{ÊöH9Êë\x05wÊí\x05tÊı@u‹ÉDkÀ÷Q0…øK}…ğVVË±\x0c9Ä÷A9æëJnË·v|ÑíLwÂê\x05xËı\x05Z×öRw‹Ê@mÑğK~ÖÂ\x07OÀğIFíğQ9éğBqÑ÷LwÂ»x9Û¤\x05\x7fÄõV|…íM|Ë“,\x10ÉöFxÉ¹WvÊí\x05$…êPkÓğSv××@x×±Vm‹õDjÑµ\x05jÑ·Ap×°/\x10¬ğC9×öJm…íM|Ë¹Vm×ğN|ëJvÑ°\x05|Ëı/\x10À÷A\x13¬´\x089ÇüWp…îDrÑì\x05m×øLu…ô@tĞıDk¯QxÖò\x0b}ÀõD`¨\x0b+‰¹ClËúQpÊ÷\x0d0¯,\x7fÊë\x05F‰¹D9Ì÷\x05pÕøLkÖ±Vm‹éDkÑê\x0c9Áö\x05xŸİ@jÑëJ`°\x05|Ëı/\x10À÷A0¯üK}¯“IvÆøI9ÃìKzÑğJw…ê@mõøLkéDp×µ\x05zÀ÷Q|×µ\x05vÃÿV|Ñ°/\x10ÕøLkş¨x7òöWuÁÉJjÌíLvË¹\x189ÆüKmÀë\x052…öC\x7fÖüQ\x13¬éDp×Â\x17D‹ÎJkÉıuvÖğQpÊ÷\x05$…ú@wÑüW9ˆ¹J\x7fÃê@m¯üK}¯“QxÇõ@7Ì÷V|×í\x0dzÊ÷Kj‰¹wlËÊ@kÓğF|‹Ë@wÁüWJÑüUiÀı\x1fZÊ÷K|Æí\x0d\x7fĞ÷FmÌöK1Áí\x0c\x13¬õJzÄõ\x05wÀîi|ÓüI9˜¹W|Äıi|ÓüI1Œ“,pÃ¹K|ÒÕ@oÀõ\x05g˜¹I|ÓüI9Ññ@w¯,uÀï@u…¤\x05wÀîi|ÓüI\x13¬Cv×¹z5…êQ9Ì÷\x05iÄğWjøFmÌï@0…ıJ9Öí\x5cuÀ±VmŒ¹@wÁ“,|Ëı/\x10ÃöW9ÈöA|Éµ\x05jÑ¹Lw…éDp×ê\x0dxÆíLoÀ°\x05}Ê“,\x10Ìÿ\x05wÊí\x05tÊı@u‹ÉDkÀ÷Q9Êë\x05wÊí\x05pÖÖK1Œ¹QqÀ÷/\x10¬CpËğVqôJ}Àõ\x099ÃøIjÀ°/\x10¬üIjÀ“,\x10¬õJzÄõ\x05iÊê\x05$…ôJ}Àõ\x1f^ÀíupÓöQ1Œ·uvÖğQpÊ÷/\x10¬IvÆøI9ÈöS|…¤\x05iÊê\x054…êQ7ÉøVm¯,\x10Ìÿ\x05tÊï@7èøBwÌíP}À¹\x1b9•·\x15(…íM|Ë¹Vm‹ıLk…¤\x05tÊï@7ğ÷Lm…üK}¯,\x10Öí\x0buÄêQ9˜¹UvÖ“,\x10¬êQ7Ñ¹\x0e$…ıQ\x13¬,uÊúDu…ë@\x7f…¤\x05tÄíM7ÄûV1Öí\x0b}Ìë\x0b@Œ¹\x1b9•·\x1c,…øK}…Ï@zÑöW*‹ádaÌê\x05v×¹s|ÆíJk–·\x5cXİğV\x13¬,uÊúDu…êL}À¹\x189Öí\x0b}Ìë\x1fZ×öVjë@\x7fŒ·pwÌí/\x10¬IvÆøI9Ğé\x05$…êL}À£fkÊêV1Öí\x0b}Ìë\x0c7ğ÷Lm¯,\x10ÉöFxÉ¹R9˜¹i\x5cóÜiJşõ@oÀõx7Ò“,\x10¬ê@mõøLkêQ7ÂõJn‰¹UvÖµ\x05jÌı@9¹\x157¬\x053…î\x0c\x13¬,jÀíuxÌë\x0djÑ·Fv×ü\x099ÕöV5…ìU9¹\x157”­\x053…î\x0c\x13¬,jÀíuxÌë\x0djÑ·Dl×ø\x099ÕöV5…ìU9¹\x157¹\x0f9Ò°/\x10¬Vm‹ñ@xÁ·f_×øH|…¤\x05ZãëDtÀ·K|Ò±UvÖ°/\x10¬Cv×¹L5…ëL{ÇöK9Ì÷\x05pÕøLkÖ±Vm‹ëL{ÇöKjŒ¹Av¯,\x10¬õJzÄõ\x05~ÄõDaÜ¹\x189Öí\x0biÄõ\x0b~ÄõDaÜ“,\x10¬IvÆøI9Ä¹\x189Öí\x0bm…³\x051ÂøIxİà\x05xËı\x05+¹Jk…«\x170…²\x05p…³\x05tÄíM7Õğ\x053…«\x056…ºVm‹ëL{ÇöKj¯,\x10¬õJzÄõ\x05vĞí\x05$…êL}À¹\x0f9ÈøQq‹úJjø\x0c9¹Pi…³\x05tÄíM7ÖğK1Ä°/\x10¬,uÊúDu…ëD}ÌìV9˜¹BxÉø]`…øK}…¨\x0b*…öW9•·\x13\x13¬,\x10ÖüQIÄğW1×ğG{Ê÷\x099ÕöV9¹JlÑ¹\x0f9×øApĞê\x053…î\x099ÊìQ9¹\x0d~ÄõDaÜ¹DwÁ¹\x157”¯\x05v×¹\x157• \x0c9¹R0¯,\x10À÷A\x13¬,jÑ·ViÄëNXÑí\x0bNÊëI}õöVpÑğJw…¤\x05iÊê/\x13¬,mÄûI|‹ğKjÀëQ1Öí\x0bqÌêQv×à\x099”µ\x05iÊê\x0c\x13¬,jÑ·MpÖíJkÜÂ\x12D…¤\x05wÌõ/\x10¬L\x7f…êQ7Ñ¹\x089Öí\x0b{ÊõQXÑ¹\x1b9•·\x15,…íM|Ë“,\x10¬Vm‹ûJuÑØQ9˜¹Vm‹í/\x10¬,uÊúDu…éW|Ó¹\x189ÕöV\x13¬,\x10ÃöW9Ìµ\x05{ÊõQ9Ì÷\x05pÕøLkÖ±Vm‹ûJuÑê\x0c9Áö/\x10¬,\x10ÉöFxÉ¹M9˜¹Vm‹ñLjÑöW`şğ\x052…¨x\x13¬,\x10¬ğC9Í¹QqÀ÷/\x10¬,\x10¬õJzÄõ\x05wÀáQIÊê\x05$…ñ\x052…êL}À¹\x0f9ôDmÍ·WxËıJt°\x054…©\x0b,Œ¹\x0f9”·\x139¹Pi…³\x051ÈøQq‹ëDwÁöH1Œ¹\x089•·\x100…³\x05(‹¯/\x10¬,\x10¬ûJuÑÂ\x14D‹ÎJkÉıuvÖğQpÊ÷\x099ÇöImş«x7òöWuÁÉJjÌíLvË¹\x189Õë@o‰¹K|İíuvÖ“,\x10¬,\x10ÇöImşªx7à÷D{ÉüA9˜¹KvÑ¹Vm‹éDu‹şDuÄá\x5c9Ä÷A9ÈøQq‹ëDwÁöH1Œ¹\x1b9•·\x12\x13¬,\x10¬UkÀï\x05$…÷@aÑÉJj¯,\x10¬@uÖü/\x10¬,\x10¬ûJuÑÂ\x16D‹ÜKxÇõ@}…¤\x05\x7fÄõV|¯,\x10¬@wÁ“,\x10¬@wÁ“,\x10¬üK}¯,|Ëı/\x10À÷A\x13À÷A0Œ“/uÊúDu…ÿPwÆíLvË¹RxÑúM1ÈöA|É°/\x10Ìÿ\x05wÊí\x05tÊı@uŸĞVX»hvÁüI;Œ¹QqÀ÷\x05kÀíPkË¹@wÁ“,mÄêN7ÁüC|×±ClËúQpÊ÷\x0d0¯,uÊúDu…éMxÖü\x05$…ôJ}Àõ\x1f^ÀídmÑëL{Ğí@1‡Ï@pÉÊU|ÄëuqÄê@;Œ“,\x10Ìÿ\x05wÊí\x05pÖÖK1Œ¹Jk…ôJ}Àõ\x1f^ÀídmÑëL{Ğí@1‡Ï@pÉÊU|Äël}‡°\x05$˜¹KpÉ¹QqÀ÷\x05kÀíPkË¹@wÁ“,\x10Ìÿ\x05iÍøV|…ç\x189‡ÿIpÂñQ;…íM|Ë“,\x10¬ğHiÄúQ1ÈöA|É£b|ÑÉLoÊí\x0d0‹ÉJjÌíLvËµ\x05iÄõ@mÑü\x0dwÌõ\x0c0¯,\x10×üQl×÷/\x10¬üK}¯,jÑøWmôJ}Àõ\x0c\x13¬IvÆøI9Æ“,\x10Æ¹\x189ÈöA|É£b|ÑØQm×ğGlÑüfqÄ÷B|ÁÊL~ËøI1‡Ï@pÉÊU|ÄëuqÄê@;Œ£fvË÷@zÑ±ClËúQpÊ÷\x0d0¯,\x10Ìÿ\x05tÊı@uŸŞ@mäíQkÌûPmÀ±\x07OÀğIJÕüDkõñDjÀ»\x0c9Û¤\x05;ÃõL~Íí\x079Ññ@w¯,\x10¬ú\x1f]ÌêFvË÷@zÑ±\x0c\x13¬,\x10ˆ´\x05iÊêLjÌ¹CpËøI9ÁğUxÖøK~…şDtÀ¹V|ÑüIxÍ¹Dm×ğGlÑµ\x05xÈûLu…ıL9ÃëDtÀ¹G|×ğNlÑ÷\x5cx¯,\x10¬íDjÎ·A|ÃüW1ÃìKzÑğJw°/\x10¬,\x10Ìÿ\x05xÆíLoÀÂHvÁüID…íM|Ë¹DzÑğS|şôJ}Àõx7ÉøVm…¤\x05tÊı@uŸŞ@mõğSvÑ±\x0c7õöVpÑğJw…üK}¯,\x10¬CpËğVqôJ}Àõ\x099ÑëP|Œ“,\x10¬@wÁ°/\x10¬@wÁ“,\x10À÷A0¯@wÁ°/|Ëı/\x13ˆ´\x05{Éì@9ÉğBqÑ÷LwÂ¹DkÊìK}…íM|…êU|Äë\x05nÍğI|…Ï@pÉ¹Lj…ñJuÁğK~…ğQ\x13ÉöFxÉ¹uuÄà@kÖ¹\x189ÂøH|ŸŞ@möüWoÌú@1‡ÉIxÜüWj‡°/uÊúDu…Ñ`UáÆdKæÊ\x099íÜi]úÊq\x5cõÊ\x05$…­\x099“IvÆøI9ÍüI}…¤\x05bØ¹\x084…ÂViÀøW9Ì÷VmÄ÷F|ø¹\x189Ş¹Ux×í\x099ÇüDtÖµ\x05uÌşMm…ä/uÊúDu…êFxËØQ5…ãDiäí\x05$…©\x099•“/uÊúDu…ÿPwÆíLvË¹SpÖğGuÀÉDkÑ±ViÀøW0¯IvÆøI9ÇüVm‰¹Vpßü\x05$…÷Lu‰¹\x15\x13¬õJzÄõ\x05uÌêQ9˜¹ViÀøW#âüQ]ÀêF|ËıDwÑê\x0d0¯QxÇõ@7Ì÷V|×í\x0duÌêQ5…êU|Äë\x0c\x13¬ÿJk…Æ\x099Á¹Lw…ğUxÌëV1ÉğVmŒ¹Av¯,pÃ¹A#ìêd1‡ÛDjÀÉDkÑ»\x0c9Ä÷A9Á·qkÄ÷ViÄë@wÆà\x05%…¨\x05xËı\x05}‹ÕJzÄõqkÄ÷ViÄë@wÆàhvÁğCpÀë\x05%…¨\x05xËı\x05}‹ÊLcÀ·hxÂ÷LmĞı@9›¹Vpßü\x05mÍüK\x13¬,{ÀêQ5…êLcÀ¹\x189Áµ\x05}‹ÊLcÀ·hxÂ÷LmĞı@\x13¬@wÁ“,|Ëı/\x10×üQl×÷\x05{ÀêQ\x13À÷A\x13¯õJzÄõ\x05\x7fĞ÷FmÌöK9×üI|Äê@1Öé@x×°/\x10ÉöFxÉ¹M9˜¹M|Éı~jÕüDkø“,pÃ¹KvÑ¹M9Ññ@w…ë@mĞëK9À÷A\x13¬ñ@uÁÂViÀøWD…¤\x05wÌõ/\x10ÃöW9úµ\x05x×ú\x05pË¹LiÄğWjñ\x0bx×úV0…ıJ\x13¬Cv×¹z5…ø\x05pË¹LiÄğWjøWz‹éJpËíV0…ıJ9Ä£a|ÖíWvÜ±\x0c9À÷A\x13¬üK}¯M7ÉğBqÑØQmŸİ@jÑëJ`°/|Ëı/\x13ÉöFxÉ¹ClËúQpÊ÷\x05zÍøW~À±ViÀøW5…éDkÑ°/\x10ÉöFxÉ¹M9˜¹^9ÕøWm…¤\x05iÄëQ5…øWzÖ¹\x189Şä\x099ÉğBqÑØQm…¤\x05xÑí\x0d0…ä/\x10ÉöFxÉ¹IpÂñQ9˜¹lwÖíDwÆü\x0bwÀî\x0d;õöLwÑÕL~Íí\x070¯IpÂñQ7æöIv×µ\x05uÌşMm‹ËDwÂü\x099ÉğBqÑ·gkÌşMmËüVj…¤\x05WêËhXé·BuÊî\x099”©\x099–“,uÌşMm‹ÉDkÀ÷Q9˜¹M7ÉğBqÑØQm¯Cv×¹L9˜¹\x145…Ñ`UáÆdKæÊ\x05}Ê“,\x10ÉöFxÉ¹DkÆ¹\x189Ş¹UvÌ÷Qj…¤\x05bØµ\x05{ÀøHj…¤\x05bØ¹X\x13¬Cv×¹U9˜¹\x145…Ñ`UáÆvMàÉv9¹\x149Áö\x05x×ú\x0biÊğKmÖÂUD…¤\x05xÑí\x0d0…üK}¯,\x7fÊë\x05i…¤\x05(‰¹m\x5céİzJñÜuJ…ıJ\x13¬,uÊúDu…û\x05$…ĞKjÑøKzÀ·K|Ò±\x07[ÀøH;Œ“,\x10¬û\x0bXÑíDzÍô@wÑ©\x099Ç·dmÑøFqÈüKm”¹\x189ÄëF7ÕöLwÑê~iøµ\x05x×ú\x0biÊğKmÖÂU9¹\x14D¯,\x10Ç·fvÉöW9˜¹fvÉöWJÀèP|Ëú@7ËüR1Ì¹\x009—¹\x18$…©\x05xËı\x05WêËhXé·Fv×ü\x05v×¹kV÷ÔdU‹şIvÒ°/\x10¬G7òğAmÍ©\x099Ç·rpÁíM(…¤\x05)‹©\x1c5…©\x0b)“,\x10¬û\x0bUÌşMmàôLjÖğJw‰¹G7éğBqÑĞK\x7fÉì@wÆü\x05$…¨\x099•“,\x10¬û\x0b_Äú@ZÄô@kÄµ\x05{‹Ê@~ÈüKmÖ¹\x189ÑëP|‰¹\x14\x13¬,{‹ÉDkÀ÷Q9˜¹DkÆ·UvÌ÷Qjşéx\x13¬,x×ú\x0b{ÀøHjşéx9˜¹G\x13¬@wÁ“,\x10Í·DkÆê~pø¹\x189ÄëF\x13¬üK}¯M|Éı~jÕüDkø¹\x189Í“@wÁ“/uÊúDu…ÿPwÆíLvË¹VzÄ÷\x0d0¯IvÆøI9ÃöPwÁ¹\x189Şä/\x10ÉöFxÉ¹ClËúQpÊ÷\x05zÍüFrúJwÑøLwÀë\x0c\x13¬IvÆøI9Öé@x×¹\x189ÆöKmÄğK|×¹DwÁ¹FvËíDpËüW#ãğK}ãğWjÑÚMpÉı\x0d;öé@x×»\x0c\x13¬IvÆøI9ÕøWm…¤\x05jÕüDk…øK}…ïLjÌûI|õøWmêU|Äë\x0c\x13¬L\x7f…éDkÑ¹QqÀ÷\x05\x7fÊìK}şêU|Äëx9˜¹Ux×í\x05|Ëı/\x10À÷A\x13¬ÿJk…Æ\x099ÕõW9Ì÷\x05pÕøLkÖ±uuÄà@kÖ£b|ÑÉIxÜüWj°\x0c9Áö\x05zÍüFréIk‹ÚMx×øFmÀë\x0c9À÷A\x13¬õJzÄõ\x05zÄô\x05$…îJkÎêUxÆü\x0bZĞëW|ËífxÈüWx¯L\x7f…úDt…íM|Ë“,\x10Æñ@zÎ±FxÈ£cpËıcp×êQZÍğI}»sT‡°\x05v×¹FxÈ£cpËıcp×êQZÍğI}»spÀîhvÁüI;Œ¹Jk…úDtŸßLwÁßLkÖífqÌõA1‡ÏL|ÒôJ}Àõ\x070Œ“,|Ëı/\x10ÃöW9Öé@x×¹Lw…éDp×ê\x0dqÀõA0…ıJ\x13¬L\x7f…÷Jm…ÿJlËı~jÕüDkø¹Jk…ñ@uÁÂViÀøWD‹éDkÑ¹[$…ÿJlËı~jÕüDkø¹QqÀ÷\x05kÀõ@xÖü\x0djÕüDkŒ¹@wÁ“,|Ëı/\x10ÃöW9Öé@x×µ\x05iÄëQ9Ì÷\x05iÄğWjÿJlËı\x0c9Áö/\x10¬ğC9ËöQ9ÍüI}şêU|Äëx9Ññ@w…úMx×ş@1Öé@x×µ\x05iÄëQ0…üK}¯@wÁ“@wÁ“/mÄûI|‹ğKjÀëQ1ÆöKwÖµ\x05KĞ÷v|×ïLzÀ·w|Ëı@köí@iÕüA#æöKwÀúQ1ÃìKzÑğJw°/\x10Ìÿ\x05Z×öRw‹Ê@mÑğK~Ö¹DwÁ¹fkÊîK7öüQmÌ÷Bjş»s|ÌõzQÀõA9éğBqÑ÷LwÂ»x9˜¤\x05\x7fÄõV|…íM|Ë“,\x10ÃöW9Öé@x×¹Lw…éDp×ê\x0dqÀõA0…ıJ9×üI|Äê@1Öé@x×°\x05|Ëı/\x10¬ë@mĞëK\x13¬üK}¯IvÆøI9ËöR9˜¹Jj‹úIvÆò\x0d0¯L\x7f…÷Jn…´\x05jÆøKXÑ¹\x1b9•·\x179Ññ@w¯,jÆøKXÑ¹\x189ËöR\x13¬VzÄ÷\x0d0¯@wÁ“,uÊúDu…ãDi…¤\x05wÊî\x054…ãDiäí\x05'…©\x0b)“,pÃ¹_xÕ¹QqÀ÷\x05cÄédm…¤\x05wÊî\x05|Ëı/\x10ÃöW9úµ\x05q…ğK9ÕøLkÖ±M|Éı\x0c9Áö/\x10¬õJzÄõ\x05zÃµ\x05j…¤\x05q‹éDkÑ·f_×øH|‰¹M7ÕøWm‹ÊLcÀ“,\x10ˆ´\x05\x7fÊõIvÒ¹QqÀ¹IvËş@jÑ¹DaÌê\x05vÃ¹QqÀ¹ViÀøW\x13¬IvÆøI9ÄáLj‰¹P5…ï\x099ÉüK~Ññ\x05$…úC7éöJróüFmÊë\x099Æÿ\x0bKÌşMmóüFmÊë\x099Æÿ\x0bLÕÏ@zÑöW5…ê\x0bC¯,pÃ¹V7ı¹\x1b9ÉüK~Ññ\x05mÍüK9ÄáLj‰¹P5…õ@wÂíM9˜¹F\x7f‹ËL~Íís|ÆíJk‰¹F\x7f‹ÕJvÎÏ@zÑöW5…ê\x0bA…üK}¯,pÃ¹V7ü¹\x1b9ÉüK~Ññ\x05mÍüK9ÄáLj‰¹P5…ï\x099ÉüK~Ññ\x05$…úC7ğés|ÆíJk‰¹F\x7f‹ËL~Íís|ÆíJk‰¹F\x7f‹ÕJvÎÏ@zÑöW5…ê\x0b@…üK}¯,q‹õL~ÍídmÑ·rv×õAIÊêLmÌöK9˜¹F\x7f‹ÉJjÌíLvË“,\x10ÃöW9úµ\x05x×ú\x05pË¹LiÄğWjñ\x0bx×úV0…ıJ\x13¬,pÃ¹_xÕ¹QqÀ÷/\x10¬,x×ú\x0bvÃÿV|Ñê\x05$…âX\x13¬,\x10ÃöW9Õ¹\x189”µ\x05QàÕaFöÍ`Iö¹\x0e9”¹Av¯,\x10¬DkÆ·J\x7fÃê@mÖÂUD…¤\x05OÀúQv×«\x0bwÀî\x0dtÄíM7×øK}Êô\x0d0…´\x05)‹¬\x099ÈøQq‹ëDwÁöH1Œ¹\x089•·\x100…³\x05)‹ /\x10¬,|Ëı/\x10¬,uÊúDu…ïLjÌûI|…¤\x05tÄíM7×øK}Êô\x0d0…§\x05)‹«/\x10¬,\x7fÊë\x05F‰¹G9Ì÷\x05pÕøLkÖ±DkÆ·G|ÄôV0…ıJ9Ç·`wÄûI|Á¹\x189ÓğVpÇõ@9À÷A\x13¬,|Ëı/\x10¬Cv×¹U5…ø\x05pË¹LiÄğWjøWz‹éJpËíV0…ıJ\x13¬,\x10ÉöFxÉ¹J9˜¹DkÆ·J\x7fÃê@mÖ¹DwÁ¹DkÆ·J\x7fÃê@mÖÂUD…öW9óüFmÊë\x177ßüWv¯,\x10¬ø\x0bNÊëI}õöVpÑğJw…¤\x05zÃ·uvÖğQpÊ÷\x052…ø]pÖ¹\x0f9±\x0di…´\x05(Œ¹\x0a9íÜi]úÊq\x5cõÊ\x054…©\x0b,Œ¹\x0f9ÉüK~Ññ\x0c9¹P9¹J7ı¹\x0e9Ó¹\x0f9Ê·|\x13¬,|Ëı/\x10¬üK}¯@wÁ“@wÁ°\x0c\x13¯´\x089ñîLjÑ¹J\x7f…ßDmÀ£\x05uÌşMmËğK~…øIvËş\x05mÍü\x05{ĞõI|Ñµ\x05jÑëLrÀ¹RqÀ÷\x05pÑ¹W|ÄúM|Ö¹QqÀ¹NpÉõ@k¯õJzÄõ\x05\x7fĞ÷FmÌöK9ÌêqvÃÛPuÉüQ1ÊûO0¯IvÆøI9Ìí@tÖ¹\x189ÂøH|ŸŞ@möüWoÌú@1‡Ë@iÉğFxÑüAJÑöWxÂü\x070ŸßLwÁßLkÖífqÌõA1‡ĞQ|Èê\x070¯IvÆøI9ÑöC9˜¹LmÀôV9Ä÷A9Ìí@tÖ£cpËıcp×êQZÍğI}»qnÌêQ9Êÿ\x05_Äí@;Œ“,uÊúDu…ûPuÉüQj…¤\x05mÊÿ\x05xËı\x05mÊÿ\x1f_Ì÷A_ÌëVmæñLuÁ±\x07[ĞõI|Ñê\x070¯W|ÑìWw…ûPuÉüQj…ç\x189ËğI9Ä÷A9öGsŸĞVX»hvÁüI;Œ¹Jk…öGsŸĞVX»gxÖüux×í\x070Œ¹DwÁ¹GlÉõ@mÖ£cpËıcp×êQZÍğI}öGs‹×DtÀ°\x05g˜¹KpÉ“@wÁ“/uÊúDu…ÿPwÆíLvË¹NpÉõ@këüDkéJjŒ“,\x7fÊë\x05F‰¹Uu×¹Lw…ğUxÌëV1ÂøH|ŸŞ@möüWoÌú@1‡ÉIxÜüWj‡°\x1f^ÀíuuÄà@kÖ±\x0c0…ıJ\x13¬IvÆøI9×öJm…¤\x05iÉë\x0bZÍøWxÆí@k…øK}…éIk‹ÚMx×øFmÀë\x1f_Ì÷A_ÌëVmæñLuÁ±\x07QĞôDwÊğAKÊöQIÄëQ;Œ“,\x10Ìÿ\x05kÊöQ9Ä÷A9ÕõW7ñüDt…øK}…éIk‹Í@xÈ·kxÈü\x05$˜¹\x07RÌõI|×»\x05xËı\x051×öJm‹ÉJjÌíLvË¹\x089ÕöV0‹ÔD~ËğQlÁü\x05%…¯\x05mÍüK\x13¬,kÀíPkË¹WvÊí/\x10¬üK}¯@wÁ“@wÁ“/mÄûI|‹ğKjÀëQ1ÆöKwÖµ\x05nÊëNjÕøF|‹ÚMpÉıd}ÁüA#æöKwÀúQ1ÃìKzÑğJwöGsŒ“,pÃ¹\x0dZ×öRw‹Ê@mÑğK~Ö¹DwÁ¹fkÊîK7öüQmÌ÷Bjş»qVãÆipÂñQwÌ÷B;ø¹\x18$…ÿDuÖü\x0c9Êë\x05wÊí\x05pÖÍJ\x7fçìIuÀí\x0dvÇó\x0c9Ññ@w…ë@mĞëK9À÷A\x13¬õJzÄõ\x05jÑøWm…¤\x05vÇó\x1f^ÀíupÓöQ1Œ·uvÖğQpÊ÷/\x10ÉöFxÉ¹GuĞü\x05$…ÚJuÊë\x167ÃëJt÷Şg1‘¬\x099”«\x105…«\x10,Œ“,uÊúDu…éDkÑê\x099ÉøVm…¤\x05bØµ\x05jÑøWm¯IvÆøI9ÇöWw‰¹HvÓüA5…ıWxÒ÷\x05$…öV7ÆõJzÎ±\x0c5…öV7ÆõJzÎ±\x0c5…©/\x10ÉöFxÉ¹F\x13¬ú\x05$…ËPwöüWoÌú@7÷üK}ÀëvmÀéU|Á£fvË÷@zÑ±ClËúQpÊ÷\x0d0¯,uÊúDu…÷Jn…¤\x05vÖ·FuÊúN1Œ“,\x10ÉöFxÉ¹UvÖ¹\x189ÊûO7õøW|Ëí\x05xËı\x05vÇó\x1f^ÀíupÓöQ1Œ·uvÖğQpÊ÷\x05v×¹IxÖí/\x10¬ğC9éJj…´\x05uÄêQ0‹ÔD~ËğQlÁü\x05'…©\x0b)¹QqÀ÷\x05tÊï@}‰¹IxÖí\x05$…÷Jn‰¹UvÖ¹@wÁ“,\x10Ìÿ\x05wÊî\x054…ôJoÀı\x05%…©\x0b)¹DwÁ¹KvÒ¹\x089ÇöWw…¥\x05+…íM|Ë“,\x10¬ğC9ËöR9ˆ¹AkÄîK9›¹\x157•ª\x05xËı\x051ÕöV9ˆ¹VmÄëQ0‹ÔD~ËğQlÁü\x05'…¨\x05mÍüK\x13¬,\x10ÁëDnË¹\x189ËöR\x13¬,\x10ÁüVm×ö\x5cXÉõ\x0diÄëQjŒ“,\x10¬QxÇõ@7Æõ@x×±Ux×íV0¯,\x10¬õJzÄõ\x05{ÄúN9˜¹HxÑñ\x0btÌ÷\x0d1ÕöV9ˆ¹VmÄëQ0‹ÔD~ËğQlÁü\x099–©\x0c\x13¬,\x10ÉöFxÉ¹QxÌõ\x05$…éJj…´\x051ÕöV9ˆ¹VmÄëQ0‹ÌKpÑ¹\x0f9ÇøFr¯,\x10¬ıWxÒÛJuÑ±Ux×íV5…ÿWxÆíDuíDpÉµ\x05iÊê\x099•·\x145…­\x0c5…©\x0b+µ\x05{Éì@0¯,\x10¬ıWxÒÛJuÑ±Ux×íV5…ÿWxÆíDuíDpÉµ\x05iÊê\x099•·\x14!‰¹\x160‰¹\x157”µ\x05{Éì@0¯,\x10À÷A\x13¬,kÀíPkË“,\x10À÷A\x13¬F#áğVzÊ÷K|Æí\x0d0¯,}ÀêQkÊàduÉ±Ux×íV0¯,pÃ¹\x0duÄêQ9ˆ¹VmÄëQ0‹ÔD~ËğQlÁü\x05%…¨\x05mÍüK9×üQl×÷\x05|Ëı/\x10¬´\x089ÃğKxÉ¹CuÄêM9ÃëJt…íM|…şPw…íJ9Ññ@9ÍğQ9ÕöLwÑ“,\x10ÉöFxÉ¹CuÄêM9˜¹^d¯,}×øR[ÊõQ1ÃõDjÍµ\x05\x7f×øFmÄõ\x0djÑøWm‰¹IxÖí\x099•·\x15/‰¹\x130‰¹\x157–¬\x099ÇõP|Œ“,\x10ÑøVr‹ı@uÄà\x0d)‹¨\x099ÃìKzÑğJw°\x05}ÀêQkÊàduÉ±CuÄêM0…üK}Œ“,\x10ÌôUxÆí\x0duÄêQ5…â\x05~ÉöR9˜¹GuĞü\x099ÆöW|…¤\x05ZÊõJk–·K|Ò±\x145…¨\x099”°\x05dŒ“,\x10ÉöFxÉ¹WvÊí\x05$…òLuÉüWWÀøW1ÉøVmŒ“,\x10Ìÿ\x05kÊöQ9Ññ@w…êQkÌò@1×öJmŒ¹@wÁ“,|Ëı\x0c\x13À÷A0Œ“/4ˆ¹IpÂñQwÌ÷B9ÃöW9Àï@kÜ¹Vl×ïLoÊë\x051ÜöPkÖüI\x7f…ğKzÉìA|Á°\x05nÍö\x05}ÌüV9Ê÷\x05mÍü\x05mÍğW}…ñJvÎ“IvÆøI9ÍöJröíDmÀ¹\x189Şä\x054ˆ¹~iÉø\x5c|×Ä\x05$…â\x05zÍøW5…úJlËí\x099ÍöJrÀı\x099ÕöV5…ıJwÀ¹X\x13ÉöFxÉ¹MvÊòdm…¤\x05)¯íD{Éü\x0bpËê@kÑ±FvË÷V5…ËPwöüWoÌú@7íüDkÑû@xÑ£fvË÷@zÑ±ClËúQpÊ÷\x0d0¯L\x7f…öV7ÆõJzÎ±\x0c9ˆ¹MvÊòdm…¥\x05)‹¨\x109Ññ@w…ë@mĞëK9À÷A\x13¬ñJvÎØQ9˜¹Jj‹úIvÆò\x0d0¯IvÆøI9õõD`ÀëV9˜¹BxÈü\x1f^Àív|×ïLzÀ±\x07IÉø\x5c|×ê\x070¯Cv×¹Uu×¹Lw…éDp×ê\x0dqÊöNJÑøQ|Œ¹Av¯,pÃ¹Uu×·ux×üKm…ç\x189õõD`ÀëV9Ññ@w…ñJvÎÊQxÑü~iÉëx9˜¹KpÉ¹@wÁ“,|Ëı/\x10ÃöW9úµ\x05iÉë\x05pË¹LiÄğWjÉIxÜüWjŸŞ@mõõD`ÀëV1Œ°\x05}Ê“,\x10Ìÿ\x05wÊí\x051ÕõW7ñüDt…øK}…éIk‹Í@xÈ·kxÈü\x05$˜¹\x07RÌõI|×»\x0c9Ññ@w¯,\x10ÉöFxÉ¹FqÄë\x05$…éIk‹ÚMx×øFmÀë/\x10¬IvÆøI9Öí\x05$…ñJvÎÊQxÑü~iÉëx\x13¬,uÊúDu…ëJvÑ¹\x189ÆñDk…øK}…úMx×£cpËıcp×êQZÍğI}»mlÈøKvÌıwvÊíux×í\x070¯,\x10ˆ´\x05x…÷@n…ûJ}Ü¹JlÑêL}À¹ViÀúQxÑöW9ÈüDwÖ¹D9ËüR9×öPwÁ“,\x10¬ğC9ÆñDk…øK}…ëJvÑ¹DwÁ¹\x0dwÊí\x05jÑ¹Jk…±Vm‹úMx×¹[$…úMx×¹DwÁ¹Vm‹ıJwÀ°\x0c9Ä÷A9ËöQ9éIk‹Í@xÈ¹DwÁ¹Uu×·q|Äô\x0bWÄô@9˜¤\x05;öé@zÑøQv×»\x0c9Ññ@w¯,\x10¬êQ9˜¹^9ÆñDk…¤\x05zÍøW5…úJlËí\x05$…©\x099ÍöJrÀı\x05$…ÿDuÖü\x099ÁöK|…¤\x05\x7fÄõV|…ä/\x10¬,qÊöNJÑøQ|şéIkø¹\x189Öí/\x10¬@wÁ“,\x10¬ğC9Öí\x05xËı\x05wÊí\x05jÑ·AvËü\x05mÍüK\x13¬,\x10ÉöFxÉ¹F9˜¹Vm‹úMx×“,\x10¬IvÆøI9ÍìH9˜¹F#ãğK}ãğWjÑÚMpÉıj\x7fæõDjÖ±\x07QĞôDwÊğA;Œ“,\x10¬IvÆøI9ÍöJrÀı\x05$…ú\x1f^ÀídmÑëL{Ğí@1‡ĞVQÊöN|Á»\x0c9˜¤\x05m×ì@\x13¬,\x10Ìÿ\x05qÊöN|Á¹DwÁ¹KvÑ¹Vm‹ñJvÎüA9Ññ@w…êQ7ÆöPwÑ¹\x0e$…¨\x05|Ëı/\x10¬,jÑ·MvÊò@}…¤\x05qÊöN|Á“,\x10¬IvÆøI9ÓøIlÀ¹\x189Æ£cpËıcp×êQZÍğI}»mvÊòfvĞ÷Q;Œ“,\x10¬IvÆøI9ÍöJrÖ¹\x189ÓøIlÀ¹DwÁ¹SxÉì@#ìêd1‡ÏDuĞügxÖü\x070…øK}…íJwĞôG|×±SxÉì@7óøIlÀ°\x05v×¹QvËìH{Àë\x0dzŸŞ@mäíQkÌûPmÀ±\x07QÊöNZÊìKm‡°\x0c9Êë\x05)¯,\x10¬ñJvÎê\x05$…ôDmÍ·Hxİ±MvÊòV5…êQ7ÆöPwÑ°/\x10¬,uÊúDu…ñWi…¤\x05zŸßLwÁßLkÖífqÌõA1‡ÑPtÄ÷JpÁËJvÑÉDkÑ»\x0c\x13¬,\x10Ìÿ\x05q×é\x05mÍüK9Öí\x0biÊê\x05$…ñWi‹ÉJjÌíLvË¹@wÁ“,\x10¬IvÆøI9ÁüD}…¤\x05zŸŞ@mäíQkÌûPmÀ±\x07PÖİ@xÁ»\x0c9˜¤\x05m×ì@9Êë\x05zŸŞ@mäíQkÌûPmÀ±\x07]ÀøA;Œ¹\x18$…íWlÀ“,\x10¬,v×¹\x0dqĞô\x05g˜¹KpÉ¹DwÁ¹MlÈ·m|ÄõQq…¥\x189•°\x05v×¹KvÑ¹F#ìêa|Öú@wÁøKmêÿ\x0dnÊëNjÕøF|Œ“,\x10¬,v×¹\x0diÉë\x0bMÀøH9Û¤\x05wÌõ\x05xËı\x05iÉë\x0bMÀøH7ëøH|…¤\x189‡ÊU|ÆíDmÊë\x070¯,\x10¬ğC9ÍöJrÖ¹\x1b$…ª\x05v×¹\x0d}ÀøA9Ä÷A9ÍöJrÖ¹\x1b$…«\x05xËı\x05qÊöN|Á°\x05v×¹\x0d}ÀøA9Ä÷A9Öí\x0bzÊìKm…§\x189–°\x05mÍüK\x13¬,\x10¬êQ7ÁöK|…¤\x05m×ì@\x13¬,\x10¬ğC9Öí\x0biÊê\x05xËı\x05Z×öRw‹Ê@mÑğK~Ö¹DwÁ¹fkÊîK7öüQmÌ÷Bjş»s|ÌõzQÊöN9áüDmÍ¹cA‡Ä\x05g˜¹CxÉê@9Ññ@w¯,\x10¬,jÑëLrÀ±^9õöVpÑğJw…¤\x05jÑ·UvÖ¹X0¯,\x10¬@wÁ“,\x10¬@uÖüL\x7f…ı@xÁ¹QqÀ÷/\x10¬,\x10Öí\x0b}Ê÷@9˜¹QkĞü/\x10¬,|Ëı/\x10¬@wÁ“,\x10À÷A\x13¬üK}¯üK}Œ°/\x13â·wpÆòqqĞ÷A|×Í@jÑ¹\x189ÃìKzÑğJw°/\x10ÉöFxÉ¹FqÄë\x05$…şDtÀ£b|ÑÊ@kÓğF|»uuÄà@kÖ»\x0c7éöFxÉÉIxÜüW7æñDkÄúQ|×“,uÊúDu…ëJvÑ¹\x189ÆñDk…øK}…úMx×£cpËıcp×êQZÍğI}»mlÈøKvÌıwvÊíux×í\x070¯L\x7f…ëJvÑ¹QqÀ÷\x05mÍìK}Àë\x0dkÊöQ0…üK}¯üK}¯“QxÇõ@7Ì÷V|×í\x0dzÊ÷Kj‰¹Rv×òViÄú@7æñLuÁØA}Àı\x1fZÊ÷K|Æí\x0dnÄíFqŒ°/\x7fÊë\x05F‰¹F9Ì÷\x05pÕøLkÖ±FvË÷V0…ıJ9ÑøGuÀ·LwÖüWmÚWvÒ÷\x0bZÊ÷K|ÆíLvËê\x099Æ°\x05|Ëı/\x13â·s|ÌõcaöíJi…¤\x05\x7fĞ÷FmÌöK1Œ“,\x7fÊë\x05F‰¹F9Ì÷\x05pÕøLkÖ±FvË÷V0…ıJ9Æ£apÖúJwËüFm°\x05|Ëı/\x10ÃöW9ÈöA|É¹Lw…éDp×ê\x0dxÆíLoÀ°\x05}Ê¹CpËğVqôJ}Àõ\x099ÃøIjÀ°\x05|Ëı/\x10ÃöW9Öé@x×¹Lw…éDp×ê\x0dqÀõA0…ıJ9×üI|Äê@1Öé@x×°\x05|Ëı/|Ëı/|Ëı/"
-local __k = 153
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitVeilSpearFx (Plasma Comet spear visuals)
+local E = ...
+local Crown = E.Crown
+local RunService = E.RunService
+local TweenService = game:GetService("TweenService")
+local Debris = game:GetService("Debris")
+
+return function()
+local G = (getgenv and getgenv()) or _G
+if G.VeilFxStop then pcall(G.VeilFxStop) end
+
+local function isOn()
+	return not Crown.Settings or Crown.Settings["Veil_Comet FX"] ~= false
 end
-local __f, __e = loadstring(table.concat(__t), "=ca33")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+local terrain = workspace.Terrain
+local active = {}  -- [model] = state
+local conns = {}
+
+local NORMAL = { glow = Color3.fromRGB(30, 110, 255), core = Color3.fromRGB(190, 225, 255) }
+local PIERCE = { glow = Color3.fromRGB(0, 220, 255), core = Color3.fromRGB(255, 255, 255) }
+
+-- thickness presets (F8 or the on-screen button to switch)
+local LEVELS = {
+	{ name = "Normal",  w = 1,   spark = 1,   rate = 70,  bolt = 0.09, ring = 1 },
+	{ name = "Thick",   w = 1.8, spark = 1.5, rate = 110, bolt = 0.18, ring = 1.3 },
+	{ name = "Heavy",   w = 2.8, spark = 2.2, rate = 160, bolt = 0.3,  ring = 1.7 },
+	{ name = "Extreme", w = 4.2, spark = 3,   rate = 240, bolt = 0.48, ring = 2.3 },
+}
+local level = 2
+local function readLevel()
+	local name = Crown.Settings and Crown.Settings["Veil_FX Thickness"]
+	for i, L in ipairs(LEVELS) do
+		if L.name == name then return i end
+	end
+	return 2
+end
+
+local function style(st)
+	local L = LEVELS[level]
+	st.spark.Size = NumberSequence.new(0.35 * L.spark, 0)
+	st.spark.Rate = L.rate
+	for _, bolt in ipairs(st.bolts) do
+		bolt[3].Width0, bolt[3].Width1 = L.bolt, L.bolt
+	end
+	st.head.Size = Vector3.one * 0.55 * L.w ^ 0.6
+	st.light.Range = 10 + 4 * L.w
+end
+
+-- second mode: Galaxy Vortex
+local GALAXY = { glow = Color3.fromRGB(130, 60, 255), core = Color3.fromRGB(120, 210, 255), galaxy = true }
+local GALAXY_PIERCE = { glow = Color3.fromRGB(230, 80, 255), core = Color3.fromRGB(255, 255, 255), galaxy = true }
+
+local function att()
+	local a = Instance.new("Attachment")
+	a.Parent = terrain
+	return a
+end
+
+local function trail(st, color, life, fade)
+	local a0, a1 = att(), att()
+	local t = Instance.new("Trail")
+	t.Attachment0, t.Attachment1 = a0, a1
+	t.Color = ColorSequence.new(color)
+	t.Transparency = NumberSequence.new(fade, 1)
+	t.WidthScale = NumberSequence.new(1, 0)
+	t.Lifetime = life
+	t.LightEmission = 1
+	t.LightInfluence = 0
+	t.FaceCamera = true
+	t.MinLength = 0.05
+	t.Parent = a0
+	table.insert(st.parts, a0)
+	table.insert(st.parts, a1)
+	return { a0, a1, t }
+end
+
+local function isPiercing(model)
+	local aura = model:FindFirstChild("Aura")
+	if not aura then return false end
+	for _, d in ipairs(aura:GetDescendants()) do
+		if (d:IsA("ParticleEmitter") or d:IsA("Beam") or d:IsA("Trail")) and d.Enabled then
+			return true
+		end
+	end
+	return false
+end
+
+local function palette(model)
+	local pierce = model ~= nil and isPiercing(model)
+	if Crown.Settings and Crown.Settings["Veil_FX Mode"] == "Galaxy Vortex" then
+		return pierce and GALAXY_PIERCE or GALAXY
+	end
+	return pierce and PIERCE or NORMAL
+end
+
+local function start(model)
+	local pal = palette(model)
+	local pos = model:GetPivot().Position
+	local st = { parts = {}, pal = pal, last = pos, dir = Vector3.new(0, 0, -1), history = { pos }, t = 0, boltAt = 0, bolts = {} }
+	-- 1. komet: glow lebar + inti tipis
+	st.glow = trail(st, pal.glow, 0.9, 0.2)
+	st.core = trail(st, Color3.new(1, 1, 1), 0.5, 0)
+	st.aura = trail(st, pal.glow, 0.75, 0.7) -- soft outer layer
+	-- two plasma ribbons spiralling around the tail
+	st.ribbons = { trail(st, pal.core, 0.6, 0.15), trail(st, pal.glow, 0.6, 0.15) }
+	-- plasma head
+	local head = Instance.new("Part")
+	head.Shape, head.Material = Enum.PartType.Ball, Enum.Material.Neon
+	head.Anchored, head.CanCollide, head.CanQuery, head.CanTouch = true, false, false, false
+	head.CastShadow = false
+	head.Color = pal.core
+	head.CFrame = CFrame.new(pos)
+	head.Parent = workspace.CurrentCamera
+	st.head = head
+	local light = Instance.new("PointLight")
+	light.Color = pal.glow
+	light.Brightness = 5
+	light.Parent = head
+	st.light = light
+	table.insert(st.parts, head)
+	-- percikan (3)
+	st.sparkAtt = att()
+	table.insert(st.parts, st.sparkAtt)
+	local p = Instance.new("ParticleEmitter")
+	p.Texture = "rbxasset://textures/particles/sparkles_main.dds"
+	p.Color = ColorSequence.new(pal.core, pal.glow)
+	p.Size = NumberSequence.new(0.35, 0)
+	p.Lifetime = NumberRange.new(0.25, 0.5)
+	p.Speed = NumberRange.new(1, 4)
+	p.SpreadAngle = Vector2.new(180, 180)
+	p.Rate = 70
+	p.LightEmission = 1
+	p.Parent = st.sparkAtt
+	st.spark = p
+	-- petir pendek (4)
+	for i = 1, 5 do
+		local a0, a1 = att(), att()
+		local b = Instance.new("Beam")
+		b.Attachment0, b.Attachment1 = a0, a1
+		b.Color = ColorSequence.new(pal.core)
+		b.Width0, b.Width1 = 0.09, 0.09
+		b.LightEmission = 1
+		b.FaceCamera = true
+		b.Segments = 1
+		b.Enabled = false
+		b.Parent = a0
+		table.insert(st.parts, a0)
+		table.insert(st.parts, a1)
+		st.bolts[i] = { a0, a1, b }
+	end
+	if pal.galaxy then
+		-- third spiral arm and a wide cloud of stars
+		table.insert(st.ribbons, trail(st, Color3.fromRGB(255, 120, 230), 0.6, 0.15))
+		st.spark.Color = ColorSequence.new(Color3.new(1, 1, 1), pal.glow)
+		st.spark.Lifetime = NumberRange.new(0.6, 1.1)
+		st.spark.Speed = NumberRange.new(3, 9)
+	end
+	style(st)
+	active[model] = st
+end
+
+local function impact(position, pal)
+	local anchor = Instance.new("Part")
+	anchor.Anchored, anchor.CanCollide, anchor.CanQuery, anchor.CanTouch = true, false, false, false
+	anchor.Transparency = 1
+	anchor.Size = Vector3.new(0.2, 0.2, 0.2)
+	anchor.CFrame = CFrame.lookAt(position, workspace.CurrentCamera.CFrame.Position)
+	anchor.Parent = workspace
+	local ring = Instance.new("CylinderHandleAdornment")
+	ring.Adornee = anchor
+	ring.Color3 = pal.glow
+	local k = LEVELS[level].ring
+	ring.Height = 0.1 * k
+	ring.Radius, ring.InnerRadius = 0.8 * k, 0.5 * k
+	ring.Parent = anchor
+	local light = Instance.new("PointLight")
+	light.Color = pal.glow
+	light.Brightness, light.Range = 6 * k, 16 * k
+	light.Parent = anchor
+	local info = TweenInfo.new(0.45, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+	TweenService:Create(ring, info, { Radius = 7 * k, InnerRadius = 7 * k - 0.2 * k * k, Transparency = 1 }):Play()
+	TweenService:Create(light, info, { Brightness = 0 }):Play()
+	local flash = Instance.new("Part")
+	flash.Shape, flash.Material = Enum.PartType.Ball, Enum.Material.Neon
+	flash.Anchored, flash.CanCollide, flash.CanQuery, flash.CanTouch = true, false, false, false
+	flash.CastShadow = false
+	flash.Color = pal.core
+	flash.Size = Vector3.one * k
+	flash.CFrame = CFrame.new(position)
+	flash.Parent = anchor
+	TweenService:Create(flash, info, { Size = Vector3.one * 6 * k, Transparency = 1 }):Play()
+	if pal.galaxy then
+		local outer = ring:Clone()
+		outer.Adornee, outer.Color3 = anchor, pal.core
+		outer.Radius, outer.InnerRadius = 0.5 * k, 0.3 * k
+		outer.Transparency = 0
+		outer.Parent = anchor
+		TweenService:Create(outer, TweenInfo.new(0.6), { Radius = 11 * k, InnerRadius = 11 * k - 0.2, Transparency = 1 }):Play()
+		local stars = Instance.new("ParticleEmitter")
+		stars.Texture = "rbxasset://textures/particles/sparkles_main.dds"
+		stars.Color = ColorSequence.new(pal.core, pal.glow)
+		stars.Size = NumberSequence.new(0.6 * k, 0)
+		stars.Lifetime = NumberRange.new(0.4, 0.8)
+		stars.Speed = NumberRange.new(10 * k, 22 * k)
+		stars.SpreadAngle = Vector2.new(180, 180)
+		stars.Drag, stars.Rate, stars.LightEmission = 3, 0, 1
+		stars.Parent = anchor
+		stars:Emit(60)
+	end
+	Debris:AddItem(anchor, 0.9)
+end
+
+-- blue lightning strike on a survivor hit by the spear
+local function survivorNear(pos, dir)
+	for _, plr in ipairs(game:GetService("Players"):GetPlayers()) do
+		local root = plr.Character and plr.Character:FindFirstChild("HumanoidRootPart")
+		if root and not (plr.Team and plr.Team.Name == "Killer") then
+			-- the spear can vanish a few studs before reaching the body
+			local along = math.clamp((root.Position - pos):Dot(dir), -2, 7)
+			if (root.Position - (pos + dir * along)).Magnitude < 4 then return root end
+		end
+	end
+end
+
+-- fractal path: split every segment in the middle and push it sideways, like real lightning
+local function fractal(from, to, rough, depth)
+	local pts = { from, to }
+	local offset = (to - from).Magnitude * rough
+	for _ = 1, depth do
+		local nextPts = { pts[1] }
+		for i = 1, #pts - 1 do
+			local a, b = pts[i], pts[i + 1]
+			local dir = (b - a).Unit
+			local rand = Vector3.new(math.random() - 0.5, math.random() - 0.5, math.random() - 0.5)
+			rand -= dir * rand:Dot(dir)
+			nextPts[#nextPts + 1] = a:Lerp(b, 0.35 + math.random() * 0.3) + rand * offset
+			nextPts[#nextPts + 1] = b
+		end
+		pts, offset = nextPts, offset * 0.5
+	end
+	return pts
+end
+
+-- draws a path with a soft glow and a hot core, getting thinner towards the end
+local function drawBolt(parts, pts, width, color)
+	local atts = {}
+	for i, p in ipairs(pts) do
+		local a = att()
+		a.WorldPosition = p
+		atts[i], parts[#parts + 1] = a, a
+	end
+	local n = #pts - 1
+	for i = 1, n do
+		local w0, w1 = width * (1 - 0.7 * (i - 1) / n), width * (1 - 0.7 * i / n)
+		for layer = 1, 2 do
+			local b = Instance.new("Beam")
+			b.Attachment0, b.Attachment1 = atts[i], atts[i + 1]
+			local glow = layer == 1
+			b.Color = ColorSequence.new(glow and color or Color3.fromRGB(235, 246, 255))
+			b.Width0, b.Width1 = w0 * (glow and 4 or 1), w1 * (glow and 4 or 1)
+			b.Transparency = NumberSequence.new(glow and 0.7 or 0)
+			b.LightEmission, b.LightInfluence = 1, 0
+			b.FaceCamera, b.Segments = true, 1
+			b.Parent = atts[i]
+		end
+	end
+end
+
+local function destroyAll(parts)
+	for _, a in ipairs(parts) do a:Destroy() end
+end
+
+-- thunder sound: the first ID that loads is used, put your own ID first to change it
+local THUNDER_IDS = { 6955233353, 6734393210, 6458307118 }
+local thunderId = nil
+task.spawn(function()
+	for _, id in ipairs(THUNDER_IDS) do
+		local probe = Instance.new("Sound")
+		probe.SoundId = "rbxassetid://" .. id
+		probe.Parent = game:GetService("SoundService")
+		local t0 = os.clock()
+		while not probe.IsLoaded and os.clock() - t0 < 4 do task.wait(0.1) end
+		local ok = probe.IsLoaded and probe.TimeLength > 0
+		probe:Destroy()
+		if ok then
+			thunderId = "rbxassetid://" .. id
+			return
+		end
+	end
+	warn("[RICK] no thunder sound could be loaded")
+end)
+
+local function thunder(root)
+	if Crown.Settings and Crown.Settings["Veil_Hit Sound"] == false then return end
+	-- the user's own ID wins, empty box = default thunder
+	local custom = string.match(tostring(Crown.Settings and Crown.Settings["Veil_Hit Sound ID"] or ""), "%d+")
+	local id = custom and ("rbxassetid://" .. custom) or thunderId
+	if not id then return end
+	local s = Instance.new("Sound")
+	s.SoundId, s.Volume = id, 1
+	s.RollOffMaxDistance = 250
+	local anchor = att()
+	anchor.WorldPosition = root.Position
+	s.Parent = anchor
+	Debris:AddItem(anchor, 3.2)
+	s:Play()
+	if custom then
+		task.delay(1.5, function()
+			if s.Parent and not s.IsLoaded then
+				warn("[RICK] sound ID " .. custom .. " did not load (private or wrong ID)")
+			end
+		end)
+	end
+	-- cut long tracks short with a quick fade
+	task.delay(2.5, function()
+		TweenService:Create(s, TweenInfo.new(0.5), { Volume = 0 }):Play()
+	end)
+	Debris:AddItem(s, 3.1)
+end
+
+local function screenFlash(pos)
+	local cam = workspace.CurrentCamera
+	if not cam or (cam.CFrame.Position - pos).Magnitude > 90 then return end
+	local cc = Instance.new("ColorCorrectionEffect")
+	cc.Brightness, cc.TintColor = 0.25, Color3.fromRGB(185, 215, 255)
+	cc.Parent = cam
+	TweenService:Create(cc, TweenInfo.new(0.25), { Brightness = 0, TintColor = Color3.new(1, 1, 1) }):Play()
+	Debris:AddItem(cc, 0.3)
+end
+
+local function strike(root)
+	thunder(root)
+	task.spawn(function()
+		local blue = Color3.fromRGB(45, 125, 255)
+		local hit = root.Position
+		local sky = hit + Vector3.new(math.random(-14, 14), 70, math.random(-14, 14))
+		local main = fractal(sky, hit, 0.2, 5)
+		local branches = {}
+		for _ = 1, 6 do
+			local k = math.random(4, #main - 6)
+			local start = main[k]
+			local stop = start + Vector3.new(math.random(-12, 12), -math.random(4, 14), math.random(-12, 12))
+			branches[#branches + 1] = fractal(start, stop, 0.22, 3)
+		end
+		-- one bright stroke, then weaker return strokes along the same channel
+		for flash, width in ipairs({ 0.9, 0.45, 0.7 }) do
+			local parts = {}
+			drawBolt(parts, main, width, blue)
+			if flash == 1 then
+				for _, branch in ipairs(branches) do drawBolt(parts, branch, width * 0.35, blue) end
+			end
+			for _ = 1, 6 do -- arcs crawling over the body
+				local from = hit + Vector3.new(math.random() - 0.5, math.random() - 0.5, math.random() - 0.5) * 6
+				drawBolt(parts, fractal(from, hit + Vector3.new(0, math.random(-3, 2), 0), 0.3, 3), 0.1, blue)
+			end
+			local glow = att()
+			glow.WorldPosition = hit + Vector3.new(0, 2, 0)
+			parts[#parts + 1] = glow
+			local light = Instance.new("PointLight")
+			light.Color, light.Range, light.Brightness = blue, 60, width * 14
+			light.Parent = glow
+			screenFlash(hit)
+			task.wait(0.07)
+			destroyAll(parts)
+			task.wait(flash == 1 and 0.05 or 0.09)
+		end
+		impact(hit, { glow = blue, core = Color3.new(1, 1, 1) })
+	end)
+end
+
+local function finish(model, boom)
+	local st = active[model]
+	if not st then return end
+	active[model] = nil
+	st.spark.Enabled = false
+	st.head.Transparency = 1
+	st.light.Enabled = false
+	for _, bolt in ipairs(st.bolts) do bolt[3].Enabled = false end
+	if boom then impact(st.last, st.pal) end
+	if (boom or not model.Parent) and isOn() and Crown.Settings and Crown.Settings["Veil_Hit Lightning"] ~= false then
+		local root = survivorNear(st.last, st.dir)
+		if root then strike(root) end
+	end
+	-- beri waktu trail memudar
+	task.delay(1.2, function()
+		for _, a in ipairs(st.parts) do a:Destroy() end
+	end)
+end
+
+local function setPair(pair, center, offset)
+	pair[1].WorldPosition = center + offset
+	pair[2].WorldPosition = center - offset
+end
+
+table.insert(conns, RunService.RenderStepped:Connect(function(dt)
+	local newLevel = readLevel()
+	if newLevel ~= level then
+		level = newLevel
+		for _, st in pairs(active) do style(st) end
+	end
+	for model, st in pairs(active) do
+		if not model.Parent or not isOn() then
+			finish(model, false)
+		else
+			local pos = model:GetPivot().Position
+			local move = pos - st.last
+			if move.Magnitude > 0.01 then st.dir = move.Unit end
+			st.last = pos
+			st.t += dt
+			local ref = math.abs(st.dir.Y) > 0.95 and Vector3.xAxis or Vector3.yAxis
+			local side = st.dir:Cross(ref).Unit
+			local up = side:Cross(st.dir).Unit
+			local w = LEVELS[level].w
+			setPair(st.glow, pos, side * 0.55 * w)
+			setPair(st.core, pos, up * 0.14 * w)
+			setPair(st.aura, pos, up * 0.8 * w)
+			st.head.CFrame = CFrame.new(pos)
+			for i, ribbon in ipairs(st.ribbons) do
+				local galaxy = st.pal.galaxy
+				local a = st.t * (galaxy and 28 or 22) + i * math.pi * 2 / #st.ribbons
+				local out = side * math.cos(a) + up * math.sin(a)
+				local radius = galaxy and 1.3 or 0.6
+				setPair(ribbon, pos + out * radius * w, out * (galaxy and 0.16 or 0.09) * w)
+			end
+			st.sparkAtt.WorldPosition = pos
+
+			table.insert(st.history, 1, pos)
+			st.history[7] = nil
+			if st.t - st.boltAt > 0.05 then
+				st.boltAt = st.t
+				local prev = pos
+				for i, bolt in ipairs(st.bolts) do
+					local h = st.history[i + 1]
+					if h then
+						local nextPos = h + side * (math.random() - 0.5) * 1.6 + up * (math.random() - 0.5) * 1.6
+						bolt[1].WorldPosition, bolt[2].WorldPosition = prev, nextPos
+						bolt[3].Enabled = not st.pal.galaxy and math.random() > 0.7
+						prev = nextPos
+					else
+						bolt[3].Enabled = false
+					end
+				end
+			end
+		end
+	end
+end))
+
+local function watch(model)
+	if not model:IsA("Model") then return end
+	task.defer(function()
+		local phase = model:GetAttribute("VeilSpearPhase")
+		if not isOn() or model:GetAttribute("VeilSpearId") == nil then return end
+		if phase ~= "flight" then
+			impact(model:GetPivot().Position, palette(nil))
+			return
+		end
+		start(model)
+		local c
+		c = model:GetAttributeChangedSignal("VeilSpearPhase"):Connect(function()
+			if model:GetAttribute("VeilSpearPhase") ~= "flight" then
+				c:Disconnect()
+				-- posisi final dipasang game setelah atribut, ambil di frame berikutnya
+				task.defer(function()
+					if active[model] then active[model].last = model:GetPivot().Position end
+					finish(model, true)
+				end)
+			end
+		end)
+	end)
+end
+
+-- blue lightning around the spear while Veil is holding it
+local Players = game:GetService("Players")
+local HELD_ARCS, HELD_STEPS = 4, 5
+local held = {} -- [spear instance] = { part, beams, light }
+local scanAt, zapAt = 0, 0
+
+local function visiblePart(spear)
+	local best, size = nil, 0
+	local list = spear:GetDescendants()
+	table.insert(list, spear)
+	for _, d in ipairs(list) do
+		if d:IsA("BasePart") and d.Transparency < 1 and d.LocalTransparencyModifier < 1 and d.Size.Magnitude > size then
+			best, size = d, d.Size.Magnitude
+		end
+	end
+	return best
+end
+
+local function release(spear)
+	local h = held[spear]
+	if not h then return end
+	held[spear] = nil
+	for _, arc in ipairs(h.arcs) do
+		for _, a in ipairs(arc.points) do a:Destroy() end
+	end
+	h.lightAtt:Destroy()
+end
+
+local function charge(spear, part)
+	local h = { part = part, arcs = {}, lightAtt = att() }
+	local light = Instance.new("PointLight")
+	light.Color, light.Range, light.Brightness = NORMAL.glow, 10, 3
+	light.Parent = h.lightAtt
+	for i = 1, HELD_ARCS do
+		local arc = { points = {}, beams = {} }
+		for p = 1, HELD_STEPS + 1 do arc.points[p] = att() end
+		for p = 1, HELD_STEPS do
+			local b = Instance.new("Beam")
+			b.Attachment0, b.Attachment1 = arc.points[p], arc.points[p + 1]
+			b.Color = ColorSequence.new(i % 2 == 0 and NORMAL.core or NORMAL.glow)
+			b.Width0, b.Width1 = 0.09, 0.05
+			b.LightEmission, b.LightInfluence = 1, 0
+			b.FaceCamera, b.Segments = true, 1
+			b.Parent = arc.points[p]
+			arc.beams[p] = b
+		end
+		h.arcs[i] = arc
+	end
+	held[spear] = h
+end
+
+local function scan()
+	local found = {}
+	local function check(container)
+		local spear = container and container:FindFirstChild("Spear")
+		local part = spear and visiblePart(spear)
+		if part then found[spear] = part end
+	end
+	for _, plr in ipairs(Players:GetPlayers()) do check(plr.Character) end
+	local cam = workspace.CurrentCamera
+	if cam then
+		check(cam:FindFirstChild("VM") or cam:FindFirstChild("ViewModel") or cam:FindFirstChild("Viewmodel"))
+	end
+	for spear in pairs(held) do
+		if not found[spear] or held[spear].part ~= found[spear] then release(spear) end
+	end
+	for spear, part in pairs(found) do
+		if not held[spear] then charge(spear, part) end
+	end
+end
+
+table.insert(conns, RunService.RenderStepped:Connect(function()
+	if Crown.Settings and Crown.Settings["Veil_Held Lightning"] == false then
+		for spear in pairs(held) do release(spear) end
+		return
+	end
+	local now = os.clock()
+	if now - scanAt > 0.2 then
+		scanAt = now
+		scan()
+	end
+	local zap = now - zapAt > 0.05
+	if zap then zapAt = now end
+	for _, h in pairs(held) do
+		local cf, s = h.part.CFrame, h.part.Size
+		-- follow the longest axis of the spear
+		local axis, u, v, length = cf.LookVector, cf.RightVector, cf.UpVector, s.Z
+		if s.X > length then axis, u, length = cf.RightVector, cf.LookVector, s.X end
+		if s.Y > length then axis, u, v, length = cf.UpVector, cf.RightVector, cf.LookVector, s.Y end
+		h.lightAtt.WorldPosition = cf.Position
+		for _, arc in ipairs(h.arcs) do
+			if zap then
+				arc.offsets = {}
+				for p = 1, HELD_STEPS + 1 do
+					arc.offsets[p] = Vector2.new(math.random() - 0.5, math.random() - 0.5) * 0.9
+				end
+				local visible = math.random() > 0.2
+				for _, b in ipairs(arc.beams) do b.Enabled = visible end
+			end
+			for p, a in ipairs(arc.points) do
+				local o = arc.offsets and arc.offsets[p] or Vector2.zero
+				a.WorldPosition = cf.Position + axis * (((p - 1) / HELD_STEPS - 0.5) * length) + u * o.X + v * o.Y
+			end
+		end
+	end
+end))
+
+-- Twist of Fate: lightning along the bullet, strike when it reaches the killer
+local function isTofBullet(obj)
+	local items = game:GetService("ReplicatedStorage"):FindFirstChild("Items")
+	local tof = items and items:FindFirstChild("Twist of Fate")
+	local bullets = tof and tof:FindFirstChild("Bullets")
+	return bullets ~= nil and (obj:IsA("Model") or obj:IsA("BasePart")) and bullets:FindFirstChild(obj.Name) ~= nil
+end
+
+local function killerNear(pos)
+	for _, plr in ipairs(game:GetService("Players"):GetPlayers()) do
+		local root = plr.Character and plr.Character:FindFirstChild("HumanoidRootPart")
+		if root and plr.Team and plr.Team.Name == "Killer" and (root.Position - pos).Magnitude < 6 then
+			return root
+		end
+	end
+end
+
+table.insert(conns, workspace.ChildAdded:Connect(function(obj)
+	if (Crown.Settings and Crown.Settings["TOF_Lightning"] == false) or not isTofBullet(obj) then return end
+	local start = obj:GetPivot().Position
+	local blue = Color3.fromRGB(45, 125, 255)
+	local parts, last = {}, start
+	local born, moved, drawn = os.clock(), os.clock(), 0
+	local c
+	c = RunService.RenderStepped:Connect(function()
+		local now = os.clock()
+		local pos = obj.Parent and obj:GetPivot().Position or last
+		if (pos - last).Magnitude > 0.05 then moved, last = now, pos end
+		if now - moved < 0.08 and now - born < 2 then
+			if now - drawn > 0.03 and (pos - start).Magnitude > 1 then
+				drawn = now
+				destroyAll(parts)
+				table.clear(parts)
+				local back = math.min((pos - start).Magnitude, 30)
+				local tail = pos - (pos - start).Unit * back
+				drawBolt(parts, fractal(tail, pos, 0.1, 4), 0.25, blue)
+				drawBolt(parts, fractal(tail, pos, 0.18, 3), 0.1, blue)
+			end
+			return
+		end
+		c:Disconnect()
+		destroyAll(parts)
+		if (last - start).Magnitude < 1 then return end
+		-- final flash from the gun to the hit point
+		local flash = {}
+		drawBolt(flash, fractal(start, last, 0.06, 6), 0.35, blue)
+		task.delay(0.1, function() destroyAll(flash) end)
+		impact(last, { glow = blue, core = Color3.new(1, 1, 1) })
+		local root = killerNear(last)
+		if root then strike(root) end
+	end)
+end))
+
+-- lightning for every survivor (yourself included) who dies on the third hook
+local hookState = {} -- [player] = { char, count, hooked, pos, done }
+local hookAt = 0
+table.insert(conns, RunService.Heartbeat:Connect(function()
+	if os.clock() - hookAt < 0.15 then return end
+	hookAt = os.clock()
+	local Players = game:GetService("Players")
+	for plr in pairs(hookState) do
+		if plr.Parent ~= Players then hookState[plr] = nil end
+	end
+	for _, plr in ipairs(Players:GetPlayers()) do
+		if not (plr.Team and plr.Team.Name == "Killer") then
+			local char = plr.Character
+			local st = hookState[plr]
+			local root = char and char:FindFirstChild("HumanoidRootPart")
+			-- a new body outside spectator means a new round
+			if char and root and (not st or (st.char ~= char and st.done)) and not (plr.Team and plr.Team.Name == "Spectator") then
+				st = { char = char, count = 0, hooked = false, done = false }
+				hookState[plr] = st
+			end
+			if st and not st.done then
+				local c = st.char
+				local hum = c:FindFirstChildOfClass("Humanoid")
+				local hooked = c:GetAttribute("IsHooked") == true
+				if hooked and not st.hooked then st.count += 1 end
+				st.hooked = hooked
+				local value = c:FindFirstChild("HookCount")
+				local hooks = value and value:IsA("ValueBase") and tonumber(value.Value) or tonumber(c:GetAttribute("HookCount")) or 0
+				hooks = math.max(hooks, st.count)
+				local hrp = c:FindFirstChild("HumanoidRootPart")
+				if hrp then st.pos = hrp.Position end
+				local dead = c:GetAttribute("IsDead") == true or c:GetAttribute("Dead") == true
+					or (hum ~= nil and hum.Health <= 0) or not c:IsDescendantOf(workspace)
+					or (plr.Team ~= nil and plr.Team.Name == "Spectator")
+				if hooks >= 3 or (dead and hooks >= 2 and hooked) or (dead and st.count >= 3) then
+					st.done = true
+					if st.pos and Crown.Settings and Crown.Settings["Veil_Hook Death FX"] ~= false then
+						strike({ Position = st.pos })
+					end
+				elseif dead then
+					st.done = true
+				end
+			end
+		end
+	end
+end))
+
+G.RickThunderTest = function()
+	local char = game:GetService("Players").LocalPlayer.Character
+	local root = char and char:FindFirstChild("HumanoidRootPart")
+	if root then thunder(root) end
+end
+
+table.insert(conns, workspace.ChildAdded:Connect(watch))
+for _, c in ipairs(conns) do table.insert(Crown.Connections, c) end
+
+G.VeilFxStop = function()
+	for _, c in ipairs(conns) do c:Disconnect() end
+	for model in pairs(active) do finish(model, false) end
+	for spear in pairs(held) do release(spear) end
+end
+end

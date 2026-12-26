@@ -1,15 +1,360 @@
--- chunk a13 (v32) | 8964 bytes
-local __s = "0\x0c½óTbÖpNùÔqD§TOôÕVHñÍxSŞÀp\x01µÀhUòŒnQñÈi\x08—ÍrBüÍ=d½œ=\x0f³\x17MòÂ|M½âoNêÏ=\x1c½ä3bïÎjO—ÍrBüÍ=mòÂ|MÍÍ|XøÓ=\x1c½ä3mòÂ|MÍÍ|XøÓ\x17MòÂ|M½Ènhóà~Uô×xfüÌxuøÀp\x01 X\x0fôÒTOÜÂiHëÄZ@ğÄIDüÌ\x17MòÂ|M½ÈnjôÍqDï \x01ØtRÖÈqMøÓ\x17MòÂ|M½ÈnrøÕiHóÆ\x5cBéÈkD½œ=d³ÈnrøÕiHóÆ\x5cBéÈkD—ÍrBüÍ=UòÀnUĞÒz\x01 X\x0féÎ|RéìnF—ÓxUèÓs\x01ûÔsBéÈrOµˆ\x17MòÂ|M½Ö|RÖÈqMøÓ\x5cBéÈkD½œ=GüÍnD—ÍrBüÍ=NïÈzHóÀqgò×=\x1c½–-+ñÎ~@ñyDûÀhMéåtRéÀsBø \x01¬•\x17MòÂ|M½ÅxGüÔqUÒÇ{RøÕ=\x1c½÷xBéÎo\x12³ÏxVµ‘1\x01¬/\x0d½‘4+ñÎ~@ñyDûÀhMéçrW½œ=\x19­«qNşÀq\x01õÀnqòÑmDùîhUÇÎrL½œ=GüÍnD—ÍrBüÍ=BüÂuDùñ|SéÒ=\x1c½Ú`+ñÎ~@ñ~@şÉxEÙÄ~@ñÒ=\x1c½Ú`+ñÎ~@ñ~@şÉxEËÈxVğÎyDññ|SéÒ=\x1c½Ú`+ñÎ~@ñ{TóÂiHòÏ=SøÇoDîÉ^@şÉxEŞÉ|SÍÀoUî‰~IüÓ4+éÀ\x7fMø~MøÀo\x09şÀ~IøÅM@ïÕn\x08—Õ|CñÄ3BñÄ|SµÂ|BõÄyeøÂ|Mîˆ\x17HûsNé~IüÓ=UõÄs+ïÄiTïÏ\x17DóÅ\x17GòÓ=~±yDîÂ=HótQüÈoRµÂu@ï›ZDéåxRşÄsEüÏiRµˆ4\x01ùÎ\x17HûyDîÂ'hîà5\x03ßÀnDÍÀoU¿ˆ=UõÄs+éÀ\x7fMøtOîÄoUµÂ|BõÄyqüÓiR±yDîÂ4+øÍnDôÇ=EøÒ~\x1bÔÒ\x5c\x09¿åxBüÍ?\x08½ÕuDó«i@ÿÍx\x0fôÏnDïÕ5BüÂuDùåxBüÍn\x0d½ÅxRşˆ\x17DóÅ\x17DóÅ\x17DóÅ\x17MòÂ|M½ÇhOşÕtNóoDûÓxRõâ|BõÄywôÄjLòÅxMî‰4+éÀ\x7fMø~MøÀo\x09şÀ~IøÅKHøÖpNùÄqqüÓiR´«qNşÀq\x01şÀp\x01 jNïÊnQüÂx\x0fŞÔoSøÏibüÌxSü«tG½ÏrU½Â|L½ÕuDó«oDéÔoO—ÄsE—ÇrS½ş1\x01şÉtMùtO½Èm@ôÓn\x09şÀp\x1bÚÄibõÈqEïÄs\x09´ˆ=Eò«tG½ÂuHñÅ'hîà5\x03ĞÎyDñƒ4\x01éÉxO—ÍrBüÍ=BÓÀpD½œ=BõÈqE³ï|Lø›qNêÄo\x09´«tG½ÂS@ğÄ'GôÏy\x09¿×tDêÌrEøÍ?\x08½Îo\x01şï|Lø›{HóÅ5\x03üÓpR¿ˆ=Nï~oüÌx\x1bûÈsEµƒ{Q¿ˆ=Nï~oüÌx\x1bûÈsEµƒjDüÑrO¿ˆ=UõÄs+ûÎo\x01Â=Q½Ès\x01ôÑ|HïÒ5BõÈqE§æxUÙÄnBøÏy@óÕn\x09´ˆ=Eò«tG½Ñ'hîà5\x03ßÀnDÍÀoU¿ˆ=UõÄs+éÀ\x7fMøtOîÄoUµÂ|BõÄywôÄjLòÅxMÍÀoUî=Q´«xOù«xOù«xOù«xOù«xOù«xOù«qNşÀq\x01ûÔsBéÈrO½ÆxUÑÎ~@ññq@äÄobõÀo\x09´«qNşÀq\x01şÉ|S½œ=mòÂ|MÍÍ|XøÓ3bõÀo@şÕxS—È{\x01óÎi\x01şÉ|S½ÕuDó«oDéÔoO½ÏtM±sHñ«xOù«qNşÀq\x01õÔp\x01 ~IüÓ'gôÏygôÓnUŞÉtMùî{bñÀnRµƒUTğÀsNôÅ?\x08—ÍrBüÍ=IïÑ=\x1c½Âu@ï›[HóÅ[HïÒibõÈqEµƒUTğÀsNôÅONòÕM@ïÕ?\x08½Îo\x01şÉ|S§çtOùçtSîÕ^IôÍy\x09¿õrSîÎ?\x08—ÓxUèÓs\x01şÉ|S±uTğ=IïÑ\x17DóÅ\x17MòÂ|M½ÇhOşÕtNó~IøÂvhîêtMñÄo\x09íÍ|XøÓ4+ôÇ=OòÕ=QñÀdDïiIøÏ\x17SøÕhSó{@ñÒx+øÏy+ïÄiTïÏ=HîêtMñÄo\x09íÍ|XøÓ4+øÏy+ñÎ~@ñ{TóÂiHòÏ=HîêtMñÄo`şÕtWø‰4+ñÎ~@ñtRĞÎydóÀ\x7fMøÅ=\x1c½ÈnrøÕiHóÆ\x5cBéÈkDµƒVHñÍxS½õuHïÅ0qøÓnNóƒ1\x01¿êtMñÄo\x01ÉÉtSùŒMDïÒrOÂäs@ÿÍxE¿ˆ\x17HûsNétRĞÎydóÀ\x7fMøÅ=UõÄs+ïÄiTïÏ=GüÍnD—ÄsE—È{\x01óÎi\x01ôÒTOÜÂiHëÄZ@ğÄIDüÌ5mòÂ|MÍÍ|XøÓ4\x01éÉxO—ÓxUèÓs\x01ûÀqRø«xOù«qNşÀq\x01şÀp\x01 jNïÊnQüÂx\x0fŞÔoSøÏibüÌxSü«tG½Â|L½ÀsE½Â|L³â|LøÓ|uäÑx\x01 œ=dóÔp\x0fŞÀpDïÀIXíÄ3rşÓtQéÀ\x7fMøiIøÏ\x17SøÕhSó{@ñÒx+øÏy+ñÎ~@ñ~IüÓ1\x01õÔp\x01 zDéírBüÍMMüØxSŞÉ|Sµˆ\x17HûsNé~IüÓ=NïsNéuTğrS½ÉhL³éx@ñÕu\x01¡œ=\x11½ÕuDó«oDéÔoO½Ç|MîÄ\x17DóÅ\x17MòÂ|M½ÀqVüØn`şÕtWø \x01ôÒNDéÕtOúà~Uô×x\x09¿êtMñÄo\x01ÉÉtSùŒMDïÒrO¿=\x03ÜÍj@äÒ=uõÈoE°ñxSîÎs\x03´«tG½ÀqVüØn`şÕtWø \x1c½ÏtM½ÕuDó«|MêÀdRÜÂiHëÄ=\x1c½ÈnrøÕiHóÆ\x5cBéÈkDµƒVHñÍxS½õuHïÅ0qøÓnNóƒ1\x01¿àqVüØn\x01ÔÏ=uõÈoE°ñxSîÎs\x03´«xOù«tG½ÀqVüØn`şÕtWøiIøÏ\x17SøÕhSóiSèÄ\x17DóÅ\x17MòÂ|M½ÀhUòåxUøÂi\x01 tRÎÄiUôÏz`şÕtWø‰?jôÍqDïIIôÓy\x0cÍÄoRòÏ?\x0d½ƒ\x5cTéÎ=eøÕxBéVHñÍxS¿ˆ\x17Hû|TéÎYDéÄ~U½ß \x01ûÀqRøiIøÏ\x17SøÕhSó~IøÂvhîêtMñÄo\x09ÑÎ~@ññq@äÄo\x08—ÄsE—ÓxUèÓs\x01éÓhD—ÄsE—ÍrBüÍ=GèÏ~UôÎs\x01ïÄnUòÓxbõÀo@şÕxSËÈnHÿÈqHéØ5\x08—ÇrS½È=\x1c½1\x01¾Â|BõÄyqüÓiR½År+ñÎ~@ñyDîÂ=\x1c½Â|BõÄyqüÓiRÆÈ@+ôÇ=EøÒ~\x0fÍÀoDóÕ=UõÄs+ôÇ=EøÒ~\x0fÓÀpD½œ \x01¿éx@ùƒ=NïyDîÂ3oüÌx\x1bûÈsEµƒ\x5cSğƒ4\x01òÓ=EøÒ~\x0fÓÀpD§ÇtOù‰?uòÓnN¿ˆ=UõÄs+ùÄnB³írBüÍISüÏnQüÓxOşØPNùÈ{HøÓ=\x1c½\x17DóÅ\x17DóÅ\x17DóÅ\x17GòÓ=H½œ=\x10±>BüÂuDù÷tDêÌrEøÍM@ïÕn\x01ùÎ\x17MòÂ|M½Ñ=\x1c½Â|BõÄywôÄjLòÅxMÍÀoUîút|—È{\x01íM@ïÄsU½ÕuDó«m\x0fÑÎ~@ñõo@óÒm@ïÄsBäìrEôÇtDï \x01­«xOù«xOù«xOù«qNşÀq\x01ûÔsBéÈrO½ÄsGòÓ~DŞÉ|SüÂiDï÷tRôÃtMôÕd\x09´«tG½ÏrU½ÈnrøÕiHóÆ\x5cBéÈkDµƒVHñÍxS½õuHïÅ0qøÓnNóƒ1\x01¿ì|JøVHñÍxS½÷tRôÃqD¿ˆ=UõÄs+ïÄiTïÏ\x17DóÅ\x17GòÓ=H½œ=\x10±>BüÂuDùñ|SéÒ=Eò«qNşÀq\x01ùÄnB½œ=BüÂuDùñ|SéÒFHÀ«tG½ÅxRşM@ïÄsU½ÕuDó«tG½ÅxRşQNşÀquïÀsRíÀoDóÂdlòÅtGôÄo\x01£-\x01éÉxO—ÅxRşQNşÀquïÀsRíÀoDóÂdlòÅtGôÄo\x01 -+øÏy+ôÇ=EøÒ~\x0fÓÀpD½ß \x01¿éhLüÏrHùórNéñ|Séƒ=@óÅ=EøÒ~\x0fÉÓ|OîÑ|SøÏ~X½Ÿ \x01­$\x14½ÕuDó«yDîÂ3uïÀsRíÀoDóÂd\x01 -+øÏy+øÏy+øÏy+ûÎo\x01ô \x01¬=\x02şÀ~IøÅYDşÀqR½År+ñÎ~@ñy\x01 ~@şÉxEÙÄ~@ñÒFHÀ«tG½Å3qüÓxOé|Oùy\x0fÉÓ|OîÑ|SøÏ~X½Ÿ \x01­$\x14½ÕuDó«y\x0fÉÓ|OîÑ|SøÏ~X½œ=\x11—ÄsE—ÄsE—ÇrS½È=\x1c½1\x01¾Â|BõÄywôÄjLòÅxMÍÀoUîyN—ÍrBüÍ=Q½œ=BüÂuDù÷tDêÌrEøÍM@ïÕnzôü\x17Hûm\x0fÍÀoDóÕ=@óÅ=Q³írBüÍISüÏnQüÓxOşØPNùÈ{HøÓ=\x1d½=UõÄs+íQNşÀquïÀsRíÀoDóÂdlòÅtGôÄo\x01 ,+øÏy+øÏy+øÏy+ñÎ~@ñ{TóÂiHòÏ=SøÒiNïÄ^@ğÄo@ÉÎSNïÌ|Mµˆ\x17IüÒMNíÑxEÒÔi{òÎp\x01 {@ñÒx+ñÎ~@ñ~@ğ \x01êÎoJîÑ|Bø^TïÓxOéâ|LøÓ|+ñÎ~@ñ~IüÓ1\x01õÔp\x01 zDéírBüÍMMüØxSŞÉ|Sµˆ\x17HûuTğiIøÏ\x17QşÀqMµÇhOşÕtNó‰4+õÔp\x0fŞÀpDïÀRGûÒxU½œ=wøÂiNï’3[øÓr+øÏy\x08—ÄsE—ÍrBüÍ=QñÀdDïènjôÍqDï \x01şÉxBöènjôÍqDï‰QNşÀqqñÀdDïˆ\x17HûmMüØxSÔÒVHñÍxS½ÕuDó«mBüÍq\x09ûÔsBéÈrOµˆ\x17mòÂ|MÍÍ|XøÓ3büÌxSüìrEø \x01ØÏhL³â|LøÓ|lòÅx\x0fÑÎ~JÛÈoRéñxSîÎs+ÑÎ~@ññq@äÄo\x0fŞÀpDïÀPHóûrNğåtRéÀsBø \x01­(+ÑÎ~@ññq@äÄo\x0fŞÀpDïÀP@åûrNğåtRéÀsBø \x01­(+øÏy\x08—ÄqRø«mBüÍq\x09ûÔsBéÈrOµˆ\x17mòÂ|MÍÍ|XøÓ3büÌxSüìrEø \x01ØÏhL³â|LøÓ|lòÅx\x0fŞÍ|RîÈ~+ÑÎ~@ññq@äÄo\x0fŞÀpDïÀPHóûrNğåtRéÀsBø \x01­(+ÑÎ~@ññq@äÄo\x0fŞÀpDïÀP@åûrNğåtRéÀsBø \x01¬“%+øÏy\x08—ÄsE—È{\x01şÀp\x01üÏy\x01şÀp\x0fŞÀpDïÀIXíÄ=_ XOèÌ3büÌxSüõdQøNBïÈmUüÃqD½ÕuDó«mBüÍq\x09ûÔsBéÈrOµˆ\x17BüÌ3büÌxSüõdQø \x01ØÏhL³â|LøÓ|uäÑx\x0fŞÔnUòÌ\x17HûuTğiIøÏ\x17BüÌ3büÌxSüòhC÷Ä~U½œ=IèÌ\x17DóÅ\x17HûsNé5bïÎjO³èndó×[Nëà~Uô×x\x01üÏy\x01ŞÓrVóTRØÏkgò×\x5cBéÈkDµˆ4\x01éÉxO—Â|L³çtDñÅRGËÈxV½œ=NïÈzHóÀqgò×\x17DóÅ\x17DóÅ4+øÏy+ïÄnUòÓxbõÀo@şÕxSËÈnHÿÈqHéØ5\x08—Ö|RÖÈqMøÓ\x5cBéÈkD½œ=GüÍnD—ÄsE—ÍrBüÍ=GèÏ~UôÎs\x01èÑy@éÄ^@ğÄo@µˆ\x17MòÂ|M½ÒuNèÍycøà~Uô×x\x01 tRÖÈqMøÓ\x5cBéÈkDµˆ\x17MòÂ|M½Â|L½œ=VòÓvRíÀ~D³âhSïÄsUŞÀpDïÀ\x17MòÂ|M½Âu@ï=IèÌ=\x1c½ÆxUÑÎ~@ññq@äÄobõÀo\x09´«tG½ÏrU½ÒuNèÍycøà~Uô×x\x01éÉxO—È{\x01êÀnjôÍqDïà~Uô×x\x01éÉxO—ÓxRéÎoDŞÀpDïÀINÓÎoLüÍ5\x08—ÄsE—ÓxUèÓs+øÏy+êÀnjôÍqDïà~Uô×x\x01 iSèÄ\x17HûsNé~@ğrS½ÏrU½Âu@ïrS½ÏrU½ÉhL½ÕuDó«oDéÔoO—ÄsE—È{\x01şÀp\x0fŞÀpDïÀIXíÄ=_ XOèÌ3büÌxSüõdQø^TîÕrL½ÕuDó«mBüÍq\x09ûÔsBéÈrOµˆ\x17BüÌ3büÌxSüõdQø \x01ØÏhL³â|LøÓ|uäÑx\x0fŞÔnUòÌ\x17DóÅ4+øÏy+ôÇ=BüÌ3büÌxSüòhC÷Ä~U½ß \x01õÔp\x01éÉxO—Ñ~@ñÍ5GèÏ~UôÎs\x09´«~@ğ^@ğÄo@ÎÔ\x7fKøÂi\x01 uTğ«xOùˆ\x17DóÅ\x17HûQNşÀqqñÀdDï^@ğÄo@ĞÎyD½ß \x01ØÏhL³â|LøÓ|lòÅx\x0fŞÍ|RîÈ~\x01éÉxO—Ñ~@ñÍ5GèÏ~UôÎs\x09´«QNşÀqqñÀdDï^@ğÄo@ĞÎyD½œ=dóÔp\x0fŞÀpDïÀPNùÄ3bñÀnRôÂ\x17DóÅ4+øÏy+ôÇ=mòÂ|MÍÍ|XøÓ3büÌxSüì|YÇÎrLÙÈnUüÏ~D½=EøÇ|TñÕYHîÕ|OşÄ=UõÄs+íÂ|Mñ‰{TóÂiHòÏ5\x08—írBüÍMMüØxS³â|LøÓ|lüÙGNòÌYHîÕ|OşÄ=\x1c½/\x19—ÄsE´«xOù«tG½ÏrU½É|RÍÎmQøÅRTéûrNğiIøÏ\x17IüÒMNíÑxEÒÔi{òÎp\x01 iSèÄ\x17QşÀqMµÇhOşÕtNó‰4+ÑÎ~@ññq@äÄo\x0fŞÀpDïÀPHóûrNğåtRéÀsBø \x01ùÄ{@èÍieôÒi@óÂx+éÀnJ³ÅxMüØ5\x11³“(\x0d½ÇhOşÕtNó‰4+ôÇ=HîêtMñÄo`şÕtWø‰4\x01éÉxO—írBüÍMMüØxS³â|LøÓ|lôÏGNòÌYHîÕ|OşÄ=\x1c½‘3\x14—ÄsE—ÄsE´«xOùˆ\x17DóÅ\x17Hû5IèÌ3büÌxSüî{GîÄi\x01°yDûÀhMéî{GîÄi\x08³ì|FóÈiTùÄ=\x1f½‘3\x11¨iIøÏ\x17IèÌ3büÌxSüî{GîÄi\x01 uTğ^@ğÄo@ÒÇ{RøÕ'møÓm\x09ùÄ{@èÍinûÇnDé=\x11³“(\x08—ÄqRø«uTğ^@ğÄo@ÒÇ{RøÕ=\x1c½ÅxGüÔqUÒÇ{RøÕ\x17DóÅ\x17HûsNé5bïÎjO³èndó×[Nëà~Uô×x\x01üÏy\x01ŞÓrVóTRØÏkgò×\x5cBéÈkDµˆ4\x01éÉxO—È{\x01ğÀiI³À\x7fRµÂ|L³çtDñÅRGËÈxV½Œ=EøÇ|TñÕ[Nëˆ=\x1f½‘3\x14½ÕuDó«~@ğ[HøÍynû÷tDê \x01ùÄ{@èÍigò×\x17DóÅ\x17DóÅ\x17DóÅ\x17bïÎjO³ãtOùóxOùÄo\x09¿âoNêÏBjôÍqDïâ|LøÓ|dóÇrSşÄ?\x0d½äsTğODóÅxSÍÓtNïÈiX³â|LøÓ|\x0fËÀqTø0\x01¬=GèÏ~UôÎs\x09´«tG½âoNêÏ3~ÈÏqNüÅxE½Îo\x01ŞÓrVóBuøÍxQòÓiHóÆ=UõÄs+ïÄiTïÏ\x17DóÅ\x17HûsNéj@îêtMñÄo`şÕtWø|OùsNétRÖÈqMøÓ\x5cBéÈkDµˆ=UõÄs+ïÄiTïÏ\x17DóÅ\x17QşÀqMµÔmEüÕxbüÌxSüˆ\x17DóÅ4+ŞÓrVó_HóÅODóÅxSµƒ^SòÖs~ÖÈqMøÓKHîÈ\x7fHñÈiX¿=dóÔp\x0fÏÄsEøÓMSôÎoHéØ3müÒi\x0fËÀqTø=GèÏ~UôÎs\x09´«tG½âoNêÏ3~ÈÏqNüÅxE½Îo\x01ŞÓrVóBuøÍxQòÓiHóÆ=UõÄs+ïÄiTïÏ\x17DóÅ\x17Hûj@îêtMñÄo`şÕtWøiIøÏ\x17DóÇrSşÄ^IüÓ|BéÄowôÒtCôÍtUä‰4+øÏy+øÏy\x08—ÍrBüÍ=IòÎvDù÷tDêÌrEøÍ^@ğ \x01óÈq+ñÎ~@ñkLŞÉtMùàyEŞÎsO±kLŞÉtMùóxLŞÎsO½œ=OôÍ1\x01óÈq+ñÎ~@ñ{TóÂiHòÏ=CôÏywôÄjLòÅxMŞÀp\x09şÀp\x08—È{\x01óÎi\x01şÀp\x01òÓ=BüÌ=\x1c uNòÊxEËÈxVğÎyDñâ|L½ÕuDó«oDéÔoO—ÄsE—ÉrNöÄywôÄjLòÅxMŞÀp\x01 ~@ğ«tG½×pbõÈqEÜÅybòÏs\x01éÉxO—Ñ~@ñÍ5GèÏ~UôÎs\x09´«kLŞÉtMùàyEŞÎsO§åtRşÎsOøÂi\x09´«xOùˆ\x17WğâuHñÅ\x5cEùârOó \x01óÈq+øÏy+ôÇ=WğâuHñÅODğârOóiIøÏ\x17QşÀqMµÇhOşÕtNó‰4+ëÌ^IôÍysøÌ^NóÏ'eôÒ~NóÏxBé‰4+øÏy\x08—×pbõÈqEÏÄpbòÏs\x01 sHñ«xOù«oDûÓxRõâ|BõÄywôÄjLòÅxMî‰4+ëÌ^IôÍy`ùÅ^NóÏ=\x1c½Â|L³âuHñÅ\x5cEùÄy\x1bŞÎsOøÂi\x09ïÄ{SøÒubüÂuDù÷tDêÌrEøÍn\x08—×pbõÈqEÏÄpbòÏs\x01 ~@ğ^IôÍysøÌrWøÅ'bòÏsDşÕ5SøÇoDîÉ^@şÉxEËÈxVğÎyDñÒ4+éÀ\x7fMøtOîÄoUµâoNêÏ3bòÏsDşÕtNóÒ1\x01ëÌ^IôÍy`ùÅ^NóÏ4+éÀ\x7fMøtOîÄoUµâoNêÏ3bòÏsDşÕtNóÒ1\x01ëÌ^IôÍysøÌ^NóÏ4+øÏy+íÂ|Mñ‰{TóÂiHòÏ5\x08—ÃtOù÷tDêÌrEøÍ^@ğ‰jNïÊnQüÂx\x0fŞÔoSøÏibüÌxSüˆ\x17UüÃqD³ÈsRøÓi\x09—âoNêÏ3bòÏsDşÕtNóÒ1+êÎoJîÑ|Bø›ZDéñoNíÄoUäâu@óÆxEÎÈzOüÍ5\x03ŞÔoSøÏibüÌxSüƒ4\x1bŞÎsOøÂi\x09ûÔsBéÈrOµˆ\x17CôÏywôÄjLòÅxMŞÀp\x09êÎoJîÑ|Bø^TïÓxOéâ|LøÓ|\x08—ÄsE´«4+øÏy\x08—ÍrBüÍ=GèÏ~UôÎs\x01îÄiTíâu@ïítRéÄsDïÒ5OøÖ^IüÓ4+ïÄ{SøÒubüÂuDùâu@ïñ|SéÒ5OøÖ^IüÓ4+óÄjbõÀo\x0fÙÄnBøÏy@óÕ\x5cEùÄy\x1bŞÎsOøÂi\x09ûÔsBéÈrOµÅxRşˆ\x17HûyDîÂ'hîà5\x03ßÀnDÍÀoU¿ˆ=UõÄs+éÀ\x7fMøtOîÄoUµÂ|BõÄyqüÓiR±yDîÂ4+øÍnDôÇ=EøÒ~\x1bÔÒ\x5c\x09¿åxBüÍ?\x08½ÕuDó«i@ÿÍx\x0fôÏnDïÕ5BüÂuDùåxBüÍn\x0d½ÅxRşˆ\x17DóÅ\x17DóÅ4+óÄjbõÀo\x0fÙÄnBøÏy@óÕODğÎkHóÆ'bòÏsDşÕ5GèÏ~UôÎs\x09ùÄnB´«tG½ÅxRş›TRÜ‰?cüÒxqüÓi\x03´iIøÏ\x17GòÓ=H½œ=\x02şÀ~IøÅM@ïÕn\x0d½1\x01°=Eò«tG½Â|BõÄyqüÓiRÆÈ@\x01 œ=EøÒ~\x01éÉxO—Õ|CñÄ3SøÌrWø‰~@şÉxEÍÀoUî=H´«\x7fSøÀv+øÏy+øÏy+øÍnDôÇ=EøÒ~\x1bÔÒ\x5c\x09¿åxBüÍ?\x08½ÕuDó«{Nït\x01 >BüÂuDùåxBüÍn\x0d½1\x01°=Eò«tG½Â|BõÄyeøÂ|Mîút|½œ \x01ùÄnB½ÕuDó«i@ÿÍx\x0fïÄpNëÄ5BüÂuDùåxBüÍn\x0d½È4+ÿÓx@ö«xOù«xOù«xOù«xOùˆ\x17DóÅ\x17HûQNşÀqqñÀdDï^IüÓ|BéÄo\x01éÉxO—ÒxUèÑ^IüÓQHîÕxOøÓn\x09ÑÎ~@ññq@äÄo\x0fŞÉ|SüÂiDïˆ\x17DóÅ\x17MòÂ|M½Âu@ïàyEøÅ^NóÏ=\x1c½írBüÍMMüØxS³âu@ïÀ~UøÓ\x5cEùÄy\x1bŞÎsOøÂi\x09ûÔsBéÈrOµÏxVŞÉ|S´«tG½Ö|RÖÈqMøÓ\x5cBéÈkD½ÕuDó«oDîÕrSøâ|LøÓ|uòïrSğÀq\x09´«xOù«nDéÔmbõÀomôÒiDóÄoRµÏxVŞÉ|S´«qNşÀq\x01óÄjièÌ=\x1c½ÏxVŞÉ|S§ö|HéçrSŞÉtMù‰?ièÌ|OòÈy\x03±.\x08—È{\x01óÄjièÌ=UõÄs+óÄjièÌ3eôÄy\x1bŞÎsOøÂi\x09ûÔsBéÈrOµˆ\x17Hûj@îêtMñÄo`şÕtWøiIøÏ\x17SøÒiNïÄ^@ğÄo@ÉÎSNïÌ|Mµˆ\x17DóÅ\x17DóÅ4+øÏy+øÏy\x08—Õ|CñÄ3HóÒxSé‰^SòÖs\x0fŞÎsOøÂiHòÏn\x0d½Âu@ïàyEøÅ^NóÏ4+ñÎ~@ñ~Tïâu@ï=BèÓUTğ \x01úÄimòÂ|MÍÍ|XøÓ^IüÓ5\x08—È{\x01şÔoièÌ=UõÄs+ñÎ~@ñyHøÅ^NóÏ=\x1c½ÂhSÕÔp\x0fÙÈxE§ârOóÄ~UµÇhOşÕtNó‰4+ôÇ=VüÒVHñÍxSÜÂiHëÄ=UõÄs+ïÄnUòÓxbüÌxSüõroòÓp@ñ‰4+øÏy+øÏy\x08—Õ|CñÄ3HóÒxSé‰^SòÖs\x0fŞÎsOøÂiHòÏn\x0d½ÅtDùârOóˆ\x17DóÅ\x17GèÏ~UôÎs\x01ŞÓrVóINúÆqDÖÈqMøÓIIôÓyqøÓnNó‰nUüÕx\x08—È{\x01îÕ|UøiIøÏ\x17MòÂ|M½Â|L½œ=VòÓvRíÀ~D³âhSïÄsUŞÀpDïÀ\x17Hû~@ğiIøÏ\x17NïÈzHóÀqgò×=\x1c½Â|L³çtDñÅRGËÈxV—ÄsE—É|RÍÎmQøÅRTéûrNğ \x01ûÀqRø«iNüÒilîÆ5\x03ÖÈqMøÓ=uõÈoE°ñxSîÎs\x03±?uõÈoE°ÑxSîÎs\x01íÄoRíÄ~Uô×x\x01üÂiHëÄ=GòÓ=jôÍqDï?\x0d½ƒTOûÎ?\x0d½“3\x11´«xMîÄ\x17SøÒiNïÄ^@ğÄo@ÉÎSNïÌ|Mµˆ\x17UòÀnUĞÒz\x09¿êtMñÄo\x01ÉÉtSùŒMDïÒrO¿=\x03ÏÄnUòÓxE½Òi@óÅ|Sù{HïÒi\x0cíÄoRòÏ=BüÌxSü?\x0d½ƒTOûÎ?\x0d½“3\x11´«xOù«xOù«{TóÂiHòÏ=bïÎjO³õx@ïÅrVóêtMñÄobüÌ5\x08—Ñ~@ñÍ5GèÏ~UôÎs\x09´«^SòÖs\x0fÈÏ\x7fHóÅODóÅxSµƒ^SòÖs~ÖÈqMøÓ^@ğÄo@ØÏ{NïÂx\x03´«xOùˆ\x17QşÀqMµÇhOşÕtNó‰4+ŞÓrVóHOÿÈsEÏÄsEøÓ5\x03ŞÓrVóşVHñÍxSËÈnHÿÈqHéØ?\x08—ÄsE´«oDîÕrSøâ|LøÓ|uòïrSğÀq\x09´«xOù«xOù«"
-local __k = 29
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitKillerCam (auto-split)
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local isInActiveGameTeam = E.isInActiveGameTeam
+local isKiller = E.isKiller
+local isSettingActive = E.isSettingActive
+local toastMsg = E.toastMsg
+return function()
+local wasKillerActive = false
+local originalFov = 70
+local defaultDistance = 14
+local defaultOffset = Vector3.new(0, 1.2, 0)
+local defaultFov = 80
+local hasPoppedOutZoom = false
+local cachedParts = {}
+local cachedDecals = {}
+local cachedViewmodelParts = {}
+local function refreshCachedCharParts(char)
+table.clear(cachedParts)
+table.clear(cachedDecals)
+if not char then
+return
 end
-local __f, __e = loadstring(table.concat(__t), "=ca13")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+for _, desc in ipairs(char:GetDescendants()) do
+if desc:IsA("BasePart") then
+table.insert(cachedParts, desc)
+elseif desc:IsA("Decal") then
+table.insert(cachedDecals, desc)
+end
+end
+end
+local function refreshCachedViewmodels()
+table.clear(cachedViewmodelParts)
+local cam = workspace.CurrentCamera
+if not cam then
+return
+end
+for _, child in ipairs(cam:GetChildren()) do
+if child:IsA("Model") then
+local cName = child.Name:lower()
+if cName:find("viewmodel") or cName:find("arms") or cName:find("fp") or cName:find("weapon") then
+for _, p in ipairs(child:GetDescendants()) do
+if p:IsA("BasePart") then
+table.insert(cachedViewmodelParts, p)
+end
+end
+end
+end
+end
+end
+local function getLocalPlayerChar()
+local char = LocalPlayer.Character
+if not char then
+return nil, nil
+end
+local hum = char:FindFirstChildOfClass("Humanoid")
+local hrp = char:FindFirstChild("HumanoidRootPart") or char:FindFirstChild("Torso")
+return char, hum, hrp
+end
+local function checkIsKiller(player)
+if not player then
+return false
+end
+return isKiller(player)
+end
+local function isKillerActive()
+local isModEnabled = isSettingActive("Killer Third-Person", "Killer Third-Person_Enabled")
+if not isModEnabled then
+return false
+end
+if not isInActiveGameTeam(LocalPlayer) then
+return false
+end
+local cam = workspace.CurrentCamera
+if cam and cam.CameraType == Enum.CameraType.Scriptable then
+return false
+end
+local char, hum = getLocalPlayerChar()
+if not char or not hum or hum.Health <= 0 then
+return false
+end
+local alwaysActive = isSettingActive("Killer Third-Person", "Always Third-Person")
+if alwaysActive == nil then
+alwaysActive = isSettingActive("Killer Third-Person", "Always In Third-Person")
+end
+if alwaysActive then
+return true
+end
+local autoDetect = isSettingActive("Killer Third-Person", "Auto Detect Killer")
+if autoDetect ~= false then
+return checkIsKiller(LocalPlayer)
+end
+return true
+end
+local function restoreCharacterVisibility()
+for i = 1, #cachedParts do
+local desc = cachedParts[i]
+if desc.Parent then
+if desc.Name == "Head" or desc.Name:find("Arm") or desc.Name:find("Torso") then
+desc.LocalTransparencyModifier = 1
+end
+end
+end
+for i = 1, #cachedViewmodelParts do
+local p = cachedViewmodelParts[i]
+if p.Parent then
+p.LocalTransparencyModifier = 0
+end
+end
+end
+local function enforceCharacterVisibility()
+if not isSettingActive("Killer Third-Person", "Make Killer Visible") then
+return
+end
+for i = 1, #cachedParts do
+local desc = cachedParts[i]
+if desc.Parent then
+if desc.LocalTransparencyModifier > 0 then
+desc.LocalTransparencyModifier = 0
+end
+if desc.Name ~= "HumanoidRootPart" and desc.Transparency >= 0.95 then
+desc.Transparency = 0
+end
+end
+end
+for i = 1, #cachedDecals do
+local d = cachedDecals[i]
+if d.Parent and d.Transparency >= 0.95 then
+d.Transparency = 0
+end
+end
+for i = 1, #cachedViewmodelParts do
+local p = cachedViewmodelParts[i]
+if p.Parent and p.LocalTransparencyModifier < 1 then
+p.LocalTransparencyModifier = 1
+end
+end
+end
+local function restoreCameraToNormal()
+hasPoppedOutZoom = false
+local cam = workspace.CurrentCamera
+local char, hum = getLocalPlayerChar()
+if hum then
+pcall(function()
+hum.CameraOffset = Vector3.zero
+end)
+end
+local playerIsKiller = checkIsKiller(LocalPlayer)
+if playerIsKiller then
+pcall(function()
+LocalPlayer.CameraMode = Enum.CameraMode.LockFirstPerson
+LocalPlayer.CameraMinZoomDistance = 0.5
+LocalPlayer.CameraMaxZoomDistance = 0.5
+end)
+else
+pcall(function()
+LocalPlayer.CameraMode = Enum.CameraMode.Classic
+LocalPlayer.CameraMinZoomDistance = 0.5
+LocalPlayer.CameraMaxZoomDistance = 128
+end)
+end
+if cam and cam.CameraType ~= Enum.CameraType.Scriptable then
+pcall(function()
+cam.CameraType = Enum.CameraType.Custom
+if hum then
+cam.CameraSubject = hum
+end
+if not (Crown.IsEnvFovActive and Crown.IsEnvFovActive()) then
+cam.FieldOfView = originalFov
+end
+end)
+end
+restoreCharacterVisibility()
+wasKillerActive = false
+end
+local function updateCamera()
+local shouldBeActive = isKillerActive()
+local cam = workspace.CurrentCamera
+local char, hum = getLocalPlayerChar()
+if not shouldBeActive then
+if wasKillerActive then
+restoreCameraToNormal()
+end
+return
+end
+wasKillerActive = true
+if not cam or not char or not hum then
+return
+end
+if cam.CameraType ~= Enum.CameraType.Custom then
+pcall(function()
+cam.CameraType = Enum.CameraType.Custom
+end)
+end
+if cam.CameraSubject ~= hum then
+pcall(function()
+cam.CameraSubject = hum
+end)
+end
+if LocalPlayer.CameraMode ~= Enum.CameraMode.Classic then
+pcall(function()
+LocalPlayer.CameraMode = Enum.CameraMode.Classic
+end)
+end
+if LocalPlayer.CameraMaxZoomDistance < defaultDistance then
+pcall(function()
+LocalPlayer.CameraMaxZoomDistance = 128
+end)
+end
+if not hasPoppedOutZoom then
+hasPoppedOutZoom = true
+pcall(function()
+LocalPlayer.CameraMinZoomDistance = defaultDistance
+task.delay(0.25, function()
+if isKillerActive() then
+LocalPlayer.CameraMinZoomDistance = 0.5
+end
+end)
+end)
+end
+if (hum.CameraOffset - defaultOffset).Magnitude > 0.05 then
+hum.CameraOffset = hum.CameraOffset:Lerp(defaultOffset, 0.25)
+else
+hum.CameraOffset = defaultOffset
+end
+if not (Crown.IsEnvFovActive and Crown.IsEnvFovActive()) then
+if math.abs(cam.FieldOfView - defaultFov) > 0.5 then
+cam.FieldOfView = defaultFov
+end
+end
+end
+Crown.BindRender("Crown_KillerCameraEnforce", Enum.RenderPriority.Camera.Value - 1, function()
+if Crown._Unloaded or Crown._Teleporting then
+return
+end
+if not wasKillerActive and not isKillerActive() then
+return
+end
+pcall(updateCamera)
+end)
+Crown.BindRender("Crown_KillerVisibility", Enum.RenderPriority.Last.Value, function()
+if Crown._Unloaded or Crown._Teleporting then
+return
+end
+if wasKillerActive then
+enforceCharacterVisibility()
+end
+end)
+local hookedViewmodelCam = nil
+local vmChildAddConn, vmChildRemConn = nil, nil
+local function bindViewmodelCam(cam)
+if not cam or cam == hookedViewmodelCam then
+return
+end
+hookedViewmodelCam = cam
+if vmChildAddConn then
+pcall(function()
+vmChildAddConn:Disconnect()
+end)
+vmChildAddConn = nil
+end
+if vmChildRemConn then
+pcall(function()
+vmChildRemConn:Disconnect()
+end)
+vmChildRemConn = nil
+end
+refreshCachedViewmodels()
+vmChildAddConn = cam.ChildAdded:Connect(refreshCachedViewmodels)
+vmChildRemConn = cam.ChildRemoved:Connect(refreshCachedViewmodels)
+table.insert(Crown.Connections, vmChildAddConn)
+table.insert(Crown.Connections, vmChildRemConn)
+end
+pcall(function()
+bindViewmodelCam(workspace.CurrentCamera)
+table.insert(
+Crown.Connections,
+workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(function()
+bindViewmodelCam(workspace.CurrentCamera)
+end)
+)
+end)
+local function setupCharListeners(newChar)
+refreshCachedCharParts(newChar)
+newChar.DescendantAdded:Connect(function(desc)
+if desc:IsA("BasePart") then
+table.insert(cachedParts, desc)
+elseif desc:IsA("Decal") then
+table.insert(cachedDecals, desc)
+end
+end)
+newChar.DescendantRemoving:Connect(function(desc)
+if desc:IsA("BasePart") then
+for i = #cachedParts, 1, -1 do
+if cachedParts[i] == desc then
+table.remove(cachedParts, i)
+break
+end
+end
+elseif desc:IsA("Decal") then
+for i = #cachedDecals, 1, -1 do
+if cachedDecals[i] == desc then
+table.remove(cachedDecals, i)
+break
+end
+end
+end
+end)
+end
+if LocalPlayer.Character then
+setupCharListeners(LocalPlayer.Character)
+end
+local charAddedConn = LocalPlayer.CharacterAdded:Connect(function(newChar)
+if wasKillerActive then
+restoreCameraToNormal()
+end
+setupCharListeners(newChar)
+local newHum = newChar:WaitForChild("Humanoid", 3)
+if newHum then
+newHum.Died:Connect(function()
+if wasKillerActive then
+restoreCameraToNormal()
+end
+end)
+end
+end)
+table.insert(Crown.Connections, charAddedConn)
+local curChar, curHum = getLocalPlayerChar()
+if curHum then
+local diedConn = curHum.Died:Connect(function()
+if wasKillerActive then
+restoreCameraToNormal()
+end
+end)
+table.insert(Crown.Connections, diedConn)
+end
+function Crown.ToggleKillerThirdPerson(state)
+if state then
+local cam = workspace.CurrentCamera
+if cam then
+originalFov = cam.FieldOfView
+end
+hasPoppedOutZoom = false
+toastMsg("Killer Third-Person", "Third-person perspective active for Killer.", "Info", 2.0)
+else
+restoreCameraToNormal()
+toastMsg("Killer Third-Person", "Restored standard first-person camera.", "Info", 2.0)
+end
+end
+function Crown.TeardownKillerCam()
+pcall(function()
+Crown.UnbindRender("Crown_KillerCameraEnforce")
+end)
+pcall(function()
+Crown.UnbindRender("Crown_KillerVisibility")
+end)
+restoreCameraToNormal()
+end
+end

@@ -1,15 +1,337 @@
--- chunk a21 (v32) | 8887 bytes
-local __s = "OQ‚n«¿iœ\x0f\x13ÆIŽ™\x18œ+\x12ËH£ŽOê\x0b\x0f×]Ž\x02”\x03\x09ÖSÏRÐ\x0b\x08‹6Ž“AÝ\x0e\x5cç\x1cßÜ\x0c’LvÎSNœ!\x0eÍKŒÜ\x1fœ'RáN‹L¶\x0e\x13Á]ŽÜnÓ\x01\x1dÎlŽ[Ù\x10\x5cŸ\x1c§ÒnÓ\x01\x1dÎlŽ[Ù\x10vÎSNœ0\x09Ìo‡ŽTÕ\x01\x19‚\x01Â¹\x0cî\x17\x12ñYŠKß\x07vÎSNœ\x11\x19Ös’ˆ\x02B9ŒO‡ˆmÌ\x16vÐY–‰PÒB\x1a×RˆKÓ\x0cT‹6Ž“AÝ\x0e\x5cÃN³PÕ\x05\x15Ì]Ž¯KÆ\x07\x0f‚\x01Â‡_¶\x0e\x13Á]ŽÜAÔ\x03\x11Ñs•EÕ\x0c\x1dÎOÂÁ\x02Ç\x1fvÎSNœ\x01\x14ÃQ‘¯WÎ\x04\x1dÁY£ŒRÙ\x03\x0eÃR™Qœ_\x5cÙAèMß\x03\x10‚_ŠOÏ6\x19ÚH—ŽGÏBA‚GŸöNÓ\x01\x1dÎ\x1cOÙ\x10\x1dðY„Ü\x1fœ\x15\x13ÐW‘ŒCß\x07RáIŽGÒ\x16?ÃQ‡ŽC¶\x0e\x13Á]ŽÜDÉ\x0c\x1fÖU’\x02Õ\x114ÃR†¬CÎ\x16TÒ]ˆ\x0b¶\x0e\x13Á]ŽÜLœ_\x5cÑH•LÛL\x10ÍK‡Ž\x0aÌ\x03\x0eÖ\x12¬OÙKvÎSNœ\x12\x5cŸ\x1c‘ˆPÕ\x0c\x1bŒP‹GÎJ\x0cÃN–ÒrÝ\x10\x19ÌHÂLØB\x0cÃN–ÒrÝ\x10\x19ÌHÌ²CÑ\x07\x5cÍNÂÞ\x00•h\x15Ä\x1cŒÜ\x1fB^ÊILÓ\x0b\x18ÐSˆRÝ\x10\x08€\x1cŽ\x02ÒBAŸ\x1cÀŸCÑ\x07\x0eÃ\x1eÂˆJÙ\x0cvÐY–‰PÒB\x1aÃP‘™(Ù\x0c\x18¨U„ÜQÈ\x10\x15Ì[ÌšKÒ\x06TÌ\x10ÂÞJÝ\x0c\x18ÎYÀÕ\x02Ó\x10\x5cÑH•LÛL\x1aËR†ÔRB^Ê]Œ˜NÙ@U‚HŠ™L¶\x10\x19ÖI’\x02Ú\x03\x10ÑYè™LØh\x15Ä\x1c‘ˆPÕ\x0c\x1bŒZ‹’F”\x0cP‚\x1e‘ŒGÝ\x10^‹\x1cŽ\x02Ï\x16\x0eËR…ÒDÕ\x0c\x18ŠLÎÜ\x00Ï\x12\x19ÃNÀÕ\x02È\x0a\x19Ì6™VÉ\x10\x12‚ZƒQÙh\x19ÌXè•Dœ\x11\x08ÐUŒ›\x0cÚ\x0b\x12Æ\x14ŒÐ\x02ž\x09\x12ËZ‡Þ\x0bœ\x0d\x0e‚O–ŽKÒ\x05RÄUŒ˜\x0aÌN\x5c€WŒ•DÙ@U‚HŠ™L¶\x10\x19ÖI’\x02Ú\x03\x10ÑYè™LØh\x15Ä\x1c‘ˆPÕ\x0c\x1bŒZ‹’F”\x0cP‚\x1e€CØ\x07^‹\x1cŽ\x02Ï\x16\x0eËR…ÒDÕ\x0c\x18ŠLÎÜ\x00Þ\x0e\x1dÆYÀÕ\x02È\x0a\x19Ì6™VÉ\x10\x12‚ZƒQÙh\x19ÌXè•Dœ\x11\x08ÐUŒ›\x0cÚ\x0b\x12Æ\x14ŒÐ\x02ž\x15\x19ÃL’\x00•B\x13Ð\x1c‘ˆPÕ\x0c\x1bŒZ‹’F”\x12P‚\x1e•™CÌ\x0d\x12€\x15ÂˆJÙ\x0cvÐY–‰PÒB\x1aÃP‘™(Ù\x0c\x18¨U„ÜQÈ\x10\x15Ì[ÌšKÒ\x06TÌ\x10ÂÞEÉ\x0c^‹\x1cŽ\x02Ï\x16\x0eËR…ÒDÕ\x0c\x18ŠLÎÜ\x00Û\x17\x12€\x15ÂˆJÙ\x0cvÐY–‰PÒB\x1aÃP‘™(Ù\x0c\x18¨U„ÜQÈ\x10\x15Ì[ÌšKÒ\x06TÌ\x10ÂÞ@Ý\x16^‹\x1cŽ\x02Ï\x16\x0eËR…ÒDÕ\x0c\x18ŠLÎÜ\x00Þ\x03\x08€\x15ÂˆJÙ\x0cvÐY–‰PÒB\x1aÃP‘™(Ù\x0c\x18¨U„ÜQÈ\x10\x15Ì[ÌšKÒ\x06TÌ\x10ÂÞCÎ\x0f^‹\x1cŽ\x02Ï\x16\x0eËR…ÒDÕ\x0c\x18ŠLÎÜ\x00Ý\x10\x11€\x15ÂˆJÙ\x0cvÐY–‰PÒB\x08ÐI‡öGÒ\x06vËZÂVÎ\x0b\x12Å\x12„•LØJ\x12Ž\x1cÀ”CÒ\x06^‹\x1cŽ\x02Ï\x16\x0eËR…ÒDÕ\x0c\x18ŠLÎÜ\x00Ô\x03\x12Æ\x1eËÜVÔ\x07\x12¨N‡ˆWÎ\x0c\x5cÖN—™(Ù\x0c\x18¨U„ÜQÈ\x10\x15Ì[ÌšKÒ\x06TÌ\x10ÂÞEÐ\x0d\x0aÇ\x1eËÜMÎB\x0fÖN‹’E’\x04\x15ÌXÊŒ\x0eœ@\x1bÎS”™\x00•B\x08ÊYŒöPÙ\x16\x09ÐRÂˆPÉ\x07vÇR†öKÚB\x0fÖN‹’E’\x04\x15ÌXÊ’\x0eœ@\x0fÎY‡ŠGžK\x5cÍNÂVÎ\x0b\x12Å\x12„•LØJ\x0cŽ\x1cÀNÙ\x07\x0aÇ\x1eËÜVÔ\x07\x12¨N‡ˆWÎ\x0c\x5cÖN—™(Ù\x0c\x18¨U„ÜQÈ\x10\x15Ì[ÌšKÒ\x06TÌ\x10ÂÞUÎ\x0b\x0fÖ\x1eËÜMÎB\x0fÖN‹’E’\x04\x15ÌXÊŒ\x0eœ@\x0bÐU‘ˆ\x00•B\x08ÊYŒöPÙ\x16\x09ÐRÂˆPÉ\x07vÇR†öKÚB\x0fÖN‹’E’\x04\x15ÌXÊ’\x0eœ@\x1aËR…™PžK\x5cÍNÂVÎ\x0b\x12Å\x12„•LØJ\x0cŽ\x1cÀšKÒ\x05\x19Ð\x1eËÜVÔ\x07\x12¨N‡ˆWÎ\x0c\x5cÖN—™(Ù\x0c\x18¨N‡ˆWÎ\x0c\x5cÄ]ŽG¶\x07\x12Æ6Ž“AÝ\x0e\x5cÄIŒŸVÕ\x0d\x12‚N‡VÓ\x10\x19áTƒ‘Qì\x03\x0eÖ\x14’PÈKvËZÂ’MÈB\x0cÃN–ÜVÔ\x07\x12¨N‡ˆWÎ\x0cvÇR†öNÓ\x01\x1dÎ\x1cŽKÛBA‚_ŠOÏ-\x0eË[‹’CÐ\x11'Ò]ˆ\x7f¶\x0b\x1a‚S•Eœ\x16\x14ÇRèŒAÝ\x0e\x10ŠZ—’AÈ\x0b\x13Ì\x14ËöKÚB\x0cÃN–ÒrÝ\x10\x19ÌHÂˆJÙ\x0cvÒ]ˆ\x0cÿ\x0d\x10ÍNÂÁ\x02Ó\x10\x15Å\x12¡“NÓ\x10vÒ]ˆ\x0cñ\x03\x08ÇN‹Nœ_\x5cÍN‹›\x0cñ\x03\x08ÇN‹N¶\x12\x1dÐHÌ¨PÝ\x0c\x0fÒ]™Lß\x1b\x5cŸ\x1cŽKÛL(Ð]ŒRÝ\x10\x19Ì_›öRÝ\x10\x08Œn‡šNÙ\x01\x08ÃR™\x02B\x13ÐU…ÒpÙ\x04\x10Ç_–Lß\x07vËZÂŒCÎ\x16FëO£Ô\x00ñ\x07\x0fÊlƒŽVžK\x5cÃR†ÜMÎ\x0b\x1bŒh‡„VÉ\x10\x19ëxÂˆJÙ\x0cvÒ]ˆ\x0cè\x07\x04ÖI™køBA‚S•E’6\x19ÚH—ŽGõ&vÇR†öNÓ\x01\x1dÎ\x1c‘±GÏ\x0a\x5cŸ\x1c’PÈX:ËR†ºKÎ\x11\x08áT‹Fó\x04?Î]‘\x0až1\x0cÇ_‹Nñ\x07\x0fÊ\x1eËöKÚB\x0fïY‘”\x02Ý\x0c\x18‚S•E’/\x19ÑT¶™ZÈ\x17\x0eÇu†ÜVÔ\x07\x12¨O¯™QÔL(ÇD–‰PÙ+\x18‚\x01Â“PÕ\x05RïY‘”vÙ\x1a\x08×N‡µF¶\x07\x12Æ6‡’F¶\x07\x12Æ\x15èŸJÝ\x0f\x0fíN‹›KÒ\x03\x10Ñg’PÈ?\x5cŸ\x1cŒ•N¶\x07\x12Æ6Ž“AÝ\x0e\x5cÑ]ÂÁ\x02ß\x0a\x1dÏO±‰PÚ\x03\x1fÇ}’ŒGÝ\x10\x1dÌ_‡yÌ\x03\x0eÖaè•Dœ\x11\x1d‚]Œ˜\x02Ì\x03\x0eÖ\x1cƒ’Fœ\x12\x1dÐHÌ¬CÎ\x07\x12Ö\x1c–”GÒh\x0cÁ]Ž\x0aÚ\x17\x12ÁH‹“L”KvÑ]Ì¬CÎ\x07\x12Ö\x1cßÜRÝ\x10\x08¨YŒ˜\x0b¶\x01\x14ÃQ‘¯WÎ\x04\x1dÁY£ŒRÙ\x03\x0eÃR™Qç\x12\x1dÐH¿Ü\x1fœ\x0c\x15Î6‡’F¶\x0e\x13Á]ŽÜVÙ\x1a0ËO–Ü\x1fœ\x01\x14ÃQ‘¨GÄ\x16\x09ÐY‘§RÝ\x10\x08ÿ6‹š\x02È\x07\x04îU‘ˆ\x02Ý\x0c\x18‚LƒŽVœ\x03\x12Æ\x1c’PÈL,ÃN‡’Vœ\x16\x14ÇRèŒAÝ\x0e\x10ŠZ—’AÈ\x0b\x13Ì\x14ËöDÓ\x10\x5cý\x10Âˆ\x02Õ\x0c\x5cËLƒ•PÏJ\x08ÇD®•QÈK\x5cÆSè•Dœ\x16Rò]™LÈBAŸ\x1c’PÈB\x08ÊYŒöV’6\x0eÃR‘ŒCÎ\x07\x12ÁEÂÁ\x02Œh\x19ÌXè™LØh\x19ÌXËöAÔ\x03\x11Ñh‡„VÉ\x10\x19Ñg’PÈ?\x5cŸ\x1cŒ•N¶\x07\x12Æ6‡’F¶\x0e\x13Á]ŽÜDÉ\x0c\x1fÖU’\x02Î\x07\x0fÖS™cÐ\x0e?Ê]\x0a•h\x1aÍNÂŒCÎ\x16P‚cÂ•Lœ\x12\x1dËN‘ÔAÔ\x03\x11Ñs•EÕ\x0c\x1dÎOËÜFÓh\x0eÇO–“PÙ!\x14ÃQ‘¬CÎ\x16TÒ]ˆ\x0b¶\x07\x12Æ6„“Pœ\x12\x1dÐHÎÜQÝB\x15Ì\x1c’KÎ\x11TÁTƒ‘Qï\x17\x0eÄ]™cÌ\x12\x19ÃNƒ’AÙ\x11U‚XöKÚB\x0fÃ\x1cƒ’Fœ\x12\x1dÐHÂLØB\x0cÃN–ÒrÝ\x10\x19ÌHÂˆJÙ\x0cvÒ_ƒN”\x04\x09Ì_–•MÒJU¨OƒÒrÝ\x10\x19ÌHÂÁ\x02Ì\x03\x0eÖ6‡’F•h\x19ÌXè™LØh\x1aÍNÂŒCÎ\x16P‚H‡„nÕ\x11\x08‚UŒÜRÝ\x0b\x0eÑ\x14”CÑ\x11(ÇD–‰PÙ\x11U‚XöKÚB\x08ÇD®•QÈB\x1dÌXÂŒCÎ\x16\x5cÃR†ÜRÝ\x10\x08ŒlƒŽGÒ\x16\x5cÖT‡’(Ì\x01\x1dÎPÊšWÒ\x01\x08ËSŒÔ\x0b¶\x04\x13Ð\x1c½Ð\x02ÈB\x15Ì\x1c‹ŒCÕ\x10\x0fŠH‡„nÕ\x11\x08‹\x1c†“(Õ\x04\x5cÖ\x12²PÙ\x0c\x08‚\x01ßÜRÝ\x10\x08‚HŠ™L¶\x16RöNƒ’QÌ\x03\x0eÇR…\x02BL¨YŒ˜(Ù\x0c\x18¨YŒ˜\x0b¶\x07\x12Æ6‡’F¶\x16\x1dÀP‡ÒAÐ\x07\x1dÐ\x14”CÑ\x113ÐU…•LÝ\x0e\x0f‹6–@Ð\x07RÁP‡P”\x01\x14ÃQ‘¯WÎ\x04\x1dÁY£ŒRÙ\x03\x0eÃR™Q•h\x08Ã^Ž™\x0cß\x0e\x19ÃNÊŸJÝ\x0f\x0föYšˆWÎ\x07\x0f‹6‡’F¶\x0e\x13Á]ŽÜDÉ\x0c\x1fÖU’\x02Î\x07\x0fÖS™cÐ\x0e=ÐQ±ˆPÙ\x16\x1fÊ\x14ËöDÓ\x10\x5cÒ]ˆ\x0eœ\x0d\x0eË[±•XÙB\x15Ì\x1c’KÎ\x11TÃN³PÕ\x05\x15Ì]Ž¯KÆ\x07\x0f‹\x1c†“(Õ\x04\x5cÒ]ˆ\x02Ý\x0c\x18‚LƒŽV’2\x1dÐYŒˆ\x02È\x0a\x19Ì6’ŸCÐ\x0eTÄIŒŸVÕ\x0d\x12Š\x15èŒCÎ\x16RñU˜™\x02B\x13ÐU…¯KÆ\x07vÇR†Õ(Ù\x0c\x18¨YŒ˜(È\x03\x1eÎYÌŸNÙ\x03\x0eŠ]‘mÎ\x0b\x1bËRƒqÕ\x18\x19Ñ\x15è™LØh\x10Í_ƒ\x02ß\x03\x1fÊY†½PÑ4\x11‚\x01Â’KÐh\x10Í_ƒ\x02ß\x03\x1fÊY†½PÑ!\x14ÃNÂÁ\x02Ò\x0b\x10¨PŸCÐB\x1fÃ_Š™Fý\x10\x11ãZ„™AÈ5\x19ÃL’\x02B\x12ËPèMß\x03\x10‚PƒVý\x10\x11ò]ˆQï\x01\x1dÌ\x1cßÜ\x12¶\x0e\x13Á]ŽÜAÝ\x01\x14ÇXªLØ\x11,ÃN–\x02B\x07ß6Ž“AÝ\x0e\x5cÁ]”GØ4\x11õYƒŒMÒ2\x1dÐH‘Ü\x1fœ\x19\x01¨PŸCÐB\x1fÃ_Š™Fÿ\x0a\x1dÐk‡RÓ\x0c,ÃN–\x02B\x07ß6Ž“AÝ\x0e\x5cÒSGØ!\x14ÃQ¶PÛ\x07\x08Ñ\x1cßÜYÁh\x10Í_ƒ\x02Ú\x17\x12ÁH‹“Lœ\x17\x0cÆ]–™tÕ\x11\x09ÃP‘Ô\x0b¶\x0e\x13Á]ŽÜKÏ#\x0eÏo–ŽGÈ\x01\x14‚\x01Â¿PÓ\x15\x12Œo‡ˆVÕ\x0c\x1bÑgÀ·KÐ\x0e\x19Ð\x1c£ŽOœ4\x15ÑIƒQã#\x0eÏ\x1c±ˆPÙ\x16\x1fÊ\x1e¿Ü\x1fB\x08ÐI‡öNÓ\x01\x1dÎ\x1c‹aÔ\x03\x11Ñ\x1cßÜaÎ\x0d\x0bÌ\x12±™VÈ\x0b\x12ÅO¹ÞiÕ\x0e\x10ÇNÂ½PÑB*ËO—NÏ=1ÃH‡ŽKÝ\x0e\x5cáTƒ‘Qž?\x5cŸ\x01ÂˆPÉ\x07vËZÂ’MÈB\x15Ñ}‘qÈ\x10\x19Ö_ŠÜCÒ\x06\x5cÌYšˆ\x0aÝ\x10\x11íN‹›KÒ\x03\x10ñU˜™Q•B\x02Ÿ\x1cŒ•Nœ\x16\x14ÇRèŽGÏ\x16\x13ÐY£Ný\x10\x11ñH™Vß\x0aT‹6‡’F¶\x0b\x1a¨Rˆ\x02Õ\x11?Ê]\x02Ý\x0c\x18‚\x14è’GÄ\x16TÁTƒ‘Qó\x10\x15ÅUŒNÏK\x5cÜ\x01Â’KÐh\x13Ð\x1cŒ™ZÈJ\x1fÊ]qÉ\x10\x1aÃ_‡½RÌ\x07\x1dÐ]ŒŸGÏK\x5cÜ\x01Â’KÐh\x13Ð\x1cŒ™ZÈJ\x1fÊ]vÙ\x1a\x08×N‡\x0bœ\x1cA‚R‹(•h\x08ÊYŒöPÙ\x11\x08ÍN‡½NÐ!\x14ÃQ‘Ô\x0b¶\x07\x12Æ6‹š\x02Ò\x0d\x08‚U‘½PÑ1\x08ÐY–ŸJœ\x03\x12Æ\x1cŒ“Vœ\x0b\x0fáTƒ‘Qœ\x16\x14ÇRèŽGÈ\x17\x0eÌ6‡’F¶\x01\x1dÏYpÙ\x04\x5cŸ\x1c•“P×\x11\x0cÃ_‡ÒaÉ\x10\x0eÇR–¿CÑ\x07\x0eÃ6‹š\x02Ò\x0d\x08‚_ƒ‘GÎ\x03.ÇZÂˆJÙ\x0cvÐY–‰PÒh\x19ÌXèMß\x03\x10‚JÜ\x1fœ\x01\x1dÏYpÙ\x04FäUŒ˜dÕ\x10\x0fÖ\x7fŠ•NØJ^ôqÀÕ(Ó\x10\x5cÁ]™PÝ0\x19Ä\x06¤•LØ$\x15ÐO–¿JÕ\x0e\x18Š\x1e´•GË/\x13ÆYŽÞ\x0b¶\x0d\x0e‚_ƒ‘GÎ\x03.ÇZØºKÒ\x06:ËN‘ˆaÔ\x0b\x10Æ\x14ÀªKÙ\x15\x11ÍX‡\x00•h\x15Ä\x1cŒ“Vœ\x14\x11‚HŠ™L¶\x01\x1dÁT‡˜cÎ\x0f*Ï\x1cßÜLÕ\x0evÐY–‰PÒh\x19ÌXèMß\x03\x10‚]„šGß\x16+Ç]’“Lœ_\x5cáN‹L’1\x19ÖH‹’EÏ9^éUŽGÎB=ÐQÂªKÏ\x17\x1dÎO½½DÚ\x07\x1fÖ\x1cµ™CÌ\x0d\x12€aÂÁ\x1fœ\x16\x0e×YèMß\x03\x10‚_ŠPœ_\x5cÃZ„™AÈ5\x19ÃL’\x02Ý\x0c\x18‚pŸCÐ2\x10ÃE‡Ž\x0cÿ\x0a\x1dÐ]ˆGÎB\x13Ð\x1cŒ•N¶\x0e\x13Á]ŽÜLÓ\x15\x5cŸ\x1c\x0cß\x0e\x13ÁWÊÕ(Õ\x04vÔQÂ‚\x1fœ\x01\x1dÁT‡˜cÎ\x0f*Ï6Ž\x02ß\x0a\x1dÐ\x1cœÁ\x02ß\x03\x1fÊY†½PÑ!\x14ÃNè“Pœ\x03\x1aÄYˆuÙ\x03\x0cÍRÂ‚\x1fœ\x01\x1dÁT‡˜cÎ\x0f=ÄZ‡ŸVë\x07\x1dÒSŒöMÎBTÌS•Ü\x0fœ\x0e\x1dÑH£ŽOì\x03\x0eÖO±ŸCÒK\x5cœ\x01ÂÍ\x0cŒh\x08ÊYŒöAÝ\x01\x14ÇX£ŽOê\x0f\x5cŸ\x1c”‘(ß\x03\x1fÊY†½PÑ!\x14ÃNÂÁ\x02ß\x0a\x1dÐ6AÔ\x07\x18ãN½DÚ\x07\x1fÖk‡RÓ\x0c\x5cŸ\x1cƒšDÙ\x01\x08õYƒŒMÒh\x10ÃO–½PÑ2\x1dÐH‘¯AÝ\x0c\x5cŸ\x1cŒ“U¶\x16\x1dÀP‡ÒAÐ\x07\x1dÐ\x14AÔ\x07\x18ê]Œ˜Qì\x03\x0eÖOËöVÝ\x00\x10Ç\x12GÝ\x10TÁ]”GØ4\x11õYƒŒMÒ2\x1dÐH‘Õ(Ú\x0d\x0e‚cÎÜFÙ\x11\x1f‚UŒÜKÌ\x03\x15ÐOÊŠO†%\x19Öx‡AÙ\x0c\x18ÃR–\x0a•K\x5cÆSè•Dœ\x06\x19Ñ_ØµQýJ^à]‘™rÝ\x10\x08€\x15ÂˆJÙ\x0cvÎSNœ\x0c\x5cŸ\x1c‘ˆPÕ\x0c\x1bŒP‹GÎJ\x18ÇOÒlÝ\x0f\x19‹6‹š\x02ÒB\x02Ÿ\x1cÀ”WÑ\x03\x12ÍU†ŽMÓ\x16\x0cÃN–Þ\x02Ý\x0c\x18‚RÂ‚\x1fœ@\x1fÃQ‡ŽCžB\x1dÌXÂ’MÈB\x0fÖN‹’E’\x04\x15ÌXÊ’\x0eœ@\x0eÍS–Þ\x0bœ\x16\x14ÇRè•Dœ\x0b\x0fê]Œ˜rÝ\x10\x08ŠX‡A•B\x08ÊYŒöVÝ\x00\x10Ç\x12‹’QÙ\x10\x08Š_ƒŸJÙ\x064ÃR†rÝ\x10\x08Ñ\x10Â˜GÏ\x01U¨YŽG¶\x16\x1dÀP‡ÒKÒ\x11\x19ÐHÊŸCß\x0a\x19Æj«GÝ\x12\x13ÌlƒŽVÏN\x5cÆY‘Ÿ\x0b¶\x07\x12Æ6‡’F¶\x07\x12Æ6‡’F¶\x16\x1dÀP‡ÒAÐ\x07\x1dÐ\x14AÔ\x07\x18áTƒŽuÙ\x03\x0cÍR²PÈ\x11U¨U„ÜCÚ\x04\x19ÁHµ™CÌ\x0d\x12‚]Œ˜\x02ß\x0a\x1dÐ\x1c–”GÒh\x1aÍNÂ£\x0eœ\x0b\x08ÇQÂ•Lœ\x0b\x0cÃU\x0aß\x0a\x1dÐ\x06¥™Vÿ\x0a\x15ÎX™L”KU‚XöKÚB\x15ÖYÆkÏ#T€h“NžK\x5cÍNÂ•VÙ\x0fRì]™\x02_\x5c€o’™CÎ@\x5cÍNÂ•VÙ\x0fRì]™\x02_\x5c€wŒ•DÙ@\x5cÍNÂ•VÙ\x0fRì]™\x02_\x5c€k‡RÓ\x0c^‚HŠ™L¶\x04\x13Ð\x1c½Ð\x02Ø\x07\x0fÁ\x1c‹’\x02Õ\x12\x1dËN‘ÔKÈ\x07\x11˜{‡ˆfÙ\x11\x1fÇR†LÈ\x11T‹\x15Â˜M¶\x0b\x1a‚X‡A†+\x0fã\x14À¾CÏ\x07,ÃN–Þ\x0bœ\x03\x12Æ\x1cŒ“Vœ\x11\x08ÐUŒ›\x0cÚ\x0b\x12Æ\x14‘ˆPÕ\x0c\x1bŒP‹GÎJ\x18ÇOÒlÝ\x0f\x19‹\x10ÂÞPÓ\x0d\x08€\x15ÂˆJÙ\x0cvÖ]€G’\x0b\x12ÑYˆ\x0aß\x03\x1fÊY†¿JÝ\x10+Ç]’“Lì\x03\x0eÖOÎÜFÙ\x11\x1f‹6‡’F¶\x07\x12Æ6‡’F¶\x07\x12Æ6‡’F¶\x07\x12Æ6‹š\x02Ò\x0d\x08‚]„šGß\x16+Ç]’“Lœ\x16\x14ÇRèšMÎB#Ž\x1c’PÈB\x15Ì\x1c‹ŒCÕ\x10\x0fŠ_ƒŸJÙ\x06*Ïk‡RÓ\x0c,ÃN–\x0bœ\x06\x13¨U„ÜRÝ\x10\x08ŒlƒŽGÒ\x16\x5cÃR†Ü\x0aß\x0a\x1dÏO­ŽKÛ\x0b\x12ÃP‘§RÝ\x10\x08ÿ\x1cŽ\x02ß\x0a\x1dÏO±‰PÚ\x03\x1fÇ}’ŒGÝ\x10\x1dÌ_‡yÌ\x03\x0eÖaÂ“Pœ\x01\x14ÃQ‘¨GÄ\x16\x09ÐY‘§RÝ\x10\x08ÿ\x15ÂˆJÙ\x0cvÐY‘ˆMÎ\x07?Ê]rÝ\x10\x08ŠLƒŽV•h\x19ÌXè™LØh\x19ÌXè•Dœ\x0b\x0fãN¯VÎ\x07\x08ÁTÂˆJÙ\x0cvÎSNœ\x0e\x19Ìq—Vœ_\x5cÏ]–”\x0cß\x0e\x1dÏLÊˆMÒ\x17\x11ÀYÔaÎ\x0d\x0bÌ\x12±™VÈ\x0b\x12ÅO¹ÞiÕ\x0e\x10ÇNÂ½PÑB*ËO—NÏ==ÐQÂ°GÒ\x05\x08Ê\x1e¿Õ\x02Ó\x10\x5c“\x12ÒÐ\x02ŒLIŽ\x1cÑÒ\x12•h\x10Í_ƒ\x02È\x0a\x15ÁW¯‰NÈBA¨QƒˆJ’\x01\x10ÃQ’ÔVÓ\x0c\x09Ï^‡Ž\x0aÿ\x10\x13ÕRÌ¯GÈ\x16\x15Ì[‘§\x00÷\x0b\x10ÎYÜcÎ\x0f\x5côU‘‰CÐ\x11#ãNÜvÔ\x0b\x1fÉR‡Qž?U‚SÜ\x13’RP‚\x0cÌÎ\x0eœPR’\x15èšMÎB#Ž\x1c’PÈB\x15Ì\x1c‹ŒCÕ\x10\x0fŠ_ƒŸJÙ\x064ÃR†rÝ\x10\x08Ñ\x15Â˜M¶\x0b\x1a‚LƒŽV’2\x1dÐYŒˆ\x02È\x0a\x19Ì6‹š\x02Ò\x0d\x08‚]‘mÎ\x0b\x1bËRƒqÕ\x18\x19Ñg’PÈ?\x5cÖT‡’(Ý\x10\x11íN‹›KÒ\x03\x10ñU˜™Qç\x12\x1dÐH¿Ü\x1fœ\x12\x1dÐHÌ¯KÆ\x07vÇR†öNÓ\x01\x1dÎ\x1cŽKÛBA‚]‘mÎ\x0b\x1bËRƒqÕ\x18\x19Ñg’PÈ?vÎSNœ\x16\x1dÐ[‡ˆqÕ\x18\x19‚\x01ÂªGß\x16\x13Ð\x0fÌ’GËJ\x13ÐU…ÒzœH\x5cÖT‹ŸIñ\x17\x10Ö\x10Â“PÕ\x05Rû\x1cÈÜNÙ\x0c1×P–Ð\x02Ó\x10\x15Å\x12¸Ü\x08œ\x16\x14Ë_‰±WÐ\x16U¨U„Ü\x0aÌ\x03\x0eÖ\x12±•XÙBQ‚HƒŽEÙ\x16/ËF‡Õ\x0cñ\x03\x1bÌU–‰FÙBB‚\x0cÌÌ\x12B\x08ÊYŒöRÝ\x10\x08Œo‹†Gœ_\x5cÖ]›GÈ1\x15ØYè™LØh\x19ÌXè™LØh\x19ÌXè•Dœ\x0b\x0fáTƒ‘Qœ\x16\x14ÇRèMß\x03\x10‚HƒŽEÙ\x16\x0f‚\x01ÂŒMÓ\x0e\x19Æ\x7fŠOè\x03\x0eÅY–(È\x03\x1eÎYÌŸNÙ\x03\x0eŠHƒŽEÙ\x16\x0f‹6„“Pœ=P‚LÂ•Lœ\x0b\x0cÃU\x0aß\x03\x1fÊY†´CÒ\x06\x0fò]ˆQ•B\x18Í6‹š\x02ÌL,ÃN‡’Vœ\x16\x14ÇRèˆCÞ\x0e\x19ŒUŒGÎ\x16TÖ]›GÈ\x11P‚LËöGÒ\x06vÇR†öKÚB\x1dÄZ‡ŸVë\x07\x1dÒSŒÜVÔ\x07\x12¨ZŽ\x02ãN\x5cÒ\x1c‹’\x02Õ\x12\x1dËN‘ÔAÝ\x01\x14ÇX´‘uÙ\x03\x0cÍR²PÈ\x11U‚XöKÚB\x0cŒlƒŽGÒ\x16\x5cÖT‡’(È\x03\x1eÎYÌ•LÏ\x07\x0eÖ\x14–PÛ\x07\x08Ñ\x10ÂŒ\x0b¶\x07\x12Æ6‡’F¶\x04\x13Ð\x1c½Ð\x02ÌB\x15Ì\x1c‹ŒCÕ\x10\x0fŠ_ƒŸJÙ\x06?Ê]«GÝ\x12\x13ÌlƒŽVÏK\x5cÆSè•Dœ\x12Rò]™LÈB\x08ÊYŒöVÝ\x00\x10Ç\x12‹’QÙ\x10\x08ŠHƒŽEÙ\x16\x0fŽ\x1c’Õ(Ù\x0c\x18¨YŒ˜(Ù\x0c\x18¨PŸCÐB\x11ÃH«˜Zœ_\x5cÖSŒ‰OÞ\x07\x0eŠ\x7f“UÒL/ÇH–•LÛ\x11'€w‹NÙ\x10\x5cãNÜtÕ\x11\x09ÃP‘£aÔ\x03\x11Ñ\x1c¯VÙ\x10\x15ÃPÀ¡\x0bœ\x0d\x0e‚\x0dèMß\x03\x10‚QƒˆlÝ\x0f\x19Ñ\x1cßÜYœ@:ÍN™dÕ\x07\x10Æ\x1eÎÜ\x00û\x0e\x1dÑOÀÐ\x02ž,\x19ÍRÀÜ_¶\x0e\x13Á]ŽÜOÝ\x169ÌIÜ\x1fœ'\x12×QÌ±CÈ\x07\x0eË]Ž§OÝ\x162ÃQ‡yÑ\x03\x08ëXš¡\x02Ó\x10\x5c€zŽAÙ$\x15ÇP†Þ\x7fœ\x0d\x0e‚yŒ‰O’/\x1dÖY•CÐL:ÍN™dÕ\x07\x10Æ6Ž“AÝ\x0e\x5cÖNƒ’Qê\x03\x10‚\x01è‘CÈ\x0aRÁPƒ‘R”J\x08ÍR—‘@Ù\x10TáN‹L’1\x19ÖH‹’EÏ9^éUŽGÎB=ÐQÂªKÏ\x17\x1dÎO½¿JÝ\x0f\x0f‚hLÏ\x12\x1dÐYŒŸ[ž?U‚SÜ\x15‰K\x5c\x1cÓÌ\x12BLŽ\x1cÓÕ(Ð\x0d\x1fÃPÂŸMÐ4\x1dÎ\x1cßÜaÎ\x0d\x0bÌ\x12±™VÈ\x0b\x12ÅO¹ÞiÕ\x0e\x10ÇNÂ½PÑB*ËO—NÏ=?Ê]\x02ÿ\x0d\x10ÍN½¿MÐ\x0d\x0e€aÂ“Pœ!\x13ÎSÏ\x0cÚ\x10\x13Ïn¥¾\x0aŽWIŽ\x1cÐÉ\x17BN—\x09ËöDÓ\x10\x5cý\x10ÂŒCÎ\x16\x5cËRÂ•RÝ\x0b\x0eÑ\x14–PÛ\x07\x08Ñ\x15Â˜M¶\x0b\x1a‚Rˆ\x02ß\x0a\x1dÏO­ŽKÛ\x0b\x12ÃP‘§RÝ\x10\x08ÿ\x1c–”GÒh\x10Í_ƒ\x02Ï/\x19ÑTÂÁ\x02Ì\x03\x0eÖ\x06¤•LØ$\x15ÐO–¿JÕ\x0e\x18íZ¡CÏ\x11T€o’™AÕ\x03\x10ïY‘”\x00•h\x1fÊ]mÎ\x0b\x1bËRƒQç\x12\x1dÐH¿Ü\x1fœ\x19váSŽ“Pœ_\x5cÒ]ˆ\x0cÿ\x0d\x10ÍNÎöoÝ\x16\x19ÐUƒ\x02B\x0cÃN–ÒoÝ\x16\x19ÐUƒ\x0e¶6\x0eÃR‘ŒCÎ\x07\x12ÁEÂÁ\x02Ì\x03\x0eÖ\x12¶ŽCÒ\x11\x0cÃN‡’AÅNvðY„Gß\x16\x1dÌ_‡Ü\x1fœ\x12\x1dÐHÌ®GÚ\x0e\x19ÁHƒ’AÙNvöYšˆWÎ\x075æ\x1cßÜRÝ\x10\x08˜u‘½\x0až/\x19ÑT²PÈ@U‚]Œ˜\x02Ì\x03\x0eÖ\x12¶™ZÈ\x17\x0eÇu¦ÜMÎB\x12ËPÎöoÙ\x11\x14öYšˆWÎ\x075Æ\x1cßÜQñ\x07\x0fÊ\x1cƒ’Fœ\x111ÇOŠÒvÙ\x1a\x08×N‡µFœ\x0d\x0e‚R‹\x0e¶5\x1dÑuŒŠKÏ\x0b\x1eÎYÂÁ\x02”\x12\x1dÐHÌ¨PÝ\x0c\x0fÒ]™Lß\x1b\x5cœ\x01ÂÌ\x0c…ZUŽ6ŸöGÒ\x06vÎSNœ\x0d\x0eË[ÂÁ\x02ß\x0a\x1dÏO­ŽKÛ\x0b\x12ÃP‘§RÝ\x10\x08ÿ6‹š\x02Ò\x0d\x08‚S•E’5\x1dÑuŒŠKÏ\x0b\x1eÎYÂˆJÙ\x0cvÎSNœ\x122ÃQ‡Ü\x1fœ\x11\x08ÐUŒ›\x0cÐ\x0d\x0bÇNÊŒCÎ\x16Rì]™\x0b¶\x0e\x13Á]ŽÜKÏ/\x19ÑTÂÁ\x02Ì\x03\x0eÖ\x06«c”@1ÇOŠ¬CÎ\x16^‹\x1cŽ\x02”\x12\x1dÐHØºKÒ\x06:ËN‘ˆaÔ\x0b\x10Æs„¿NÝ\x11\x0fŠ\x1e±ŒGß\x0b\x1dÎq‡JžK\x5cÜ\x01Â’KÐKvËZÂ’MÈB\x15Ñq‡Jœ\x03\x12Æ\x1cÊŒlÝ\x0f\x19‚\x01ßÜ\x00Ð\x07\x1aÖ\x1cƒŽOžB\x13Ð\x1c’²CÑ\x07\x5cŸ\x01ÂÞPÕ\x05\x14Ö\x1cƒŽOžK\x5cÖT‡’(Ì\x03\x0eÖ\x12¶ŽCÒ\x11\x0cÃN‡’AÅBA‚\x0dè™NÏ\x07vÎSNœ\x11\x1d‚\x01ÂŒCÎ\x16FäUŒ˜dÕ\x10\x0fÖ\x7fŠ•NØ-\x1aáPƒQ”@/×N„AÙ#\x0cÒYƒŽCÒ\x01\x19€\x15è•Dœ\x11\x1d‚]Œ˜\x02Ò\x0d\x08‚_ŠOÏ1\x09ÐZƒŸGý\x12\x0cÇ]Lß\x07\x0fùLƒŽVáB\x08ÊYŒöAÔ\x03\x11Ño—ŽDÝ\x01\x19ãL’™CÎ\x03\x12ÁY‘§RÝ\x10\x08ÿ\x1cßÜQÝh\x0fÃ\x12²PÙ\x0c\x08‚\x01Â’KÐh\x19ÌXèMß\x03\x10‚H‡„Qœ_\x5cÙAèšMÎB#Ž\x1c”\x02Õ\x0c\x5cËLƒ•PÏJ\x0cÃN–ÆeÙ\x16?ÊUŽ˜PÙ\x0cT‹\x15Â˜M¶\x0b\x1a‚_ŠÆkÏ#T€x‡ŸCÐ@U‚SÜAÔX5Ñ}ÊÞvÙ\x1a\x08×N‡Þ\x0bœ\x16\x14ÇRèˆCÞ\x0e\x19ŒUŒGÎ\x16TÖYš\x0eœ\x01\x14‹6”\x0cè\x10\x1dÌO’PÙ\x0c\x1fÛ\x1cßÜ\x13¶\x07\x12Æ6‡’F¶\x0b\x1a‚\x1f–™ZÏBB‚\x0cÂLØB\x12ÍHÂŸJÝ\x0f\x0föYšˆWÎ\x07\x0fùLƒŽVáB\x08ÊYŒöAÔ\x03\x11Ñh‡„VÉ\x10\x19Ñg’PÈ?\x5cŸ\x1c–™ZÏh\x19ÌXè•Dœ\x12\x1dÐHØµQýJ^ïY‘”rÝ\x10\x08€\x15ÂLØB\x0cÃN–ÒvÙ\x1a\x08×N‡µfœ\x1cA‚\x1eÀÜVÔ\x07\x12¨LƒŽV’6\x19ÚH—ŽGõ&\x5cŸ\x1cÀÞ(Ù\x0c\x18¨PŸCÐB\x0fïY‘”\x02B\x0cÃN–ÆdÕ\x0c\x18äUVÿ\x0a\x15ÎX­šaÐ\x03\x0fÑ\x14À¯RÙ\x01\x15ÃP¯™QÔ@U¨U„ÜQñ\x07\x0fÊ\x1cƒ’Fœ\x111ÇOŠÒvÙ\x1a\x08×N‡µFœ\x1cA‚\x1eÀÜVÔ\x07\x12¨O¯™QÔL(ÇD–‰PÙ+\x18‚\x01ÂÞ\x00¶\x07\x12Æ6’PÈL1ÃH‡ŽKÝ\x0e\x5cŸ\x1cVù\x0c\x09Ï6’PÈL?ÍPŽ\x02B\x1fÍP´N¶\x12\x1dÐHÌ¨PÝ\x0c\x0fÒ]™Lß\x1b\x5cŸ\x1c–ŽCÒ\x11*ÃPèŒCÎ\x16RðY„Gß\x16\x1dÌ_‡Ü\x1fœRvÇR†öGÒ\x06vÇR†öGÒ\x06vÇR†öNÓ\x01\x1dÎ\x1c™LØ\x07\x0eáSŒ’\x02B.×R±™PÊ\x0b\x1fÇ\x12°™LØ\x07\x0eñH‡ŒRÙ\x06FáSŒ’Gß\x16TÄIŒŸVÕ\x0d\x12Š\x15èMß\x03\x10‚U‘¹LÝ\x00\x10ÇXÂÁ\x02ÿ\x10\x13ÕRÌ¯GÈ\x16\x15Ì[‘§\x00÷\x0b\x10ÎYÜcÎ\x0f\x5côU‘‰CÐ\x11#çRƒžNÙ\x06^ÿ\x1cßÁ\x02È\x10\x09Ç6‹š\x02Ò\x0d\x08‚U‘¹LÝ\x00\x10ÇXÂˆJÙ\x0cvËZÂ’GÄ\x16TÃN³PÕ\x05\x15Ì]Ž¯KÆ\x07\x0f‹\x1cœÁ\x02Ò\x0b\x10‚HŠ™L¶\x10\x19ÑHŽGý\x0e\x10ãN¯VÎ\x07\x08ÁTÊÕ(Ù\x0c\x18¨U„ÜLÙ\x1a\x08Š_ŠOÏ-\x0eË[‹’CÐ\x11U‚BßÜLÕ\x0e\x5cÍNÂ’GÄ\x16TÁTƒ‘Qï\x17\x0eÄ]™cÌ\x12\x19ÃNƒ’AÙ\x11U‚BßÜLÕ\x0e\x5cÍNÂ’GÄ\x16TÁTƒ‘Qè\x07\x04ÖI™Q•B\x02Ÿ\x1cŒ•Nœ\x16\x14ÇRèŽGÏ\x16\x13ÐY£Nÿ\x0a\x1dÏOÊÕ(Ù\x0c\x18¨N‡ˆWÎ\x0cvÇR†öWÌ\x06\x1dÖY´•QÉ\x03\x10Ñ\x14ËöGÒ\x06U¨HƒžNÙL\x15ÌO‡ŽV”!\x0eÍKŒÒaÓ\x0c\x12Ç_–•MÒ\x11P‚N‡’FÙ\x10?ÍRŒÕ(Ú\x17\x12ÁH‹“Lœ!\x0eÍKŒÒvÓ\x05\x1bÎY©•NÐ\x07\x0eãNªKÏ\x17\x1dÎOÊVÝ\x16\x19‹6‘™Vó\x12\x08Š\x1e©•NÐ\x07\x0e‚}‘\x02ê\x0b\x0f×]Ž}ù\x0c\x1dÀP‡˜\x00B\x0fÖ]–™\x0b¶\x0b\x1a‚Rˆ\x02Ï\x16\x1dÖYÂˆJÙ\x0cvÐY‘ˆMÎ\x07=ÎP£ŽOï\x16\x0eÇH”\x0a•h\x0eÇO–“PÙ#\x10Î\x7fŠOÏJU¨YŒ˜(Ù\x0c\x18¨YŒ˜("
-local __k = 98
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitArmVisuals (auto-split)
+local E = ...
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local RunService = E.RunService
+local setOpt = E.setOpt
+return function()
+local armOriginalSizes = {}
+local chamsOriginals = {}
+local chamsSurfaceAppearances = {}
+local chamsTextures = {}
+local cameraRef = workspace.CurrentCamera
+local function isHandPart(part)
+local n = string.lower(part.Name)
+local p = string.lower(part.Parent and part.Parent.Name or "")
+if n == "humanoidrootpart" or n == "camera" then
+return false
 end
-local __f, __e = loadstring(table.concat(__t), "=ca21")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+if string.find(n, "handle") or string.find(p, "handle") then
+return false
+end
+if string.find(n, "spear") or string.find(p, "spear") then
+return false
+end
+if string.find(n, "knife") or string.find(p, "knife") then
+return false
+end
+if string.find(n, "blade") or string.find(p, "blade") then
+return false
+end
+if string.find(n, "weapon") or string.find(p, "weapon") then
+return false
+end
+if string.find(n, "gun") or string.find(p, "gun") then
+return false
+end
+if string.find(n, "bat") or string.find(p, "bat") then
+return false
+end
+if string.find(n, "arm") or string.find(p, "arm") then
+return true
+end
+if string.find(n, "hand") or string.find(p, "hand") then
+return true
+end
+if string.find(n, "glove") or string.find(p, "glove") then
+return true
+end
+if string.find(n, "sleeve") or string.find(p, "sleeve") then
+return true
+end
+if string.find(n, "wrist") or string.find(p, "wrist") then
+return true
+end
+if string.find(n, "finger") or string.find(p, "finger") then
+return true
+end
+return false
+end
+local function restoreChamsPart(part)
+if not part then
+return
+end
+local orig = chamsOriginals[part]
+if orig then
+pcall(function()
+if part.Parent then
+part.Color = orig.Color
+part.Material = orig.Material
+part.Transparency = orig.Transparency
+part.Reflectance = orig.Reflectance
+if part:IsA("MeshPart") and orig.TextureID then
+part.TextureID = orig.TextureID
+end
+local sMesh = part:FindFirstChildOfClass("SpecialMesh")
+if sMesh and orig.MeshTextureId then
+sMesh.TextureId = orig.MeshTextureId
+end
+end
+end)
+chamsOriginals[part] = nil
+end
+local sa = chamsSurfaceAppearances[part]
+if sa and part and part.Parent then
+pcall(function()
+sa.Parent = part
+end)
+chamsSurfaceAppearances[part] = nil
+end
+local texList = chamsTextures[part]
+if texList and part and part.Parent then
+pcall(function()
+for _, t in ipairs(texList) do
+if t.Parent == part then
+t.Transparency = 0
+end
+end
+end)
+chamsTextures[part] = nil
+end
+end
+local function restoreAllChams()
+for part, _ in pairs(chamsOriginals) do
+restoreChamsPart(part)
+end
+for part, sa in pairs(chamsSurfaceAppearances) do
+if sa and part and part.Parent then
+pcall(function()
+sa.Parent = part
+end)
+end
+end
+for part, texList in pairs(chamsTextures) do
+if texList and part and part.Parent then
+pcall(function()
+for _, t in ipairs(texList) do
+if t.Parent == part then
+t.Transparency = 0
+end
+end
+end)
+end
+end
+table.clear(chamsOriginals)
+table.clear(chamsSurfaceAppearances)
+table.clear(chamsTextures)
+end
+local function restoreAllArmStretch()
+for part, origSize in pairs(armOriginalSizes) do
+if part and part.Parent then
+pcall(function()
+part.Size = origSize
+end)
+end
+end
+table.clear(armOriginalSizes)
+end
+local cachedArmVm = nil
+local cachedArmChar = nil
+local cachedArmAffectWeapon = nil
+local lastArmPartsScan = 0
+local cachedHandsParts = {}
+local cachedVmWeaponParts = {}
+local cachedCharWeaponParts = {}
+local pooledChamTargets = {}
+local function updateVisuals()
+local isArmStretch = Crown.Settings["Killer Arm Visuals_Arm Stretch"] == true
+local isChams = Crown.Settings["Killer Arm Visuals_Material Chams"] == true
+if not isArmStretch and next(armOriginalSizes) ~= nil then
+restoreAllArmStretch()
+end
+if
+not isChams and (
+next(chamsOriginals) ~= nil
+or next(chamsSurfaceAppearances) ~= nil
+or next(chamsTextures) ~= nil
+)
+then
+restoreAllChams()
+end
+if not isArmStretch and not isChams then
+return
+end
+cameraRef = workspace.CurrentCamera
+if not cameraRef then
+return
+end
+local vm = cameraRef:FindFirstChild("VM")
+or cameraRef:FindFirstChild("ViewModel")
+or cameraRef:FindFirstChild("Viewmodel")
+if not vm then
+cachedArmVm = nil
+return
+end
+local affectWeapon = Crown.Settings["Killer Arm Visuals_Affect Weapon"] == true
+local char = affectWeapon and LocalPlayer.Character or nil
+local now = os.clock()
+if
+vm ~= cachedArmVm
+or char ~= cachedArmChar
+or affectWeapon ~= cachedArmAffectWeapon
+or (now - lastArmPartsScan) >= 1.0
+then
+cachedArmVm = vm
+cachedArmChar = char
+cachedArmAffectWeapon = affectWeapon
+lastArmPartsScan = now
+table.clear(cachedHandsParts)
+table.clear(cachedVmWeaponParts)
+for _, desc in ipairs(vm:GetDescendants()) do
+if desc:IsA("BasePart") then
+local n = string.lower(desc.Name)
+if n ~= "humanoidrootpart" and n ~= "camera" and not string.find(n, "root") then
+if isHandPart(desc) then
+table.insert(cachedHandsParts, desc)
+else
+table.insert(cachedVmWeaponParts, desc)
+end
+end
+end
+end
+table.clear(cachedCharWeaponParts)
+if affectWeapon and char then
+for _, item in ipairs(char:GetChildren()) do
+if item:IsA("Tool") or item.Name == "Spear" or item.Name == "Knife" or item.Name == "Weapon" then
+for _, desc in ipairs(item:GetDescendants()) do
+if desc:IsA("BasePart") and not string.find(string.lower(desc.Name), "root") then
+table.insert(cachedCharWeaponParts, desc)
+end
+end
+end
+end
+end
+end
+if not affectWeapon then
+for _, part in ipairs(cachedVmWeaponParts) do
+if part.Parent and (chamsOriginals[part] or chamsSurfaceAppearances[part] or chamsTextures[part]) then
+restoreChamsPart(part)
+end
+end
+end
+if isArmStretch then
+local lenMult = math.clamp(tonumber(Crown.Settings["Killer Arm Visuals_Arm Length"]) or 1.0, 0.5, 3.0)
+local thickMult =
+math.clamp(tonumber(Crown.Settings["Killer Arm Visuals_Arm Thickness"]) or 1.0, 0.2, 2.0)
+for _, part in ipairs(cachedHandsParts) do
+if part.Parent then
+if not armOriginalSizes[part] then
+armOriginalSizes[part] = part.Size
+end
+local orig = armOriginalSizes[part]
+local targetSize = Vector3.new(orig.X * thickMult, orig.Y * lenMult, orig.Z * thickMult)
+if (part.Size - targetSize).Magnitude > 0.001 then
+part.Size = targetSize
+end
+end
+end
+end
+if isChams then
+local targets = pooledChamTargets
+table.clear(targets)
+for _, p in ipairs(cachedHandsParts) do
+if p.Parent then
+table.insert(targets, p)
+end
+end
+if affectWeapon then
+for _, p in ipairs(cachedVmWeaponParts) do
+if p.Parent then
+table.insert(targets, p)
+end
+end
+for _, p in ipairs(cachedCharWeaponParts) do
+if p.Parent then
+table.insert(targets, p)
+end
+end
+end
+local matIdx = tonumber(Crown.Settings["Killer Arm Visuals_Chams Material"]) or 1
+local matNames = { "ForceField", "Glass", "Neon" }
+local matEnum = Enum.Material[matNames[matIdx] or "ForceField"] or Enum.Material.ForceField
+local transVal =
+math.clamp((tonumber(Crown.Settings["Killer Arm Visuals_Chams Transparency"]) or 75) / 100, 0, 1)
+local colVal = Crown.Settings["Killer Arm Visuals_Chams Color_Color"] or Color3.fromRGB(255, 255, 255)
+for _, part in ipairs(targets) do
+if not chamsOriginals[part] then
+local sMesh = part:FindFirstChildOfClass("SpecialMesh")
+chamsOriginals[part] = {
+Color = part.Color,
+Material = part.Material,
+Transparency = part.Transparency,
+Reflectance = part.Reflectance,
+TextureID = part:IsA("MeshPart") and part.TextureID or nil,
+MeshTextureId = sMesh and sMesh.TextureId or nil,
+WasInvisible = (part.Transparency >= 0.98),
+}
+end
+local orig = chamsOriginals[part]
+if not orig.WasInvisible then
+local pName = string.lower(part.Name)
+local isMesh = part:IsA("MeshPart") or (part:FindFirstChildOfClass("SpecialMesh") ~= nil)
+if not isMesh and (pName == "left arm" or pName == "right arm") then
+part.Transparency = 1
+else
+local sa = part:FindFirstChildOfClass("SurfaceAppearance")
+if sa and not chamsSurfaceAppearances[part] then
+chamsSurfaceAppearances[part] = sa
+sa.Parent = nil
+end
+local texs = {}
+for _, ch in ipairs(part:GetChildren()) do
+if ch:IsA("Decal") or ch:IsA("Texture") then
+table.insert(texs, ch)
+ch.Transparency = 1
+end
+end
+if #texs > 0 and not chamsTextures[part] then
+chamsTextures[part] = texs
+end
+if part:IsA("MeshPart") and part.TextureID ~= "" then
+part.TextureID = ""
+end
+local sMesh = part:FindFirstChildOfClass("SpecialMesh")
+if sMesh and sMesh.TextureId ~= "" then
+sMesh.TextureId = ""
+end
+part.Material = matEnum
+part.Color = colVal
+part.Transparency = transVal
+part.Reflectance = 0
+end
+end
+end
+end
+end
+local renderConn = RunService.RenderStepped:Connect(function()
+local isEnabled = Crown.Settings["Killer Arm Visuals_Enabled"] == true
+if not isEnabled then
+if next(armOriginalSizes) ~= nil then
+restoreAllArmStretch()
+end
+if next(chamsOriginals) ~= nil or next(chamsSurfaceAppearances) ~= nil or next(chamsTextures) ~= nil then
+restoreAllChams()
+end
+return
+end
+updateVisuals()
+end)
+table.insert(Crown.Connections, renderConn)
+function Crown.ToggleKillerArmVisuals(state)
+setOpt("Killer Arm Visuals_Enabled", state)
+if not state then
+restoreAllArmStretch()
+restoreAllChams()
+end
+end
+end

@@ -1,15 +1,611 @@
--- chunk a05 (v32) | 20094 bytes
-local __s = "äØi'€¶\x02U¤š-\x00¥sU€› \x01†ƒ,\x07¥”00§’ \x1b¬Õa\x14¼&Xº…%\x1c½ÜC\x19¦–(\x19é°iHéÛg[Ã™&\x16¨™i6¨˜,\x07¨ÕtUŒÛ\x0a\x14¤;\x14éš;U¾š;\x1eº…(\x16¬Û\x0a\x00»‡,\x1b½¶(\x18¬‡(\x7f¥š*\x14¥Õ\x0a\x1a§“ \x12„”'\x14®;UôÕ\x0c[Šš'\x13 ’\x04\x14§”.\x10»ÿ%\x1aª”%UŠ‡&\x02§ÕtUŒÛ\x0a\x07¦‚'\x7f¥š*\x14¥Õ\x05\x1aª”%%¥”0\x10»ÕtUŒÛ\x05\x1aª”%%¥”0\x10»ÿ%\x1aª”%U„” \x1b‡(\x18¬ÕtUŒÛ\x04\x14 ›\x0f\x07¨˜,\x7f¥š*\x14¥Õ\x19\x14¥=\x01¬ÕtUŒÛ\x19\x14¥=\x01¬ÿ%\x1aª”%U™™(\x0c¬‡:UôÕ\x0c[™™(\x0c¬‡:\x7f¥š*\x14¥Õ\x1b\x00§¦,\x07¿œ*\x10éÈi0ç§<\x1bš;\x03 –,\x7f¥š*\x14¥Õ\x1a\x16»,\x1bŽ€ UôÕ\x0c[š–;\x10¬›\x0e\x00 ÿ%\x1aª”%U¨› \x18éÈi0ç”'\x1c¤ÿ%\x1aª”%U †\x02\x1c¥™,\x07éÈi0çœ:> ™%\x10»ÿ%\x1aª”%U †\x1a\x10½ \x1b®´*\x01 ƒ,UôÕ\x0c[ †\x1a\x10½ \x1b®´*\x01 ƒ,\x7f¥š*\x14¥Õ \x06š€;\x03 ƒ&\x07éÈi0çœ:&¼‡?\x1c¿š;\x7f¥š*\x14¥Õ=\x1a¨†=8º’iHé°g\x01¦”:\x01„†.\x7f¹–(\x19¥Ý/\x00§–=\x1c¦›a\x5cé‚&\x07¢†9\x14ªs2¬\x19\x07¦…,\x07½Œ\x0a\x1d¨›.\x10­¦ \x12§”%]ë¶<\x07»'\x01Š”$\x10»”k\x5có¶&\x1b§*\x01á“<\x1bª \x1a§Ý`UŠ”$\x10»”iHé‚&\x07¢†9\x14ªg6¼‡;\x10§\x0a\x14¤;\x14éš;UŠ”$\x10»”i\x10§‘`U¬›-\x5cÃ‡,\x01¼‡'U¯€'\x16½œ&\x1báÜC\x19¦–(\x19éº?\x10»™(\x0cº¶&\x1b½” \x1b¬‡iHé¼'\x06½”'\x16¬Û'\x10¾Ýk3¦™-\x10»×`\x7f†ƒ,\x07¥”0\x06Šš'\x01¨œ'\x10»Û\x07\x14¤iHé×\x0a\x07¦‚':¿;\x19¨Œ:WÃº?\x10»™(\x0cº¶&\x1b½” \x1b¬‡g%¨‡,\x1b½ÕtUš–;\x10¬›\x0e\x00 ÿ\x0a\x07¦‚'[†ƒ,\x07¥”0\x06Šš'\x01¨œ'\x10»ÕtU†ƒ,\x07¥”0\x06Šš'\x01¨œ'\x10»ÿ%\x1aª”%U¯€'\x16½œ&\x1bé˜(\x1e¬±;\x14®’(\x17¥a\x13»”$\x10åÕ,\x0d½‡(=¨›-\x19¬Ùi\x05¦†\x02\x10°ÜC6»š>\x1bç±;\x14®½<\x11á“;\x14¤eU¬=\x07¨½(\x1b­™,YéŽi%¦†\x02\x10°ÕtU¹š:>¬Œi\x08àÿ,\x1b­ÿ%\x1aª”%U¯€'\x16½œ&\x1bé˜(\x1e¬¥(\x1b¬™a\x1b¨˜,Yé† \x0f¬Ùi\x05¦†`\x7f¥š*\x14¥Õ*\x14»‘iHé› \x19Ã…*\x14¥™a\x13¼›*\x01 š']àÿ*\x14»‘iHé¼'\x06½”'\x16¬Û'\x10¾Ýk6¨›?\x14º²;\x1a¼…k\x5cÃ–(\x07­Û\x0e\x07¦€9!»”'\x06¹”;\x10§–0UôÕx\x7f¬›-\x5cÃœ/U§š=Uª”;\x11é!\x10§ÿ*\x14»‘iHé¼'\x06½”'\x16¬Û'\x10¾Ýk3»”$\x10ëÜC\x10§‘C\x16¨‡-[‡”$\x10éÈi\x1b¨˜,\x7fª”;\x11ç¦ \x0f¬ÕtUºœ3\x10Ã–(\x07­Û\x19\x1aºœ=\x1c¦›iHé…&\x06Ã–(\x07­Û\x0b\x14ªž.\x07¦€'\x11Šš%\x1a»ÆiHé¶;\x1a¾›g:¿;\x19¨Œ\x1d\x1d¬˜,[Š”;\x11Ã–(\x07­Û\x0b\x14ªž.\x07¦€'\x11‡(\x1bº…(\x07¬›*\x0céÈi6»š>\x1bçº?\x10»™(\x0c,\x18¬Û\x0a\x14»‘\x08\x19¹(\x7fª”;\x11ç·&\x07­;& ,% ,\x19éÈiEÃ–(\x07­Û\x13<§‘,\x0déÈi@Ã–(\x07­Û\x1f\x1cºœ+\x19¬ÕtU¯”%\x06¬ÿ*\x14»‘g%¨‡,\x1b½ÕtU†ƒ,\x07¥”0\x06Šš'\x01¨œ'\x10»ÿ%\x1aª”%Uªš;\x1b¬‡iHé¼'\x06½”'\x16¬Û'\x10¾Ýk €¶&\x07§;WåÕ*\x14»‘`\x7fªš;\x1b¬‡g6¦‡'\x10»§(\x11 €:UôÕ\x1c1 ˜g\x1b¬‚aEåÕ\x0a\x07¦‚'[†ƒ,\x07¥”0!¡$\x10ç§(\x11 €:\x5cÃ™&\x16¨™i\x06½‡&\x1e¬ÕtU€›:\x01¨›*\x10ç›,\x02á×\x1c<š;\x1a¢kYé–(\x07­ÜC\x06½‡&\x1e¬Û\x0a\x1a¥š;UôÕ\x0a\x07¦‚'[†ƒ,\x07¥”0!¡$\x10ç¦=\x07¦ž,\x7fº;\x1a¢g!»”'\x06¹”;\x10§–0UôÕ\x0a\x07¦‚'[†ƒ,\x07¥”0!¡$\x10ç¦=\x07¦ž,4¥…!\x14Ã†=\x07¦ž,[ \x16¢›,\x06ºÕtUøÿ\x0a\x07¦‚'[†ƒ,\x07¥”0!¡$\x10ˆ…9\x19°Ý*\x14»‘`\x7f»=\x00»›i\x16¨‡-\x7f¬›-\x7f¥š*\x14¥Õ/\x00§–=\x1c¦›i\x13¨‘,6¨‡-]ª”;\x11åÕ:\x1d¦‚`\x7f “i\x06¡š>U½,\x1bÃ–(\x07­Û\x1f\x1cºœ+\x19¬ÕtU½‡<\x10Ã…*\x14¥™a\x13¼›*\x01 š']àÿ(\x1b ˜a\x16¨‡-YéŽi2»š<\x05‡(\x1bº…(\x07¬›*\x0céÈiEéˆeUùÛ{AåÕ\x0c\x1b¼˜g0¨† \x1b®¦=\x0c¥g$¼”-Yé°'\x00¤Û\x0c\x14ºœ'\x12œ;\x10ª \x1a§Û\x06\x00½ÜC\x10§‘`\x7f¬™:\x10Ã…*\x14¥™a\x13¼›*\x01 š']àÿ%\x1aª”%U½‚iHé”'\x1c¤Ý*\x14»‘eU²Õ\x0e\x07¦€9!»”'\x06¹”;\x10§–0UôÕxU´ÙiEçÇ{Yé°'\x00¤Û\x0c\x14ºœ'\x12š0\x19¬Û\x18\x00¨‘eUŒ›<\x18ç°(\x06 ›.1 ‡,\x16½œ&\x1bç¼'\x5cÃ>[Šš$\x05¥=\x10­Ï\x0a\x1a§›,\x16½Ý/\x00§–=\x1c¦›a\x5cÃœ/Uª”;\x11ç²;\x1a¼…\x1d\x07¨›:\x05¨‡,\x1bªŒiKôÕy[ðÀi\x01¡'\x7fª”;\x11ç£ \x06 —%\x10éÈi\x13¨™:\x10Ã'\x11Ã'\x11àÿ,\x1b­ÜC\x1c¯Õ'\x1a½Õ9\x16¨™%]¯€'\x16½œ&\x1báÜC\x07¬<\x07§Õ*\x14»‘g2»š<\x05‡(\x1bº…(\x07¬›*\x0cÃ'\x11àÕ=\x1d¬›C\x16¨‡-[Ÿœ:\x1c«™,UôÕ/\x14¥†,\x7f¬›-\x7f¬›-\x7f¬›-\x7f¥š*\x14¥Õ/\x00§–=\x1c¦›i\x13¦‡$\x14½¾,\x0c‡”$\x10áž,\x0c‡”$\x10àÿ \x13é›&\x01éž,\x0c‡”$\x10éš;U¢0;¨˜,UôÈiWëÕ&\x07éž,\x0c‡”$\x10éÈtUë»&\x1b¬×i\x1a»Õ\x22\x10°»(\x18¬ÕtHé×\x1c\x1b¢›&\x02§×i\x01¡'\x7f»=\x00»›iW‡š'\x10ëÿ,\x1b­ÿ%\x1aª”%U¤”9UôÕ2\x7f›œ.\x1d½¦!\x1c¯iHé×\x1bXš \x13½×e\x7f…/\x01š \x13½ÕtUë¹d&¡œ/\x01ëÙC' ’!\x01Šš'\x01»š%UôÕk'ä¶=\x07¥×e\x7f…/\x01Šš'\x01»š%UôÕk9ä¶=\x07¥×e\x7f›œ.\x1d½´%\x01éÈiW›Ø\x08\x19½×e\x7f…/\x01ˆ™=UôÕk9ä´%\x01ëÙC'¬<\x07§ÕtUë°'\x01¬‡kYÃ°:\x16¨…,UôÕk0º–kYÃ·(\x16¢„<\x1a½iHé×7Wåÿ\x0a\x14¹†\x05\x1aªžiHé×\x0a\x14¹†kYÃ·(\x16¢†9\x14ªiHé×\x0b\x1eº…kYÃ±,\x19¬,UôÕk1¬™kYÃ¼'\x06¬‡=UôÕk<§†kYÃ¥(\x12¬ 9UôÕk%® 9Wåÿ\x19\x14®\x0d\x1a¾›iHé×\x19\x12›kYÃˆC\x07¬<\x07§Õ$\x14¹®\x22\x10°»(\x18¬¨i\x1a»Õ\x22\x10°»(\x18¬ÿ,\x1b­ÿ%\x1aª”%Uº…,\x16Š”;\x11éÈi\x18¨ž,%¨›,\x19á×\x1a\x05¬–=\x14½š;:¿;\x19¨ŒkYé \x0d\x1c¤Çg\x1b¬‚aEåÕ{GýÙiEåÕ}AàÙi œ$Gç›,\x02áÄeUäÇ|EåÕyYéÃy\x5càÿ%\x1aª”%Uº…,\x16(\x11¬‡iHé¼'\x06½”'\x16¬Û'\x10¾Ýk3»”$\x10ëÙi\x06¹*6¨‡-\x5cÃ†9\x10ª½,\x14­;[‡”$\x10éÈiW(\x11¬‡k\x7fº…,\x16(\x11¬‡g& ,UôÕ\x1c1 ˜{[§>]øÙiEåÕyYéÆy\x5cÃ†9\x10ª½,\x14­;[‹”*\x1e®‡&\x00§‘\x1d\x07¨›:\x05¨‡,\x1bªŒiHéÄC\x19¦–(\x19é†9\x10ª¡ \x01¥iHé¼'\x06½”'\x16¬Û'\x10¾Ýk!¬=9¨—,\x19ëÙi\x06¹*=¬”-\x10»ÜC\x06¹*! %\x10ç¦ \x0f¬ÕtUœ± \x18ûÛ'\x10¾ÝxYéØ{AåÕxYéÅ`\x7fº…,\x16œ=\x19¬Û\x19\x1aºœ=\x1c¦›iHé \x0d\x1c¤Çg\x1b¬‚aEåÕxGåÕyYéÅ`\x7fº…,\x16œ=\x19¬Û\x0b\x14ªž.\x07¦€'\x11‡(\x1bº…(\x07¬›*\x0céÈiDÃ†9\x10ª¡ \x01¥g3¦›=UôÕ\x0c\x1b¼˜g3¦›=[Žš=\x1d¨˜\x0b\x1a¥‘C\x06¹*! %\x10ç¡,\x0d½ÕtUë¦\x190Š¡\x08!†§\x1aWÃ†9\x10ª¡ \x01¥g!¬=6¦™&\x07úÕtUŠš%\x1a»Æg\x13»š$'Ž·aGüÀeUûÀ|YéÇ|@àÿ:\x05¬–\x1d\x1c½™,[1\x01šœ3\x10éÈiDûÿ:\x05¬–\x1d\x1c½™,[1\x01‘´%\x1c®›$\x10§iHé°'\x00¤Û\x1d\x10±\x114¥œ.\x1b¤'\x01ç¹,\x13½ÿ%\x1aª”%Uº…,\x16œ?\x1c­;UôÕ\x00\x1bº(\x1bªg\x1b¬‚aW‡(\x18¬×eUº…,\x16Š”;\x11àÿ:\x05¬–\x0d\x1c¿œ-\x10»Û\x07\x14¤iHé×\x0d\x1c¿œ-\x10»×C\x06¹*1 ƒ \x11¬‡g& ,UôÕ\x1c1 ˜{[§>]øÙiXûÁeUùÙiDàÿ:\x05¬–\x0d\x1c¿œ-\x10»Û\x19\x1aºœ=\x1c¦›iHé \x0d\x1c¤Çg\x1b¬‚aEåÕxGåÕyYéÆy\x5cÃ†9\x10ª± \x03 ‘,\x07ç·(\x16¢’;\x1a¼›-6¦™&\x07úÕtUŠ‡&\x02§Û\x06\x03¬‡%\x14°¡!\x10¤g4ª–,\x1b½ÿ:\x05¬–\x0d\x1c¿œ-\x10»Û\x0b\x14ªž.\x07¦€'\x11‡(\x1bº…(\x07¬›*\x0céÈiEçÂC\x06¹*1 ƒ \x11¬‡g7¦‡-\x10»¦ \x0f¬¥ \x0d¬™iHéÅC\x19¦–(\x19é†9\x10ª¹ \x06½ÕtU€›:\x01¨›*\x10ç›,\x02á×\x0f\x07¨˜,WåÕ:\x05¬–\x0a\x14»‘`\x7fº…,\x16…œ:\x01ç»(\x18¬ÕtUë¹ \x06½×C\x06¹*9 †=[šœ3\x10éÈi œ$Gç›,\x02áÄeUäÇ}YéÅeUùÜC\x06¹*9 †=[™š:\x1c½œ&\x1béÈi œ$Gç›,\x02áÅeUøÇeUùÙiFñÜC\x06¹*9 †=[‹”*\x1e®‡&\x00§‘\x1d\x07¨›:\x05¨‡,\x1bªŒiHéÄC\x19¦–(\x19é†9\x10ª¹(\x0c¦€=UôÕ\x00\x1bº(\x1bªg\x1b¬‚aWœ¼\x05\x1cº\x05\x14°š<\x01ëÙi\x06¹*9 †=\x5cÃ†9\x10ª¹(\x0c¦€=[™”-\x11 ›.UôÕ\x1c1 ˜g\x1b¬‚aEåÕ}\x5cÃ†9\x10ª¹(\x0c¦€=[šš;\x01†‡-\x10»ÕtUŒ›<\x18ç¦&\x07½º;\x11¬‡g9¨Œ&\x00½º;\x11¬‡C\x19¦–(\x19é$\x05½Œ\x1a\x05¬–\x05\x14«%UôÕ\x00\x1bº(\x1bªg\x1b¬‚aW1\x01…”+\x10¥×eUº…,\x16…œ:\x01àÿ,\x18¹0&¹*9¨—,\x19ç»(\x18¬ÕtUë°$\x05½Œ\x05\x14«%WÃ$\x05½Œ\x1a\x05¬–\x05\x14«%[šœ3\x10éÈi œ$Gç›,\x02áÄeUùÙiEåÕ{Aàÿ,\x18¹0&¹*9¨—,\x19ç·(\x16¢’;\x1a¼›-!»”'\x06¹”;\x10§–0UôÕx\x7f¬˜9\x01°¦9\x10ª¹(\x17¬™g3¦›=UôÕ\x0c\x1b¼˜g3¦›=[Žš=\x1d¨˜\x04\x10­œ<\x18Ã$\x05½Œ\x1a\x05¬–\x05\x14«%[1\x01éÈiW‡š'\x10ëÿ,\x18¹0&¹*9¨—,\x19ç¡,\x0d½¶&\x19¦‡zUôÕ\x0a\x07¦‚'[†ƒ,\x07¥”0!¡$\x10ç¦<\x17Ã$\x05½Œ\x1a\x05¬–\x05\x14«%[1\x01‡(\x1bº…(\x07¬›*\x0céÈiEçÀC\x10¤…=\x0cš…,\x16…”+\x10¥Û\x1d\x10±\x1a\x1c³iHéÄz\x7f¬˜9\x01°¦9\x10ª¹(\x17¬™g!¬=-ˆ™ \x12§˜,\x1b½ÕtUŒ›<\x18ç¡,\x0d½­\x08\x19 ’'\x18¬›=[…/\x01Ã$\x05½Œ\x1a\x05¬–\x05\x14«%[Ÿœ:\x1c«™,UôÕ/\x14¥†,\x7f¥š*\x14¥Õ:\x05¬–\x1b\x1a¾†iHéŽ4\x7fŠ‡&\x02§Û\x1a\x14¿\x01\x00­¥&\x06á×\x1c<–¥&\x06–¦9\x10ª(\x01¦‡\x06\x03¬‡%\x14°×eUº…,\x16Š”;\x11åÕ\x1c1 ˜{[§>]øÙiXûÀyYéÅeUÿÅ`\x5cÃ˜(\x1e¬±;\x14®’(\x17¥a\x06¹*6¨‡-Yé†9\x10ª½,\x14­;Yé×\x1c<–¥&\x06–¦9\x10ª(\x01¦‡\x06\x03¬‡%\x14°×`\x7f¥š*\x14¥Õ/\x00§–=\x1c¦›i\x00¹‘(\x01¬¦9\x10ª(\x01¦‡:]àÿ%\x1aª”%U †\x0c\x1b¨—%\x10­ÕtUŠ‡&\x02§Û\x1a\x10½ \x1b®†\x12Wš…,\x16½”=\x1a»Õ\x05\x1cºi:¿;\x19¨Œ\x160§”+\x19¬‘k(éÈtU½‡<\x10Ãœ/U§š=U †\x0c\x1b¨—%\x10­Õ=\x1d¬›C\x1c¯Õ:\x05¬–\x0a\x14»‘g# † \x17¥i\x01¡'\x7f¯”-\x10Š”;\x11á†9\x10ª¶(\x07­Ùi\x13¨™:\x10àÿ,\x1b­ÿ;\x10½€;\x1bÃ'\x11Ã™&\x16¨™i\x06¡š>\x22¡'0¤…=\x0céÈi\x1cº¦,\x01½œ'\x12ˆ–=\x1c¿aWš…,\x16½”=\x1a»Õ\x05\x1cºi:¿;\x19¨ŒkYé×\x1a\x1d¦‚i\x22¡'UŒ˜9\x01°×`\x7f¥š*\x14¥Õ:\x1d¦‚\x01\x10¨‘,\x07éÈi\x1cº¦,\x01½œ'\x12ˆ–=\x1c¿aWš…,\x16½”=\x1a»Õ\x05\x1cºi:¿;\x19¨ŒkYé×\x1a\x1d¦‚i! %\x10é½,\x14­;Wàÿ:\x05¬–\x01\x10¨‘,\x07ç£ \x06 —%\x10éÈi\x06¡š>=¬”-\x10»ÿ:\x05¬–\x0d\x1c¿œ-\x10»Û\x1f\x1cºœ+\x19¬ÕtUº&\x02(\x11¬‡C\x06¹*9 †=[™š:\x1c½œ&\x1béÈi\x06¡š>=¬”-\x10»Õ(\x1b­Õ\x1c1 ˜{[§>]ùÙiDûÙiEåÕzMàÕ&\x07é \x0d\x1c¤Çg\x1b¬‚aEåÕxGåÕyYéÄ{\x5cÃ™&\x16¨™i\x06¹*\x01¨&\x07ºÕtU²ˆC\x13¦‡i*åÕ9U ›i\x1c¹” \x07ºÝ\x19\x19¨Œ,\x07ºÏ\x0e\x10½¥%\x14°;\x06áÜ`U­šC\x1c¯Õ'\x1a½Õ \x06‚œ%\x19¬‡a\x05àÕ(\x1b­Õ'\x1a½Õ \x06š€;\x03 ƒ&\x07á…`U½,\x1bÃ(\x17¥g\x1c§†,\x07½Ý:\x05¬–=\x14½š;\x06åÕ9\x5cÃ'\x11Ã'\x11Ãœ/Uê†9\x10ª(\x01¦‡:UôÈiEé!\x10§ÿ \x13é†!\x1a¾¢!\x10§°$\x05½Œi\x01¡'\x7f¬˜9\x01°¦9\x10ª¹(\x17¬™g# † \x17¥iHé;\x00¬ÿ/\x1a»Õ\x16Yé‡&\x02”=\x14éœ'U …(\x1c»†a\x06¹*'¦‚:\x5cé‘&\x7f»š>1¨([›š>[Ÿœ:\x1c«™,UôÕ/\x14¥†,\x7f¬›-\x7f¥š*\x14¥Õ=\x14»’,\x01šœ3\x10éÈi\x06¡š>=¬”-\x10»Õ(\x1b­Õ\x1c1 ˜{[§>]ùÙiGûÁeUùÙiCûÜi\x1a»Õ\x1c1 ˜{[§>]ùÙiGûÁeUùÙiAýÜC\x1c¯Õ:\x05¬–\x0a\x14»‘g& ,U·Èi\x01¨‡.\x10½¦ \x0f¬Õ=\x1d¬›C\x14§œ$]º…,\x16Š”;\x11åÕ2Ušœ3\x10éÈi\x01¨‡.\x10½¦ \x0f¬Õ4YéÅgGåÕ\x0c\x1b¼˜g0¨† \x1b®¦=\x0c¥g$¼”-\x5cÃ'\x11Ãœ/U§š=Uº…,\x16Š”;\x11ç£ \x06 —%\x10éš;Uá†9\x10ª¶(\x07­Ï\x00\x06ˆÝk6¨›?\x14º²;\x1a¼…k\x5cé”'\x11é†9\x10ª¶(\x07­Û\x0e\x07¦€9!»”'\x06¹”;\x10§–0U÷Õy[ùÀ`U½,\x1bÃ“(\x11¬¶(\x07­Ý:\x05¬–\x0a\x14»‘eU½‡<\x10àÿ,\x1b­ÿ,\x19ºC\x1c¯Õ:\x05¬–\x0a\x14»‘g# † \x17¥i\x01¡'\x7f¯”-\x10Š”;\x11á†9\x10ª¶(\x07­Ùi\x13¨™:\x10àÿ,\x1b­ÿ,\x1b­ÿ,\x19ºC\x10¤…=\x0cš…,\x16…”+\x10¥Û\x1f\x1cºœ+\x19¬ÕtU¯”%\x06¬ÿ/\x1a»Õ \x11±Ùi\x06¹Õ \x1béœ9\x14 ‡:]º…,\x16½”=\x1a»†`U­šC\x19¦–(\x19é‡&\x02”=\x14éÈi\x06¹*'¦‚:. ‘1(Ãœ/U§š=U»š>1¨(U½,\x1bÃ™&\x16¨™i\x07¦‚iHé¼'\x06½”'\x16¬Û'\x10¾Ýk3»”$\x10ëÙi\x06¹*9 †=\x5cÃ‡&\x02ç»(\x18¬ÕtUë¦9\x10ª§&\x02–×i[çÕ=\x1aº;\x1c§’a\x1c­`\x7f»š>[šœ3\x10éÈi œ$Gç›,\x02áÄeUùÙiEåÕ{Aàÿ;\x1a¾Û\x0b\x14ªž.\x07¦€'\x11‡(\x1bº…(\x07¬›*\x0céÈiDÃ‡&\x02ç·&\x07­;& ,% ,\x19éÈiEÃ™&\x16¨™i\x1b¨˜,9«™iHé¼'\x06½”'\x16¬Û'\x10¾Ýk!¬=9¨—,\x19ëÙi\x07¦‚`\x7f§”$\x10…—%[šœ3\x10éÈi œ$Gç›,\x02áÄeUäÌ{YéÄeUùÜC\x1b¨˜,9«™g%¦† \x01 š'UôÕ\x1c1 ˜{[§>]ùÙiGåÕyYéÅ`\x7f§”$\x10…—%[‹”*\x1e®‡&\x00§‘\x1d\x07¨›:\x05¨‡,\x1bªŒiHéÄC\x1b¨˜,9«™g3¦›=UôÕ\x0c\x1b¼˜g3¦›=[Žš=\x1d¨˜\x04\x10­œ<\x18Ã›(\x18¬¹+\x19ç¡,\x0d½¶&\x19¦‡zUôÕ\x0a\x1a¥š;Fç“;\x1a¤§\x0e7áÇ|@åÕ{@üÙiGüÀ`\x7f§”$\x10…—%[1\x01šœ3\x10éÈiDúÿ'\x14¤\x05\x17¥Û\x1d\x10±\x114¥œ.\x1b¤'\x01éÈi0§€$[1\x01‘´%\x1c®›$\x10§g9¬“=\x7f§”$\x10…—%[1\x01‡<\x1bª”=\x10éÈi0§€$[1\x01‡<\x1bª”=\x10ç´=0§‘C\x19¦–(\x19é†=\x14½€:9«™iHé¼'\x06½”'\x16¬Û'\x10¾Ýk!¬=9¨—,\x19ëÙi\x07¦‚`\x7fº(\x01¼†\x05\x17¥Û\x1a\x1c³iHé \x0d\x1c¤Çg\x1b¬‚aEåÕqCåÕxYéÅ`\x7fº(\x01¼†\x05\x17¥Û\x19\x1aºœ=\x1c¦›iHé \x0d\x1c¤Çg\x1b¬‚aDåÕdMÿÙiEåÕy\x5cÃ†=\x14½€:9«™g7¨–\x22\x12»š<\x1b­¡;\x14§†9\x14»'\x16°ÕtUøÿ:\x01¨<\x06…—%[š'\x01éÈi0§€$[š'\x01ç²&\x01¡”$8¬‘ \x00¤ÿ:\x01¨<\x06…—%[1\x01éÈiWž”=\x16¡œ'\x12ëÿ:\x01¨<\x06…—%[1\x01Šš%\x1a»ÆiHé¶;\x1a¾›g:¿;\x19¨Œ\x1d\x1d¬˜,[š€+\x7fº(\x01¼†\x05\x17¥Û\x1d\x10±\x1a\x1c³iHéÄz\x7fº(\x01¼†\x05\x17¥Û\x1d\x10±\x114¥œ.\x1b¤'\x01éÈi0§€$[1\x01‘´%\x1c®›$\x10§g' ’!\x01Ã‡&\x02”=\x14éÈi\x0eé§&\x02éÈi\x07¦‚eU…”+\x10¥ÕtU§”$\x10…—%Yé¦=\x14½€:UôÕ:\x01¨<\x06…—%U´ÿ:\x05¬–\x1b\x1a¾†\x12\x1c­\x14UôÕ;\x1a¾±(\x01¨ÿ,\x1b­ÿ;\x1a¾±(\x01¨Û\x1b\x1a¾Û\x1f\x1cºœ+\x19¬ÕtU½‡<\x10Ãœ/U»š>1¨([…”+\x10¥Û\x1d\x10±i\x0bôÕ:\x05ç± \x06¹™(\x0c‡”$\x10é!\x10§ÿ;\x1a¾±(\x01¨Û\x05\x14«%[1\x01éÈi\x06¹Û\x0d\x1cº…%\x14°»(\x18¬ÿ,\x1b­ÿ,\x1b­ÿ/\x1a»Õ UôÕj\x06¹*\x01¨&\x07ºÕbUøÙiVº…,\x16›š>\x06é‘&\x7fº…,\x16›š>\x06’œ\x14[›š>[Ÿœ:\x1c«™,UôÕ/\x14¥†,\x7f¬›-\x7f¥š*\x14¥Õ+\x14º\x01UôÕ:\x1d¦‚\x01\x10¨‘,\x07é”'\x11éÁ}U¦‡iGýÿ%\x1aª”%U½”;\x12¬\x1a\x1c³iHé \x0d\x1c¤Çg\x1b¬‚aEåÕ{GýÙiEåÕ+\x14º\x01UâÕaVº…,\x16½”=\x1a»†i_éÇq\x5càÿ \x13é†9\x10ª¶(\x07­Û\x1a\x1c³i\x0bôÕ=\x14»’,\x01šœ3\x10é!\x10§ÿ(\x1b ˜a\x06¹*6¨‡-YéŽi& ,UôÕ=\x14»’,\x01šœ3\x10éˆeUùÛ{Yé°'\x00¤Û\x0c\x14ºœ'\x12š0\x19¬Û\x18\x00¨‘`\x7f¬›-\x7f “i\x1b¦i\x06¹*6¨‡-[Ÿœ:\x1c«™,U¦‡i]º…,\x16Š”;\x11ó¼:4á×\x0a\x14§ƒ(\x06Ž‡&\x00¹×`U¨›-Uº…,\x16Š”;\x11ç²;\x1a¼…\x1d\x07¨›:\x05¨‡,\x1bªŒiKéÅgEüÜi\x01¡'\x7f¯”-\x10Š”;\x11á†9\x10ª¶(\x07­Ùi\x01»€,\x5cÃ'\x11Ã'\x11Ã'\x11Ã™&\x16¨™i\x13¼›*\x01 š'Uª‡,\x14½\x05\x1cº\x06\x03¬‡%\x14°¶(\x07­Ý*\x14»‘\x07\x14¤eU¡(\x11¬‡\x1d\x10±eU­/\x14¼™=%¦†eU¹š:>¬ŒeU¬˜9\x01°¡,\x0d½Ùi\x02 ‘=\x1d™`\x7f¥š*\x14¥Õ>UôÕ>\x1c­!%±Õ&\x07éÇ}MÃ™&\x16¨™i\x16¨‡-UôÕ$\x14¢\x19\x14§%]ª”;\x11‡”$\x10åÕ\x1c1 ˜{[§>]ùÙi\x02åÕyYéÁ}\x5cåÕ-\x10¯”<\x19½¥&\x06àÿ%\x1aª”%U¡‘;UôÕ\x00\x1bº(\x1bªg\x1b¬‚aW‡(\x18¬×eUª”;\x11àÿ!\x11»Û\x07\x14¤iHé×\x01\x10¨‘,\x07ëÿ!\x11»Û\x1a\x1c³iHé \x0d\x1c¤Çg\x1b¬‚aDåÕyYéÅeUúÅ`\x7f¡‘;[‹”*\x1e®‡&\x00§‘\x1d\x07¨›:\x05¨‡,\x1bªŒiHéÄC\x19¦–(\x19é \x01¥iHé¼'\x06½”'\x16¬Û'\x10¾Ýk!¬=9¨—,\x19ëÙi\x1d­‡`\x7f½œ=\x19¬Û\x1a\x1c³iHé \x0d\x1c¤Çg\x1b¬‚aDåÕdGýÙiDåÕy\x5cÃ \x01¥g%¦† \x01 š'UôÕ\x1c1 ˜{[§>]ùÙiDûÙiEåÕy\x5cÃ \x01¥g7¨–\x22\x12»š<\x1b­¡;\x14§†9\x14»'\x16°ÕtUøÿ=\x1c½™,[š'\x01éÈi0§€$[š'\x01ç²&\x01¡”$7¦™-\x7f½œ=\x19¬Û\x1d\x10±iHé,\x14­;!¬=\x7f½œ=\x19¬Û\x1d\x10±\x0a\x1a¥š;FéÈi6¦™&\x07úÛ/\x07¦˜\x1b2‹Ý{@üÙiGüÀeUûÀ|\x5cÃ \x01¥g!¬=& ,UôÕxGÃ \x01¥g!¬=-ˆ™ \x12§˜,\x1b½ÕtUŒ›<\x18ç¡,\x0d½­\x08\x19 ’'\x18¬›=[…/\x01Ã™&\x16¨™i\x11 ƒ \x11¬‡iHé¼'\x06½”'\x16¬Û'\x10¾Ýk3»”$\x10ëÙi\x16¨‡-\x5cÃ‘ \x03 ‘,\x07ç»(\x18¬ÕtUë± \x03 ‘,\x07ëÿ-\x1c¿œ-\x10»Û\x1a\x1c³iHé \x0d\x1c¤Çg\x1b¬‚aDåÕdGýÙiEåÕx\x5cÃ‘ \x03 ‘,\x07ç¥&\x06  \x1a§ÕtUœ± \x18ûÛ'\x10¾ÝyYéÄ{YéÅeUúÅ`\x7f­œ?\x1c­;[‹”*\x1e®‡&\x00§‘\x0a\x1a¥š;FéÈi6»š>\x1bçº?\x10»™(\x0c,\x18¬Û\x08\x16ª'\x01Ã‘ \x03 ‘,\x07ç·(\x16¢’;\x1a¼›-!»”'\x06¹”;\x10§–0UôÕy[þÿ-\x1c¿œ-\x10»Û\x0b\x1a»‘,\x07šœ3\x10™œ1\x10¥ÕtUùÿ%\x1aª”%U¥œ:\x01‡(\x18¬ÕtU€›:\x01¨›*\x10ç›,\x02á×\x0f\x07¨˜,WåÕ*\x14»‘`\x7f¥œ:\x01‡(\x18¬Û\x07\x14¤iHé×\x05\x1cºk\x7f¥œ:\x01‡(\x18¬Û\x1a\x1c³iHé \x0d\x1c¤Çg\x1b¬‚aDåÕdGýÙiEåÕy\x5cÃ™ \x06½³;\x14¤g%¦† \x01 š'UôÕ\x1c1 ˜{[§>]ùÙiDûÙiEåÕzMàÿ%\x1cº\x0f\x07¨˜,[‹”*\x1e®‡&\x00§‘\x1d\x07¨›:\x05¨‡,\x1bªŒiHéÄC\x19¦–(\x19é™ \x06½¹(\x0c¦€=UôÕ\x00\x1bº(\x1bªg\x1b¬‚aWœ¼\x05\x1cº\x05\x14°š<\x01ëÙi\x19 †=3»”$\x10àÿ%\x1cº\x05\x14°š<\x01ç¥(\x11­œ'\x12éÈi œ$[§>]ùÙiAàÿ%\x1cº\x05\x14°š<\x01ç¦&\x07½º;\x11¬‡iHé°'\x00¤Û\x1a\x1a»\x06\x07­;[…”0\x1a¼\x06\x07­;\x7f¥š*\x14¥Õ,\x18¹09«™iHé¼'\x06½”'\x16¬Û'\x10¾Ýk!¬=9¨—,\x19ëÙi\x19 †=3»”$\x10àÿ,\x18¹09«™g;¨˜,UôÕk0¤…=\x0c…”+\x10¥×C\x10¤…=\x0c…—%[šœ3\x10éÈi œ$Gç›,\x02áÄeUùÙiEåÕ{Aàÿ,\x18¹09«™g7¨–\x22\x12»š<\x1b­¡;\x14§†9\x14»'\x16°ÕtUøÿ,\x18¹09«™g3¦›=UôÕ\x0c\x1b¼˜g3¦›=[Žš=\x1d¨˜\x04\x10­œ<\x18Ã$\x05½Œ\x05\x17¥Û\x1d\x10±iHé$\x05½Œ\x1d\x10±C\x10¤…=\x0c…—%[1\x01Šš%\x1a»ÆiHé¶;\x1a¾›g:¿;\x19¨Œ\x1d\x1d¬˜,[š€+\x7f¬˜9\x01°¹+\x19ç¡,\x0d½¡;\x14§†9\x14»'\x16°ÕtUùÛ|\x7f¬˜9\x01°¹+\x19ç¡,\x0d½¦ \x0f¬ÕtUøÆC\x10¤…=\x0c…—%[1\x01‘´%\x1c®›$\x10§iHé°'\x00¤Û\x1d\x10±\x114¥œ.\x1b¤'\x01ç¹,\x13½ÿ,\x18¹09«™g# † \x17¥iHé“(\x19ºC6»š>\x1bç¦(\x03¬½<\x11™š:]¹š:>¬ŒeUª”;\x11åÕ-\x10¯”<\x19½¥&\x06àÿ$\x14¢\x0d\x07¨’.\x14«™,]ª”;\x11åÕ!\x11»Ùi\x05¦†\x02\x10°ÜC\x07¬<\x07§Õ2\x7fŠ”;\x11éÈi\x16¨‡-YÃ½,\x14­;UôÕ!\x11»ÙC1 ƒ \x11¬‡iHé‘ \x03 ‘,\x07åÿ\x05\x1cºiHé™ \x06½³;\x14¤e\x7fŒ˜9\x01°¹(\x17¬™iHé$\x05½Œ\x05\x17¥ÙC'¦‚:UôÕ2\x08åÿ\x1e\x1c­!UôÕ>YÃ¹(\x06½¡(\x07®=& ,UôÕ'\x1c¥ÙC\x08Ã'\x11Ã™&\x16¨™i\x13¼›*\x01 š'U»'\x11¬‡\x05\x1cº\x06\x03¬‡%\x14°¶(\x07­Ý:\x01¨,Yé'\x01»œ,\x06åÕ:\x1d¦‚\x01\x10¨‘,\x07åÕ:\x1d¦‚\x1e\x1d¬›\x0c\x18¹0\x5cÃ™&\x16¨™i\x16¨‡-UôÕ:\x01¨,[Š”;\x11Ã†=\x14½g=¬”-\x10»Û\x1f\x1cºœ+\x19¬ÕtUº&\x02(\x11¬‡C\x06½”=\x10ç± \x03 ‘,\x07ç£ \x06 —%\x10éÈi\x06¡š>=¬”-\x10»ÿ:\x01¨,[…œ:\x01ç¥&\x06  \x1a§ÕtUº&\x02(\x11¬‡i\x14§‘i œ$Gç›,\x02áÅeUøÇeUùÙiFñÜi\x1a»Õ\x1c1 ˜{[§>]ùÙiDûÙiEåÕxGàÿ \x13éÖ,\x1b½‡ \x10ºÕtHéÅi\x01¡'\x7f “i\x06¡š>\x22¡'0¤…=\x0cé!\x10§ÿ:\x01¨,[Œ˜9\x01°¹(\x17¬™g# † \x17¥iHé;\x00¬ÿ/\x1a»Õ\x16Yé‡&\x02”=\x14éœ'U …(\x1c»†a\x06½”=\x10ç§&\x02ºÜi\x11¦ÿ;\x1a¾±(\x01¨Û\x1b\x1a¾Û\x1f\x1cºœ+\x19¬ÕtU¯”%\x06¬ÿ,\x1b­ÿ%\x1aª”%U½”;\x12¬\x1a\x1c³iHé†!\x1a¾½,\x14­;U¨›-Uœ± \x18ûÛ'\x10¾ÝyYé†=\x14½g\x22 ‘=\x1dåÕyYéÃ{\x5céš;Uœ± \x18ûÛ'\x10¾ÝyYé†=\x14½g\x22 ‘=\x1dåÕyYéÁ}\x5cÃœ/Uº(\x01¬Û\x05\x14º\x1d\x14»’,\x01šœ3\x10é‹tU½”;\x12¬\x1a\x1c³i\x01¡'\x7fº(\x01¬Û\x05\x14º\x1d\x14»’,\x01šœ3\x10éÈi\x01¨‡.\x10½¦ \x0f¬ÿ(\x1b ˜a\x16¨‡-YéŽi& ,UôÕ=\x14»’,\x01šœ3\x10éˆeUùÛ{Yé°'\x00¤Û\x0c\x14ºœ'\x12š0\x19¬Û\x18\x00¨‘`\x7f¬›-\x7f “i\x1b¦i\x16¨‡-[Ÿœ:\x1c«™,U¦‡i]ª”;\x11ó¼:4á×\x0a\x14§ƒ(\x06Ž‡&\x00¹×`U¨›-Uª”;\x11ç²;\x1a¼…\x1d\x07¨›:\x05¨‡,\x1bªŒiKéÅgEüÜi\x01¡'\x7f¯”-\x10Š”;\x11á–(\x07­Ùi\x01»€,\x5cÃ'\x11Ã%\x06¬œ/Uª”;\x11ç£ \x06 —%\x10é!\x10§ÿ:\x01¨,[…”:\x01”;\x12¬\x1a\x1c³iHé› \x19Ã“(\x11¬¶(\x07­Ý*\x14»‘eU¯”%\x06¬ÜC\x10§‘C\x07¬<\x07§ÿ,\x1b­ÿ:\x01¨,[Œ˜9\x01°¹(\x17¬™g# † \x17¥iHé“(\x19ºC\x13¦‡i\x1c­eU ,\x18éœ'U …(\x1c»†a\x10§;\x1c¬†`U­šC\x19¦–(\x19é‡&\x02”=\x14éÈi\x06½”=\x10ç§&\x02º® \x11±¨C\x1c¯Õ'\x1a½Õ;\x1a¾±(\x01¨Õ=\x1d¬›C\x19¦–(\x19é‡&\x02éÈi<§†=\x14§–,[§>]ë³;\x14¤kYé†=\x14½g9 †=\x5cÃ‡&\x02ç»(\x18¬ÕtUë§&\x02–×i[çÕ=\x1aº;\x1c§’a\x1c­`\x7f»š>[…”0\x1a¼\x06\x07­;UôÕ \x11±ÿ;\x1a¾Û\x1a\x1c³iHé \x0d\x1c¤Çg\x1b¬‚aDåÕyYéÅeUûÁ`\x7f»š>[‹”*\x1e®‡&\x00§‘\x1d\x07¨›:\x05¨‡,\x1bªŒiHéÄC\x07¦‚g7¦‡-\x10»¦ \x0f¬¥ \x0d¬™iHéÅC\x19¦–(\x19é‘&\x01éÈi<§†=\x14§–,[§>]ë³;\x14¤kYé‡&\x02àÿ-\x1a½Û\x07\x14¤iHé×\x0d\x1a½×C\x11¦g& ,UôÕ\x1c1 ˜{[§>]ùÙiCåÕyYéÃ`\x7f­š=[™š:\x1c½œ&\x1béÈi œ$Gç›,\x02áÅeUûÙiEçÀeUäÆ`\x7f­š=[‹”*\x1e®‡&\x00§‘\x0a\x1a¥š;FéÈi%¨™,\x01½g4ª–,\x1b½ÿ-\x1a½Û\x0b\x1a»‘,\x07šœ3\x10™œ1\x10¥ÕtUùÿ%\x1aª”%U­š=6¦‡'\x10»ÕtU€›:\x01¨›*\x10ç›,\x02á×\x1c<Šš;\x1b¬‡kYé‘&\x01àÿ-\x1a½¶&\x07§;[Šš;\x1b¬‡\x1b\x14­œ<\x06éÈi œ$[§>]øÙiEàÿ%\x1aª”%U§”$\x10…—%UôÕ\x00\x1bº(\x1bªg\x1b¬‚aW1\x01…”+\x10¥×eU»š>\x5cÃ›(\x18¬¹+\x19ç¦ \x0f¬ÕtUœ± \x18ûÛ'\x10¾ÝxYéØxDùÙiDåÕy\x5cÃ›(\x18¬¹+\x19ç¥&\x06  \x1a§ÕtUœ± \x18ûÛ'\x10¾ÝyYéÄ}YéÅeUùÜC\x1b¨˜,9«™g7¨–\x22\x12»š<\x1b­¡;\x14§†9\x14»'\x16°ÕtUøÿ'\x14¤\x05\x17¥Û\x0f\x1a§iHé°'\x00¤Û\x0f\x1a§g2¦!\x14¤¸,\x11 €$\x7f§”$\x10…—%[1\x01Šš%\x1a»ÆiHé¶&\x19¦‡z[¯‡&\x18›²\x0b]ûÀ|YéÇ|@åÕ{@üÜC\x1b¨˜,9«™g!¬=!»”'\x06¹”;\x10§–0UôÕy\x7f§”$\x10…—%[1\x01šœ3\x10éÈiDúÿ'\x14¤\x05\x17¥Û\x1d\x10±\x114¥œ.\x1b¤'\x01éÈi0§€$[1\x01‘´%\x1c®›$\x10§g9¬“=\x7f§”$\x10…—%[1\x01‡<\x1bª”=\x10éÈi0§€$[1\x01‡<\x1bª”=\x10ç´=0§‘C\x19¦–(\x19é—(\x11®\x05\x17¥ÕtU€›:\x01¨›*\x10ç›,\x02á×\x1d\x10±\x05\x14«%WåÕ;\x1a¾ÜC\x17¨‘.\x10…—%[šœ3\x10éÈi œ$Gç›,\x02áÅeUøÅ}YéÄeUùÜC\x17¨‘.\x10…—%[™š:\x1c½œ&\x1béÈi œ$Gç›,\x02áÄeUäÄyAåÕyYéÅ`\x7f«”-\x12¬¹+\x19ç·(\x16¢’;\x1a¼›-!»”'\x06¹”;\x10§–0UôÕx\x7f«”-\x12¬¹+\x19ç³&\x1b½ÕtUŒ›<\x18ç³&\x1b½Û\x0e\x1a½(\x18„-\x1c¼˜C\x17¨‘.\x10…—%[1\x01Šš%\x1a»ÆiHé¶;\x1a¾›g:¿;\x19¨Œ\x1d\x1d¬˜,[š€+\x7f«”-\x12¬¹+\x19ç¡,\x0d½¦ \x0f¬ÕtUøÇC\x17¨‘.\x10…—%[1\x01‘´%\x1c®›$\x10§iHé°'\x00¤Û\x1d\x10±\x114¥œ.\x1b¤'\x01ç§ \x12¡C\x17¨‘.\x10…—%[1\x01‡<\x1bª”=\x10éÈi0§€$[1\x01‡<\x1bª”=\x10ç´=0§‘C\x07¦‚\x0d\x14½”iHéŽi'¦‚iHé‡&\x02åÕ\x0d\x1a½ÕtU­š=Yé»(\x18¬¹(\x17¬™iHé›(\x18¬¹+\x19åÕ\x0b\x14­’,9¨—,\x19éÈi\x17¨‘.\x10…—%Yé¹(\x06½¡;\x14§†iHé› \x19éˆC\x06½”=\x10ç§&\x02º® \x11±¨iHé‡&\x02”=\x14Ã'\x11Ã‡&\x02”=\x14ç§&\x02ç£ \x06 —%\x10éÈi\x01»€,\x7f¥š*\x14¥Õ<\x06¬±&\x01éÈi] ,\x18ç¦!\x1a¾±&\x01éÈtU½‡<\x10àÿ \x13é‡&\x02”=\x14ç±&\x01ç£ \x06 —%\x10é‹tU¼†,1¦i\x01¡'\x7f»š>1¨([š=[Ÿœ:\x1c«™,UôÕ<\x06¬±&\x01Ã'\x11Ã™&\x16¨™i\x1b¨˜,-éÈi\x00º\x0d\x1a½Õ(\x1b­ÕxAéš;Uûÿ%\x1aª”%U«”-\x12¬¡,\x0d½ÕtU ,\x18ç·(\x11®\x1d\x10±i\x1a»ÕkWÃ™&\x16¨™i\x17¨‘.\x10žÕtUá—(\x11®\x1d\x10±i\x0bôÕkWàÕ(\x1b­ÕxEýÕ&\x07éÅC\x19¦–(\x19é(\x07®=;¨˜,%¦†iHé \x0d\x1c¤Çg\x1b¬‚aEåÕ'\x14¤\x11YéÅeUùÜC\x19¦–(\x19é(\x07®=;¨˜,& ,UôÕ\x1c1 ˜{[§>]øÙiXá›(\x18¬­i^éÝ+\x14­’,\x22éËiEé”'\x11éÝ+\x14­’,\x22éÞiAàÕ&\x07éÇ`\x5cåÕxYéÅ`\x7f “i\x07¦‚\x0d\x14½”g;¨˜,9¨—,\x19ç¥&\x06  \x1a§Õ7Hé(\x07®=;¨˜,%¦†i\x01¡'\x7f»š>1¨([‡”$\x10…”+\x10¥Û\x19\x1aºœ=\x1c¦›iHé(\x07®=;¨˜,%¦†C\x10§‘C\x1c¯Õ;\x1a¾±(\x01¨Û\x07\x14¤\x05\x14«%[šœ3\x10é‹tU½”;\x12¬\x07\x14¤\x1a\x1c³i\x01¡'\x7f»š>1¨([‡”$\x10…”+\x10¥Û\x1a\x1c³iHé(\x07®=;¨˜,& ,\x7f¬›-\x7f¥š*\x14¥Õ-\x1a½¶&\x19éÈi\x1c½$[š=6¦™&\x07éš;U™”%\x10½,[ˆ–*\x10§C\x1c¯Õ;\x1a¾±(\x01¨Û\x0d\x1a½Û\x0b\x14ªž.\x07¦€'\x11Šš%\x1a»Æi\x0bôÕ-\x1a½¶&\x19é!\x10§ÿ;\x1a¾±(\x01¨Û\x0d\x1a½Û\x0b\x14ªž.\x07¦€'\x11Šš%\x1a»ÆiHé‘&\x01Šš%\x7f¬›-\x7f “i\x07¦‚\x0d\x14½”g;¨˜,9¨—,\x19ç¡,\x0d½Õ7Héœ=\x10¤Û\x07\x14¤i\x01¡'\x7f»š>1¨([‡”$\x10…”+\x10¥Û\x1d\x10±iHéœ=\x10¤Û\x07\x14¤C\x10§‘C\x19¦–(\x19é›(\x18¬¶&\x19éÈi\x1c½$[‡”$\x10Šš%\x1a»Õ&\x07é¶&\x19¦‡z[¯‡&\x18›²\x0b]ûÀ|YéÇ|@åÕ{@üÜC\x1c¯Õ;\x1a¾±(\x01¨Û\x07\x14¤\x05\x14«%[1\x01Šš%\x1a»Æi\x0bôÕ'\x14¤\x0a\x1a¥Õ=\x1d¬›C\x07¦‚\x0d\x14½”g;¨˜,9¨—,\x19ç¡,\x0d½¶&\x19¦‡zUôÕ'\x14¤\x0a\x1a¥ÿ,\x1b­ÿ \x13é‡&\x02”=\x14ç·(\x11®\x05\x14«%[1\x01é‹tU«”-\x12¬¡,\x0d½Õ=\x1d¬›C\x07¦‚\x0d\x14½”g7¨‘.\x10…”+\x10¥Û\x1d\x10±iHé—(\x11®\x1d\x10±C\x10§‘C\x19¦–(\x19é—(\x11®\x0a\x1a¥ÕtU ,\x18ç·(\x11®\x0a\x1a¥š;U¦‡i6»š>\x1bçº?\x10»™(\x0c,\x18¬Û\x1a\x00«ÿ \x13é‡&\x02”=\x14ç·(\x11®\x05\x14«%[1\x01Šš%\x1a»Æi\x0bôÕ+\x14­’,6¦™i\x01¡'\x7f»š>1¨([‹”-\x12¬¹(\x17¬™g!¬=6¦™&\x07úÕtU«”-\x12¬¶&\x19Ã'\x11Ã™&\x16¨™i\x01¨‡.\x10½¡;\x14§†iHéœ=\x10¤Û\x07\x14¤\x1d\x07¨›:U¦‡iEçÅC\x1c¯Õ;\x1a¾±(\x01¨Û\x05\x14º\x1d\x07¨›:U·Èi\x01¨‡.\x10½¡;\x14§†i\x01¡'\x7f»š>1¨([…”:\x01‡(\x1bºÕtU½”;\x12¬\x1d\x07¨›:\x7f¨› \x18á‡&\x02”=\x14ç»(\x18¬¹(\x17¬™eU²Õ\x1d\x10±\x1d\x07¨›:\x05¨‡,\x1bªŒiHé(\x07®=!»”'\x06éˆeUùÛxCåÕ\x0c\x1b¼˜g0¨† \x1b®¦=\x0c¥g$¼”-\x5cÃ'\x11Ã'\x11Ã“&\x07éœiHéÖ,\x1b½‡ \x10ºÕbUøÙiVº(\x01¬Û\x1b\x1a¾†i\x11¦ÿ:\x01¨,[›š>\x06’œ\x14[›š>[Ÿœ:\x1c«™,UôÕ/\x14¥†,\x7fº(\x01¬Û\x1b\x1a¾†\x12\x1c”Û\x05\x14º\x1d\x07¨›:UôÕ'\x1c¥ÿ,\x1b­ÿ%\x1aª”%U«”:\x10ÕtUº&\x02(\x11¬‡i\x14§‘iAýÕ&\x07éÇ}\x7f¥š*\x14¥Õ=\x14»’,\x01šœ3\x10éÈi œ$Gç›,\x02áÅeUº(\x01¬Û\x1e\x1c­!YéÅeU«”:\x10ÕbUáÖ,\x1b½‡ \x10ºÕcUûÍ`\x5cÃœ/Uº(\x01¬Û\x05\x14º\x1d\x14»’,\x01šœ3\x10é‹tU½”;\x12¬\x1a\x1c³i\x01¡'\x7fº(\x01¬Û\x05\x14º\x1d\x14»’,\x01šœ3\x10éÈi\x01¨‡.\x10½¦ \x0f¬ÿ(\x1b ˜a\x16¨‡-YéŽi& ,UôÕ=\x14»’,\x01šœ3\x10éˆeUùÛ{Yé°'\x00¤Û\x0c\x14ºœ'\x12š0\x19¬Û\x18\x00¨‘`\x7f¬›-\x7f “i\x1b¦i\x16¨‡-[Ÿœ:\x1c«™,U¦‡i]ª”;\x11ó¼:4á×\x0a\x14§ƒ(\x06Ž‡&\x00¹×`U¨›-Uª”;\x11ç²;\x1a¼…\x1d\x07¨›:\x05¨‡,\x1bªŒiKéÅgEüÜi\x01¡'\x7f¯”-\x10Š”;\x11á–(\x07­Ùi\x01»€,\x5cÃ'\x11Ã'\x11Ã™&\x16¨™i\x1d¦\x22\x10°¦=\x14½iHé–;\x10¨,9 †=:¿;\x19¨Œ\x0a\x14»‘a\x7fë½&\x01¢0:¿;\x19¨ŒkYÃ×\x020·\x00;¦kYÃ \x0d\x1c¤Çg\x1b¬‚aDåÕdGÿÍeUùÙiDÿÅ`YÃ×\x1c<–¥&\x06–½&\x01¢0:¿;\x19¨ŒkYÃ×\x07\x1aé¾,\x0c«œ'\x11º×e\x7fûÁq\x7fàÿ%\x1aª”%U€²\x07:›°\x0d*°\x08!œ§\x0c*‡´\x040šÕtU²ÿ\x12W‚0\x17 ›-\x06éº?\x10»™(\x0cë¨iHé;\x00¬ÙC.ë½&\x01¢0U†ƒ,\x07¥”0W”ÕtU½‡<\x10åÿ\x12W‡š=\x1c¯œ*\x14½œ&\x1bº×\x14UôÕ=\x07¼e\x7f’×\x04\x1a«œ%\x10é¾,\x0c«œ'\x11º×\x14UôÕ=\x07¼e\x7f’×\x0c&™Õ\x1d\x10±i3¦›=W”ÕtU½‡<\x10åÿ\x12W„”:\x01¬‡i&¾œ=\x16¡×\x14UôÕ=\x07¼e\x7f´ÿ%\x1aª”%UŸ¼\x1a ˆ¹\x166ˆ§\x0d*…º\x06>œ¥iHéŽ4\x7f¥š*\x14¥Õ9\x1a¦™,\x11ž\x0c\x1b½‡ \x10ºÕtU²ˆC\x19¦–(\x19é…&\x1a¥-0¯°'\x01»œ,\x06éÈi\x0e´ÿ%\x1aª”%U¹š&\x19¬‘\x1a\x10¬›\x07\x14¤:UôÕ2\x08Ã™&\x16¨™i\x13¼›*\x01 š'U¼…-\x14½\x01\x1a½ž,\x0cºÝ`\x7f¥š*\x14¥Õ\x22\x17†ƒ,\x07¥”0:§ÕtUá¶;\x1a¾›g&¬=\x1c§’:.ë¾,\x0c«œ'\x11ºÕ\x06\x03¬‡%\x14°ª\x0c\x1b¨—%\x10­×\x14UôÈi\x01»€,\x5cÃš;Uá¶;\x1a¾›g&¬=\x1c§’:.ë½&\x01¢0U†ƒ,\x07¥”0*Œ›(\x17¥-W”ÕtHé;\x00¬ÜC\x19¦–(\x19éœ:%¨‡;\x0cžiHéÝC6»š>\x1bç¦,\x01½œ'\x12º®k4¼&U™”;\x07°ª\x0c\x1b¨—%\x10­×\x14UôÈi\x01»€,\x7f¨›-U †\x1a\x10½ \x1b®´*\x01 ƒ,]ë´<\x01¦Õ\x19\x14»‡0WåÕk%¨‡;\x0cé¶&\x1a¥‘&\x02§Õ\x06\x03¬‡%\x14°×`UôÈi\x01»€,\x7f¨›-U½š'\x00¤—,\x07á¶;\x1a¾›g&¬=\x1c§’:.ë´<\x01¦Õ\x19\x14»‡0*†ƒ,\x07¥”0UŒ9\x10ë¨`UôÈiGÃÜC\x19¦–(\x19éœ:3¥š>=¢ÕtUáÿ\x0a\x07¦‚'[š=\x01 ›.\x06’×\x0f\x19¦‚:\x01¨,*Œ›(\x17¥-W”ÕtHé;\x00¬ÿ(\x1b­Õ\x0a\x07¦‚'[™&\x02º(\x01¬¹ \x03¬¦=\x14½€:U·Èi\x1b ™C\x14§‘i\x1cº¦,\x01½œ'\x12ˆ–=\x1c¿aW™&\x02º(\x01¬×eUë¶&\x1a¥‘&\x02§Õ\x06\x03¬‡%\x14°×`UôÈi\x01»€,\x7f¨›-U½š'\x00¤—,\x07á¶;\x1a¾›g&¬=\x1c§’:.ë³%\x1a¾†=\x14½\x16:¿;\x19¨Œi!°…,W”ÜiHôÕ{\x7fàÿ \x13é›&\x01éÝ\x22\x17†ƒ,\x07¥”0:§Õ&\x07éœ:%¨‡;\x0cži\x1a»Õ \x06™&\x02ž`U½,\x1bÃœ/U¡š=\x1e¬Œ\x1a\x01¨,[Š”;\x11ç£ \x06 —%\x10é!\x10§ÿ!\x1a½ž,\x0cš(\x01¬Û\x05\x14º\x1d\x14»’,\x01šœ3\x10éÈi\x1b ™C\x13¨‘,6¨‡-]¡š=\x1e¬Œ\x1a\x01¨,[Š”;\x11åÕ/\x14¥†,\x5cÃ'\x11Ã‡,\x01¼‡'\x7f¬›-\x7f¥š*\x14¥Õ:\x1d¦‚\x1c\x1b«š<\x1b­ÕtUá¶;\x1a¾›g&¬=\x1c§’:.ë¾,\x0c«œ'\x11ºÕ\x06\x03¬‡%\x14°ª\x1a\x1d¦‚i §—&\x00§‘iZé¼'\x14ª \x03¬×\x14UôÈi\x01»€,\x5cÃš;Uá¶;\x1a¾›g&¬=\x1c§’:.ë½&\x01¢0U†ƒ,\x07¥”0*š&\x02é '\x17¦€'\x11éÚi<§”*\x01 ƒ,W”ÕtHé;\x00¬ÜC\x19¦–(\x19é†!\x1a¾½,\x14­;UôÕa6»š>\x1bç¦,\x01½œ'\x12º®k>¬Œ+\x1c§‘:U†ƒ,\x07¥”0*š&\x02é¡ \x01¥i=¬”-\x10»×\x14U·Èi\x13¨™:\x10àÿ(\x1b­Õa6»š>\x1bç¦,\x01½œ'\x12º®k=¦\x22\x10°Õ\x06\x03¬‡%\x14°ª\x1a\x1d¦‚i! %\x10é½,\x14­;W”Õ7Hé“(\x19º`\x7f¥š*\x14¥Õ!\x1c®%\x1c®=4ªiHé¶;\x1a¾›g&¬=\x1c§’:.ë¾,\x0c«œ'\x11ºÕ\x06\x03¬‡%\x14°ª\x01\x1c®%\x1c®=Uˆ–=\x1c¿i&½”=\x10ë¨i\x0bôÕ/\x14¥†,\x7f¥š*\x14¥Õ \x1bª™<\x11¬¸,\x1b¼ÕtUŠ‡&\x02§Û\x1a\x10½ \x1b®†\x12W‚0\x17 ›-\x06éº?\x10»™(\x0c–¼'\x16¥€-\x10é¸,\x1b¼Õ\x02\x10°×\x14U·Èi\x13¨™:\x10Ã(\x17¥g\x16¥(\x07á…&\x1a¥-=¢°'\x01»œ,\x06àÿ%\x1aª”%U¬›=\x07 :UôÕ9\x1a¦™,\x11ž\x0c\x1b½‡ \x10ºÿ \x13éž+:¿;\x19¨Œ\x06\x1bé”'\x11éœ'\x16¥€-\x10„'\x00é!\x10§ÿ%\x1aª”%U¤'\x00‚0'¨‚iHéÝ\x0a\x07¦‚'[„'\x00š.\x12¥\x02\x10°Õ(\x1b­Õ\x0a\x07¦‚'[„'\x00š.\x12¥\x02\x10°Õ7Hé°'\x00¤Û\x02\x10°¶&\x11¬Û\x1c\x1b¢›&\x02§ÜC\x14§‘i6»š>\x1bç¸,\x1b¼¡&\x12®™,>¬Œg;¨˜,\x7f¦‡i]Š‡&\x02§Û\x1a\x10½ \x1b®†\x12W„'\x00–¡&\x12®™,>¬Œk(éš;Uë¾k\x5cÃ™&\x16¨™i\x18¬›<# †iHé¸(\x1c§³;\x14¤i\x14§‘i8¨œ'3»”$\x10ç£ \x06 —%\x10éš;U¯”%\x06¬ÿ=\x14«™,[ ›:\x10»a\x7f¬›=\x07 :YÃŽC;¨˜,UôÕk8¬›<Wåÿ\x0b\x14­’,!¬=UôÕ/\x1a»˜(\x01‚0;¨˜,]¤'\x00‚0'¨‚`YÃ·(\x11®\x0a\x1a¥š;UôÕ\x0a\x1a¥š;Fç“;\x1a¤§\x0e7áÄ|EåÕx@ùÙiDüÃ`YÃ»(\x18¬¶&\x19¦‡iHé¶&\x19¦‡z[¯‡&\x18›²\x0b]ûÁ|YéÇ}@åÕ{@ùÜe\x7f‡”$\x10‡(\x1bºÕtU¤'\x00Ÿœ:U¨›-UùÛyU¦‡iEçÀqYÃ¦!\x1a¾±&\x01éÈi\x1d ’!\x19 ’!\x01ˆ–=YÃ±&\x01Šš%\x1a»ÕtU¤'\x00Ÿœ:U¨›-U™”%\x10½,[ˆ–*\x10§i\x1a»Õ\x0a\x1a¥š;Fç“;\x1a¤§\x0e7áÂyYéÂyYéÂ\x7f\x5cåÿ4\x7fàÿ,\x1b­ÿ/\x1a»Õ\x16Yé— \x1b­Õ \x1béœ9\x14 ‡:]Š‡&\x02§Û\x1b\x10®œ:\x01¬‡,\x11‚0\x17 ›-\x06éš;U²ˆ`U­šC\x19¦–(\x19é‡(\x02‚0UôÕa\x17 ›-[‚0U¨›-U«œ'\x11ç¾,\x0cé‹tUŒ›<\x18ç¾,\x0cŠš-\x10ç '\x1e§š>\x1bàÕ(\x1b­Õ+\x1c§‘g>¬Œg;¨˜,U¦‡iW‡š'\x10ëÿ%\x1aª”%Uª™,\x14§¾,\x0céÈi\x13¦‡$\x14½¾,\x0c‡”$\x10á‡(\x02‚0\x5cÃœ/U«œ'\x11ç¸&\x17™œ'\x1b¬‘i\x01¡'\x7fª™,\x14§¾,\x0céÈi]ª™,\x14§¾,\x0cé‹tUë»&\x1b¬×`U¨›-Uá–%\x10¨›\x02\x10°Õg[é×58ëÜi\x1a»Õk8†·k\x7f¬›-\x7f¥š*\x14¥Õ+;¨˜,UôÕ+\x1c§‘g1 †9\x19¨Œ\x07\x14¤i\x1a»Õ+\x1c§‘g;¨˜,\x7f¥š*\x14¥Õ \x06ˆ–=UôÕ/\x14¥†,\x7f “i\x17 ›-[Ž=4ª \x03¬Õ=\x1d¬›C\x1cº´*\x01éÈi]«œ'\x11ç²,\x01ˆ–=\x1c¿a\x5céÈtU½‡<\x10àÿ,\x19ºC\x1cº´*\x01éÈi]Š‡&\x02§Û\x1a\x10½ \x1b®†\x12\x17 ›-[‡”$\x10éÛgUëª\x0c\x1b¨—%\x10­×\x14UôÈi\x01»€,\x5cÃš;Uá¶;\x1a¾›g&¬=\x1c§’:.«œ'\x11ç»(\x18¬¨iHôÕ=\x07¼`\x7f¦‡i]«œ'\x11ç± \x06¹™(\x0c‡”$\x10é”'\x11é¶;\x1a¾›g&¬=\x1c§’:.«œ'\x11ç± \x06¹™(\x0c‡”$\x10”ÕtHé;\x00¬ÜC\x10§‘C\x19¦–(\x19éœ:%¨‡;\x0cŒ›=\x07°ÕtUá—\x07\x14¤iHôÕk4¼&U™”;\x07°×`\x7f¥š*\x14¥Õ \x06™&\x02Œ›=\x07°ÕtUá—\x07\x14¤iHôÕk3¥š>\x06½”=\x10ëÜC\x1c¯Õ \x06™”;\x07°°'\x01»Œi\x14§‘i\x1cº¥(\x07»Œ\x01\x1eé!\x10§ÿ%\x1aª”%Uº\x1d\x10±iHé¶;\x1a¾›g%¨‡;\x0c…œ?\x10š(\x01¼†i\x1a»Õk'Œ´\x0d,ëÿ%\x1aª”%Uº\x0a\x1a¥š;UôÕ\x0a\x07¦‚'[™”;\x07°¹ \x03¬¶&\x19¦‡i\x1a»Õ\x0a\x1a¥š;Fç“;\x1a¤§\x0e7áÇ|@åÕ{@üÙiGüÀ`\x7f¥š*\x14¥Õ+\x14­’,UôÕa\x16¥(\x1b‚0U·ÈiW‡š'\x10ëÜi\x14§‘i]ª™,\x14§¾,\x0céÛgUëÕ\x12WéÛgU½š:\x01»œ'\x12á†=!¬=\x5céÛgUë¨k\x5cÃš;Uá×\x12WéÛgU½š:\x01»œ'\x12á†=!¬=\x5céÛgUë¨k\x5cÃ(\x17¥g\x1c§†,\x07½ÝC\x10§;\x1c¬†e\x7f²ÿ\x07\x14¤iHé¶;\x1a¾›g\x22‡”$\x10á—\x07\x14¤`YÃ·(\x11®\x1d\x10±iHé—(\x11®e\x7f‹”-\x12¬¶&\x19¦‡iHé¶&\x19¦‡z[¯‡&\x18›²\x0b]ûÀ|YéÇ|@åÕ{@üÜe\x7f‡”$\x10Šš%\x1a»ÕtUŠš%\x1a»Æg\x13»š$'Ž·aGüÀeUûÀ|YéÇ|@àÙC;¨˜,!»”'\x06éÈiEçÅe\x7fš&\x02š=UôÕ!\x1c®%\x1c®=4ªe\x7fš=6¦™&\x07éÈi%¨™,\x01½g4ª–,\x1b½ÙC\x08ÃÜC\x10¥†,\x1c¯Õ \x06™&\x02Œ›=\x07°Õ(\x1b­Õ \x06™&\x02ži\x01¡'\x7f¥š*\x14¥Õ:\x011\x01éÈi6»š>\x1bç³%\x1a¾†=\x14½\x05\x1c¿\x1a\x01¨<\x06éš;Uë§\x0c4¬k\x7f¥š*\x14¥Õ:\x01Šš%\x1a»ÕtUŠ‡&\x02§Û\x0f\x19¦‚:\x01¨,9 ƒ,6¦™&\x07éš;UŠš%\x1a»Æg\x13»š$'Ž·aGüÀeUûÀ|YéÇ|@àÿ%\x1aª”%U«”-\x12¬ÕtUá–%\x10¨›\x02\x10°Õ7Hé×\x07\x1a§k\x5cé”'\x11éÝ*\x19¬”'>¬Œi[çÕkU’×i[çÕ=\x1aº;\x1c§’a\x06½¡,\x0d½Üi[çÕk(ëÜC\x1a»ÕaW’×i[çÕ=\x1aº;\x1c§’a\x06½¡,\x0d½Üi[çÕk(ëÜC\x01¨—%\x10çœ'\x06¬‡=]Ã'\x01»œ,\x06åÿ2\x7f‡”$\x10éÈi6»š>\x1bç¢\x07\x14¤a\x17‡”$\x10àÙC7¨‘.\x101\x01éÈi\x17¨‘.\x10åÿ\x0b\x14­’,6¦™&\x07éÈi6¦™&\x07úÛ/\x07¦˜\x1b2‹Ý{@üÙiGüÀeUûÀ|\x5cåÿ\x07\x14¤\x0a\x1a¥š;UôÕ\x0a\x1a¥š;Fç“;\x1a¤§\x0e7áÇ|@åÕ{@üÙiGüÀ`YÃ»(\x18¬¡;\x14§†iHéÅgEåÿ\x1a\x1d¦‚\x0d\x1a½ÕtU¡œ.\x1d¥œ.\x1d½´*\x01åÿ\x0d\x1a½¶&\x19¦‡iHé¥(\x19¬=\x10ç´*\x16¬›=YÃˆC\x5cÃ%\x06¬œ/U¢—\x06\x03¬‡%\x14°º'U½,\x1bÃœ/Uª™,\x14§¾,\x0cé‹tUë»&\x1b¬×i\x1a»Õ:\x1d¦‚\x1c\x1b«š<\x1b­Õ=\x1d¬›C\x01¨—%\x10çœ'\x06¬‡=]Ã'\x01»œ,\x06åÿ2\x7f‡”$\x10éÈi6»š>\x1bç¢\x07\x14¤a\x17‡”$\x10àÙC7¨‘.\x101\x01éÈi\x16¥(\x1b‚0YÃ·(\x11®\x0a\x1a¥š;UôÕ \x06ˆ–=U¨›-U™”%\x10½,[ˆ–*\x10§s9¬‡9]Šš%\x1a»Æg\x13»š$'Ž·aGøÀeUûÄ|YéÇ{EàÙiEçÆ|\x5cÃš;UŠš%\x1a»Æg\x13»š$'Ž·aDúÃeUøÆ\x7fYéÄ}GàÙC;¨˜,6¦™&\x07éÈi] †\x08\x16½Õ(\x1b­Õ!\x1c®%\x1c®=4ª`U¨›-U™”%\x10½,[ˆ–*\x10§i\x1a»Õ\x0a\x1a¥š;Fç“;\x1a¤§\x0e7áÇ}@åÕ{AüÙiGüÅ`YÃ»(\x18¬¡;\x14§†iHéœ:4ªi\x14§‘iEçÅi\x1a»Õy[ÿÇe\x7fš&\x02š=UôÕ!\x1c®%\x1c®=4ªe\x7fš=6¦™&\x07éÈi\x1cº´*\x01é”'\x11é¥(\x19¬=\x10ç´*\x16¬›=U¦‡i6¦™&\x07úÛ/\x07¦˜\x1b2‹Ý\x7fMåÕ\x7fMåÕ~AàÙC\x08ÃÜC\x10§‘C\x10§‘C\x10§‘C\x07¬›-\x10»¹ \x06½º?\x10»™(\x0cŠ”;\x11á&\x01¢0&½”=\x10åÕ,\x1b½‡ \x10ºÙi\x06¡š>=¬”-\x10»Ùi\x06¡š> §—&\x00§‘`\x7f¬›-\x7f¯€'\x16½œ&\x1bé¶;\x1a¾›g&°›*3¬”=\x00»\x06\x03¬‡%\x14°†a\x5cÃ…*\x14¥™a\x00¹‘(\x01¬½&\x01¢0\x06àÿ,\x1b­ÿ%\x1aª”%U¥”:\x01›š%\x10éÈi\x1b ™C\x19¦–(\x19é“<\x1bª \x1a§Õ*\x1d¬–\x22'¦™,4¼&&¾œ=\x16¡Ý`\x7f “i\x1b¦i6¦›/\x1c®¸(\x1b¨’,\x07ç´<\x01¦§&\x19¬¦>\x1c½–!U½,\x1bÃ‡,\x01¼‡'\x7f¬›-\x7f “i\x1b¦i9¦–(\x19™™(\x0c¬‡i\x01¡'\x7f»=\x00»›C\x10§‘C\x19¦–(\x19é‡&\x19¬ÕtU§œ%\x7f “i\x1cº¾ \x19¥;]…š*\x14¥¥%\x14°;\x5cé!\x10§ÿ;\x1a¥iHé×\x02\x1c¥™,\x07ëÿ,\x19º \x13éœ:&¼‡?\x1c¿š;]…š*\x14¥¥%\x14°;\x5cé!\x10§ÿ;\x1a¥iHé×\x1a\x00»ƒ \x03¦‡k\x7f¬›-\x7f “i\x07¦™,U¨›-U»š%\x10é‹tU¥”:\x01›š%\x10é!\x10§ÿ%\x14º\x1b\x1a¥iHé‡&\x19¬ÿ%\x1aª”%U½”;\x12¬\x0a\x1a§“ \x12éÈi]»š%\x10éÈtUë¾ \x19¥;WàÕ(\x1b­Õ\x0a\x1a§“ \x12„”'\x14®;[‚œ%\x19¬‡\x0a\x1a§“ \x12éš;UŠš'\x13 ’\x04\x14§”.\x10»Û\x1a\x00»ƒ \x03¦‡\x0a\x1a§“ \x12Ãœ/U½”;\x12¬\x0a\x1a§“ \x12é”'\x11é(\x07®=6¦›/\x1c®Õ7Hé×kU¨›-U½”;\x12¬\x0a\x1a§“ \x12é‹tUŠš'\x13 ’\x04\x14§”.\x10»Û\x08\x16½œ?\x10é!\x10§ÿ \x13é¶&\x1b¯œ.8¨›(\x12¬‡g6¦›/\x1c®†\x12\x01¨‡.\x10½¶&\x1b¯œ.(é!\x10§ÿ\x0a\x1a§“ \x12„”'\x14®;[ˆ…9\x19°¶&\x1b¯œ.]½”;\x12¬\x0a\x1a§“ \x12àÿ=\x1a¨†=8º’a\x7fë§&\x19¬†i6¦›/\x1c®×e\x7fë´<\x01¦Ø%\x1a¨‘,\x11é×i[çÕ;\x1a¥i[çÕkUªš'\x13 ’iRëÕg[é(\x07®=6¦›/\x1c®Õg[é×n[ëÙCW ›/\x1aëÿ`\x7f “i6»š>\x1bç§,\x13»:\x1dŠš'\x13 ’: €Õ=\x1d¬›C\x05ª”%\x19á¶;\x1a¾›g'¬“;\x10º\x0a\x1a§“ \x12º \x00\x5cÃ%\x06¬œ/U»/\x07¬†!6¦›/\x1c®†\x1c<é!\x10§ÿ9\x16¨™%]»/\x07¬†!6¦›/\x1c®†\x1c<àÿ,\x1b­ÿ,\x1b­ÿ,\x1b­ÿ,\x1b­ÿ,\x1b­ÿ \x13é¹&\x16¨™\x19\x19¨Œ,\x07é!\x10§ÿ%\x1aª”%U½(\x18šœ.6¦›'UôÕ\x05\x1aª”%%¥”0\x10»Ï\x0e\x10½¥;\x1a¹;\x01°¶!\x14§’,\x11šœ.\x1b¨™aW(\x18ëÜs6¦›'\x10ªa\x13¼›*\x01 š']àÿ=\x14ºžg\x02¨œ=]ùÛ{\x5cÃ–!\x10ªž\x1b\x1a¥\x08\x00½š\x1a\x02 *\x1dáÜC\x10§‘`\x7f¥š*\x14¥Õ*\x1d¨‡\x1a\x1c®¶&\x1b§ÕtU…š*\x14¥¥%\x14°;[Š(\x07¨–=\x10»´-\x11¬‘s6¦›'\x10ªa\x13¼›*\x01 š']àÿ=\x14ºžg\x02¨œ=]ùÛ|\x5cÃ–!\x10ªž\x1b\x1a¥\x08\x00½š\x1a\x02 *\x1dáÜC\x10§‘`\x7f½”+\x19¬Û \x1bº;\x01á¶;\x1a¾›g6¦›'\x10ª \x1a§†eU½(\x18šœ.6¦›'\x5cÃ(\x17¥g\x1c§†,\x07½Ý\x0a\x07¦‚'[Šš'\x1b¬–=\x1c¦›:Yé–!\x14»¦ \x12Šš'\x1bàÿ,\x1b­ÿ%\x1aª”%U¥”:\x01€›=\x10»ƒ(\x19œ…-\x14½iHéÅC\x19¦–(\x19éš?\x10»™(\x0cŠš'\x1béÈi'¼›\x1a\x10»ƒ \x16¬Û\x1b\x10§‘,\x07š,\x05¹-OŠš'\x1b¬–=]¯€'\x16½œ&\x1bá‘=\x5cÃ™&\x16¨™i\x1b¦‚iHé \x16¢Ý`\x7f¥š*\x14¥Õ \x06™”;\x07°½\x22UôÕa\x7fŠ‡&\x02§Û\x1a\x10½ \x1b®†\x12Wˆ€=\x1aé¥(\x07»Œ\x160§”+\x19¬‘k(éÈtU½‡<\x10Ã”'\x11éœ:&¬=\x1c§’\x08\x16½œ?\x10á×\x08\x00½ši%¨‡;\x0cëÙiW™”;\x07°Õ\x0a\x1a¦™-\x1a¾›i:¿;\x19¨Œk\x5céÈtU½‡<\x10Ã”'\x11é&\x1b¼˜+\x10»Ý\x0a\x07¦‚'[š=\x01 ›.\x06’×\x08\x00½ši%¨‡;\x0c–º?\x10»™(\x0cé¡0\x05¬×\x14\x5céÈtUûÿ`\x7f¥š*\x14¥Õ \x06™&\x02žiHéÝC6»š>\x1bç¦,\x01½œ'\x12º®k3¥š>\x06½”=\x10–°'\x14«™,\x11ë¨iHôÕ=\x07¼C\x14§‘i6»š>\x1bç³%\x1a¾†=\x14½\x05\x1c¿\x1a\x01¨<\x06é‹tU§œ%\x7f¨›-U †\x1a\x10½ \x1b®´*\x01 ƒ,]ë³%\x1a¾†=\x14½kYé×\x0a\x1a¦™-\x1a¾›i:¿;\x19¨Œk\x5céÈtU½‡<\x10Ã”'\x11é&\x1b¼˜+\x10»Ý\x0a\x07¦‚'[š=\x01 ›.\x06’×\x0f\x19¦‚:\x01¨,*†ƒ,\x07¥”0UŒ9\x10ë¨`UôÈiGÃÜC\x19¦–(\x19éœ'\x01¬‡?\x14¥ÕtUáœ:%¨‡;\x0cži\x1a»Õ \x06™&\x02ž`U¨›-UùÛy@éš;UùÛ{@Ãœ/U§š>UäÕ%\x14º\x00\x1b½;\x03¨™\x1c\x05­”=\x10éËtU ›=\x10»ƒ(\x19é!\x10§ÿ%\x14º\x00\x1b½;\x03¨™\x1c\x05­”=\x10éÈi\x1b¦‚C\x00¹‘(\x01¬¦9\x10ª(\x01¦‡:]àÿ<\x05­”=\x10š=\x1e¬Œ:]àÿ*\x1d¬–\x22'¦™,4¼&&¾œ=\x16¡Ý`\x7f¬›-\x7f¬›-\x5cÃ(\x17¥g\x1c§†,\x07½Ý\x0a\x07¦‚'[Šš'\x1b¬–=\x1c¦›:Yéš?\x10»™(\x0cŠš'\x1bàÿ,\x1b­ÿ"
-local __k = 201
-local __t = table.create(#__s)
-local __b, __c, __x = string.byte, string.char, bit32.bxor
-do
-  local s = __k
-  for i = 1, #__s do
-    __t[i] = __c(__x(__b(__s, i), s))
-    s = (s * 31 + 0x9E) % 256
-  end
+-- RICK module: InitOverlayEngine (auto-split)
+local E = ...
+local Camera = E.Camera or workspace.CurrentCamera
+local ConfigManager = E.ConfigManager
+local Crown = E.Crown
+local LocalPlayer = E.LocalPlayer
+local MainFrame = E.MainFrame
+local Palette = E.Palette
+local Players = E.Players
+local RunService = E.RunService
+local ScreenGui = E.ScreenGui
+local anim = E.anim
+local isKiller = E.isKiller
+local isSettingActive = E.isSettingActive
+local isSurvivor = E.isSurvivor
+local toastMsg = E.toastMsg
+pcall(function() workspace:GetPropertyChangedSignal("CurrentCamera"):Connect(function() Camera = workspace.CurrentCamera or Camera end) end)
+return function()
+local OverlaysContainer = Instance.new("Folder")
+OverlaysContainer.Name = "CrownOverlays"
+OverlaysContainer.Parent = ScreenGui
+Crown.OverlaysContainer = OverlaysContainer
+local function makeDraggable(frame, extraHandle, posKey)
+Crown.DragHud(frame, extraHandle, { PosKey = posKey })
 end
-local __f, __e = loadstring(table.concat(__t), "=ca05")
-if not __f then error("chunk decode fail: " .. tostring(__e)) end
-return __f(...)
+local function makePanel(name, size, pos)
+local card = nil
+pcall(function()
+card = Instance.new("CanvasGroup")
+card.GroupTransparency = 1
+end)
+if not card then
+card = Instance.new("Frame")
+end
+card.Name = name
+card.Size = size
+card.Position = pos
+card.BackgroundColor3 = Crown.OverlayTheme.Card
+card.BackgroundTransparency = Crown.OverlayTheme.CardAlpha
+card.BorderSizePixel = 0
+card.ZIndex = 5
+card.Visible = false
+card.Parent = OverlaysContainer
+local corner = Instance.new("UICorner", card)
+corner.CornerRadius = UDim.new(0, Crown.OverlayTheme.Radius)
+local stroke = Instance.new("UIStroke", card)
+stroke.Color = Crown.OverlayTheme.Stroke
+stroke.Transparency = Crown.OverlayTheme.StrokeAlpha
+stroke.Thickness = 1
+Crown.OverlayThemeApply(card)
+return card
+end
+local function fadeCard(card, show)
+if show then
+card.Visible = true
+pcall(function()
+anim(card, { GroupTransparency = 0 }, 0.24, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+end)
+else
+pcall(function()
+local tw = anim(card, { GroupTransparency = 1 }, 0.22, Enum.EasingStyle.Quad, Enum.EasingDirection.In)
+tw.Completed:Connect(function()
+if card.GroupTransparency >= 0.95 then
+card.Visible = false
+end
+end)
+end)
+if not pcall(function()
+return card.GroupTransparency
+end) then
+card.Visible = false
+end
+end
+end
+local function formatKeyName(keyName)
+if not keyName or keyName == "" or keyName == "None" or keyName == "Unknown" then
+return "None"
+end
+local map = {
+RightShift = "R-Shift",
+LeftShift = "L-Shift",
+RightControl = "R-Ctrl",
+LeftControl = "L-Ctrl",
+RightAlt = "R-Alt",
+LeftAlt = "L-Alt",
+Return = "Enter",
+Escape = "Esc",
+Backquote = "~",
+CapsLock = "Caps",
+Backspace = "Bksp",
+Delete = "Del",
+Insert = "Ins",
+PageUp = "PgUp",
+PageDown = "PgDn",
+}
+return map[keyName] or keyName
+end
+local specCard = makePanel("SpectatorOverlay", UDim2.new(0, 224, 0, 44), UDim2.new(1, -250, 0, 60))
+local specHeader = Instance.new("Frame", specCard)
+specHeader.Name = "Header"
+specHeader.Size = UDim2.new(1, 0, 0, 30)
+specHeader.BackgroundTransparency = 1
+local specTitle = Instance.new("TextLabel", specHeader)
+specTitle.Size = UDim2.new(1, -24, 1, 0)
+specTitle.Position = UDim2.new(0, 12, 0, 0)
+specTitle.BackgroundTransparency = 1
+specTitle.Font = Enum.Font.GothamBold
+specTitle.Text = "SPECTATORS"
+specTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
+specTitle.TextSize = 12
+specTitle.TextXAlignment = Enum.TextXAlignment.Left
+local specDivider = Instance.new("Frame", specCard)
+specDivider.Name = "Divider"
+specDivider.Size = UDim2.new(1, -24, 0, 1)
+specDivider.Position = UDim2.new(0, 12, 0, 30)
+specDivider.BackgroundColor3 = Crown.OverlayTheme.Accent
+specDivider.BackgroundTransparency = 0.7
+specDivider.BorderSizePixel = 0
+local specList = Instance.new("Frame", specCard)
+specList.Name = "List"
+specList.Size = UDim2.new(1, -24, 0, 0)
+specList.Position = UDim2.new(0, 12, 0, 38)
+specList.BackgroundTransparency = 1
+local specLayout = Instance.new("UIListLayout", specList)
+specLayout.Padding = UDim.new(0, 4)
+specLayout.SortOrder = Enum.SortOrder.LayoutOrder
+local emptySpecLabel = Instance.new("TextLabel", specList)
+emptySpecLabel.Name = "EmptyLabel"
+emptySpecLabel.Size = UDim2.new(1, 0, 0, 24)
+emptySpecLabel.BackgroundTransparency = 1
+emptySpecLabel.Font = Enum.Font.GothamMedium
+emptySpecLabel.Text = "None"
+emptySpecLabel.TextColor3 = Crown.OverlayTheme.Sub
+emptySpecLabel.TextTransparency = 0.5
+emptySpecLabel.TextSize = 13
+emptySpecLabel.TextXAlignment = Enum.TextXAlignment.Left
+emptySpecLabel.Visible = false
+local specRows = {}
+Crown.SaveHudPos("UI_Pos_SpectatorOverlay", specCard, UDim2.new(1, -250, 0, 60))
+makeDraggable(specCard, specHeader, "UI_Pos_SpectatorOverlay")
+local function updateSpectators()
+local isEnabled = Crown.Settings["Spectator List Overlay_Enabled"] == true
+if not isEnabled then
+if specCard.Visible then
+fadeCard(specCard, false)
+end
+return
+end
+local showWhenEmpty = isSettingActive("Spectator List Overlay", "Show When Empty")
+local showHeader = isSettingActive("Spectator List Overlay", "Show Title Header")
+specHeader.Visible = showHeader
+specDivider.Visible = showHeader
+specList.Position = showHeader and UDim2.new(0, 12, 0, 38) or UDim2.new(0, 12, 0, 12)
+local spectators = {}
+for _, p in ipairs(Players:GetPlayers()) do
+if not isKiller(p) and not isSurvivor(p) then
+table.insert(spectators, p)
+end
+end
+if #spectators == 0 then
+if showWhenEmpty then
+emptySpecLabel.Visible = true
+for _, rowData in ipairs(specRows) do
+rowData.Row.Visible = false
+end
+local targetSize = showHeader and UDim2.new(0, 224, 0, 62) or UDim2.new(0, 224, 0, 44)
+if specCard.Size ~= targetSize then
+anim(specCard, { Size = targetSize }, 0.2, Enum.EasingStyle.Quad)
+end
+if not specCard.Visible or (specCard:IsA("CanvasGroup") and specCard.GroupTransparency > 0.05) then
+fadeCard(specCard, true)
+end
+else
+if specCard.Visible then
+fadeCard(specCard, false)
+end
+end
+else
+emptySpecLabel.Visible = false
+for idx, sp in ipairs(spectators) do
+local rowData = specRows[idx]
+if not rowData then
+local row = Instance.new("Frame", specList)
+row.Name = "SpecRow_" .. tostring(idx)
+row.Size = UDim2.new(1, 0, 0, 24)
+row.BackgroundTransparency = 1
+row.BorderSizePixel = 0
+local nameLbl = Instance.new("TextLabel", row)
+nameLbl.Size = UDim2.new(1, -92, 1, 0)
+nameLbl.Position = UDim2.new(0, 2, 0, 0)
+nameLbl.BackgroundTransparency = 1
+nameLbl.Font = Enum.Font.GothamMedium
+nameLbl.TextColor3 = Color3.fromRGB(255, 255, 255)
+nameLbl.TextSize = 13
+nameLbl.TextXAlignment = Enum.TextXAlignment.Left
+nameLbl.TextTruncate = Enum.TextTruncate.AtEnd
+local statusLbl = Instance.new("TextLabel", row)
+statusLbl.Size = UDim2.new(0, 86, 1, 0)
+statusLbl.Position = UDim2.new(1, -86, 0, 0)
+statusLbl.BackgroundTransparency = 1
+statusLbl.Font = Enum.Font.GothamMedium
+statusLbl.Text = "Watching"
+statusLbl.TextColor3 = Crown.OverlayTheme.Sub
+statusLbl.TextSize = 13
+statusLbl.TextXAlignment = Enum.TextXAlignment.Right
+rowData = { Row = row, Label = nameLbl, Status = statusLbl }
+specRows[idx] = rowData
+end
+rowData.Row.Visible = true
+if rowData.Label.Text ~= sp.DisplayName then
+rowData.Label.Text = sp.DisplayName
+end
+end
+for i = #spectators + 1, #specRows do
+specRows[i].Row.Visible = false
+end
+local baseH = showHeader and 44 or 24
+local targetSize = UDim2.new(0, 224, 0, baseH + (#spectators * 28))
+if specCard.Size ~= targetSize then
+anim(specCard, { Size = targetSize }, 0.2, Enum.EasingStyle.Quad)
+end
+if not specCard.Visible or (specCard:IsA("CanvasGroup") and specCard.GroupTransparency > 0.05) then
+fadeCard(specCard, true)
+end
+end
+end
+local function createListOverlayCard(cardName, headerText, defaultPos, posKey, emptyText, widthPx)
+local w = widthPx or 248
+local card = makePanel(cardName, UDim2.new(0, w, 0, 44), defaultPos)
+local hdr = Instance.new("Frame", card)
+hdr.Name = "Header"
+hdr.Size = UDim2.new(1, 0, 0, 30)
+hdr.BackgroundTransparency = 1
+local title = Instance.new("TextLabel", hdr)
+title.Size = UDim2.new(1, -24, 1, 0)
+title.Position = UDim2.new(0, 12, 0, 0)
+title.BackgroundTransparency = 1
+title.Font = Enum.Font.GothamBold
+title.Text = headerText
+title.TextColor3 = Color3.fromRGB(255, 255, 255)
+title.TextSize = 12
+title.TextXAlignment = Enum.TextXAlignment.Left
+local divider = Instance.new("Frame", card)
+divider.Name = "Divider"
+divider.Size = UDim2.new(1, -24, 0, 1)
+divider.Position = UDim2.new(0, 12, 0, 30)
+divider.BackgroundColor3 = Crown.OverlayTheme.Accent
+divider.BackgroundTransparency = 0.7
+divider.BorderSizePixel = 0
+local listFrame = Instance.new("Frame", card)
+listFrame.Name = "List"
+listFrame.Size = UDim2.new(1, -24, 0, 0)
+listFrame.Position = UDim2.new(0, 12, 0, 38)
+listFrame.BackgroundTransparency = 1
+local listLayout = Instance.new("UIListLayout", listFrame)
+listLayout.Padding = UDim.new(0, 4)
+listLayout.SortOrder = Enum.SortOrder.LayoutOrder
+local emptyLbl = Instance.new("TextLabel", listFrame)
+emptyLbl.Name = "EmptyLabel"
+emptyLbl.Size = UDim2.new(1, 0, 0, 24)
+emptyLbl.BackgroundTransparency = 1
+emptyLbl.Font = Enum.Font.GothamMedium
+emptyLbl.Text = emptyText
+emptyLbl.TextColor3 = Crown.OverlayTheme.Sub
+emptyLbl.TextTransparency = 0.5
+emptyLbl.TextSize = 13
+emptyLbl.TextXAlignment = Enum.TextXAlignment.Left
+emptyLbl.Visible = false
+Crown.SaveHudPos(posKey, card, defaultPos)
+makeDraggable(card, hdr, posKey)
+return {
+Card = card,
+Header = hdr,
+Divider = divider,
+List = listFrame,
+EmptyLabel = emptyLbl,
+Rows = {},
+Width = w,
+LastTargetSize = nil,
+}
+end
+local function renderListOverlayCard(state, entries, showHeader, showWhenEmpty)
+local card = state.Card
+state.Header.Visible = showHeader
+state.Divider.Visible = showHeader
+state.List.Position = showHeader and UDim2.new(0, 12, 0, 38) or UDim2.new(0, 12, 0, 12)
+if #entries == 0 then
+if showWhenEmpty then
+state.EmptyLabel.Visible = true
+for _, rowData in ipairs(state.Rows) do
+rowData.Row.Visible = false
+end
+local targetSize = showHeader and UDim2.new(0, state.Width, 0, 62) or UDim2.new(0, state.Width, 0, 44)
+if state.LastTargetSize ~= targetSize then
+state.LastTargetSize = targetSize
+anim(card, { Size = targetSize }, 0.2, Enum.EasingStyle.Quad)
+end
+if not card.Visible or (card:IsA("CanvasGroup") and card.GroupTransparency > 0.05) then
+fadeCard(card, true)
+end
+elseif card.Visible then
+state.LastTargetSize = nil
+fadeCard(card, false)
+end
+return
+end
+state.EmptyLabel.Visible = false
+for idx, item in ipairs(entries) do
+local rowData = state.Rows[idx]
+if not rowData then
+local row = Instance.new("Frame", state.List)
+row.Name = "Row_" .. tostring(idx)
+row.LayoutOrder = idx
+row.Size = UDim2.new(1, 0, 0, 24)
+row.BackgroundTransparency = 1
+row.BorderSizePixel = 0
+local dot = Instance.new("Frame", row)
+dot.Name = "Dot"
+dot.Size = UDim2.new(0, 6, 0, 6)
+dot.Position = UDim2.new(0, 2, 0.5, -3)
+dot.BackgroundColor3 = Palette.Accent
+dot.BorderSizePixel = 0
+local dotCorner = Instance.new("UICorner", dot)
+dotCorner.CornerRadius = UDim.new(1, 0)
+local nameLbl = Instance.new("TextLabel", row)
+nameLbl.Size = UDim2.new(1, -110, 1, 0)
+nameLbl.Position = UDim2.new(0, 14, 0, 0)
+nameLbl.BackgroundTransparency = 1
+nameLbl.Font = Enum.Font.GothamMedium
+nameLbl.TextColor3 = Color3.fromRGB(255, 255, 255)
+nameLbl.TextTransparency = 0
+nameLbl.TextSize = 13
+nameLbl.TextXAlignment = Enum.TextXAlignment.Left
+nameLbl.TextTruncate = Enum.TextTruncate.AtEnd
+local badgeLbl = Instance.new("TextLabel", row)
+badgeLbl.Size = UDim2.new(0, 104, 1, 0)
+badgeLbl.Position = UDim2.new(1, -104, 0, 0)
+badgeLbl.BackgroundTransparency = 1
+badgeLbl.Font = Enum.Font.GothamMedium
+badgeLbl.TextColor3 = Crown.OverlayTheme.Sub
+badgeLbl.TextSize = 12
+badgeLbl.TextXAlignment = Enum.TextXAlignment.Right
+badgeLbl.TextTruncate = Enum.TextTruncate.AtEnd
+rowData = { Row = row, Dot = dot, NameLabel = nameLbl, BadgeLabel = badgeLbl, LastTrans = nil }
+state.Rows[idx] = rowData
+end
+rowData.Row.Visible = true
+local useDot = (item.ShowDot == true)
+if rowData.Dot.Visible ~= useDot then
+rowData.Dot.Visible = useDot
+end
+local nameX = useDot and 14 or 2
+local badgeText = item.BadgeText or ""
+local badgeW = (badgeText ~= "") and 104 or 0
+local targetNamePos = UDim2.new(0, nameX, 0, 0)
+local targetNameSize = UDim2.new(1, -(nameX + (badgeW > 0 and (badgeW + 4) or 2)), 1, 0)
+if rowData.NameLabel.Position ~= targetNamePos then
+rowData.NameLabel.Position = targetNamePos
+end
+if rowData.NameLabel.Size ~= targetNameSize then
+rowData.NameLabel.Size = targetNameSize
+end
+local dotCol = item.DotColor or Palette.Accent
+if rowData.Dot.BackgroundColor3 ~= dotCol then
+rowData.Dot.BackgroundColor3 = dotCol
+end
+if rowData.NameLabel.Text ~= item.Name then
+rowData.NameLabel.Text = item.Name
+end
+local nameCol = item.NameColor or Color3.fromRGB(255, 255, 255)
+if rowData.NameLabel.TextColor3 ~= nameCol then
+rowData.NameLabel.TextColor3 = nameCol
+end
+if rowData.BadgeLabel.Text ~= badgeText then
+rowData.BadgeLabel.Text = badgeText
+end
+local badgeCol = item.BadgeColor or Crown.OverlayTheme.Sub
+if rowData.BadgeLabel.TextColor3 ~= badgeCol then
+rowData.BadgeLabel.TextColor3 = badgeCol
+end
+local targetTrans = item.NameTrans or 0.0
+if rowData.LastTrans ~= targetTrans then
+rowData.LastTrans = targetTrans
+anim(rowData.NameLabel, { TextTransparency = targetTrans }, 0.16, Enum.EasingStyle.Quad)
+end
+end
+for i = #entries + 1, #state.Rows do
+state.Rows[i].Row.Visible = false
+state.Rows[i].LastTrans = nil
+end
+local baseH = showHeader and 44 or 24
+local targetSize = UDim2.new(0, state.Width, 0, baseH + (#entries * 28))
+if state.LastTargetSize ~= targetSize then
+state.LastTargetSize = targetSize
+anim(card, { Size = targetSize }, 0.2, Enum.EasingStyle.Quad)
+end
+if not card.Visible or (card:IsA("CanvasGroup") and card.GroupTransparency > 0.05) then
+fadeCard(card, true)
+end
+end
+local hotkeyState = createListOverlayCard(
+"HotkeyOverlay",
+"KEYBINDS",
+UDim2.new(1, -268, 0, 160),
+"UI_Pos_HotkeyOverlay",
+"No Keybinds",
+248
+)
+local IGNORED_FEATURE_NAMES = {
+["Keybinds Overlay"] = true,
+["Hotkey Overlay"] = true,
+["Notifications"] = true,
+["Mobile Keybinds"] = true,
+["ESP Text Font"] = true,
+["Master Switch"] = true,
+}
+local VISUAL_CARD_LOOKUP = {}
+local pooledHkEntries = {}
+local pooledEfEntries = {}
+local pooledSeenNames = {}
+local function updateHotkeys()
+local kbOverlayOn = (Crown.Settings["Keybinds Overlay_Enabled"] == true)
+or (Crown.Settings["Hotkey Overlay_Enabled"] == true)
+local isParryHk = (
+Crown.Settings["Auto Parry_Enabled"] == true
+and isSettingActive("Auto Parry", "Parry Cooldown Overlay") == true
+and tonumber(Crown.Settings["Auto Parry_Overlay Type"]) == 2
+)
+local isFlowHk = (
+Crown.Settings["Flowstate_Enabled"] == true
+and Crown.FlowstateLiveStatus ~= nil
+and isSettingActive("Flowstate", "Cooldown Overlay") == true
+and tonumber(Crown.Settings["Flowstate_Overlay Type"]) == 2
+)
+if not (kbOverlayOn or isParryHk or isFlowHk) then
+if hotkeyState.Card.Visible then
+hotkeyState.LastTargetSize = nil
+fadeCard(hotkeyState.Card, false)
+end
+return
+end
+local showUnbound = (Crown.Settings["Keybinds Overlay_Show Unbound / Inactive"] == true)
+or (Crown.Settings["Hotkey Overlay_Show Unbound / Inactive"] == true)
+local showHeader = (Crown.Settings["Keybinds Overlay_Show Title Header"] ~= false)
+and (Crown.Settings["Hotkey Overlay_Show Title Header"] ~= false)
+local highlightAct = Crown.Settings["Keybinds Overlay_Highlight Active State"] ~= false
+local includeMenu = Crown.Settings["Keybinds Overlay_Include Menu Key"] ~= false
+table.clear(pooledHkEntries)
+local entries = pooledHkEntries
+if kbOverlayOn and includeMenu then
+local menuKeyRaw = (Crown.MenuToggleKey and Crown.MenuToggleKey ~= Enum.KeyCode.Unknown)
+and Crown.MenuToggleKey.Name
+or (Crown.Settings["Menu_ToggleKey"] or "K")
+local menuVis = MainFrame and MainFrame.Visible or false
+table.insert(
+entries,
+{
+Name = "Menu",
+BadgeText = formatKeyName(menuKeyRaw),
+BadgeColor = Color3.fromRGB(150, 150, 156),
+NameColor = Color3.fromRGB(245, 245, 250),
+NameTrans = menuVis and 0.0 or 0.58,
+ShowDot = highlightAct,
+DotColor = menuVis and Palette.Accent or Color3.fromRGB(70, 70, 76),
+}
+)
+end
+for _, bind in ipairs(Crown.RegisteredKeybinds or {}) do
+local rawKey = (bind.Key and bind.Key ~= Enum.KeyCode.Unknown) and bind.Key.Name or "None"
+local cleanKey = formatKeyName(rawKey)
+if bind.MobPinned then
+cleanKey = (cleanKey ~= "None") and (cleanKey .. "|M") or "MOB"
+end
+local bName = bind.DisplayName or bind.Name
+local isAct = false
+if bind.GetActive then
+isAct = (bind.GetActive() == true)
+else
+isAct = (Crown.Settings[bind.Name .. "_Enabled"] == true)
+or (Crown.Settings[bind.Name] == true)
+or (bind.DisplayName and Crown.Settings[bind.DisplayName] == true)
+end
+local isParryEntry = (bName == "Auto Parry")
+local isFlowEntry = (bName == "Flowstate")
+if isParryEntry and isParryHk then
+local stText = Crown.ParryLiveStatus or "READY"
+local stColor = Crown.ParryLiveColor or Color3.fromRGB(255, 255, 255)
+local badge = (cleanKey ~= "None") and (cleanKey .. " [" .. tostring(stText) .. "]")
+or ("[" .. tostring(stText) .. "]")
+table.insert(
+entries,
+{
+Name = Crown.WName(bName),
+BadgeText = badge,
+BadgeColor = Color3.fromRGB(255, 255, 255),
+NameColor = Color3.fromRGB(255, 255, 255),
+NameTrans = 0.0,
+ShowDot = highlightAct,
+DotColor = Palette.Accent,
+}
+)
+elseif isFlowEntry and isFlowHk then
+local stText = Crown.FlowstateLiveStatus or "READY"
+local stColor = Crown.FlowstateLiveColor or Color3.fromRGB(255, 255, 255)
+local badge = (cleanKey ~= "None") and (cleanKey .. " [" .. tostring(stText) .. "]")
+or ("[" .. tostring(stText) .. "]")
+table.insert(
+entries,
+{
+Name = Crown.WName(bName),
+BadgeText = badge,
+BadgeColor = Color3.fromRGB(255, 255, 255),
+NameColor = Color3.fromRGB(255, 255, 255),
+NameTrans = 0.0,
+ShowDot = highlightAct,
+DotColor = Palette.Accent,
+}
+)
+elseif kbOverlayOn then
+if cleanKey ~= "None" or showUnbound then
+table.insert(
+entries,
+{
+Name = Crown.WName(bName),
+BadgeText = cleanKey,
+BadgeColor = isAct and Palette.Accent:Lerp(Color3.fromRGB(215, 215, 220), 0.35)
+or Color3.fromRGB(136, 136, 142),
+NameColor = (isAct and highlightAct) and Palette.Accent or Color3.fromRGB(245, 245, 250),
+NameTrans = isAct and 0.0 or 0.62,
+ShowDot = highlightAct,
+DotColor = isAct and Palette.Accent or Color3.fromRGB(68, 68, 74),
+}
+)
+end
+end
+end
+renderListOverlayCard(hotkeyState, entries, showHeader, showUnbound)
+end
+function Crown.SyncFeatureOverlays()
+pcall(updateHotkeys)
+end
+local lastRole = nil
+local function checkRoleAutoSwitch()
+if not ConfigManager.AutoRoleSwitch then
+return
+end
+if not LocalPlayer then
+return
+end
+local role = nil
+if isKiller(LocalPlayer) then
+role = "Killer"
+elseif isSurvivor(LocalPlayer) then
+role = "Survivor"
+end
+if role and role ~= lastRole then
+lastRole = role
+local targetConfig = (role == "Killer") and ConfigManager.KillerConfig or ConfigManager.SurvivorConfig
+if targetConfig and targetConfig ~= "" and targetConfig ~= ConfigManager.Active then
+if ConfigManager.Configs[targetConfig] then
+ConfigManager.ApplyConfig(targetConfig)
+toastMsg(
+"Roles Config",
+"Auto-loaded " .. role .. " config '" .. targetConfig .. "'.",
+"info"
+)
+if Crown.RefreshConfigsUI then
+pcall(Crown.RefreshConfigsUI)
+elseif refreshConfigsUI then
+pcall(refreshConfigsUI)
+end
+end
+end
+end
+end
+if LocalPlayer then
+local teamSigConn = LocalPlayer:GetPropertyChangedSignal("Team"):Connect(function()
+task.wait(0.2)
+checkRoleAutoSwitch()
+end)
+local charSigConn = LocalPlayer.CharacterAdded:Connect(function()
+task.wait(0.5)
+checkRoleAutoSwitch()
+end)
+table.insert(Crown.Connections, teamSigConn)
+table.insert(Crown.Connections, charSigConn)
+end
+local lastIntervalUpdate = 0
+local overlayConn = RunService.RenderStepped:Connect(function(dt)
+local now = tick()
+local isParryHk = (
+Crown.Settings["Auto Parry_Enabled"] == true
+and isSettingActive("Auto Parry", "Parry Cooldown Overlay") == true
+and tonumber(Crown.Settings["Auto Parry_Overlay Type"]) == 2
+)
+local isFlowHk = (
+Crown.Settings["Flowstate_Enabled"] == true
+and Crown.FlowstateLiveStatus ~= nil
+and isSettingActive("Flowstate", "Cooldown Overlay") == true
+and tonumber(Crown.Settings["Flowstate_Overlay Type"]) == 2
+)
+local interval = (isParryHk or isFlowHk) and 0.05 or 0.25
+if now - lastIntervalUpdate >= interval then
+lastIntervalUpdate = now
+updateSpectators()
+updateHotkeys()
+checkRoleAutoSwitch()
+end
+end)
+table.insert(Crown.Connections, overlayConn)
+end
